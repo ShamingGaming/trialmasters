@@ -1,4 +1,4 @@
-// Streckenbaukasten und alle 30 Strecken. Alles in Metern, y nach oben.
+// Streckenbaukasten und alle Strecken. Alles in Metern, y nach oben.
 class Builder {
   constructor() {
     this.x = 0; this.y = 0; this.pts = []; this.ground = []; this.isIce = false;
@@ -46,6 +46,17 @@ class Builder {
   spreng(kind = 'fels', o = {}) { const tr = this.platz(o.vor ?? 27, 2, 25); this.flat(2); const w = o.w || 1.6, h = o.h || 2; this.t.dyn.push({ t: 'spreng', kind, von: this.von, x: this.x + w / 2, y: this.y, w, h, trig: tr, delay: o.delay ?? 3.2, tod: 3, weit: 8, p: 1, linie: this.x - 5.5 }); return this.flat(w + 2); }
   bumm(dx = 6, z = -7, p = 1, o = {}) { this.t.dyn.push({ t: 'bumm', x: this.x + dx, y: this.y + (o.dy || 0), z, p, trig: this.x, delay: o.delay || 0, wasser: o.wasser }); return this; }
   schub(vx = 3, vy = 1.2) { this.t.dyn.push({ t: 'schub', x: this.x, y: this.y, vx, vy, trig: this.x - 0.4 }); return this; }
+  // ---------- Zweiter Teil ----------
+  // Brücke, die vor dem Fahrer in die Luft fliegt. Für die Physik ist hier von Anfang an eine Lücke
+  einsturz(w, o = {}) { return this.over(w, o, (x1, y1, x2, y2) => this.t.dyn.push({ t: 'einsturz', x: (x1 + x2) / 2, y: (y1 + y2) / 2, x1, y1, x2, y2, trig: x1 - (o.vor ?? 19), delay: 0.45 })); }
+  // Blaue Funken am Boden: Wer darüberrollt, bekommt einen Schub. h: liegt am Hang
+  funken(l = 3.6, vx = 2.4, h = 0) { this.t.dyn.push({ t: 'funken', x: this.x, y: this.y, w: l, vx, trig: this.x }); return h ? this.slope(l, h) : this.flat(l); }
+  // Laternen am Weg ab hier. art: an (brennen), aus (gehen vor dem Fahrer aus), tot (dunkel), neu (gehen an, sobald er vorbeikommt)
+  licht(art) { (this.t.licht ||= []).push({ x: this.x, art }); return this; }
+  // Hier hält der Fremde an und schaut
+  wartet() { (this.t.wartet ||= []).push(this.x); return this; }
+  // Schanze aus dem zersägten Festtisch
+  tisch(l, h) { this.kick(l, h); this.t.deco.push({ t: 'tisch', x: this.x - l, y: this.y - h, l, h }); return this; }
   // Riesenkugel, die hinter dem Fahrer herrollt; strecke: wie weit
   kugel(strecke = 40, o = {}) { this.t.dyn.push({ t: 'kugel', kind: o.kind || 'fels', x: this.x - 5.5, y: this.y + 7, r: o.r || 1.15, trig: this.x + 1.5, delay: 0.1, bis: this.x + strecke }); return this; }
   // Looping aus Holz. Braucht Schwung: immer genug Anlauf ab dem letzten Hindernis
@@ -83,7 +94,7 @@ class Builder {
 }
 
 // Nach diesen Hindernissen beginnt der Anlauf von vorn
-for (const n of ['lift', 'stairs', 'posts', 'box', 'pile', 'log', 'seesaw', 'crates', 'barrels', 'rope', 'crumble', 'pendel', 'zug', 'baum', 'faellt', 'spreng', 'cp']) { const f = Builder.prototype[n]; Builder.prototype[n] = function (...a) { const r = f.apply(this, a); this.halt = n === 'cp' ? this.t.checkpoints.at(-1).x : this.x; return r; }; }
+for (const n of ['einsturz', 'lift', 'stairs', 'posts', 'box', 'pile', 'log', 'seesaw', 'crates', 'barrels', 'rope', 'crumble', 'pendel', 'zug', 'baum', 'faellt', 'spreng', 'cp']) { const f = Builder.prototype[n]; Builder.prototype[n] = function (...a) { const r = f.apply(this, a); this.halt = n === 'cp' ? this.t.checkpoints.at(-1).x : this.x; return r; }; }
 
 export const REGIONS = [
   { id: 'tal', name: 'Talwiesen', sub: 'Sommer', gear: 'Rad der Talstation' },
@@ -91,6 +102,8 @@ export const REGIONS = [
   { id: 'grube', name: 'Kupfergrube', sub: 'Abendlicht', gear: 'Rad der Grubenstation' },
   { id: 'eis', name: 'Eissee', sub: 'Winter', gear: 'Rad der Seestation' },
   { id: 'gipfel', name: 'Gipfelgrat', sub: 'Polarnacht', gear: 'Rad der Gipfelstation' },
+  // Zweiter Teil. land: Landschaft und Klänge von dieser Region
+  { id: 'talwaerts', name: 'Talwärts', sub: 'Dem roten Licht nach', gear: 'Die Lampe brennt wieder', land: 4, teil: 2 },
 ];
 
 export { Builder };
@@ -161,9 +174,47 @@ export const TRACKS = [
     .cp().ice().flat(5).ice(false).flat(16).spreng('schnee').flat(6).rope(13, { d: 14, kind: 'abyss', reisst: 1 }).flat(6).cp().stairs(4, 1.9, 0.28).flat(5).loop(3.2).loop(3.2).flat(6).land(11, 4.6).flat(9)),
   L('Gipfelstation', b => b.flat(10).stairs(4, 2.1, 0.25).flat(4).pile(0.27).flat(6).cp().lift(10, 4.4, { dx: 5.3, T: 9.9, d: 14, kind: 'abyss' }).c(-5, 1.4).flat(8).cp().rope(13, { dy: 1.6, d: 14, kind: 'abyss', reisst: 1 }).flat(5).boxes([0.4, 0.8], 2, 'ore').flat(7).cp().kick(6, 1.9).c(4, 2.4).gap(8, { dy: -1, d: 14, kind: 'abyss' }).flat(10).loop(3.3).flat(6).cp().posts(12, 4, { pw: 1.7, hs: [0.05, 0.28, 0.12], d: 14, kind: 'abyss' }).flat(6).land(10, 4.5).c(-2).kick(5, 1.4).gap(7.5, { dy: -0.6, d: 14, kind: 'abyss' }).flat(10)
     .cp().flat(10).faellt('fels', { n: 2, ab: 3.6, takt: 0.7 }).flat(6).crumble(10.5, { dy: 1, d: 14, kind: 'abyss' }).flat(7).cp().flat(12).zug(8, { d: 14, kind: 'abyss' }).flat(8).stairs(3, 1.9, 0.28).flat(18).bumm(8, -9, 1.5).kick(6, 2).schub(3, 1.5).gap(13, { dy: -1.6, d: 14, kind: 'abyss' }).flat(5).land(9, 2.6).flat(9)),
+  // ---------- Zweiter Teil, 1 Talwärts: die Wege vom Gipfelgrat, bergab und nicht mehr so, wie sie waren ----------
+  // aus „Gipfelstation“. Beginnt wie das Fest, kippt nach dem ersten Drittel
+  L('Das rote Licht', b => b.licht('an').flat(12).hill(10, 1).c(2).flat(5).bumps(2, 7, 0.6).flat(5).slope(10, -2).flat(6).cp()
+    .licht('aus').flat(9).slope(9, -1.6).flat(8).kick(5, 1.2).c(3, 1.9).einsturz(6, { dy: -1.4, d: 14, kind: 'abyss' }).land(6, 1).flat(9).cp()
+    .licht('tot').flat(4).funken().flat(9).hill(8, 1.1).flat(4).slope(9, -2.6).flat(6).stairs(3, 2.2, -0.25).flat(8).cp()
+    .flat(5).funken().flat(6).kick(5, 1.4).c(3, 2).einsturz(7, { dy: -1.4, d: 14, kind: 'abyss' }).flat(9).rope(11, { d: 14, kind: 'abyss' }).flat(6).slope(9, -2.6).flat(5).cp()
+    .flat(14).spreng('fels').flat(5).loop(3).flat(6).funken().flat(5).kick(6, 1.7).gap(8, { dy: -1.4, d: 14, kind: 'abyss' }).land(8, 2.2).licht('neu').flat(9)),
+  // aus „Sturmkante“: Bröckelsteg zuerst, dann eine Kante nach der anderen. Am Ende steht er und schaut
+  L('Kantenlauf', b => b.licht('tot').flat(10).crumble(9, { dy: -0.6, d: 14, kind: 'abyss' }).c(-4.5, 1.1).flat(6).slope(9, -2.8).flat(5).cp()
+    .flat(6).kick(5, 1.4).c(3, 2).einsturz(7, { dy: -1.6, d: 14, kind: 'abyss' }).flat(9).hill(8, 1.2).flat(7).kick(5, 1.3).gap(6.5, { dy: -1.6, d: 14, kind: 'abyss' }).flat(9).cp()
+    .flat(4).funken().flat(5).kick(6, 1.8).c(3.6, 2.4).gap(8.5, { dy: -2, d: 14, kind: 'abyss' }).land(5, 1).flat(10).cp()
+    .flat(7).kugel(36, { r: 1.25 }).hill(8, 1).flat(5).slope(9, -2.4).flat(6).bumps(2, 6, 0.6).flat(9).cp()
+    .rope(12, { dy: -1, d: 14, kind: 'abyss', reisst: 1 }).flat(6).wartet().flat(10).funken().flat(4).kick(6, 1.9).schub(3, 1.4).gap(12.5, { dy: -2.4, d: 14, kind: 'abyss' }).flat(6).land(9, 3).flat(9)),
+  // aus „Wolkenleiter“: Was eine Treppe war, ist jetzt eine Rutsche. Die letzte Schanze war gestern noch der Festtisch
+  L('Wolkenrutsche', b => b.licht('tot').flat(9).slope(11, -4.4).c(-3, 0.8).flat(5).ice().slope(9, -2.6).ice(false).flat(7).cp()
+    .stairs(4, 2, -0.28).flat(7).loop(3.2).c(-6, 5.2).flat(6).crumble(9, { dy: -1.4, d: 14, kind: 'abyss' }).flat(7).cp()
+    .funken(4, 2.2).flat(3).slope(11, -4.6).flat(5).kick(4, 1).gap(6, { dy: -1.4, d: 14, kind: 'abyss' }).flat(8).stairs(4, 1.8, -0.28).flat(6).cp()
+    .ice().slope(10, -3.4).ice(false).flat(6).boxes([0.38, 0.76, 0.38], 2.2, 'ore').flat(8).pendel(7, { d: 14, kind: 'abyss' }).flat(6).cp()
+    .flat(6).ice().slope(9, -2.6).ice(false).funken(3.6, 2.2).flat(6).tisch(6, 1.8).c(4, 2.4).gap(9, { dy: -2, d: 14, kind: 'abyss' }).land(9, 3).flat(9)),
+  // aus „Polarlicht“: Die Laternen am Weg gehen an, sobald man vorbeikommt
+  L('Laternenweg', b => b.licht('neu').flat(9).slope(10, -3.6).flat(6).loop(3).c(-5.7, 5).loop(3).flat(7).cp()
+    .stairs(4, 1.9, -0.28).flat(6).rope(13, { dy: -0.8, d: 14, kind: 'abyss', reisst: 1 }).c(-6.5, 0.9).flat(6).funken().flat(9).cp()
+    .flat(8).kick(5, 1.5).c(3, 2).einsturz(7.4, { dy: -1.4, d: 14, kind: 'abyss' }).flat(8).rock(2.2, 0.5).flat(5).slope(9, -4).flat(7).cp()
+    .crumble(9, { delay: 0.5, d: 14, kind: 'abyss' }).flat(7).seesaw(7, 1).flat(8).cp()
+    .posts(12, 4, { pw: 1.8, hs: [0, 0.2, 0.08], d: 14, kind: 'abyss' }).flat(6).ice().slope(8, -2.2).hill(8, 1).ice(false).flat(8).funken().flat(5).kick(6, 1.8).gap(8.5, { dy: -1.6, d: 14, kind: 'abyss' }).land(7, 1.8).flat(9)),
+  // aus „Gondelfahrt“: Stämme und Ballen kommen einem entgegen
+  L('Gegenverkehr', b => b.licht('tot').flat(12).faellt('ballen', { n: 2, ab: 5, takt: 0.5, vx: -3.4 }).c(1, 1.3).flat(8).slope(8, -2).flat(6).cp()
+    .flat(9).lift(10, 4.4, { dx: 5.3, T: 9.9, d: 14, kind: 'abyss' }).c(-5, 1.4).flat(8).faellt('stamm', { n: 2, ab: 6, takt: 0.6, vx: -3.2, life: 3 }).flat(8).cp()
+    .flat(5).funken().flat(6).kick(6, 1.7).c(3.5, 2.2).einsturz(8, { dy: -1.4, d: 14, kind: 'abyss' }).flat(7).pendel(7.5, { d: 14, kind: 'abyss' }).flat(4).pendel(7, { d: 14, kind: 'abyss' }).flat(8).cp()
+    .slope(9, -3.4).flat(6).rope(12, { dy: -1, d: 14, kind: 'abyss', reisst: 2 }).flat(8).faellt('ballen', { n: 3, ab: 5, takt: 0.5, vx: -3.6 }).flat(8).cp()
+    .flat(9).lift(10, 4.4, { dx: 5.3, T: 9.9, d: 14, kind: 'abyss' }).flat(8).funken().flat(4).kick(6, 1.8).gap(8.5, { dy: -1.8, d: 14, kind: 'abyss' }).land(8, 2.4).flat(9)),
+  // aus „Gratweg“: Der Grat fällt hinter ihm zusammen. Unten hängt die alte Stationslampe
+  L('Gratbruch', b => b.licht('tot').flat(12).kick(5, 1.5).c(3, 2).einsturz(7.5, { dy: -1.4, d: 14, kind: 'abyss' }).flat(9).crumble(9, { delay: 0.5, d: 14, kind: 'abyss' }).flat(8).cp()
+    .slope(9, -3.8).flat(6).funken().flat(4).kick(5, 1.4).einsturz(7.5, { dy: -1.8, d: 14, kind: 'abyss' }).flat(8).rock(2.2, 0.45).flat(3).rock(2.4, 0.5).flat(8).cp()
+    .flat(8).faellt('fels', { n: 2, ab: 3.6, takt: 0.7 }).flat(6).posts(9, 3, { pw: 1.8, hs: [0.05, 0.22], d: 14, kind: 'abyss' }).c(-4.5, 1.8).flat(7).slope(9, -3.6).flat(6).cp()
+    .flat(3).loop(3.3).flat(6).zug(7.5, { d: 14, kind: 'abyss' }).flat(8).stairs(3, 1.9, -0.28).flat(8).cp()
+    .flat(6).kugel(30, { r: 1.25 }).hill(8, 1).flat(6).slope(9, -2.8).flat(8).cp()
+    .flat(9).bumm(9, -9, 1.5).funken(4, 2.6).flat(4).kick(6, 2).c(4.4, 2.8).schub(3, 1.5).einsturz(13, { dy: -2.4, d: 14, kind: 'abyss', vor: 22 }).flat(6).land(9, 2.8).licht('neu').flat(9)),
 ];
 const cache = [];
 export function getTrack(i) {
-  if (!cache[i]) { const t = TRACKS[i].build(new Builder()).end(); t.id = i; t.name = TRACKS[i].name; t.region = Math.floor(i / 6); cache[i] = t; }
+  if (!cache[i]) { const t = TRACKS[i].build(new Builder()).end(); t.id = i; t.name = TRACKS[i].name; t.region = Math.floor(i / 6); t.land = REGIONS[t.region].land ?? t.region; cache[i] = t; }
   return cache[i];
 }

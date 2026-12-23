@@ -2,6 +2,7 @@
 import { ADRESSE } from './bestenliste-adresse.js';
 import { save, store, getGhost } from './save.js';
 import { packen, auspacken, MAX_SPUR } from './spur.js';
+import { TRACKS } from './tracks.js';
 const KEY = 'trialmasters-liste2', SKEY = 'trialmasters-spur-', PROBE = typeof location !== 'undefined' && (/^(localhost|127\.|\[::1\])/.test(location.hostname) || /claude/.test(location.hostname) || location.protocol !== 'https:'), // Beim Entwickeln und in Vorschauen nie in die echte Liste schreiben
   AD = String((typeof window !== 'undefined' && window.__LISTE) || (PROBE ? '' : ADRESSE) || '').trim().replace(/\/+$/, ''), RAD = ['murmel', 'gams', 'wuehler', 'falke'];
 export const eingerichtet = () => AD.startsWith('http'); export let stand = 'neu'; // neu, ok, offline
@@ -30,7 +31,7 @@ let sendet = false;
 export async function senden() { // reicht wartende Einträge nach
   if (!eingerichtet() || sendet || !D.post.length) return; sendet = true;
   try { for (const [i, id] of [...D.post]) { if (offen && +i === offen.i && id === offen.id) continue; const e = D.e[i]?.[id], weg = () => { D.post = D.post.filter(p => p[0] !== i || p[1] !== id); sichern(); }; if (!e) { weg(); continue; }
-    const r = await ruf(`/s${i}/${id}.json`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ n: e.n, z: e.z, f: e.f, m: e.m, r: e.r, b: e.b, s: e.s, g: e.g || 0, d: { '.sv': 'timestamp' } }) }); if (r.status >= 500 || r.status === 429) throw 0; if (r.ok) (D.netz[i] ||= {})[id] = { ...e };
+    const r = await ruf(`/s${i}/${id}.json`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ n: e.n, z: e.z, f: e.f, m: e.m, r: e.r, b: e.b, s: e.s, g: e.g || 0, d: { '.sv': 'timestamp' } }) }); if (r.status >= 500 || r.status === 429) throw 0; if ((r.status === 401 || r.status === 403) && +i >= 30) continue; /* Die Datenbank kennt die neue Strecke noch nicht: später noch einmal */ if (r.ok) (D.netz[i] ||= {})[id] = { ...e };
     const sp = e.g ? spurHier(i, id) : null; if (sp?.z === e.z) { const q = await ruf(`/s${i}/${id}.json`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(sp) }, 15000, 'spuren'); if (q.status >= 500 || q.status === 429) throw 0; } weg(); stand = 'ok'; } } catch { stand = 'offline'; } finally { sendet = false; }
 }
 if (typeof document !== 'undefined') { addEventListener('online', () => senden()); document.addEventListener('visibilitychange', () => { if (!document.hidden) senden(); }); setTimeout(senden, 5000); } // auch gleich nach dem Öffnen des Spiels
@@ -66,6 +67,6 @@ export function merkeName(n) { n = sauber(n); if (n) { save.namen = [n, ...save.
 
 // ---------- Gesamtwertung ----------
 const PKT = [10, 8, 6, 5, 4, 3, 2];
-export async function gesamt() { if (eingerichtet()) try { const r = await ruf('.json', {}, 12000); if (!r.ok) throw 0; const a = await r.json() || {}; for (let i = 0; i < 30; i++) D.netz[i] = a['s' + i] || {}; stand = 'ok'; sichern(); } catch { stand = 'offline'; } return gesamtLokal(); }
-export function gesamtLokal() { const p = new Map(); for (let i = 0; i < 30; i++) liste(i).forEach((e, r) => { const k = gleich(e.n), q = p.get(k) || { n: e.n, punkte: 0, strecken: 0, gold: 0, siege: 0, stuerze: 0, zeit: 0, eigen: false }; q.punkte += PKT[r] || 1; q.strecken++; q.gold += e.m === 3; q.siege += r === 0; q.stuerze += e.f; q.zeit += e.z / 1000; q.eigen ||= e.eigen; p.set(k, q); }); return [...p.values()].sort((a, b) => b.punkte - a.punkte || a.zeit - b.zeit); }
+export async function gesamt() { if (eingerichtet()) try { const r = await ruf('.json', {}, 12000); if (!r.ok) throw 0; const a = await r.json() || {}; for (let i = 0; i < TRACKS.length; i++) D.netz[i] = a['s' + i] || {}; stand = 'ok'; sichern(); } catch { stand = 'offline'; } return gesamtLokal(); }
+export function gesamtLokal() { const p = new Map(); for (let i = 0; i < TRACKS.length; i++) liste(i).forEach((e, r) => { const k = gleich(e.n), q = p.get(k) || { n: e.n, punkte: 0, strecken: 0, gold: 0, siege: 0, stuerze: 0, zeit: 0, eigen: false }; q.punkte += PKT[r] || 1; q.strecken++; q.gold += e.m === 3; q.siege += r === 0; q.stuerze += e.f; q.zeit += e.z / 1000; q.eigen ||= e.eigen; p.set(k, q); }); return [...p.values()].sort((a, b) => b.punkte - a.punkte || a.zeit - b.zeit); }
 export const wartend = () => D.post.length;

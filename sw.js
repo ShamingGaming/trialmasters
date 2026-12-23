@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '10-897a1e7e';
+const VERSION = '14-67614827';
 const DATEIEN = [
   'css/style.css',
   'icons/icon-180.png',
@@ -23,7 +23,10 @@ const DATEIEN = [
   'img/karte-2.jpg',
   'img/karte-3.jpg',
   'img/karte-4.jpg',
+  'img/karte-5.jpg',
   'img/laub.jpg',
+  'img/logo-1.webp',
+  'img/logo-2.webp',
   'img/modelle.glb',
   'img/oben-0.jpg',
   'img/oben-1.jpg',
@@ -31,6 +34,7 @@ const DATEIEN = [
   'img/oben-3.jpg',
   'img/oben-4.jpg',
   'img/portrait-bruno.webp',
+  'img/portrait-gast.webp',
   'img/portrait-hedi.webp',
   'img/portrait-kauz.webp',
   'img/portrait-mila.webp',
@@ -68,6 +72,7 @@ const DATEIEN = [
   'js/story.js',
   'js/tracks.js',
   'js/ui.js',
+  'js/umschwung.js',
   'js/zusatz.js',
   'manifest.webmanifest',
   'vendor/barlow-condensed-latin-600-normal.woff2',

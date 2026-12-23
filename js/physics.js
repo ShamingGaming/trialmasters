@@ -84,7 +84,7 @@ export function createSim(track, opt = {}) {
     } else if (d.t === 'spreng') { // Sperre, die gesprengt wird
       const b = world.createBody({ type: 'static', position: V(d.x, d.y + d.h / 2) }); b.createFixture({ shape: new P.Box(d.w / 2, d.h / 2), friction: 0.8, userData: { solid: true } });
       const o = { ...d, body: b, zeit: -1, vorbei: BEI > d.x - 1 }; if (o.vorbei) fest(b.getFixtureList(), false); objects.push(o);
-    } else if (d.t === 'bumm' || d.t === 'schub') objects.push({ ...d, body: null, vorbei: BEI > d.trig, zeit: -1 });
+    } else if (d.t === 'bumm' || d.t === 'schub' || d.t === 'einsturz' || d.t === 'funken') objects.push({ ...d, body: null, vorbei: BEI > d.trig + (d.t === 'funken' ? d.w : 0), zeit: -1 });
     else if (d.t === 'kugel') { // rollt hinter dem Fahrer her
       const b = world.createBody({ type: 'static', position: V(d.x, d.y + d.r + 0.02) }); b.createFixture({ shape: new P.Circle(d.r), density: 30, friction: 1.0, filterMaskBits: 0, userData: { solid: true, dyn: true, kugel: true } });
       objects.push({ ...d, body: b, da: false, zeit: -1, vorbei: BEI > d.trig });
@@ -248,6 +248,8 @@ export function createSim(track, opt = {}) {
       } else if (o.t === 'spreng') { if (o.zeit > o.delay) { o.vorbei = true; fest(o.body.getFixtureList(), false); events.push({ t: 'bruch', x: o.x, y: o.y + o.h / 2, r: Math.max(o.w, o.h) / 2, kind: o.kind, viel: 1 }); explosion(o.x, o.y + 0.5, o.p || 1, o.weit || 8, o.tod || 3); } }
       else if (o.t === 'bumm') { if (o.zeit > (o.delay || 0)) { o.vorbei = true; events.push({ t: 'boom', x: o.x, y: o.y, z: o.z, p: o.p || 1, fern: true, wasser: o.wasser }); } }
       else if (o.t === 'schub') { o.vorbei = true; events.push({ t: 'boom', x: o.x - 1.2, y: o.y + 0.2, p: 1, schub: true }); if (!S.crashed) for (const b of rad()) { const v = b.getLinearVelocity(); b.setLinearVelocity(V(v.x + o.vx, v.y + o.vy)); } }
+      else if (o.t === 'einsturz') { if (o.zeit > o.delay) { o.vorbei = true; events.push({ t: 'boom', x: o.x, y: o.y, z: -0.6, p: 1.15, fern: true }, { t: 'bruch', x: o.x, y: o.y, r: 1.1, kind: 'bruecke', viel: 1 }); } }
+      else if (o.t === 'funken') { if (px > o.x + o.w) o.vorbei = true; else if (S.rearOn || S.frontOn) { o.vorbei = true; events.push({ t: 'funken', x: px, y: o.y }); if (!opt.statist) { const a = track.slopeAt(px); for (const b of rad()) { const v = b.getLinearVelocity(); b.setLinearVelocity(V(v.x + o.vx * Math.cos(a), v.y + o.vx * Math.sin(a))); } } } }
       else if (o.t === 'kugel') {
         if (!o.da) { if (o.zeit > o.delay) { o.da = true; o.body.setType('dynamic'); o.body.getFixtureList().setFilterData({ groupIndex: 0, categoryBits: 1, maskBits: 0xFFFF }); } continue; }
         const p = o.body.getPosition(), v = o.body.getLinearVelocity(), ab = px - p.x, soll = ab > 9 ? 9 : ab > 5 ? 5.6 : 4.3; o.body.applyForceToCenter(V(clamp((soll - v.x) * 3, -8, 8) * o.body.getMass(), 0), true);

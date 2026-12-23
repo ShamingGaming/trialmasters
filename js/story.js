@@ -8,6 +8,7 @@ export const PEOPLE = {
   kauz: { name: 'Konrad Kauz', job: 'Einsiedler', bg: '#8fa08a' },
   rosa: { name: 'Rosa Ried', job: 'Tischlerin am Sägewerk', bg: '#efb47e' },
   pit: { name: 'Pit Auer', job: 'Wärter der Staumauer', bg: '#91cbdc' },
+  gast: { name: 'Der Gast', job: 'Startnummer 1', bg: '#3b4152' }, // seinen Namen kennt noch niemand
 };
 
 // Porträts, selbst in Blender gebaut (werkzeug/portraets)
@@ -160,6 +161,92 @@ export const SCENES = {
     ['mila', 'Selbstauslöser läuft. Konrad, den Brief kannst du jetzt wegstecken.'],
     ['kauz', 'Der kommt mit aufs Bild. Da steht mein Name drauf. Sonst steht da immer „An die Station“.'],
   ],
+
+  // ---------- Zweiter Teil, 1 Talwärts ----------
+  // 31 Das rote Licht
+  pre30: [
+    ['kauz', 'Nimm meine Grubenlampe mit. Den Weg runter kennst du ja.'],
+    ['vera', 'Er hat den Weg hinter sich gesprengt. Wir sitzen hier oben fest. Nur du kommst da noch runter, {n}.'],
+    ['hedi', 'Fahr ihm nach. Und fahr sauber.'],
+  ],
+  post30: [
+    ['mila', 'Auf dem Film sind nur blaue Funken. Und einmal er, wie er auf dich wartet.'],
+    ['vera', 'Wer haut denn ab und wartet dann?'],
+    ['hedi', 'Einer, der nicht abhaut.'],
+  ],
+  // 32 Kantenlauf. Andeutung: Er hält an der Sturmkante, und Hedi weicht aus
+  pre31: [
+    ['vera', 'Ich hab dir mein Telefon in die Tasche gesteckt. Lass es an, wir hören hier oben alle mit.'],
+    ['bruno', 'Frag ihn, was mit der Suppe war.'],
+  ],
+  post31: [
+    ['mila', 'Ich hatte ihn im Teleobjektiv. An der Sturmkante ist er stehen geblieben. Einfach so. Hedi, was ist da?'],
+    ['hedi', 'Aussicht. Wer will Kaffee?'],
+    ['vera', 'Wir haben gar keinen Kaffee.'],
+  ],
+  // 33 Wolkenrutsche. Die letzte Schanze ist aus dem Festtisch gebaut
+  pre32: [
+    ['rosa', 'Ich wollt eben den Tisch abwischen. Da ist kein Tisch mehr.'],
+    ['bruno', 'Der war doch gerade noch da. Ich hab mich dran festgehalten.'],
+  ],
+  post32: [
+    ['rosa', 'Die Schanze, über die du gesprungen bist: Lärche, gehobelt, vorn eine Kerbe?'],
+    ['bruno', 'Das ist mein Platz! Da sitz ich!'],
+    ['rosa', 'Er hat unseren Festtisch zersägt. Und leider sehr sauber.'],
+  ],
+  // 34 Laternenweg. Jeder hat einen anderen Verdacht
+  pre33: [
+    ['selma', 'Er ist hinter meinen Bergkristallen her. Warum sonst mitten in der Nacht?'],
+    ['vera', 'Ach was. Der will die Bergpost.'],
+    ['pit', 'Es ist der Kesselgeist.'],
+    ['mila', 'Pit, den hast du letzten Winter selbst erfunden.'],
+    ['pit', 'Umso schlimmer.'],
+  ],
+  post33: [
+    ['kauz', 'Er hätte dich längst abhängen können, {n}. Macht er aber nicht.'],
+    ['vera', 'Das ist ja das Unheimliche.'],
+  ],
+  // 35 Gegenverkehr. Er spricht zum zweiten Mal, übers Telefon
+  pre34: [
+    ['kauz', 'Von mir habt ihr auch gedacht, ich wär’s.'],
+    ['vera', 'Du warst es ja auch.'],
+    ['kauz', 'Schon. Aber anders.'],
+  ],
+  post34: [
+    ['gast', 'Guten Abend, Startnummer zwei. Sie fahren ordentlich. Es wird Ihnen nur nichts nützen.'],
+    ['bruno', 'War er das? Woher hat der Veras Nummer?'],
+    ['vera', 'Die steht auf jedem Paket.'],
+  ],
+  // 36 Gratbruch. Danach bekommt der Gipfelgrat auf der Karte seine Farbe zurück
+  pre35: [
+    ['kauz', 'Unten am Grat hängt die alte Stationslampe. Die hat einen Docht und keinen Stecker. Die geht auch ohne Strom.'],
+    ['hedi', 'Dann mach sie an, {n}.'],
+  ],
+  post35: [
+    ['mila', 'Sie brennt! Ich seh dich von hier! Und dahinter steht er und schaut sich das an.'],
+    ['kauz', 'Er lässt sie brennen. So schlimm kann er nicht sein.'],
+    ['pit', 'Seid mal still. Hört ihr das Gurgeln? So klingt kein See. So klingt ein Abfluss.'],
+    ['mila', 'Und jetzt ist mein Film voll. Ausgerechnet! Ich leg einen neuen ein, dann geht’s weiter.'],
+  ],
+};
+
+// Zwischen Strecke 30 und 31: erst das Foto, dann geht im Tal das Licht aus (umschwung.js), dann „Wieder?“
+export const VORSPIEL = {
+  foto: [
+    ['mila', 'Der Selbstauslöser hat geklappt. Alle neun drauf. Und wer ist das da hinten bei deinem Motorrad?'],
+    ['bruno', 'Der? Der sitzt doch hier am Tisch. Suppe hat er auch schon.'],
+    ['vera', 'Ich dachte, der gehört zu dir.'],
+    ['rosa', 'Die Bank knarzt bei jedem. Bei ihm nicht.'],
+    ['gast', 'Schönes Tal. Das hätte ich gern wieder. Packen Sie schon mal.'],
+  ],
+  // hier der Umschwung: Lichter aus, Station für Station
+  wieder: [
+    ['bruno', 'Packen? Es gibt noch Nachtisch.'],
+    ['pit', 'Das Licht war ich nicht.'],
+    ['vera', '„Wieder“? Was heißt hier „wieder“?'],
+    ['kauz', 'Vielleicht meint er bloß die Aussicht.'],
+    ['hedi', '{n}, an deinem Motorrad hängt eine Nummer. Die Zwei. Von mir ist die nicht.'],
+  ],
 };
 
 const q = (id, who, after, title, text, goal, reward, done) => ({ id, who, after, title, text, goal, reward, done });
@@ -209,9 +296,14 @@ export const QUESTS = [
   q('b6', 'bruno', 28, 'Festessen', 'Bring das Festessen über „Polarlicht“. Höchstens 3 Stürze. Oben gibt’s nur eine einzige Tischdecke.', { t: 'faults', track: 28, n: 3 }, { coins: 450 }, 'Die Decke ist sauber geblieben. Bis ich die Soße aufgetragen hab.'),
   q('v5', 'vera', 29, 'Das letzte Rennen', 'Schlag meine Zeit auf „Gipfelstation“. Um den Kaffee fahren wir. Wer verliert, kocht.', { t: 'ghost', track: 29 }, { coins: 800 }, 'Du bist schneller als ich. Jetzt ist es raus. Milch?'),
   q('s5', 'selma', 29, 'Alle neunzig', 'Finde alle 90 Bergkristalle im Tal. Einen Platz in der Vitrine halte ich frei.', { t: 'crystals', n: 90 }, { coins: 1000 }, 'Der schönste heißt jetzt „{n}“. Das Schild hab ich von Hand geschrieben.'),
-  q('h6', 'hedi', 29, 'Der Pokal', 'Hol auf allen 30 Strecken Gold. Diesmal geht’s um meinen Pokal.', { t: 'medals', lvl: 3, n: 30 }, { coins: 2000 }, 'Nimm ihn, {n}. Die Delle unterm Henkel ist von der Sturmkante. Lass die bitte drin.'),
+  q('h6', 'hedi', 29, 'Der Pokal', 'Hol auf den ersten 30 Strecken Gold. Diesmal geht’s um meinen Pokal.', { t: 'medals', lvl: 3, n: 30 }, { coins: 2000 }, 'Nimm ihn, {n}. Die Delle unterm Henkel ist von der Sturmkante. Lass die bitte drin.'),
   q('b7', 'bruno', 29, 'Frühstück im Freien', 'Fahr die „Kuhweide“ ohne Sturz. Ich hab die guten Tassen eingepackt. Für die ganze Tischgesellschaft.', { t: 'faults', track: 1, n: 0 }, { coins: 280 }, 'Alle Henkel noch dran. Stell die Kanne auf den flachen Stein.'),
   q('v7', 'vera', 29, 'Sonntagspost', 'Schaff „Holzweg“ in Silberzeit oder schneller. Ein Brief, zwei Motorräder. Du fährst hin, ich fahr die Antwort zurück.', { t: 'time', track: 6, lvl: 2 }, { coins: 320 }, 'Schon die Antwort von Hedi. Mach du auf.'),
+  q('b8', 'bruno', 30, 'Einmal Suppe, kalt', 'Bring ihm die Suppe über den „Kantenlauf“ hinterher. Höchstens 3 Stürze. Er soll sehen, was er verpasst.', { t: 'faults', track: 31, n: 3 }, { coins: 380 }, 'Er hat sie wieder stehen lassen? Dann ist er wirklich ein schlechter Mensch.'),
+  q('r4', 'rosa', 32, 'Ein Stück vom Tisch', 'Hol mir von der „Wolkenrutsche“ einen Span mit höchstens 2 Stürzen. Ich will wissen, womit er gesägt hat.', { t: 'faults', track: 32, n: 2 }, { coins: 400 }, 'Feines Blatt, ruhige Hand. Das ärgert mich am meisten.'),
+  q('m10', 'mila', 33, 'Blaue Funken', 'Fahr auf dem „Laternenweg“ 5 m am Stück auf dem Hinterrad, dann hab ich dich und seine Funken in einem Bild.', { t: 'trick', track: 33, wheelie: 5 }, { coins: 400 }, 'Du bist scharf. Er ist ein blauer Strich. Immerhin ein schöner.'),
+  q('v8', 'vera', 35, 'Näher ran', 'Schaff „Das rote Licht“ in Silberzeit oder schneller. Ich will wissen, was auf seinem Rücklicht steht.', { t: 'time', track: 30, lvl: 2 }, { coins: 420 }, 'Nichts steht drauf. Frisch geputzt ist es. Das macht mich ganz nervös.'),
+  q('k4', 'kauz', 35, 'Öl für die Lampe', 'Bring Öl über den „Gratbruch“. Höchstens 1 Sturz. Es ist die gute Kanne.', { t: 'faults', track: 35, n: 1 }, { coins: 420 }, 'Kein Tropfen daneben. Jetzt brennt sie, bis einer sie ausmacht.'),
   q('p3', 'pit', 29, 'Der Brückenwalzer', 'Auf der „Hängebrücke“ in einer Fahrt 7 m am Stück auf dem Hinterrad und höchstens 1 Sturz. Ich spiel dir den Takt.', { t: 'trick', track: 20, wheelie: 7, faults: 1 }, { coins: 360 }, 'So leicht möcht ich auch mal übers Parkett kommen.'),
 ];
 export const PARTS_NEEDED = { murmel: 0, gams: 4, wuehler: 4, falke: 4 };

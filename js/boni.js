@@ -17,5 +17,7 @@ export const TIPPS = {
   spreng: { name: 'Sprengung', text: 'An der rot-weißen Linie anhalten. Bei null fliegt die Sperre weg.', kurz: 'An der Linie anhalten!' },
   kugel: { name: 'Riesenkugel', text: 'Sie rollt hinter dir her. Gas geben und nicht stehen bleiben.', kurz: 'Hinter dir! Gas geben!' },
   schub: { name: 'Sprengschanze', text: 'Sie schleudert dich über die Lücke. In der Luft gerade halten.', kurz: 'Festhalten, gleich geht’s hoch!' },
+  einsturz: { name: 'Er sprengt die Brücke', text: 'Sie fliegt vor dir in die Luft. Mit Schwung über die Schanze, dann fliegst du durch den Rauch.', kurz: 'Gas geben und springen!' },
+  funken: { name: 'Blaue Funken', text: 'Er lässt sie auf dem Weg liegen. Wer darüberrollt, bekommt einen Schub.', kurz: 'Drüberrollen gibt Schub!' },
   bohle: { name: 'Schwankende Brücke', text: 'Sie gibt nach und schaukelt. Gleichmäßig am Gas bleiben.', kurz: 'Sie schwankt. Ruhig am Gas bleiben!' },
 };
