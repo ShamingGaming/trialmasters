@@ -18,11 +18,12 @@
 <canvas id="c" aria-label="Spielfläche"></canvas>
 <div id="hud" hidden>
   <div class="hl"><button id="b-pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button><button id="b-back" aria-label="Zurück zum Kontrollpunkt"><svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 1 1-6.7 5H2l4.5-5L11 10H7.6A5 5 0 1 0 12 7z"/></svg></button></div>
-  <div class="hc"><b id="h-time">0:00,0</b><div id="h-bar"><i id="h-fill"></i><u id="h-ghost"></u></div></div>
-  <div class="hr"><span id="h-crys"></span><span id="h-fault"></span></div>
+  <div class="hc"><b id="h-time">0:00,0</b><div id="h-bar"><i id="h-fill"></i><u id="h-ghost"></u><em id="h-g0" hidden></em><em id="h-g1" hidden></em></div></div>
+  <div class="hr"><span id="h-platz" hidden></span><span id="h-crys"></span><span id="h-fault"></span></div>
 </div>
 <div id="toast" aria-live="polite"></div>
 <div id="hint"></div>
+<div id="boni" hidden></div>
 <div id="pad" hidden>
   <div class="side l"><button data-k="back" aria-label="Gewicht nach hinten"><svg viewBox="0 0 64 64"><path d="M40 10 16 32l24 22z"/></svg><span>zurück</span></button><button data-k="fwd" aria-label="Gewicht nach vorn"><svg viewBox="0 0 64 64"><path d="m24 10 24 22-24 22z"/></svg><span>vor</span></button></div>
   <div class="side r"><button data-k="brake" aria-label="Bremse"><svg viewBox="0 0 64 64"><path d="M32 9a23 23 0 1 0 0 46 23 23 0 0 0 0-46zm0 9a14 14 0 1 1 0 28 14 14 0 0 1 0-28z"/><path d="M29 24h6v16h-6z"/></svg><span>Bremse</span></button><button data-k="gas" class="gas" aria-label="Gas"><svg viewBox="0 0 64 64"><path d="M36 6 14 36h14l-4 22 26-32H35z"/></svg><span>Gas</span></button></div>

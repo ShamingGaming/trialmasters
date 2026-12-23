@@ -36,10 +36,10 @@ export function createSim(track, opt = {}) {
   const events = [];
   const objects = [];
   const S = { world, track, events, objects, time: 0, cp: cpIndex, crashed: false, finished: false, crashReason: '', ragdoll: null,
-    rearOn: false, frontOn: false, airTime: 0, rot: 0, flipsB: 0, flipsF: 0, wheelie: 0, wheelieBest: 0, airBest: 0, crystals: new Set(opt.crystals || []), throttle: 0, lean: 0, slip: 0 };
+    rearOn: false, frontOn: false, airTime: 0, rot: 0, flipsB: 0, flipsF: 0, wheelie: 0, wheelieBest: 0, airBest: 0, loops: 0, boost: 0, magnet: 0, crystals: new Set(opt.crystals || []), throttle: 0, lean: 0, slip: 0 };
 
   // ---------- Strecke ----------
-  const groundBody = world.createBody({ type: 'static' });
+  const groundBody = world.createBody({ type: 'static' }), seile = [];
   track.ground.forEach((g, i) => {
     const ch = new P.Chain(g.pts.map(p => V(p.x, p.y)), false);
     const prev = track.ground[i - 1], next = track.ground[i + 1];
@@ -52,8 +52,49 @@ export function createSim(track, opt = {}) {
     const shape = s.r ? new P.Circle(s.r) : new P.Box(s.w / 2, s.h / 2);
     b.createFixture({ shape, friction: s.ice ? 0.2 : 0.95, userData: { solid: true } });
   }
+  // Loopings: Einfahrt links, Ausfahrt rechts. Unten kreuzen sich beide Bahnen, deshalb ist immer nur die Seite fest, auf der man gerade fährt.
+  const loops = (track.loops || []).map(l => {
+    const cy = l.y + l.r, arc = (a, b) => { const n = Math.round((b - a) / 5), p = k => { const w = (a + (b - a) * k / n) * Math.PI / 180; return V(l.x + Math.sin(w) * l.r, cy - Math.cos(w) * l.r); }; const ch = new P.Chain(Array.from({ length: n + 1 }, (_, k) => p(k)), false); ch.setPrevVertex(p(-1)); ch.setNextVertex(p(n + 1)); return groundBody.createFixture({ shape: ch, friction: 1.15, userData: { solid: true, loop: true } }); };
+    const o = { ...l, cy, auf: arc(0, 110), oben: arc(110, 250), ab: arc(250, 360), th: null, seite: 0, fertig: false }; return o;
+  });
+  const fest = (fx, an) => fx.setFilterData({ groupIndex: 0, categoryBits: 1, maskBits: an ? 0xFFFF : 0 });
+  function loopSchritt(p) {
+    S.loop = null;
+    for (const l of loops) {
+      const dx = p.x - l.x, dy = l.cy - p.y, innen = Math.hypot(dx, dy) < l.r + 0.15; let seite = l.seite;
+      if (Math.abs(dx) > l.r + 6) { l.th = null; seite = dx < 0 ? 1 : 2; }
+      else if (!innen) { l.th = null; if (Math.abs(dx) > l.r * 0.7) seite = dx < 0 ? 1 : 2; }
+      else {
+        let w = Math.atan2(dx, dy); if (l.th === null) { if (l.seite === 2 && w > -0.2) w += 2 * Math.PI; } else { while (w - l.th > Math.PI) w -= 2 * Math.PI; while (w - l.th < -Math.PI) w += 2 * Math.PI; }
+        l.th = w; seite = w < Math.PI ? 1 : 2; S.loop = l; if (w < 0.3) l.fertig = false; if (w > 5.6 && !l.fertig) { l.fertig = true; S.loops++; events.push({ t: 'loop', x: l.x, y: l.cy }); }
+      }
+      if (seite !== l.seite) { l.seite = seite; fest(l.auf, seite === 1); fest(l.ab, seite === 2); }
+    }
+  }
+  const BEI = (track.start === start ? -1e9 : start.x);  // Szenen vor dem Kontrollpunkt sind schon vorbei
   for (const d of track.dyn) {
-    if (d.t === 'barrel' || d.t === 'crate') {
+    if (d.t === 'fall') { // etwas stürzt von oben auf den Weg
+      const b = world.createBody({ type: 'static', position: V(d.x, d.y + d.h), angle: d.a || 0, angularDamping: 0.4 });
+      b.createFixture({ shape: d.eck ? new P.Box(d.r * 0.92, d.r * 0.8) : new P.Circle(d.r), density: d.dichte || 60, friction: 0.9, restitution: 0.12, filterMaskBits: 0, userData: { solid: true, dyn: true } });
+      const o = { ...d, body: b, da: false, zeit: -1, vy: 0, vorbei: BEI > d.x - 1 }; b.getFixtureList().getUserData().fall = o; objects.push(o);
+    } else if (d.t === 'klapp') { // Baum oder Brücke, am rechten Ende gelagert, fällt dem Fahrer entgegen
+      const L = d.w, b = world.createBody({ type: 'static', position: V(d.x - Math.cos(d.a0) * L / 2, d.y + Math.sin(d.a0) * L / 2), angle: -d.a0, angularDamping: 0.15 });
+      b.createFixture({ shape: new P.Box(L / 2, d.dick / 2), density: 40, friction: 1.0, userData: { solid: true, dyn: true } });
+      const o = { ...d, body: b, zeit: -1, vorbei: false }; o.legen = () => { o.vorbei = true; b.setType('static'); b.setAngle(-d.a1); b.setPosition(V(d.x - Math.cos(d.a1) * L / 2, d.y + Math.sin(d.a1) * L / 2)); }; if (BEI > d.x - L - 1) o.legen(); objects.push(o);
+    } else if (d.t === 'spreng') { // Sperre, die gesprengt wird
+      const b = world.createBody({ type: 'static', position: V(d.x, d.y + d.h / 2) }); b.createFixture({ shape: new P.Box(d.w / 2, d.h / 2), friction: 0.8, userData: { solid: true } });
+      const o = { ...d, body: b, zeit: -1, vorbei: BEI > d.x - 1 }; if (o.vorbei) fest(b.getFixtureList(), false); objects.push(o);
+    } else if (d.t === 'bumm' || d.t === 'schub') objects.push({ ...d, body: null, vorbei: BEI > d.trig, zeit: -1 });
+    else if (d.t === 'kugel') { // rollt hinter dem Fahrer her
+      const b = world.createBody({ type: 'static', position: V(d.x, d.y + d.r + 0.02) }); b.createFixture({ shape: new P.Circle(d.r), density: 30, friction: 1.0, filterMaskBits: 0, userData: { solid: true, dyn: true, kugel: true } });
+      objects.push({ ...d, body: b, da: false, zeit: -1, vorbei: BEI > d.trig });
+    } else if (d.t === 'pendel') { // Steg, der an vier Seilen hängt und schwingt
+      const b = world.createBody({ type: 'dynamic', position: V(d.x, d.y), angularDamping: 0.8, linearDamping: 1.1 }); b.createFixture({ shape: new P.Box(d.w / 2, 0.09), density: 130, friction: 1.0, userData: { solid: true } });
+      for (const q of [-1, 1]) world.createJoint(new P.DistanceJoint({ frequencyHz: 0, dampingRatio: 0 }, groundBody, b, V(d.x + q * d.w * 0.4, d.y + d.h), V(d.x + q * d.w * 0.4, d.y)));
+      // Fangseile: Der Steg schwingt spürbar, aber nie so weit, dass ein Rad in die Lücke fällt
+      for (const q of [-1, 1]) world.createJoint(new P.RopeJoint({ maxLength: 3.33, localAnchorA: V(d.x + q * (d.w / 2 + 3), d.y), localAnchorB: V(q * d.w / 2, 0) }, groundBody, b));
+      objects.push({ ...d, body: b });
+    } else if (d.t === 'barrel' || d.t === 'crate') {
       const b = world.createBody({ type: 'dynamic', position: V(d.x, d.y), angularDamping: 0.6, linearDamping: 0.05 });
       b.createFixture({ shape: d.t === 'barrel' ? new P.Circle(d.r) : new P.Box(d.w / 2, d.h / 2), density: d.t === 'barrel' ? 22 : 18, friction: 0.7, restitution: 0.05, userData: { solid: true, dyn: true } });
       objects.push({ ...d, body: b });
@@ -63,15 +104,17 @@ export function createSim(track, opt = {}) {
       world.createJoint(new P.RevoluteJoint({ enableLimit: true, lowerAngle: -d.lim, upperAngle: d.lim, referenceAngle: 0 }, groundBody, b, V(d.x, d.y)));
       objects.push({ ...d, body: b });
     } else if (d.t === 'rope') {
-      const n = d.n, dx = (d.x2 - d.x1) / n, dy = (d.y2 - d.y1) / n; let prev = groundBody;
-      const ang = Math.atan2(dy, dx), len = Math.hypot(dx, dy);
+      const n = d.n, sag = d.sag, q = k => { const t = k / n; return { x: d.x1 + (d.x2 - d.x1) * t, y: d.y1 + (d.y2 - d.y1) * t - sag * 4 * t * (1 - t) }; }; let prev = groundBody; const teile = [], ab = q(0), en = q(n); let bogen = 0; const lang = []; for (let i = 0; i < n; i++) { const a = q(i), b = q(i + 1); lang.push(Math.hypot(b.x - a.x, b.y - a.y)); } const ganz = lang.reduce((a, b) => a + b, 0);
       for (let i = 0; i < n; i++) {
-        const b = world.createBody({ type: 'dynamic', position: V(d.x1 + dx * (i + 0.5), d.y1 + dy * (i + 0.5)), angle: ang, angularDamping: 2.5, linearDamping: 0.25 });
-        b.createFixture({ shape: new P.Box(len / 2, 0.07), density: 90, friction: 1.0, userData: { solid: true } });
-        world.createJoint(new P.RevoluteJoint({ enableLimit: true, lowerAngle: -0.16, upperAngle: 0.16 }, prev, b, V(d.x1 + dx * i, d.y1 + dy * i)));
-        objects.push({ t: 'plank', w: len, h: 0.14, body: b, rope: true }); prev = b;
+        const a = q(i), c = q(i + 1), len = lang[i], b = world.createBody({ type: 'dynamic', position: V((a.x + c.x) / 2, (a.y + c.y) / 2), angle: Math.atan2(c.y - a.y, c.x - a.x), angularDamping: 1.6, linearDamping: 0.18 });
+        b.createFixture({ shape: new P.Box(len / 2 + 0.015, 0.07), density: 85, friction: 1.0, userData: { solid: true, planke: true } });
+        const j = world.createJoint(new P.RevoluteJoint({}, prev, b, V(a.x, a.y))); bogen += len;
+        // Halteseile: Unter Last wird die Brücke nicht länger
+        const s1 = world.createJoint(new P.RopeJoint({ maxLength: bogen - len / 2 + 0.02, localAnchorA: V(ab.x, ab.y), localAnchorB: V(0, 0) }, groundBody, b)), s2 = world.createJoint(new P.RopeJoint({ maxLength: ganz - bogen + len / 2 + 0.02, localAnchorA: V(en.x, en.y), localAnchorB: V(0, 0) }, groundBody, b));
+        const o = { t: 'plank', w: len, h: 0.14, body: b, rope: true, i, n }; objects.push(o); teile.push({ b, j, s1, s2, o }); prev = b;
       }
-      world.createJoint(new P.RevoluteJoint({}, prev, groundBody, V(d.x2, d.y2)));
+      const letzt = world.createJoint(new P.RevoluteJoint({}, prev, groundBody, V(d.x2, d.y2)));
+      seile.push({ d, teile, letzt, weg: BEI > d.x2, zeit: -1 });
     } else if (d.t === 'crumble') {
       const b = world.createBody({ type: 'static', position: V(d.x, d.y), angle: d.a || 0 });
       const o = { ...d, body: b, touched: -1 };
@@ -114,12 +157,13 @@ export function createSim(track, opt = {}) {
 
   // ---------- Kontakte ----------
   let nr = 0, nf = 0, rearIce = false, vorher = null;
-  const crumbles = [];
+  const crumbles = [], treffer = [];
   function touch(c, on) {
     const a = c.getFixtureA(), b = c.getFixtureB(); const ua = a.getUserData() || {}, ub = b.getUserData() || {};
     const [mine, other, ob] = ua.solid ? [ub, ua, b] : [ua, ub, a];
     if (!other.solid) return;
     if (mine.wheel) { if (ob.getBody() === rear) { nr += on ? 1 : -1; if (on) rearIce = !!other.ice; } else nf += on ? 1 : -1; }
+    if (on && (mine.wheel || mine.bike) && (other.fall?.weich || other.kugel)) treffer.push(other);
     if (on && other.crumble && (mine.wheel || mine.bike) && other.crumble.touched < 0) crumbles.push(other.crumble);
   }
   world.on('begin-contact', c => touch(c, true));
@@ -130,7 +174,7 @@ export function createSim(track, opt = {}) {
   function beruehrt() {
     const jetzt = koerper(S.haltung(), assist), alt = vorher || jetzt; vorher = jetzt; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, weg = 0;
     jetzt.forEach((k, i) => { const a = alt[i]; weg = Math.max(weg, Math.hypot(k.x - a.x, k.y - a.y)); x0 = Math.min(x0, k.x - k.r, a.x - k.r); x1 = Math.max(x1, k.x + k.r, a.x + k.r); y0 = Math.min(y0, k.y - k.r, a.y - k.r); y1 = Math.max(y1, k.y + k.r, a.y + k.r); });
-    const nahe = new Set(); world.queryAABB(new P.AABB(V(x0, y0), V(x1, y1)), f => { if ((f.getUserData() || {}).solid) nahe.add(f); return true; }); if (!nahe.size) return null;
+    const nahe = new Set(); world.queryAABB(new P.AABB(V(x0, y0), V(x1, y1)), f => { if ((f.getUserData() || {}).solid && f.getFilterMaskBits()) nahe.add(f); return true; }); if (!nahe.size) return null;
     const n = Math.max(1, Math.ceil(weg / 0.08));
     for (let s = 1; s <= n; s++) for (let i = 0; i < jetzt.length; i++) { const k = jetzt[i], a = alt[i], q = s / n; for (const f of nahe) if (abstand(f, a.x + (k.x - a.x) * q, a.y + (k.y - a.y) * q, k.r + 0.01) < k.r) return k.n; }
     return null;
@@ -143,12 +187,13 @@ export function createSim(track, opt = {}) {
   });
 
   function liftPos(o, t) {
-    // Hält an beiden Enden, damit man in Ruhe auf- und abfahren kann
-    const c = 0.5 - 0.5 * Math.cos((t / o.T + (o.ph || 0)) * 2 * Math.PI), k = clamp((c - 0.1) / 0.8, 0, 1), s = k * k * (3 - 2 * k);
+    // Hält an beiden Enden einige Sekunden (o.halt), damit man in Ruhe auf- und abfahren kann; o.fahrt: Dauer einer Überfahrt
+    const T = 2 * (o.halt + o.fahrt), u = (((t + (o.ph || 0) * T) % T) + T) % T, q = u > T / 2 ? T - u : u, k = clamp((q - o.halt / 2) / o.fahrt, 0, 1), s = k * k * (3 - 2 * k);
     return { x: o.x + o.dx * s, y: o.y + o.dy * s };
   }
 
   function crash(why) {
+    if (S.heil) return; // nur für Gegner, die sonst hängen blieben
     if (S.crashed || S.finished) return;
     S.crashed = true; S.crashReason = why; events.push({ t: 'crash', why, x: chassis.getPosition().x, y: chassis.getPosition().y });
     jr.setMaxMotorTorque(0); jf.setMaxMotorTorque(0);
@@ -176,15 +221,54 @@ export function createSim(track, opt = {}) {
     world.destroyBody(rider); S.rider = null;
   }
 
+  // ---------- Szenen: Steinschlag, Sprengungen, fallende Bäume ----------
+  const rad = () => S.rider ? bikeBodies : [chassis, rear, front];
+  // Explosion: drückt alles Bewegliche weg; wer zu nah dran ist, stürzt
+  function explosion(x, y, p, weit, tod) {
+    const c = chassis.getPosition(), d = Math.hypot(c.x - x, c.y - y); events.push({ t: 'boom', x, y, p });
+    for (let b = world.getBodyList(); b; b = b.getNext()) { if (!b.isDynamic() || bikeBodies.includes(b)) continue; const q = b.getPosition(), e = Math.hypot(q.x - x, q.y - y) || 0.1; if (e < weit) { const k = 9 * p * (1 - e / weit); b.setLinearVelocity(V(b.getLinearVelocity().x + (q.x - x) / e * k, b.getLinearVelocity().y + Math.abs(q.y - y + 0.6) / e * k)); b.setAngularVelocity(b.getAngularVelocity() + (q.x > x ? -3 : 3) * k * 0.3); } }
+    if (d < weit) { const k = 5 * p * (1 - d / weit); for (const b of rad()) { const v = b.getLinearVelocity(); b.setLinearVelocity(V(v.x + (c.x - x) / (d || 1) * k, v.y + k * 0.35)); } }
+    if (d < tod) crash('Explosion');
+  }
+  S.explosion = explosion;
+  function szenen(px) {
+    for (const o of objects) {
+      if (o.vorbei || o.trig === undefined) continue;
+      if (o.zeit < 0) { if (px < o.trig || S.crashed || S.finished) continue; o.zeit = 0; events.push({ t: 'warnung', art: o.t, kind: o.kind, x: o.x, y: o.y, h: o.h || 0, dauer: o.delay || 0 }); }
+      o.zeit += DT;
+      if (o.t === 'fall') {
+        if (!o.da) { if (o.zeit > o.delay) { o.da = true; o.boden = -1; o.body.setType('dynamic'); o.body.getFixtureList().setFilterData({ groupIndex: 0, categoryBits: 1, maskBits: 0xFFFF }); o.body.setLinearVelocity(V(o.vx || 0, -1.5)); o.body.setAngularVelocity(o.i % 2 ? 1.6 : -1.3); } continue; }
+        const v = o.body.getLinearVelocity().y; if (o.vy < -2.2 && v > o.vy * 0.45) { events.push({ t: 'aufprall', x: o.body.getPosition().x, y: o.body.getPosition().y - o.r, v: -o.vy, kind: o.kind, r: o.r }); if (o.boden < 0) o.boden = 0; } o.vy = v;
+        if (o.boden >= 0) o.boden += DT;
+        if ((o.life && o.boden > o.life) || o.platzt || o.body.getPosition().y < o.y - 9) { o.vorbei = true; const p = o.body.getPosition(); events.push({ t: 'bruch', x: p.x, y: p.y, r: o.r, kind: o.kind }); fest(o.body.getFixtureList(), false); o.body.setType('static'); }
+      } else if (o.t === 'klapp') {
+        if (o.body.getType() === 'static') { if (o.zeit > o.delay) { o.body.setType('dynamic'); world.createJoint(new P.RevoluteJoint({ enableLimit: true, lowerAngle: -4, upperAngle: o.a0 - o.a1 }, groundBody, o.body, V(o.x, o.y))); o.body.setAngularVelocity(0.35); } }
+        else if (o.body.getAngle() > -o.a1 - 0.012) { events.push({ t: 'aufprall', x: o.x - o.w * 0.8, y: o.y, v: 9, kind: o.kind, r: 0.5, breit: o.w }); o.legen(); }
+        else if (o.zeit > o.delay + 3.5 && !S.crashed && Math.abs(chassis.getPosition().x - (o.x - o.w)) < 2.2) for (const b of rad()) b.applyForceToCenter(V(-3.5 * b.getMass(), 0), true); // liegt auf dem Vorderrad auf: schiebt das Motorrad sanft zurück
+      } else if (o.t === 'spreng') { if (o.zeit > o.delay) { o.vorbei = true; fest(o.body.getFixtureList(), false); events.push({ t: 'bruch', x: o.x, y: o.y + o.h / 2, r: Math.max(o.w, o.h) / 2, kind: o.kind, viel: 1 }); explosion(o.x, o.y + 0.5, o.p || 1, o.weit || 8, o.tod || 3); } }
+      else if (o.t === 'bumm') { if (o.zeit > (o.delay || 0)) { o.vorbei = true; events.push({ t: 'boom', x: o.x, y: o.y, z: o.z, p: o.p || 1, fern: true, wasser: o.wasser }); } }
+      else if (o.t === 'schub') { o.vorbei = true; events.push({ t: 'boom', x: o.x - 1.2, y: o.y + 0.2, p: 1, schub: true }); if (!S.crashed) for (const b of rad()) { const v = b.getLinearVelocity(); b.setLinearVelocity(V(v.x + o.vx, v.y + o.vy)); } }
+      else if (o.t === 'kugel') {
+        if (!o.da) { if (o.zeit > o.delay) { o.da = true; o.body.setType('dynamic'); o.body.getFixtureList().setFilterData({ groupIndex: 0, categoryBits: 1, maskBits: 0xFFFF }); } continue; }
+        const p = o.body.getPosition(), v = o.body.getLinearVelocity(), ab = px - p.x, soll = ab > 9 ? 9 : ab > 5 ? 5.6 : 4.3; o.body.applyForceToCenter(V(clamp((soll - v.x) * 3, -8, 8) * o.body.getMass(), 0), true);
+        if (p.x > o.bis || p.y < o.y - 30) { o.vorbei = true; events.push({ t: 'bruch', x: p.x, y: p.y, r: o.r, kind: o.kind, viel: 1 }); fest(o.body.getFixtureList(), false); o.body.setType('static'); }
+      }
+    }
+    while (treffer.length) { const u = treffer.pop(); if (u.kugel) crash('Überrollt'); else if (!u.fall.vorbei) u.fall.platzt = true; }
+    for (const r of seile) if (!r.weg && r.d.reisst) { if (r.zeit < 0 && px > r.d.x2 + 1.2) r.zeit = 0; if (r.zeit >= 0 && (r.zeit += DT) > 0.12) { r.weg = true; const m = r.d.reisst === 1 ? r.teile.length - 1 : 0, t = r.teile; if (r.d.reisst === 1) world.destroyJoint(r.letzt); else world.destroyJoint(t[0].j); for (const q of t) world.destroyJoint(r.d.reisst === 1 ? q.s2 : q.s1); events.push({ t: 'riss', x: t[m].b.getPosition().x, y: t[m].b.getPosition().y }); } }
+  }
+  S.steigung = (dx = 0) => S.loop ? S.loop.th + dx / S.loop.r : track.slopeAt(chassis.getPosition().x + dx);
+
   // ---------- Ein Schritt ----------
-  let stuck = 0, groundT = 1, landed = 0;
+  let stuck = 0, groundT = 1, landed = 0, ruhe = true; // ruhe: Beim Einpendeln am Start fällt und knallt noch nichts
   const slopeCache = track.slopeAt;
   S.step = function (inp) {
     S.time += DT;
     for (const o of objects) {
-      if (o.t === 'lift') { const p = liftPos(o, S.time), q = o.body.getPosition(); o.body.setLinearVelocity(V((p.x - q.x) / DT, (p.y - q.y) / DT)); o.body.setAwake(true); }
+      if (o.t === 'lift') { const p = liftPos(o, S.uhr ?? S.time), q = o.body.getPosition(); o.body.setLinearVelocity(V((p.x - q.x) / DT, (p.y - q.y) / DT)); o.body.setAwake(true); }
       else if (o.t === 'crumble' && o.touched >= 0) { o.touched += DT; if (o.touched > o.delay && !o.fell) { o.fell = true; o.body.setType('dynamic'); o.body.setAngularVelocity((o.i % 2 ? 1 : -1) * 0.7); events.push({ t: 'crumble', x: o.x, y: o.y }); } }
     }
+    { const p = chassis.getPosition(); if (loops.length) loopSchritt(p); if (!ruhe) szenen(p.x); }
     while (crumbles.length) { const c = crumbles.pop(); if (c.touched < 0) c.touched = 0; }
 
     if (!S.crashed) {
@@ -217,18 +301,21 @@ export function createSim(track, opt = {}) {
         if (Math.abs(S.lean) > 0.05) tq = clamp((-S.lean * 5.1 * st.balance - om) * I * 5.5, -620 * st.balance, 620 * st.balance);
         else {
           tq = -om * I * (1.0 + assist * 1.6);
-          if (assist) { const sl = slopeCache ? slopeCache(chassis.getPosition().x + v.x * 0.35) : 0; const e = norm(sl * 0.6 + 0.08 - ang); if (Math.abs(e) < 1.6) tq += e * I * 9; }
+          if (assist || S.loop) { const e = S.loop ? norm(S.loop.th - ang) : norm(slopeCache(chassis.getPosition().x + v.x * 0.35) * 0.6 + 0.08 - ang); if (Math.abs(e) < 1.6) tq += e * I * 9; }
         }
       } else {
         tq = -S.lean * 190 * st.balance;
-        const sl = slopeCache ? slopeCache(chassis.getPosition().x) : 0; const rel = norm(ang - sl);
+        const sl = S.steigung(); const rel = norm(ang - sl);
         // leichter Überschlagschutz, mit Fahrhilfe deutlicher
-        const lim = assist ? 0.42 : 0.85; if (rel > lim && om > -0.6 && S.lean > -0.5) tq -= (rel - lim) * (assist ? 620 : 260) + om * (assist ? 60 : 22);
+        const lim = S.loop ? 0.5 : assist ? 0.42 : 0.85; if (rel > lim && om > -0.6 && S.lean > -0.5) tq -= (rel - lim) * (assist ? 620 : 260) + om * (assist ? 60 : 22);
         tq -= om * 7;
       }
       // Nach der Ziellinie fängt sich das Motorrad von selbst, niemand kippt nach dem Sieg noch um
       if (S.finished) tq = clamp((-norm(ang - (slopeCache ? slopeCache(chassis.getPosition().x) : 0)) * 30 - om * 9) * I, -1600, 1600);
       chassis.applyTorque(tq, true);
+      if (S.boost > 0) { S.boost -= DT; if (fwd < st.top + 5) { const k = 8.5, c = Math.cos(ang), n = Math.sin(ang); for (const b of bikeBodies) if (b !== rider || S.rider) b.applyForceToCenter(V(c * k * b.getMass(), n * k * b.getMass()), true); } }
+      // Im Looping drückt es das Motorrad etwas an die Bahn, sonst wäre jeder kleine Fehler ein Sturz
+      if (S.loop && S.loop.th > 0.2 && S.loop.th < 6.1 && Math.hypot(v.x, v.y) > 3) { const p = chassis.getPosition(), l = S.loop, d = Math.hypot(p.x - l.x, p.y - l.cy) || 1, k = massAll * (3.2 + assist * 3); chassis.applyForceToCenter(V((p.x - l.x) / d * k, (p.y - l.cy) / d * k), true); if (gas > 0 && S.rearOn) { const w = l.th, z = massAll * (1.6 + assist * 1.6); chassis.applyForceToCenter(V(Math.cos(w) * z, Math.sin(w) * z), true); } }
       if (rearIce && S.rearOn) { /* Eis: Reibung kommt aus dem Untergrund */ }
       // Figuren zählen
       if (air) { S.airTime += DT; S.rot += om * DT; groundT = 0; }
@@ -259,7 +346,7 @@ export function createSim(track, opt = {}) {
       // liegt auf der Seite und kommt nicht mehr weg
       if (Math.abs(norm(chassis.getAngle())) > 1.75 && Math.hypot(v.x, v.y) < 1.2 && !(S.rearOn && S.frontOn)) { stuck += DT; if (stuck > 0.9) return crash('Umgekippt'); } else stuck = 0;
       track.checkpoints.forEach((c, i) => { if (i > S.cp && p.x >= c.x && Math.abs(p.y - c.y) < 7) { S.cp = i; events.push({ t: 'cp', i }); } });
-      track.crystals.forEach((c, i) => { if (!S.crystals.has(i) && Math.hypot(p.x - c.x, p.y + 0.35 - c.y) < 1.15) { S.crystals.add(i); events.push({ t: 'crystal', i, x: c.x, y: c.y }); } });
+      track.crystals.forEach((c, i) => { if (!S.crystals.has(i) && Math.hypot(p.x - c.x, p.y + 0.35 - c.y) < (S.magnet ? 5 : 1.15)) { S.crystals.add(i); events.push({ t: 'crystal', i, x: c.x, y: c.y }); } });
       if (p.x >= track.finish.x) {
         S.finished = true; events.push({ t: 'finish' });
         // Im Ziel gibt es keinen Sturz mehr, dafür stößt der Körper wieder an und sinkt beim Umkippen nicht ein
@@ -270,7 +357,7 @@ export function createSim(track, opt = {}) {
   S.crash = crash;
   // Einpendeln, damit das Motorrad ruhig auf den Rädern steht
   for (let i = 0; i < 150; i++) S.step({ brake: 0.4, gas: 0 });
-  Object.assign(S, { time: 0, airTime: 0, rot: 0, airBest: 0, wheelie: 0, wheelieBest: 0, flipsB: 0, flipsF: 0 }); events.length = 0; stuck = 0;
+  Object.assign(S, { time: 0, airTime: 0, rot: 0, airBest: 0, wheelie: 0, wheelieBest: 0, flipsB: 0, flipsF: 0, loops: 0 }); events.length = 0; stuck = 0; ruhe = false;
   return S;
 }
 

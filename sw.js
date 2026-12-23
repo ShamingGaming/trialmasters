@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '6-eddcbce3';
+const VERSION = '8-42f712f0';
 const DATEIEN = [
   'css/style.css',
   'icons/icon-180.png',
@@ -17,33 +17,58 @@ const DATEIEN = [
   'img/berge-2.webp',
   'img/berge-3.webp',
   'img/berge-4.webp',
+  'img/holz.jpg',
   'img/karte-0.jpg',
   'img/karte-1.jpg',
   'img/karte-2.jpg',
   'img/karte-3.jpg',
   'img/karte-4.jpg',
+  'img/laub.jpg',
   'img/modelle.glb',
   'img/oben-0.jpg',
   'img/oben-1.jpg',
   'img/oben-2.jpg',
   'img/oben-3.jpg',
   'img/oben-4.jpg',
+  'img/portrait-bruno.webp',
+  'img/portrait-hedi.webp',
+  'img/portrait-kauz.webp',
+  'img/portrait-mila.webp',
+  'img/portrait-pit.webp',
+  'img/portrait-rosa.webp',
+  'img/portrait-selma.webp',
+  'img/portrait-vera.webp',
+  'img/stein.jpg',
   'img/wand-0.jpg',
   'img/wand-1.jpg',
   'img/wand-2.jpg',
   'img/wand-3.jpg',
   'img/wand-4.jpg',
+  'img/wolken-0.webp',
+  'img/wolken-1.webp',
+  'img/wolken-2.webp',
+  'img/wolken-3.webp',
+  'img/wolken-4.webp',
   './',
+  'js/action.js',
   'js/audio.js',
+  'js/bestenliste-adresse.js',
+  'js/boni.js',
+  'js/gegner.js',
   'js/ghosts.js',
   'js/haltung.js',
+  'js/landschaft.js',
   'js/main.js',
+  'js/mitfahrer.js',
+  'js/online.js',
   'js/physics.js',
   'js/render.js',
   'js/save.js',
+  'js/spur.js',
   'js/story.js',
   'js/tracks.js',
   'js/ui.js',
+  'js/zusatz.js',
   'manifest.webmanifest',
   'vendor/barlow-condensed-latin-600-normal.woff2',
   'vendor/barlow-condensed-latin-800-normal.woff2',
@@ -95,7 +120,10 @@ self.addEventListener('install', ereignis => {
   })());
 });
 
-// Läuft erst, wenn das Spiel mit der alten Version geschlossen ist.
+// Das Spiel schaltet erst um, wenn auf „Neue Fassung laden“ getippt wird, und lädt sich dann sofort neu.
+self.addEventListener('message', ereignis => { if (ereignis.data === 'umschalten') self.skipWaiting(); });
+
+// Läuft erst, wenn das Spiel mit der alten Version geschlossen ist oder umgeschaltet wurde.
 // So mischen sich nie alte und neue Dateien.
 self.addEventListener('activate', ereignis => {
   ereignis.waitUntil((async () => {
@@ -107,8 +135,9 @@ self.addEventListener('activate', ereignis => {
 
 self.addEventListener('fetch', ereignis => {
   const anfrage = ereignis.request;
-  // Fremde Adressen sind im Spiel nicht vorgesehen und werden abgewiesen.
+  // Fremde Adressen werden abgewiesen. Ausnahme: die gemeinsame Bestenliste.
   const ziel = new URL(anfrage.url);
+  if (ziel.protocol === 'https:' && /\.(firebaseio\.com|firebasedatabase\.app)$/.test(ziel.hostname)) return;
   if (ziel.protocol.startsWith('http') && ziel.origin !== self.location.origin) {
     ereignis.respondWith(Response.error());
     return;
