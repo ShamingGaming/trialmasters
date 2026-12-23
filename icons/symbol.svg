@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Trialmasters: eigenes Motiv, von Hand gezeichnet. Randlos, iPadOS rundet die Ecken selbst ab. -->
+  <defs>
+    <linearGradient id="himmel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17566b"/>
+      <stop offset=".55" stop-color="#5fa7a5"/>
+      <stop offset="1" stop-color="#f6cf96"/>
+    </linearGradient>
+    <linearGradient id="grat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33454a"/>
+      <stop offset="1" stop-color="#141f24"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#himmel)"/>
+  <circle cx="318" cy="84" r="40" fill="#fff0c9"/>
+
+  <!-- ferne Berge -->
+  <path d="M0 330 L92 214 L150 276 L246 150 L322 246 L392 186 L512 316 V512 H0Z" fill="#3f7f87"/>
+  <path d="M246 150 L290 206 L264 200 L246 222 L226 198 L204 205Z" fill="#f3f7f4"/>
+  <path d="M0 398 L120 312 L250 372 L380 280 L512 366 V512 H0Z" fill="#285d68"/>
+
+  <g transform="translate(0 40)">
+  <!-- Wegweiser -->
+  <g stroke="#1b1b18" stroke-linejoin="round">
+    <rect x="405" y="118" width="18" height="222" rx="5" fill="#8b6a45" stroke-width="7"/>
+    <path d="M326 134 H452 L490 171 L452 208 H326Z" fill="#ffc914" stroke-width="11"/>
+    <path d="M352 191 L384 152 L402 174 L415 160 L441 191Z" fill="#1b1b18" stroke="none"/>
+  </g>
+
+  <!-- Grat im Vordergrund -->
+  <path d="M0 446 L340 306 L388 322 L436 316 L512 362 V512 H0Z" fill="url(#grat)"/>
+  <path d="M0 446 L340 306 L388 322 L436 316 L512 362" fill="none" stroke="#a9c26a" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M340 306 L318 392 L356 452 L340 512 H420 L402 430 L416 372 L388 322Z" fill="#fff" opacity=".07"/>
+
+  <!-- Motorrad, Boden bei y=0, Steigung wie der Grat -->
+  <g transform="translate(176 367) rotate(-22.4)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#dfe7e4" stroke="#14191b" stroke-width="17">
+      <circle cx="-86" cy="-51" r="43"/>
+      <circle cx="88" cy="-51" r="43"/>
+    </g>
+    <g fill="#14191b"><circle cx="-86" cy="-51" r="11"/><circle cx="88" cy="-51" r="11"/></g>
+    <!-- Schwinge, Gabel -->
+    <path d="M-86 -51 L-14 -62" stroke="#14191b" stroke-width="13" fill="none"/>
+    <path d="M88 -51 L56 -146" stroke="#14191b" stroke-width="13" fill="none"/>
+    <!-- Motor -->
+    <path d="M-30 -88 H36 L28 -44 H-18Z" fill="#14191b" stroke="#14191b" stroke-width="8"/>
+    <circle cx="4" cy="-64" r="13" fill="#9fb0b0"/>
+    <!-- Verkleidung und Schutzbleche -->
+    <path d="M-124 -122 L-46 -112 L4 -130 L54 -132 L44 -92 L-34 -86 L-62 -98Z" fill="#e2432a" stroke="#14191b" stroke-width="8"/>
+    <path d="M58 -112 Q104 -120 142 -88" stroke="#14191b" stroke-width="21" fill="none"/>
+    <path d="M58 -112 Q104 -120 142 -88" stroke="#e2432a" stroke-width="9" fill="none"/>
+    <!-- Lenker -->
+    <path d="M56 -146 L42 -166" stroke="#14191b" stroke-width="12" fill="none"/>
+    <!-- Fahrer: Bein, Rumpf, Arm, Helm -->
+    <path d="M-6 -66 L26 -122 L-26 -164" stroke="#14191b" stroke-width="35" fill="none"/>
+    <path d="M-6 -66 L26 -122 L-26 -164" stroke="#2c4a78" stroke-width="21" fill="none"/>
+    <path d="M-26 -168 L30 -222" stroke="#14191b" stroke-width="49" fill="none"/>
+    <path d="M-26 -168 L30 -222" stroke="#f4f1e6" stroke-width="34" fill="none"/>
+    <path d="M32 -216 L34 -176 L50 -166" stroke="#14191b" stroke-width="28" fill="none"/>
+    <path d="M32 -216 L34 -176 L50 -166" stroke="#f4f1e6" stroke-width="15" fill="none"/>
+    <circle cx="66" cy="-256" r="37" fill="#e2432a" stroke="#14191b" stroke-width="9"/>
+    <path d="M72 -268 H104 Q106 -250 97 -240 H74Z" fill="#14191b"/>
+  </g>
+  </g>
+</svg>

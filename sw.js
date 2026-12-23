@@ -1,0 +1,140 @@
+// Service Worker von Trialmasters: legt das ganze Spiel auf dem Gerät ab und
+// startet es danach immer von dort. Ohne Internet, ohne Server.
+//
+// VERSION und DATEIEN nicht von Hand ändern. Nach jeder Änderung am Spiel:
+//   node tests/sw-liste.mjs
+
+// <LISTE> erzeugt von tests/sw-liste.mjs
+const VERSION = '6-eddcbce3';
+const DATEIEN = [
+  'css/style.css',
+  'icons/icon-180.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/symbol.svg',
+  'img/berge-0.webp',
+  'img/berge-1.webp',
+  'img/berge-2.webp',
+  'img/berge-3.webp',
+  'img/berge-4.webp',
+  'img/karte-0.jpg',
+  'img/karte-1.jpg',
+  'img/karte-2.jpg',
+  'img/karte-3.jpg',
+  'img/karte-4.jpg',
+  'img/modelle.glb',
+  'img/oben-0.jpg',
+  'img/oben-1.jpg',
+  'img/oben-2.jpg',
+  'img/oben-3.jpg',
+  'img/oben-4.jpg',
+  'img/wand-0.jpg',
+  'img/wand-1.jpg',
+  'img/wand-2.jpg',
+  'img/wand-3.jpg',
+  'img/wand-4.jpg',
+  './',
+  'js/audio.js',
+  'js/ghosts.js',
+  'js/haltung.js',
+  'js/main.js',
+  'js/physics.js',
+  'js/render.js',
+  'js/save.js',
+  'js/story.js',
+  'js/tracks.js',
+  'js/ui.js',
+  'manifest.webmanifest',
+  'vendor/barlow-condensed-latin-600-normal.woff2',
+  'vendor/barlow-condensed-latin-800-normal.woff2',
+  'vendor/barlow-latin-500-normal.woff2',
+  'vendor/barlow-latin-700-normal.woff2',
+  'vendor/lizenzen/LICENSE.txt',
+  'vendor/lizenzen/barlow.txt',
+  'vendor/lizenzen/three.txt',
+  'vendor/planck.min.js',
+  'vendor/three.min.js',
+];
+// </LISTE>
+
+// Der Ordnername gehört zum Speichernamen: Bei manchen Anbietern teilen sich
+// mehrere Seiten eine Adresse und damit auch den Speicher.
+const PRAEFIX = 'trialmasters:' + new URL('./', self.location).pathname + ':';
+const SPEICHER = PRAEFIX + VERSION;
+
+const STARTSEITE = new URL('./', self.location).href;
+const BEKANNT = new Set(DATEIEN.map(d => new URL(d, self.location).href));
+
+// Adresse ohne ?… und #…; index.html und der Ordner selbst sind dasselbe.
+function schluessel(adresse) {
+  const u = new URL(adresse, self.location);
+  u.search = '';
+  u.hash = '';
+  return u.href === STARTSEITE + 'index.html' ? STARTSEITE : u.href;
+}
+
+// Holt eine Datei frisch vom Server, an allen Zwischenspeichern vorbei.
+async function holen(adresse) {
+  const antwort = await fetch(adresse + '?v=' + VERSION, { cache: 'reload', credentials: 'same-origin' });
+  if (!antwort.ok) throw new Error(antwort.status + ' bei ' + adresse);
+  if (!antwort.redirected) return antwort;
+  // Umgeleitete Antworten lehnt der Browser beim Seitenstart ab, deshalb neu verpacken.
+  return new Response(await antwort.blob(), { status: 200, headers: antwort.headers });
+}
+
+// Alles oder nichts: Fehlt eine Datei, bleibt die bisherige Version in Betrieb.
+self.addEventListener('install', ereignis => {
+  ereignis.waitUntil((async () => {
+    const speicher = await caches.open(SPEICHER);
+    try {
+      await Promise.all([...BEKANNT].map(async a => speicher.put(a, await holen(a))));
+    } catch (fehler) {
+      await caches.delete(SPEICHER);
+      throw fehler;
+    }
+  })());
+});
+
+// Läuft erst, wenn das Spiel mit der alten Version geschlossen ist.
+// So mischen sich nie alte und neue Dateien.
+self.addEventListener('activate', ereignis => {
+  ereignis.waitUntil((async () => {
+    const namen = await caches.keys();
+    await Promise.all(namen.filter(n => n.startsWith(PRAEFIX) && n !== SPEICHER).map(n => caches.delete(n)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', ereignis => {
+  const anfrage = ereignis.request;
+  // Fremde Adressen sind im Spiel nicht vorgesehen und werden abgewiesen.
+  const ziel = new URL(anfrage.url);
+  if (ziel.protocol.startsWith('http') && ziel.origin !== self.location.origin) {
+    ereignis.respondWith(Response.error());
+    return;
+  }
+  if (anfrage.method !== 'GET') return;
+  const adresse = schluessel(anfrage.url);
+  if (!BEKANNT.has(adresse)) return;
+  ereignis.respondWith(antworten(adresse));
+  if (anfrage.mode === 'navigate') ereignis.waitUntil(auffuellen());
+});
+
+async function antworten(adresse) {
+  const speicher = await caches.open(SPEICHER);
+  const treffer = await speicher.match(adresse);
+  if (treffer) return treffer;
+  // Hat das iPad die Datei weggeräumt, wird sie nachgeladen und wieder abgelegt.
+  const antwort = await holen(adresse);
+  await speicher.put(adresse, antwort.clone()).catch(() => {});
+  return antwort;
+}
+
+// Bei jedem Spielstart: fehlt etwas im Speicher, im Hintergrund alles Fehlende nachladen,
+// auch Dateien, die gerade nicht gebraucht werden. Ohne Netz passiert hier einfach nichts.
+async function auffuellen() {
+  const speicher = await caches.open(SPEICHER);
+  const vorhanden = new Set((await speicher.keys()).map(a => a.url));
+  const fehlend = [...BEKANNT].filter(a => !vorhanden.has(a));
+  await Promise.allSettled(fehlend.map(async a => speicher.put(a, await holen(a))));
+}
