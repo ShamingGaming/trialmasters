@@ -1,11 +1,11 @@
 // Spielstand auf dem Gerät. Geht der Speicher nicht, läuft das Spiel trotzdem weiter.
 import { packen, auspacken } from './spur.js';
 const KEY = 'trialmasters-1', GKEY = 'trialmasters-geist3-';
-const fresh = () => ({ v: 1, sv: 0, name: '', fahrer: '', namen: [], gid: '', items: { boost: 1, lupe: 1, engel: 1, magnet: 1 }, readLetters: {}, coins: 0, tracks: {}, quests: {}, seen: {}, parts: { gams: 0, wuehler: 0, falke: 0 }, owned: { murmel: true }, up: { murmel: {}, gams: {}, wuehler: {}, falke: {} }, bike: 'murmel', paints: ['rot', 'blau', 'weiss'], look: { paint: 'rot', suit: 'blau', helmet: 'weiss' }, stats: { flips: 0, runs: 0, faults: 0, meters: 0, zeit: 0 }, set: { assist: true, umwelt: 0.8, motor: 0.6, quality: 'auto', swap: false, size: 1, gegner: 0 } });
+const fresh = () => ({ v: 1, sv: 0, name: '', fahrer: '', namen: [], gid: '', items: { boost: 1, lupe: 1, engel: 1, magnet: 1 }, readLetters: {}, coins: 0, tracks: {}, quests: {}, seen: {}, parts: { gams: 0, wuehler: 0, falke: 0 }, owned: { murmel: true }, up: { murmel: {}, gams: {}, wuehler: {}, falke: {} }, bike: 'murmel', paints: ['rot', 'blau', 'weiss'], huete: [], leicht: {}, look: { paint: 'rot', suit: 'blau', helmet: 'weiss', hut: '' }, stats: { flips: 0, runs: 0, faults: 0, meters: 0, zeit: 0 }, set: { assist: true, umwelt: 0.8, motor: 0.6, quality: 'auto', swap: false, size: 1, gegner: 0 } });
 const mix = (base, s) => { for (const k in base) if (s && k in s) { if (base[k] && typeof base[k] === 'object' && !Array.isArray(base[k]) && s[k] && typeof s[k] === 'object') base[k] = { ...base[k], ...s[k] }; else if (typeof s[k] === typeof base[k]) base[k] = s[k]; } return base; };
 // Die Strecken wurden umgebaut: alte Bestzeiten passen nicht mehr, Medaillen und Kristalle bleiben
 // Gegner: früher An oder Aus, jetzt die Anzahl. Ohne eigene Wahl fährt man allein
-const STRECKEN = 3, anpassen = s => { if (![0, 1, 2].includes(s.set.gegner)) s.set.gegner = 0; if (s.sv < STRECKEN) { for (const k in s.tracks) s.tracks[k].time = 0; s.sv = STRECKEN; } return s; };
+const STRECKEN = 3, anpassen = s => { for (const k in s.tracks) if (!s.tracks[k]) delete s.tracks[k]; if (![0, 1, 2].includes(s.set.gegner)) s.set.gegner = 0; if (s.sv < STRECKEN) { for (const k in s.tracks) s.tracks[k].time = 0; s.sv = STRECKEN; } return s; };
 export let save = anpassen(fresh()); export let storageOk = true;
 export function loadSave() { try { const t = localStorage.getItem(KEY); if (t) save = anpassen(mix(fresh(), JSON.parse(t))); localStorage.setItem(KEY + '-t', '1'); } catch { storageOk = false; } return save; }
 export function store() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch { storageOk = false; } }

@@ -5,6 +5,7 @@ export { GEO };
 
 export const DT = 1 / 120;
 export const WHEEL_R = 0.34;
+export const FEDERLEICHT = 5; // Schwerkraft der Spaßfahrt, sonst 10,5
 
 // Motorräder: Grundwerte. Ausbaustufen 0..5 kommen dazu.
 export const BIKES = {
@@ -30,7 +31,9 @@ const G_BIKE = -1;
 export function createSim(track, opt = {}) {
   const st = bikeStats(opt.bike || 'murmel', opt.up);
   const assist = opt.assist ?? 0;                 // 0 aus, 1 an
-  const world = new P.World({ gravity: V(0, -10.5), allowSleep: true });
+  const leicht = !!opt.g, dreh = opt.dreh || (leicht ? 1.4 : 1); // Spaßfahrt: dreht in der Luft schneller und stellt sich nach dem Loslassen von selbst auf
+  if (leicht) { st.torque *= .72; st.grip *= 1.5; } // sonst stiege das Vorderrad ohne Gewicht bei jedem Gasstoß
+  const world = new P.World({ gravity: V(0, -(opt.g || 10.5)), allowSleep: true });
   const cpIndex = opt.cp ?? -1;
   const start = cpIndex >= 0 ? track.checkpoints[cpIndex] : track.start;
   const events = [];
@@ -262,7 +265,7 @@ export function createSim(track, opt = {}) {
   S.steigung = (dx = 0) => S.loop ? S.loop.th + dx / S.loop.r : track.slopeAt(chassis.getPosition().x + dx);
 
   // ---------- Ein Schritt ----------
-  let stuck = 0, groundT = 1, landed = 0, ruhe = true; // ruhe: Beim Einpendeln am Start fällt und knallt noch nichts
+  let stuck = 0, groundT = 1, landed = 0, hangAb = 0, dreh1 = 0, ruhe = true; // ruhe: Beim Einpendeln am Start fällt und knallt noch nichts
   const slopeCache = track.slopeAt;
   S.step = function (inp) {
     S.time += DT;
@@ -283,10 +286,14 @@ export function createSim(track, opt = {}) {
       const ws = -rear.getAngularVelocity() * WHEEL_R; S.slip = S.rearOn ? Math.abs(ws - fwd) : 0;
       if (brk > 0) {
         if (fwd < 0.8 && S.rearOn && !S.finished && !gas && brk > 0.5) { jr.setMotorSpeed(2.6 / WHEEL_R); jr.setMaxMotorTorque(130 * brk); jf.setMaxMotorTorque(0); }
-        else { jr.setMotorSpeed(0); jr.setMaxMotorTorque(170 * brk); jf.setMotorSpeed(0); jf.setMaxMotorTorque(140 * brk); }
+        else { jr.setMotorSpeed(0); jr.setMaxMotorTorque(170 * brk); jf.setMotorSpeed(0);
+          // Mit Fahrhilfe lässt auf Rosas Schanzen und den Touren die Vorderbremse los, solange das Hinterrad abhebt: Vollbremsung am Steilhang ist sonst ein Überschlag
+          jf.setMaxMotorTorque(track.extra && assist && !ruhe && (!S.rearOn || norm(ang - S.steigung()) < -0.12) ? 0 : 140 * brk); }
       } else if (gas > 0) {
         const f = clamp(1 - Math.max(0, ws) / st.top, 0, 1); jr.setMotorSpeed(-st.top / WHEEL_R);
-        jr.setMaxMotorTorque(st.torque * gas * Math.min(1, f * 2.2 + 0.04)); jf.setMaxMotorTorque(0);
+        // Mit Fahrhilfe nimmt der Motor dort auch Gas weg, bevor das Vorderrad zu hoch steigt, aber nur in Fahrt: Zum Klettern braucht es die volle Kraft. Wer das Gewicht zurücknimmt, will aufs Hinterrad und darf es
+        const zahm = track.extra && assist && !ruhe && !S.loop && fwd > 3 && S.lean > -.3 ? clamp(1 - (norm(ang - S.steigung()) - .2) / .3, 0, 1) : 1;
+        jr.setMaxMotorTorque(st.torque * gas * Math.min(1, f * 2.2 + 0.04) * zahm); jf.setMaxMotorTorque(0);
       } else { jr.setMotorSpeed(0); jr.setMaxMotorTorque(9); jf.setMaxMotorTorque(0); }
       // Federung: progressiv
       for (const [j, w, o] of [[jr, rear, GEO.rear], [jf, front, GEO.front]]) {
@@ -300,16 +307,16 @@ export function createSim(track, opt = {}) {
       const I = 34 * st.mass;
       let tq = 0;
       if (air) {
-        if (Math.abs(S.lean) > 0.05) tq = clamp((-S.lean * 5.1 * st.balance - om) * I * 5.5, -620 * st.balance, 620 * st.balance);
+        if (Math.abs(S.lean) > 0.05) tq = clamp((-S.lean * 5.1 * st.balance * dreh - om) * I * 5.5, -620 * st.balance * dreh, 620 * st.balance * dreh);
         else {
-          tq = -om * I * (1.0 + assist * 1.6);
-          if (assist || S.loop) { const e = S.loop ? norm(S.loop.th - ang) : norm(slopeCache(chassis.getPosition().x + v.x * 0.35) * 0.6 + 0.08 - ang); if (Math.abs(e) < 1.6) tq += e * I * 9; }
+          tq = -om * I * (leicht ? 6.5 : 1.0 + assist * 1.6);
+          if (assist || S.loop) { const e = S.loop ? norm(S.loop.th - ang) : norm(slopeCache(chassis.getPosition().x + v.x * 0.35) * 0.6 + 0.08 - ang); if (Math.abs(e) < (leicht ? 2.2 : 1.6)) tq += e * I * (leicht ? 20 : 9); }
         }
       } else {
-        tq = -S.lean * 190 * st.balance;
+        tq = -S.lean * (leicht ? 120 : 190) * st.balance;
         const sl = S.steigung(); const rel = norm(ang - sl);
         // leichter Überschlagschutz, mit Fahrhilfe deutlicher
-        const lim = S.loop ? 0.5 : assist ? 0.42 : 0.85; if (rel > lim && om > -0.6 && S.lean > -0.5) tq -= (rel - lim) * (assist ? 620 : 260) + om * (assist ? 60 : 22);
+        const lim = S.loop ? 0.5 : leicht ? 0.26 : assist ? 0.42 : 0.85; if (rel > lim && om > -0.6 && S.lean > -0.5) tq -= (rel - lim) * (leicht ? 1100 : assist ? 620 : 260) + om * (leicht ? 110 : assist ? 60 : 22);
         tq -= om * 7;
       }
       // Nach der Ziellinie fängt sich das Motorrad von selbst, niemand kippt nach dem Sieg noch um
@@ -320,17 +327,20 @@ export function createSim(track, opt = {}) {
       if (S.loop && S.loop.th > 0.2 && S.loop.th < 6.1 && Math.hypot(v.x, v.y) > 3) { const p = chassis.getPosition(), l = S.loop, d = Math.hypot(p.x - l.x, p.y - l.cy) || 1, k = massAll * (3.2 + assist * 3); chassis.applyForceToCenter(V((p.x - l.x) / d * k, (p.y - l.cy) / d * k), true); if (gas > 0 && S.rearOn) { const w = l.th, z = massAll * (1.6 + assist * 1.6); chassis.applyForceToCenter(V(Math.cos(w) * z, Math.sin(w) * z), true); } }
       if (rearIce && S.rearOn) { /* Eis: Reibung kommt aus dem Untergrund */ }
       // Figuren zählen
+      // Ein Salto ist ganz, wenn das Motorrad wieder auf den Rädern steht. Wer bergauf abspringt und bergab landet, dreht sich dafür in der Luft weniger als einmal
       if (air) { S.airTime += DT; S.rot += om * DT; groundT = 0; }
       else {
+        if (S.airTime > 0 && groundT === 0) { const d = S.rot + Math.sign(S.rot) * clamp((hangAb - track.slopeAt(chassis.getPosition().x)) * Math.sign(S.rot), 0, 1.3); if (Math.abs(d) > Math.abs(dreh1)) dreh1 = d; }
+        else if (!S.airTime && S.rearOn) hangAb = track.slopeAt(rear.getPosition().x - .5);
         groundT += DT;
         if (groundT > 0.12 && S.airTime > 0) {
           if (S.airTime > 0.35) {
             S.airBest = Math.max(S.airBest, S.airTime);
-            const n = Math.floor((Math.abs(S.rot) + 1.1) / (2 * Math.PI));
-            if (n > 0) { if (S.rot > 0) S.flipsB += n; else S.flipsF += n; events.push({ t: 'flip', n, back: S.rot > 0 }); }
+            const n = Math.floor((Math.abs(dreh1) + 1.5) / (2 * Math.PI));
+            if (n > 0) { if (dreh1 > 0) S.flipsB += n; else S.flipsF += n; events.push({ t: 'flip', n, back: dreh1 > 0 }); }
             else if (S.airTime > 1.1) events.push({ t: 'air', s: S.airTime });
           }
-          S.airTime = 0; S.rot = 0;
+          S.airTime = 0; S.rot = 0; dreh1 = 0;
         }
       }
       if (S.rearOn && !S.frontOn && fwd > 0.8) { S.wheelie += fwd * DT; if (S.wheelie > S.wheelieBest) S.wheelieBest = S.wheelie; }

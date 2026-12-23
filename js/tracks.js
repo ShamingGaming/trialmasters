@@ -1,8 +1,9 @@
 // Streckenbaukasten und alle Strecken. Alles in Metern, y nach oben.
+import { SCHANZEN } from './schanzen.js';
 class Builder {
   constructor() {
     this.x = 0; this.y = 0; this.pts = []; this.ground = []; this.isIce = false;
-    this.t = { solids: [], dyn: [], checkpoints: [], crystals: [], pits: [], deco: [], jumps: [], loops: [] }; this.halt = -3.5; this.schnell = -99; // schnell: Ende des letzten Loopings, dort kommt man mit viel Tempo heraus. halt: Ende des letzten Hindernisses, das zum Bremsen oder Anhalten zwingt
+    this.t = { solids: [], dyn: [], checkpoints: [], crystals: [], pits: [], deco: [], jumps: [], loops: [], bauten: [] }; this.halt = -3.5; this.schnell = -99; // schnell: Ende des letzten Loopings, dort kommt man mit viel Tempo heraus. halt: Ende des letzten Hindernisses, das zum Bremsen oder Anhalten zwingt
     this.p(-14, 7); this.p(-9, 6.5); this.p(-8.6, 0); this.p(0, 0); this.t.start = { x: -3.5, y: 0 };
   }
   p(x, y) { this.pts.push({ x, y }); this.x = x; this.y = y; return this; }
@@ -61,6 +62,8 @@ class Builder {
   kugel(strecke = 40, o = {}) { this.t.dyn.push({ t: 'kugel', kind: o.kind || 'fels', x: this.x - 5.5, y: this.y + 7, r: o.r || 1.15, trig: this.x + 1.5, delay: 0.1, bis: this.x + strecke }); return this; }
   // Looping aus Holz. Braucht Schwung: immer genug Anlauf ab dem letzten Hindernis
   loop(r = 2.9) { const run = this.x - this.halt; if (run < 13) this.flat(13 - run); this.flat(r * 0.5); this.t.loops.push({ x: this.x + r, y: this.y, r, von: this.halt }); this.schnell = this.x + r * 2; return this.flat(r * 2.9); }
+  // Großer Bau, über den der Weg führt (Dach, Schiff, Kuppel …). punkte: [Schritt nach rechts, Höhe über dem Anfang]. Für die Physik ist das ganz normaler Boden, gezeichnet wird statt Erde der Bau (bauten.js)
+  bau(art, punkte) { const x1 = this.x, y1 = this.y, pts = [{ x: x1, y: y1 }]; for (const [dx, h] of punkte) { this.p(this.x + dx, y1 + h); pts.push({ x: this.x, y: this.y }); } this.t.bauten.push({ art, x1, y1, x2: this.x, y2: this.y, pts }); return this; }
   solid(s) { this.t.solids.push(s); return this; }
   // Hindernisse auf dem Boden
   log(r = 0.3) { this.flat(r); this.solid({ x: this.x, y: this.y + r * 0.72, r, kind: 'log' }); return this.flat(r); }
@@ -213,8 +216,11 @@ export const TRACKS = [
     .flat(6).kugel(30, { r: 1.25 }).hill(8, 1).flat(6).slope(9, -2.8).flat(8).cp()
     .flat(9).bumm(9, -9, 1.5).funken(4, 2.6).flat(4).kick(6, 2).c(4.4, 2.8).schub(3, 1.5).einsturz(13, { dy: -2.4, d: 14, kind: 'abyss', vor: 22 }).flat(6).land(9, 2.8).licht('neu').flat(9)),
 ];
+// Zusatzstrecken (schanzen.js) haben die Nummern ab 100 und zählen nicht zur Geschichte
+export const EXTRA_AB = 100, streckenName = i => (i >= EXTRA_AB ? SCHANZEN[i - EXTRA_AB] : TRACKS[i])?.name || '', NUMMERN = [...TRACKS.keys(), ...SCHANZEN.map((_, k) => k + EXTRA_AB)];
 const cache = [];
 export function getTrack(i) {
+  if (!cache[i] && i >= EXTRA_AB) { const q = SCHANZEN[i - EXTRA_AB], b = new Builder(); q.build(b); const t = b.end(); t.id = i; t.name = q.name; t.region = q.region; t.land = REGIONS[q.region].land ?? q.region; t.extra = true; if (q.tour) t.tour = true; cache[i] = t; }
   if (!cache[i]) { const t = TRACKS[i].build(new Builder()).end(); t.id = i; t.name = TRACKS[i].name; t.region = Math.floor(i / 6); t.land = REGIONS[t.region].land ?? t.region; cache[i] = t; }
   return cache[i];
 }

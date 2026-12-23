@@ -22,6 +22,7 @@ function start(c) { K = kette(c); N = { weiss: rauschen(c, 2, 'weiss'), rosa: ra
 export function setVolumes(v) { vols = { ...vols, ...v }; if (K) { const t = K.c.currentTime; K.umw.gain.setTargetAtTime(vols.umwelt * UMW, t, .05); K.fx.gain.setTargetAtTime(vols.umwelt * FX, t, .05); K.mot.gain.setTargetAtTime(vols.motor * MOT, t, .05); } }
 // Umgebungsgeräusche verstummen lassen
 export function stille(an) { if (K) K.umw.gain.setTargetAtTime(an ? 0 : vols.umwelt * UMW, K.c.currentTime, an ? .12 : .6); }
+export const stumm = () => ac?.state === 'suspended';
 export function suspend(on) { if (ac) (on ? ac.suspend() : ac.resume()).catch(() => {}); }
 
 // Bausteine: Ton, Rauschen, Schwinger. o: Ziel, p: links/rechts, h: Anteil Hall

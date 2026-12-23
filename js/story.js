@@ -16,6 +16,35 @@ export const portrait = id => `<img class="por" src="img/portrait-${id}.webp" al
 
 // Szenen vor und nach der Fahrt. Strecken zählen ab 0.
 export const SCENES = {
+  // Rosas Schanzen und die langen Touren
+  'neu-schanze': [
+    ['hedi', 'Siehst du das Schild an der Scheune? „Rosas Schanze“. Rosa vom Sägewerk baut in jeder Gegend eine. Aus Übermut.'],
+    ['hedi', 'Für die Post musst du da nicht rüber. Aber wer drüber fliegt, kriegt von ihr was auf den Helm.'],
+  ],
+  'neu-tour': [
+    ['bruno', 'Bis hierher war’s immer nur ein Sprung ums Eck. Es gibt auch die große Runde. Da kannst du richtig fahren.'],
+    ['bruno', 'In jeder Gegend eine, und unterwegs sind genug Kontrollpunkte. Eil dich nicht. Die Suppe bleibt warm.'],
+  ],
+  leicht: [
+    ['mila', 'Halt mal. Den hab ich am Bach gefunden. Merkst du’s? In seiner Nähe wiegt alles fast nichts.'],
+    ['mila', 'Steck ihn unter den Sattel und spring. Ich zähl die Saltos mit.'],
+  ],
+  pre100: [['mila', 'Über die Heurampe aufs Dach und dann laufen lassen. Ich film von unten.']],
+  post100: [
+    ['mila', 'So lange war hier noch keiner in der Luft. Ich hab mitgezählt.'],
+    ['bruno', 'Das war mein Scheunendach.'],
+  ],
+  pre101: [['rosa', 'Das Dach hält, das hab ich selbst gebaut. Oben nicht bremsen, unten Vollgas.']],
+  post101: [['rosa', 'Sauber. Zwei Bretter sind hin. Die zieh ich dir nicht ab.']],
+  pre102: [['rosa', 'Der alte Bagger rührt sich seit dreißig Jahren nicht. Den Arm rauf, drüben runter. Schwung brauchst du vorher.']],
+  post102: [['selma', 'Ich habe die Flughöhe gemessen. Und dann noch einmal, weil ich es nicht geglaubt habe.']],
+  pre103: [['pit', 'Der Dampfer ist beim ersten Frost festgefroren. Aufs Deck darf sonst keiner. Heute bin ich grad nicht da.']],
+  post103: [['pit', 'Der Kapitän kommt erst im Frühjahr wieder. So lange passt du auf seine Mütze auf.']],
+  pre104: [['rosa', 'Über die Kuppel von der alten Sternwarte. Das ist meine letzte Schanze. Höher geht’s bei uns nicht.']],
+  post104: [
+    ['rosa', 'Ich hab nicht hingeschaut. Bist du heil?'],
+    ['mila', 'Ich hab hingeschaut. Das kommt in den Film. In voller Länge.'],
+  ],
   // Talwiesen
   pre0: [
     ['hedi', 'Da bist du ja, {n}. Die Maschine gehört mir. Die Post auf dem Sitz gehört dir.'],

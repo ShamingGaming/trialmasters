@@ -5,13 +5,12 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '14-67614827';
+const VERSION = '17-41ca771f';
 const DATEIEN = [
   'css/style.css',
-  'icons/icon-180.png',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/symbol.svg',
+  'icons/app-180.png',
+  'icons/app-192.png',
+  'icons/app-512.png',
   'img/berge-0.webp',
   'img/berge-1.webp',
   'img/berge-2.webp',
@@ -56,11 +55,14 @@ const DATEIEN = [
   './',
   'js/action.js',
   'js/audio.js',
+  'js/bauten.js',
   'js/bestenliste-adresse.js',
   'js/boni.js',
+  'js/controller.js',
   'js/gegner.js',
   'js/ghosts.js',
   'js/haltung.js',
+  'js/huete.js',
   'js/landschaft.js',
   'js/main.js',
   'js/mitfahrer.js',
@@ -68,6 +70,8 @@ const DATEIEN = [
   'js/physics.js',
   'js/render.js',
   'js/save.js',
+  'js/schanzen-geister.js',
+  'js/schanzen.js',
   'js/spur.js',
   'js/story.js',
   'js/tracks.js',
