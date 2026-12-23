@@ -16,7 +16,7 @@ export const BIKES = {
 export function bikeStats(id, up = {}) {
   const b = BIKES[id] || BIKES.murmel;
   return {
-    torque: b.torque * (1 + 0.045 * (up.motor || 0)), top: b.top + 0.4 * (up.motor || 0),
+    torque: b.torque * (1 + 0.055 * (up.motor || 0)), top: b.top + 0.55 * (up.motor || 0),
     grip: b.grip * (1 + 0.05 * (up.reifen || 0)), susp: b.susp + 0.12 * (up.fahrwerk || 0),
     soft: (up.fahrwerk || 0), balance: b.balance * (1 + 0.05 * (up.balance || 0)), mass: b.mass,
   };

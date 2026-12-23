@@ -1,5 +1,6 @@
-// Helfer, die man mit Talern kauft, und kurze Erklärungen zu allem, was neu auf der Strecke auftaucht
-export const MAX_BONI = 3; // mehr Helfer in einer Fahrt: Die Fahrt zählt nicht für die Bestenliste
+// Power-Ups, die man mit Talern kauft, und kurze Erklärungen zu allem, was neu auf der Strecke auftaucht
+export const MAX_BONI = 3; // mehr Power-Ups in einer Fahrt: Der Highscore ist für diese Fahrt gesperrt
+export const MAX_TASCHE = 3; // so viele passen von jeder Sorte in den Rucksack
 const S = (inhalt, f) => `<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="${f}"/>${inhalt}</svg>`;
 export const BONI = {
   boost: { name: 'Boost', kurz: 'kräftiger Schub', preis: 60, text: 'Gibt dir anderthalb Sekunden lang kräftig Schub. Gut vor Schanzen, Loopings und steilen Hängen.', bild: S('<g transform="rotate(45 24 24)"><path d="M24 5c7 5 9 13 7 22H17C15 18 17 10 24 5z" fill="#fff"/><circle cx="24" cy="17" r="3.600" fill="#e2542b"/><path d="M16.500 19 10 28l6.800-1.500zM31.500 19l6.500 9-6.800-1.500z" fill="#fff"/><path d="M19.500 29h9L24 42z" fill="#ffd65a"/></g>', '#e2542b') },
