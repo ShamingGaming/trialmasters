@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '26-1a0c16ac';
+const VERSION = '27-41b495f3';
 const DATEIEN = [
   'css/style.css',
   'icons/app-180.png',
@@ -87,6 +87,29 @@ const DATEIEN = [
   './',
   'js/main.js',
   'manifest.webmanifest',
+  'ton/musik/dorf-1-lauern.mp3',
+  'ton/musik/dorf-2-treiben.mp3',
+  'ton/musik/dorf-3-finale.mp3',
+  'ton/musik/gast-1-lauern.mp3',
+  'ton/musik/gast-2-treiben.mp3',
+  'ton/musik/gast-3-finale.mp3',
+  'ton/musik/geschafft-gast.mp3',
+  'ton/musik/geschafft-gross.mp3',
+  'ton/musik/geschafft.mp3',
+  'ton/musik/kessel-1-lauern.mp3',
+  'ton/musik/kessel-2-treiben.mp3',
+  'ton/musik/kessel-3-finale.mp3',
+  'ton/musik/sonne-1-lauern.mp3',
+  'ton/musik/sonne-2-treiben.mp3',
+  'ton/musik/sonne-3-finale.mp3',
+  'ton/musik/sturm-1-lauern.mp3',
+  'ton/musik/sturm-2-treiben.mp3',
+  'ton/musik/sturm-3-finale.mp3',
+  'ton/musik/titel-gast.mp3',
+  'ton/musik/titel.mp3',
+  'ton/musik/werk-1-lauern.mp3',
+  'ton/musik/werk-2-treiben.mp3',
+  'ton/musik/werk-3-finale.mp3',
   'ton/stimmen.mp3',
   'vendor/barlow-condensed-latin-600-normal.woff2',
   'vendor/barlow-condensed-latin-800-normal.woff2',

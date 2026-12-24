@@ -1,7 +1,7 @@
 // Trialmasters, alle Module in einer Datei. Erzeugt von werkzeug/buendeln.mjs, bitte nicht von Hand ändern.
 import * as v$vendor_planck_min_js from '../vendor/planck.min.js';
 import * as v$vendor_three_min_js from '../vendor/three.min.js';
-const m$tricks = {}, m$haltung = {}, m$quer = {}, m$gondel = {}, m$zonen = {}, m$teile_bau = {}, m$physics = {}, m$stellen = {}, m$schanzen = {}, m$bergwege = {}, m$kapitel8 = {}, m$spruenge = {}, m$kristalle = {}, m$tage_liste = {}, m$tage = {}, m$strecken_3 = {}, m$strecken_5 = {}, m$strecken_7 = {}, m$tracks = {}, m$teile_woge = {}, m$teile_tipps = {}, m$gegend2 = {}, m$landschaft = {}, m$teile_form = {}, m$teile_kleid = {}, m$teile_bild_a = {}, m$teile_bild_b = {}, m$felstor = {}, m$teile_bild_d = {}, m$umgebung = {}, m$action = {}, m$bauten = {}, m$beute = {}, m$motorrad = {}, m$fundbild = {}, m$huete = {}, m$fahrer = {}, m$trickshow = {}, m$leute = {}, m$zuschauer = {}, m$leben_szenen = {}, m$sonnenbild = {}, m$momente_formen = {}, m$momente_szenen = {}, m$momente_still = {}, m$momente = {}, m$leben = {}, m$einholen = {}, m$story2 = {}, m$story7 = {}, m$story = {}, m$spur = {}, m$umbau = {}, m$save = {}, m$auftritte = {}, m$teile_bild_c = {}, m$teile_bild_f = {}, m$teile_bild_s = {}, m$teile_bild = {}, m$querbild = {}, m$reise = {}, m$kesselreise = {}, m$stimmung = {}, m$render = {}, m$ghosts = {}, m$schanzen_geister = {}, m$mitfahrer = {}, m$gegner = {}, m$boni = {}, m$bestenliste_adresse = {}, m$fund = {}, m$online = {}, m$stimmen = {}, m$bogen = {}, m$sonnenton = {}, m$audio = {}, m$maschine = {}, m$titel = {}, m$umschwung = {}, m$zusatz = {}, m$rivalen2 = {}, m$rivalen = {}, m$controller = {}, m$story3 = {}, m$buehne = {}, m$nachspiel = {}, m$weiter = {}, m$fundui = {}, m$pokaltexte = {}, m$pokale = {}, m$pokalui = {}, m$tagespost = {}, m$ui = {}, m$trickstick = {}, m$gegnerbild = {}, m$kapitel8_geister = {}, m$finale = {}, m$main = {};
+const m$tricks = {}, m$haltung = {}, m$quer = {}, m$gondel = {}, m$zonen = {}, m$teile_bau = {}, m$physics = {}, m$stellen = {}, m$schanzen = {}, m$bergwege = {}, m$kapitel8 = {}, m$zieleinfahrt = {}, m$spruenge = {}, m$kristalle = {}, m$tage_liste = {}, m$tage = {}, m$strecken_3 = {}, m$strecken_5 = {}, m$strecken_7 = {}, m$tracks = {}, m$story2 = {}, m$story7 = {}, m$story = {}, m$zielbild = {}, m$teile_woge = {}, m$teile_tipps = {}, m$gegend2 = {}, m$landschaft = {}, m$teile_form = {}, m$teile_kleid = {}, m$teile_bild_a = {}, m$teile_bild_b = {}, m$felstor = {}, m$teile_bild_d = {}, m$umgebung = {}, m$action = {}, m$bauten = {}, m$beute = {}, m$motorrad = {}, m$fundbild = {}, m$huete = {}, m$fahrer = {}, m$trickshow = {}, m$leute = {}, m$zuschauer = {}, m$leben_szenen = {}, m$sonnenbild = {}, m$momente_formen = {}, m$momente_szenen = {}, m$momente_still = {}, m$momente = {}, m$leben = {}, m$einholen = {}, m$spur = {}, m$umbau = {}, m$save = {}, m$auftritte = {}, m$teile_bild_c = {}, m$teile_bild_f = {}, m$teile_bild_s = {}, m$teile_bild = {}, m$querbild = {}, m$reise = {}, m$kesselreise = {}, m$stimmung = {}, m$render = {}, m$ghosts = {}, m$schanzen_geister = {}, m$mitfahrer = {}, m$gegner = {}, m$boni = {}, m$bestenliste_adresse = {}, m$fund = {}, m$online = {}, m$stimmen = {}, m$bogen = {}, m$sonnenton = {}, m$audio = {}, m$maschine = {}, m$titel = {}, m$umschwung = {}, m$zusatz = {}, m$rivalen2 = {}, m$rivalen = {}, m$controller = {}, m$story3 = {}, m$buehne = {}, m$nachspiel = {}, m$weiter = {}, m$fundui = {}, m$pokaltexte = {}, m$pokale = {}, m$pokalui = {}, m$tagespost = {}, m$musik = {}, m$kapitelfest = {}, m$ui = {}, m$trickstick = {}, m$gegnerbild = {}, m$ausrichtung = {}, m$kapitel8_geister = {}, m$finale = {}, m$main = {};
 
 // ===== js/tricks.js
 (() => {
@@ -610,7 +610,7 @@ function zonenNeu(track, S, teile, g, assist, st = null, statist = false) { // s
 
 // ===== js/teile-bau.js
 (() => {
-Object.defineProperties(m$teile_bau, { WEIT: { enumerable: true, get: () => WEIT }, MORAST: { enumerable: true, get: () => MORAST }, TEILE: { enumerable: true, get: () => TEILE }, schaerfen: { enumerable: true, get: () => schaerfen }, HALT: { enumerable: true, get: () => HALT }, deckeUmriss: { enumerable: true, get: () => deckeUmriss }, sperreHoch: { enumerable: true, get: () => sperreHoch }, teileNeu: { enumerable: true, get: () => teileNeu } });
+Object.defineProperties(m$teile_bau, { WEIT: { enumerable: true, get: () => WEIT }, MORAST: { enumerable: true, get: () => MORAST }, TEILE: { enumerable: true, get: () => TEILE }, schaerfen: { enumerable: true, get: () => schaerfen }, HALT: { enumerable: true, get: () => HALT }, deckeUmriss: { enumerable: true, get: () => deckeUmriss }, LUFT: { enumerable: true, get: () => LUFT }, luften: { enumerable: true, get: () => luften }, sperreHoch: { enumerable: true, get: () => sperreHoch }, teileNeu: { enumerable: true, get: () => teileNeu } });
 // Bauteile der Kapitel 3 bis 7: Schreibweise in den Streckenrezepten (TEILE, kommt in tracks.js zum Baukasten) und die bewegten Körper dazu (teileNeu, für physics.js).
 // Alles Bewegte ist eine Funktion vom Ort des Motorrads und nie von der Uhr. So passt es bei jedem Tempo, für Gegner, Geister und beim Ansehen. Kräfte: zonen.js, Bilder: teile-bild.js
 
@@ -742,6 +742,22 @@ const HALT = ['scholle', 'gleis', 'zahnrad', 'floss', 'schwimmboot', 'schwimmste
 // Umriss eines Steins oder Balkens über dem Weg, von unten Mitte gegen den Uhrzeigersinn, um (x, y). Gemeinsam für Sturz und Bild
 const deckeUmriss = d => { const a = d.w / 2, h = d.h, k = d.nr % 3 * .06; if (d.art === 'balken' && !d.unten) return [[-a, 0], [a, 0], [a, .42], [-a, .42]]; const U = [[-a * .3, .04], [a * .22, 0], [a * .72, .2 + k], [a, .62], [a * 1.06, h], [-a * 1.06, h], [-a, .7 - k], [-a * .76, .26]]; return d.unten ? U.map(([x, y]) => [x, -y]).reverse() : U; };
 
+// Mehr Luft über dem Weg: Strecke → für jeden Stein oder Balken der Reihe nach, wie viele Meter er höher hängt als im Baukasten. So ist nicht jede Stelle gleich knapp.
+// Hinter einer Kuppe: .2 knapp (höchstens eine je Strecke, davor ein Schild), um .6 bis 1 mittel (nur wer sehr schnell kommt, stößt an), ab 1.1 großzügig. In engen Gängen wechseln weite und engere Steine.
+// Nur anheben, nie senken: So bleiben alle gefahrenen Zeiten und Geister gültig. Gemessen und geprüft mit tests/koepfe.mjs
+const LUFT = {
+  10: [1.15], 13: [.6, .3, .5, .2], 38: [.6], 40: [.2, .5, .2, .35], 44: [.7], 48: [.45, .15, .6], 52: [.2],
+  54: [1.15], 55: [.6, .8], 58: [1], 59: [.2], 60: [.55, .2, .6, .3], 61: [1.15], 66: [.6, 1.1], 70: [.7], 71: [.2],
+  110: [1.15, .55, .25, .5, .15, .7, .35, 0, .5, .15, .4], 111: [1.15, .5, .15, .45, .2, .5], 112: [.45, .1, .5, .2, .2, .35, 0, .45, .1, .3],
+  113: [1.15, .45, .1, .45, .2, .5], 114: [.45, .1, .4, .2, .2, .35, 0, .45, .1, .3],
+};
+// Fallsperren, die nur kurz unten bleiben: Hier reicht es, einmal vom Gas zu gehen
+const KURZ = [49, 52, 55, 56, 60, 63, 66, 70];
+function luften(t) {
+  if (KURZ.includes(t.id)) for (const d of t.dyn) if (d.t === 'sperre') d.kurz = 1; const L = LUFT[t.id]; if (!L) return t; (t.decken || []).filter(d => !d.unten).forEach((d, i) => { d.y += L[i] || 0; });
+  for (const d of t.dyn) if (d.t === 'tief') d.knapp = L[t.decken.filter(q => !q.unten).findIndex(q => q.x > d.x && q.x < d.x + d.w)] < .4; return t;
+}
+
 // ---------- Bewegte Teile ----------
 const DICK = .1, FAEHRE = { gleis: 1, floss: 1, muehlrad: 1, scholle: 1 }, BOHLE = { zahnrad: 1, steg: 1, schwimmsteg: 1, drehbruecke: 1, schwimmboot: 1, sperre: 1, schleuder: 1 }, LAUF = { jagd: 1, stampfe: 1, rollt: 1, knopf: 1, wurf: 1, mine: 1, weit: 1 };
 const norm = a => Math.atan2(Math.sin(a), Math.cos(a));
@@ -750,7 +766,7 @@ const last = (x, l, r) => m$zonen.weich(m$zonen.klemm((x - l) / 1.6, 0, 1)) * m$
 // Hinten kommt ein Teil nur hoch, wenn man ihm Zeit lässt. Wer schnell ist, trifft auf eine Kante so hoch wie o.haengt: Gas weg oder das Vorderrad heben. Gemerkt wird das Tempo kurz vor dem Ende
 const kante2 = (o, x, r, v) => { if (!o.haengt) return 0; if (x < r - 1.3) o.eile = m$zonen.klemm((v - 6.5) / 4, 0, 1); else if (!o.gesagt && x > r - .9 && x < r + 1 && o.eile > .5) o.gesagt = 1; return o.haengt * (o.eile || 0) * m$zonen.weich((x - r + 2.6) / 1.3) * (1 - m$zonen.weich((x - r - .5) / .9)); };
 const SPERRE = { zu: .85, auf: 2.6, takt: 6.8 }; // Sekunden nach dem Auslösen: Block unten, wieder oben, von vorn
-const sperreHoch = z => { if (z < 0) return 1; const q = z < SPERRE.takt ? z : z % SPERRE.takt; return q < SPERRE.zu - .3 ? 1 : q < SPERRE.zu ? 1 - ((q - SPERRE.zu + .3) / .3) ** 2 : q < SPERRE.auf ? 0 : m$zonen.weich((q - SPERRE.auf) / .55); };
+const sperreHoch = (z, auf = SPERRE.auf) => { if (z < 0) return 1; const q = z < SPERRE.takt ? z : z % SPERRE.takt; return q < SPERRE.zu - .3 ? 1 : q < SPERRE.zu ? 1 - ((q - SPERRE.zu + .3) / .3) ** 2 : q < auf ? 0 : m$zonen.weich((q - auf) / .55); };
 const SPERRE_H = 3.5, WURF = { erst: 1.42, takt: 2.1, dauer: .2 }, FLUG = { g: 6.6, vx: 10.5, vy: 9.4, fall: 8.5 };
 
 function teileNeu(S, { world, bei, dt, teile, statist, g = 10.5 }) {
@@ -799,7 +815,7 @@ function teileNeu(S, { world, bei, dt, teile, statist, g = 10.5 }) {
       if (!offen) o.vorbei = true;
     },
     sperre(o, x) {
-      if (o.zeit < 0 && x > o.x - o.ab) { o.zeit = 0; S.events.push({ t: 'teil', art: 'sperre', x: o.x, y: o.y }); } if (o.zeit >= 0) o.zeit += dt; const war = o.hoch; o.hoch = statist ? m$zonen.klemm(o.hoch + (Math.abs(x - o.x) < 5 ? 4 : -4) * dt, 0, 1) : sperreHoch(o.zeit);
+      if (o.zeit < 0 && x > o.x - o.ab) { o.zeit = 0; S.events.push({ t: 'teil', art: 'sperre', x: o.x, y: o.y }); } if (o.zeit >= 0) o.zeit += dt; const war = o.hoch; o.hoch = statist ? m$zonen.klemm(o.hoch + (Math.abs(x - o.x) < 5 ? 4 : -4) * dt, 0, 1) : sperreHoch(o.zeit, o.kurz ? 1.45 : SPERRE.auf);
       if (war > 0 && !o.hoch && o.zeit > 0) S.events.push({ t: 'teil', art: 'sperre', x: o.x, y: o.y, da: 1 }); const q = o.body.getPosition(); o.body.setLinearVelocity(V(0, (o.y + .02 + SPERRE_H * o.hoch + 1.1 - q.y) / dt)); o.body.setAwake(true);
     },
     wurf(o, x) {
@@ -1522,7 +1538,7 @@ const LETZTES_SCHILD = 'Danke fürs Mitfahren.'; // steht auf dem letzten Schild
 const LOGO = true; // true, sobald img/logo-8.webp da ist (Verhältnis wie logo-1 und logo-2)
 
 const AB = 72, SPRUNG = 75, BROCKEN = 90, SEITE = 12; // SEITE: Kartenseite, zählt wie bei allen Strecken Nummer geteilt durch sechs
-const REGION = { name: 'Der Kessel ist da', sub: 'Das letzte Kapitel', gear: 'Hält wieder. Drei Schrauben sind übrig', teil: 8, seite: SEITE, weg: 'M -4 71 C 4 71 9 71 13 72 S 27 79 34 80 S 61 85 63 77 S 52 63 40 61 S 21 55 14.5 42 S 24 29 34 38 S 48 48 57 44 S 80 41 84 29' }; // Kartenseite
+const REGION = { name: 'Der Kessel ist da', sub: 'Dein Ziel: Bring Hedis Kessel nach Hause', gear: 'Alles hält wieder. Drei Schrauben sind übrig', teil: 8, seite: SEITE, weg: 'M -4 71 C 4 71 9 71 13 72 S 27 79 34 80 S 61 85 63 77 S 52 63 40 61 S 21 55 14.5 42 S 24 29 34 38 S 48 48 57 44 S 80 41 84 29' }; // Kartenseite
 const PROBE = typeof location !== 'undefined' && /[?&]finale\b/.test(location.search);
 const ist = i => (i >= AB && i <= SPRUNG) || i === BROCKEN;
 const ZEITEN = [72, 73, 74]; // diese Strecken stehen mit Zeiten in der Bestenliste
@@ -1696,42 +1712,42 @@ const EINWEISUNG = {
 const ABSPANN = [['', 'Trialmasters'], ['Hedi Falk', 'Werkstatt und Weitblick'], ['Bruno Knödler', 'Suppe'], ['Rosa Ried', 'Bretter, Brücken, Bänke'], ['Pit Auer', 'Wasser und Tuba'], ['Dr. Selma Quarz', 'Steine und Sorgen'], ['Konrad Kauz', 'Seilbahn und Kakao'], ['Vera Blitz', 'Eilpost'], ['Mila', 'Bilder'], ['Der Gast', 'Startnummer 1'], ['Die Kuh', 'Die Kuh']];
 const HUPE = [
   ['vera', 'Lieferung! Wer unterschreibt?'],
-  ['bruno', 'Wir sind schon beim Abspann.'],
+  ['bruno', 'Vera, wir sind schon beim Abspann.'],
   ['vera', 'Steht hier nicht. Hier steht: „Ein Kessel, an Frau Falk, frei Haus.“'],
-  ['hedi', 'Mein Kessel! Ich hab schon gedacht, die haben mich vergessen.'],
+  ['hedi', 'Mein Kessel für die Marmelade! Ich hab schon gedacht, die haben mich vergessen.'],
 ];
 const ENTHUELLT = [
-  ['gast', 'Ich habe noch einmal nachgelesen. „Dem gehört der Kessel.“ Bei uns im Keller stand auch einer. Ich gehe da lieber auf Nummer sicher.'],
+  ['gast', 'Den habe ich geschickt, Frau Falk. Auf dem Pokal steht: „Dem gehört der Kessel.“ Und bei uns im Keller stand noch einer. Ich gehe lieber auf Nummer sicher.'],
   ['selma', 'Und was war da drin?'],
   ['gast', 'Das stand auf dem Zettel. Der Zettel ist nass geworden.'],
   ['rosa', 'Wozu hat ein Kochtopf Flossen?'],
   ['hedi', 'Damit er gerade steht.'],
 ];
 const MORGEN = [
-  ['rosa', 'Hält wieder. Drei Schrauben sind übrig.'],
+  ['rosa', 'So. Alles wieder zusammengeschraubt. Drei Schrauben sind übrig.'],
   ['selma', 'Drei?'],
   ['rosa', 'Wird schon.'],
 ];
 const SZENEN = {
   pre72: [
-    ['vera', 'Frei Haus heißt: bis vor die Haustür. Und die ist unten im Dorf.'],
-    ['rosa', 'Kein Problem. Rund ist er ja. Wer hält ihn fest?'],
+    ['vera', 'Hier steht: „Kessel, frei Haus“. Das heißt: bis vor die Haustür. Und Hedis Haustür ist unten im Dorf.'],
+    ['rosa', 'Kein Problem. Rund ist der Kessel ja, dann rollen wir ihn. Wer hält ihn fest?'],
     ['vera', 'Steht hier nicht.'],
-    ['mila', '{n}, fahr los. Der rollt schon!'],
+    ['mila', '{n}, fahr los! Der rollt schon!'],
   ],
   post72: [
     ['hedi', 'Keine einzige Beule! Nur ein Blümchen hat er abbekommen. Mila malt es gleich nach.'],
     ['bruno', 'Dann kommt da heute noch Suppe rein. Für alle.'],
   ],
   pre73: [
-    ['hedi', 'Der Herd muss nur noch warm werden. Hinten am Kessel hängt extra ein Docht. Den hab ich schon angezündet.'],
-    ['selma', 'Hedi. Was genau hängt am anderen Ende von diesem Docht?'],
-    ['hedi', 'Na, der Kessel.'],
-    ['rosa', 'Überholen! Und dann einfach drüberfahren, {n}!'],
+    ['hedi', 'Jetzt muss der Kessel nur noch warm werden. Hinten hängt extra ein Docht dran, so eine lange Schnur. Die hab ich schon angezündet.'],
+    ['selma', 'Hedi. So was nennt man eine Zündschnur.'],
+    ['hedi', 'Ach.'],
+    ['rosa', 'Überhol den Funken, {n}! Und dann fahr die Schnur platt!'],
   ],
   post73: [
-    ['bruno', 'Schade. Jetzt ist der Herd wieder aus.'],
-    ['hedi', 'Macht nichts. Oben ist ja noch ein Knopf.'],
+    ['bruno', 'Geschafft, die Schnur ist aus! Schade nur, jetzt bleibt die Suppe kalt.'],
+    ['hedi', 'Macht nichts. Oben am Kessel ist ja noch ein Knopf.'],
     ['gast', 'Da steht „Nicht drücken“ drauf.'],
     ['hedi', 'Dann drückt ihn eben keiner.'],
   ],
@@ -1741,7 +1757,7 @@ const SZENEN = {
   ],
   post74: [
     ['kauz', 'Fünf Stationen, und an jeder hat einer gewunken. Früher hat da nur der Wind gewunken.'],
-    ['rosa', 'Austrinken! Ich hab hinter der Hütte noch etwas gebaut. Es ist ein bisschen größer geworden.'],
+    ['rosa', 'Austrinken! Ich hab hinter der Hütte noch eine Schanze gebaut. Sie ist ein bisschen größer geworden.'],
   ],
   pre75: [
     ['rosa', 'Einmal vom Gipfel bis ins Dorf, in einem Satz! Gelandet wird im Heuwagen. Der steht gleich neben dem Kessel.'],
@@ -1769,6 +1785,74 @@ const VERPUFFT = 'Nur ein bisschen Ruß. Noch mal!';
 const AM_TISCH = { da: 'Da bist du ja. Die Suppe wird kalt.', noten: 'Und jetzt die Noten!', vier: 'Vier. Der Kessel war geliehen.', pilz: 'Ein Steinpilz! Der kommt in die Suppe.', ware: 'Na also. Gute Ware.', klick: 'Hat der gerade geklickt?' };
 const NOTEN = { hedi: '10', bruno: '10', rosa: '10', selma: '9,5', mila: '11', gast: '4', vera: '10', pit: '10', kauz: '10' };
 const BRIEF = { id: 'l8', after: SPRUNG, who: 'hedi', title: 'Wegen dem Kessel', text: 'Lieber {n}, der Kessel ist hin. Den Deckel hab ich dir zurechtgeklopft, der passt auf jeden Helm. Suppe gibt es trotzdem jeden Abend. Ich brauch jetzt nur doch einen Topf. Einen ohne Flossen. Deine Hedi' };
+})();
+
+// ===== js/zieleinfahrt.js
+(() => {
+Object.defineProperties(m$zieleinfahrt, { ZIEL: { enumerable: true, get: () => ZIEL }, zielArt: { enumerable: true, get: () => zielArt }, einfahrt: { enumerable: true, get: () => einfahrt }, passend: { enumerable: true, get: () => passend } });
+// Zieleinfahrten: Jede Strecke endet anders. bahn: die letzten Meter vor und hinter der Linie, tor: woran die Zielflagge hängt, haus: was dahinter steht (gezeichnet in zielbild.js).
+// Die Linie bleibt auf den Zentimeter an ihrem Ort, und der Weg davor bleibt gleich lang. Darum gelten alle Zeiten und Bestenlisten weiter. Ältere Aufzeichnungen (Geister, Mitfahrer)
+// fuhren dort noch über die Ebene: passend() hebt oder senkt sie auf den neuen Weg.
+const glatt = t => t * t * (3 - 2 * t), klemm = t => Math.max(0, Math.min(1, t));
+const L = (bahn, tor, haus) => ({ bahn, tor, haus });
+const ZIEL = {
+  // Talwiesen
+  0: L('eben', 'bogen', 'station'), 1: L('sprung', 'fahnen', 'huette'), 2: L('steg', 'maibaum', 'muehle'), 3: L('bergab', 'heu', 'festhuette'), 4: L('wellen', 'fahnen', 'windmuehle'), 5: L('anstieg', 'bogen', 'station'),
+  // Sägewerk
+  6: L('bergab', 'staemme', 'huette'), 7: L('steg', 'staemme', 'wagen'), 8: L('sprung', 'faesser', 'fassturm'), 9: L('stufen', 'geruest', 'bude'), 10: L('kuppe', 'staemme', 'muehle'), 11: L('anstieg', 'bogen', 'station'),
+  // Kupfergrube
+  12: L('sprung', 'felsen', 'stollen'), 13: L('kuppe', 'geruest', 'lok'), 14: L('stufen', 'felsen', 'bude'), 15: L('bergab', 'geruest', 'stollen'), 16: L('wellen', 'felsen', 'wagen'), 17: L('anstieg', 'bogen', 'station'),
+  // Eissee
+  18: L('bergab', 'eis', 'kota'), 19: L('sprung', 'fahnen', 'huette'), 20: L('steg', 'eis', 'lichterbaum'), 21: L('wellen', 'staemme', 'bergstation'), 22: L('kuppe', 'eis', 'leuchtturm'), 23: L('anstieg', 'bogen', 'station'),
+  // Gipfelgrat
+  24: L('stufen', 'felsen', 'gipfelkreuz'), 25: L('kuppe', 'fahnen', 'bergstation'), 26: L('sprung', 'eis', 'kota'), 27: L('bergab', 'felsen', 'glockenstuhl'), 28: L('steg', 'laternen', 'lichterbaum'), 29: L('anstieg', 'bogen', 'station'),
+  // Talwärts
+  30: L('bergab', 'laternen', 'kota'), 31: L('sprung', 'felsen', 'glockenstuhl'), 32: L('kuppe', 'eis', 'huette'), 33: L('steg', 'laternen', 'lichterbaum'), 34: L('stufen', 'geruest', 'wagen'), 35: L('sprung', 'laternen', 'station'),
+  // Der See ist weg
+  36: L('steg', 'mast', 'schuppen'), 37: L('wellen', 'fahnen', 'leuchtturm'), 38: L('bergab', 'kran', 'schuppen'), 39: L('sprung', 'mast', 'wagen'), 40: L('kuppe', 'geruest', 'lok'), 41: L('stufen', 'mast', 'station'),
+  // Das Werk
+  42: L('eben', 'rohre', 'kessel'), 43: L('sprung', 'traeger', 'tonnen'), 44: L('stufen', 'rohre', 'lok'), 45: L('anstieg', 'traeger', 'kessel'), 46: L('bergab', 'rohre', 'tonnen'), 47: L('sprung', 'traeger', 'lok'),
+  // Gegenwind
+  48: L('kuppe', 'staemme', 'huette'), 49: L('bergab', 'fahnen', 'windmuehle'), 50: L('sprung', 'staemme', 'glockenstuhl'), 51: L('steg', 'faesser', 'fassturm'), 52: L('wellen', 'laternen', 'wagen'), 53: L('stufen', 'geruest', 'station'),
+  // Land unter
+  54: L('steg', 'mast', 'schuppen'), 55: L('sprung', 'heu', 'huette'), 56: L('bergab', 'fahnen', 'kirche'), 57: L('kuppe', 'maibaum', 'muehle'), 58: L('sprung', 'mast', 'wirtshaus'), 59: L('eben', 'maibaum', 'festhuette'),
+  // Die Sonnenseite
+  60: L('bergab', 'felsen', 'glockenstuhl'), 61: L('steg', 'staemme', 'pavillon'), 62: L('sprung', 'fahnen', 'huette'), 63: L('kuppe', 'felsen', 'kota'), 64: L('wellen', 'maibaum', 'pavillon'), 65: L('steg', 'laternen', 'station'),
+  66: L('stufen', 'faesser', 'windmuehle'), 67: L('sprung', 'faesser', 'fassturm'), 68: L('bergab', 'geruest', 'wagen'), 69: L('kuppe', 'faesser', 'kloster'), 70: L('wellen', 'laternen', 'huette'), 71: L('sprung', 'fahnen', 'festhuette'),
+  // Lange Touren und Bergwege
+  105: L('bergab', 'maibaum', 'kirche'), 106: L('wellen', 'staemme', 'huette'), 107: L('stufen', 'felsen', 'lok'), 108: L('kuppe', 'eis', 'leuchtturm'), 109: L('sprung', 'laternen', 'gipfelkreuz'),
+  110: L('bergab', 'geruest', 'stollen'), 111: L('kuppe', 'eis', 'kota'), 112: L('stufen', 'felsen', 'glockenstuhl'), 113: L('sprung', 'fahnen', 'windmuehle'), 114: L('wellen', 'felsen', 'bude'),
+};
+// Tagespost und alles Übrige: eben, aber mit wechselndem Tor
+const TAG = [['fahnen', 'huette'], ['staemme', 'wagen'], ['heu', 'windmuehle'], ['maibaum', 'festhuette'], ['felsen', 'glockenstuhl'], ['laternen', 'kota'], ['faesser', 'bude']];
+const zielArt = t => ZIEL[t.haupt ?? t.id] || (t.id >= 200 ? L('eben', ...TAG[t.id % TAG.length]) : L('eben', 'bogen', 'station'));
+
+// Höhe über der alten Ebene. s: Meter bis zur Linie (negativ) oder dahinter, W: so lang ist das Stück davor
+const FORM = {
+  bergab: (s, W) => -3 * glatt(klemm((s + W) / (W + 9))),
+  anstieg: (s, W) => 1.5 * glatt(klemm((s + W) / (W - 2))),
+  kuppe: (s, W) => 1.35 * glatt(klemm((s + W) / W)) - 2.9 * glatt(klemm(s / 16)),
+  wellen: (s, W) => { const l = W / 2.5; return s > l * 2 ? 0 : (s < 0 ? .4 : .3) * (.5 - .5 * Math.cos((s + W) / l * 6.2832)); },
+  stufen: (s, W) => { const l = W / 3; let h = 0; for (let i = 0; i < 4; i++) h -= .5 * glatt(klemm((s + W - l * i - l * .5) / 1.5)); return h; },
+};
+// Im Streckenbaukasten statt der letzten Ebene. Setzt die Ziellinie und den Auslauf. false: kein Platz, dann bleibt alles wie es war
+function einfahrt(b, bahn) {
+  if (!bahn || bahn === 'eben') return false; const P = b.pts, y = b.y, F = b.x + 4, t = b.t; let k = P.length - 1; while (k > 0 && Math.abs(P[k - 1].y - y) < .003) k--; if (!P.length || Math.abs(P[k].y - y) > .003) return false;
+  let frei = P[k].x + 1; const nicht = x => { if (x < F && x > frei) frei = x; }; for (const c of t.checkpoints) nicht(c.x + 3); for (const p of t.pits) nicht(p.x2 + 2); for (const l of t.loops) nicht(l.x + l.r + 2); for (const q of t.bauten) nicht(q.x2 + 1); for (const s of t.solids) nicht(s.x + (s.w || s.r * 2 || 1) / 2 + 1); for (const d of t.dyn) nicht(Math.max(d.x ?? 0, d.x2 ?? 0) + (d.t === 'bumm' ? 0 : (d.w || 1) / 2 + 1)); for (const d of t.deco) nicht(d.x + (d.w || d.l || 0) + 1);
+  const W = Math.min(13, F - frei); if (W < 7) return false; while (P.length && P.at(-1).x > F - W - .01) P.pop(); b.p(F - W, y); t.zielalt = { ab: F - W, y };
+  if (bahn === 'sprung') { const l = 5, h = 1.05; b.flat(W - l); b.curve(l, q => h * q * q, 10); t.finish = { x: b.x, y: b.y }; b.p(b.x + .35, b.y - .4); b.curve(17, q => -(h - .4 + 1.3) * glatt(q)); b.flat(46); }
+  else if (bahn === 'steg') { const arten = t.pits.map(p => p.kind).filter(q => q === 'water' || q === 'abyss' || q === 'ice'); b.flat(1.1); b.bridge(W - 3.1, { kind: arten.at(-1) || 'water', d: 4.6 }); b.flat(2); t.finish = { x: b.x, y: b.y }; b.flat(64); }
+  else { const f = FORM[bahn], n = Math.ceil(W / .5); for (let i = 1; i <= n; i++) { const s = -W + W * i / n; b.p(F + s, y + f(s, W)); } t.finish = { x: b.x, y: b.y }; for (let s = .55; s < 20; s += .55) b.p(F + s, y + f(s, W)); b.flat(F + 64 - b.x); }
+  return true;
+}
+// Fuhr diese Aufzeichnung ([x, y, Winkel, Haltung] je Zwölftelsekunde, in Hundertsteln) noch auf der alten Ebene? Dann eine angepasste Abschrift. merke: jede nur einmal rechnen
+const merke = new WeakMap();
+function passend(rec, track) {
+  const A = track?.zielalt; if (!A || !rec?.length) return rec; const da = merke.get(rec); if (da) return da; const n = rec.length / 4, D = x => track.rideAt(x) - A.y; let aus = rec, alt = 0, neu = 0, m = 0;
+  for (let i = 0; i < n; i++) { const x = rec[i * 4] / 100, y = rec[i * 4 + 1] / 100, d = D(x); if (x < A.ab || x > track.finish.x + 2 || Math.abs(d) < .25) continue; m++; alt += Math.abs(y - A.y - .75); neu += Math.abs(y - A.y - d - .75); }
+  if (m && alt < neu) { aus = Array.from(rec); for (let i = 0; i < n; i++) { const x = rec[i * 4] / 100; if (x > A.ab) { const w = Math.atan2(D(x + .5) - D(x - .5), 1); aus[i * 4 + 1] = Math.round(rec[i * 4 + 1] + D(x) * 100); aus[i * 4 + 2] = Math.round(rec[i * 4 + 2] + w * 100); } } }
+  merke.set(rec, aus); return aus;
+}
 })();
 
 // ===== js/spruenge.js
@@ -2448,7 +2532,7 @@ Object.defineProperties(m$tracks, { REGIONS: { enumerable: true, get: () => REGI
 
  
 
-
+ 
  
 
  // Tagespost, Nummern 200 bis 241
@@ -2541,7 +2625,7 @@ class Builder {
   // Regie für den, der im zweiten Teil mitfährt (gegner.js): ab hier so weit voraus, z: seitlich versetzt, rennen: Regeln des Kesselrennens
   gast(o) { (this.t.gast ||= []).push({ x: this.x, ...o }); return this; }
   end() {
-    this.flat(4); this.t.finish = { x: this.x, y: this.y }; this.flat(64); this.p(this.x + 0.4, this.y + 6.5); this.p(this.x + 6, this.y + 7); // die Wand am Ende steht so weit hinten, dass sie nie ins Bild kommt
+    if (!m$zieleinfahrt.einfahrt(this, this.ziel)) { this.flat(4); this.t.finish = { x: this.x, y: this.y }; this.flat(64); } this.p(this.x + 0.4, this.y + 6.5); this.p(this.x + 6, this.y + 7); // die Wand am Ende steht so weit hinten, dass sie nie ins Bild kommt
     this.cut(); const t = this.t; t.ground = this.ground; t.length = t.finish.x - t.start.x;
     const all = t.ground.flatMap((g, i) => i ? g.pts.slice(1) : g.pts); t.all = all;
     const seg = x => { let a = 0, b = all.length - 1; while (b - a > 1) { const m = (a + b) >> 1; if (all[m].x <= x) a = m; else b = m; } return [all[a], all[b]]; };
@@ -2560,18 +2644,18 @@ Object.assign(Builder.prototype, m$teile_bau.TEILE); // Bauteile ab Kapitel 3
 for (const n of ['einsturz', 'lift', 'stairs', 'posts', 'box', 'pile', 'log', 'seesaw', 'crates', 'barrels', 'rope', 'crumble', 'pendel', 'zug', 'baum', 'faellt', 'spreng', 'cp', ...m$teile_bau.HALT]) { const f = Builder.prototype[n]; Builder.prototype[n] = function (...a) { const r = f.apply(this, a); this.halt = n === 'cp' ? this.t.checkpoints.at(-1).x : this.x; return r; }; }
 
 const REGIONS = [
-  { id: 'tal', name: 'Talwiesen', sub: 'Sommer', gear: 'Rad der Talstation' },
-  { id: 'saege', name: 'Sägewerk', sub: 'Herbst', gear: 'Rad der Waldstation' },
-  { id: 'grube', name: 'Kupfergrube', sub: 'Abendlicht', gear: 'Rad der Grubenstation' },
-  { id: 'eis', name: 'Eissee', sub: 'Winter', gear: 'Rad der Seestation' },
-  { id: 'gipfel', name: 'Gipfelgrat', sub: 'Polarnacht', gear: 'Rad der Gipfelstation' },
+  { id: 'tal', name: 'Talwiesen', sub: 'Dein Ziel: Finde das erste Rad der Seilbahn', gear: 'Rad der Talstation' },
+  { id: 'saege', name: 'Sägewerk', sub: 'Dein Ziel: Finde heraus, wer die Räder hat', gear: 'Rad der Waldstation' },
+  { id: 'grube', name: 'Kupfergrube', sub: 'Dein Ziel: Finde heraus, warum die Räder fehlen', gear: 'Rad der Grubenstation' },
+  { id: 'eis', name: 'Eissee', sub: 'Dein Ziel: Finde das neue Seil für die Bahn', gear: 'Rad der Seestation' },
+  { id: 'gipfel', name: 'Gipfelgrat', sub: 'Dein Ziel: Bau das letzte Rad ein', gear: 'Rad der Gipfelstation' },
   // Zweiter Teil. land: Landschaft und Klänge von dieser Region
-  { id: 'talwaerts', name: 'Talwärts', sub: 'Dem roten Licht nach', gear: 'Die Lampe brennt wieder', land: 4, teil: 2 },
-  { id: 'see', name: 'Der See ist weg', sub: 'Blasser Morgen', gear: 'Die Lampe am See brennt', land: 3, teil: 2 },
-  { id: 'werk', name: 'Das Werk', sub: 'Tief im Berg', gear: 'Die Lampe im Werk brennt', land: 5, teil: 2 },
-  { id: 'sturm', name: 'Gegenwind', sub: 'Herbststurm', gear: 'Die Waldlampe brennt', land: 1, teil: 2 },
-  { id: 'flut', name: 'Land unter', sub: 'Nach dem Sturm', gear: 'Das ganze Tal leuchtet', land: 0, teil: 2 },
-  { id: 'klamm', name: 'Klamm', sub: 'Frühling', gear: 'Halbzeit', teil: 7 }, { id: 'rebhang', name: 'Rebhang', sub: 'Spätsommer', gear: 'Sechs zu fünf', teil: 7 },
+  { id: 'talwaerts', name: 'Talwärts', sub: 'Dein Ziel: Folge dem Gast und mach die erste Lampe an', gear: 'Die erste Lampe brennt', land: 4, teil: 2 },
+  { id: 'see', name: 'Der See ist weg', sub: 'Dein Ziel: Folge der Spur über den leeren See', gear: 'Die zweite Lampe brennt', land: 3, teil: 2 },
+  { id: 'werk', name: 'Das Werk', sub: 'Dein Ziel: Stell die Maschinen vom Gast ab', gear: 'Die dritte Lampe brennt', land: 5, teil: 2 },
+  { id: 'sturm', name: 'Gegenwind', sub: 'Dein Ziel: Übe für das Rennen', gear: 'Die vierte Lampe brennt', land: 1, teil: 2 },
+  { id: 'flut', name: 'Land unter', sub: 'Dein Ziel: Mach im Dorf die letzte Lampe an', gear: 'Alle fünf Lampen brennen', land: 0, teil: 2 },
+  { id: 'klamm', name: 'Klamm', sub: 'Dein Ziel: Gewinne den Wettkampf Tal gegen Tal', gear: 'Halbzeit: drei zu drei', teil: 7 }, { id: 'rebhang', name: 'Rebhang', sub: 'Dein Ziel: Gewinne den Wettkampf Tal gegen Tal', gear: 'Gewonnen! Sechs zu fünf', teil: 7 },
 ];
 
 
@@ -2697,10 +2781,977 @@ function getTrack(i) {
   if (!cache[i] && m$kapitel8.ist(i)) cache[i] = m$kapitel8.baue(i, new Builder());
   if (!cache[i] && PRUEF[i]) { const q = PRUEF[i], b = new Builder(); q.build(b); cache[i] = Object.assign(b.end(), { id: i, name: q.name, region: q.region, land: q.land ?? q.region, ...q.dazu }); }
   if (!cache[i] && m$tage.istTag(i)) cache[i] = m$tage.tagBauen(i, new Builder());
-  if (!cache[i] && i >= EXTRA_AB) { const q = EXTRA[i - EXTRA_AB], b = new Builder(); q.build(b); const t = b.end(); t.id = i; t.name = q.name; t.region = q.region; t.land = REGIONS[q.region].land ?? q.region; t.extra = true; if (q.tour) t.tour = true; if (i >= 110) t.berg = true; cache[i] = t; }
-  if (!cache[i]) { const t = TRACKS[i].build(Object.assign(new Builder(), { plan: m$stellen.STELLEN[i] })).end(); if (m$stellen.STELLEN[i]) m$teile_bau.schaerfen(t); t.id = i; t.name = TRACKS[i].name; t.region = Math.floor(i / 6); t.land = REGIONS[t.region].land ?? t.region; cache[i] = t; }
-  if (!cache[i].quer) { cache[i].quer = m$quer.querPlaetze(cache[i]); m$kristalle.kristalleDazu(cache[i]); } // wo etwas umstürzt: [{ ding, x, halb }]
+  if (!cache[i] && i >= EXTRA_AB) { const q = EXTRA[i - EXTRA_AB], b = Object.assign(new Builder(), { ziel: m$zieleinfahrt.ZIEL[i]?.bahn }); q.build(b); const t = b.end(); t.id = i; t.name = q.name; t.region = q.region; t.land = REGIONS[q.region].land ?? q.region; t.extra = true; if (q.tour) t.tour = true; if (i >= 110) t.berg = true; cache[i] = t; }
+  if (!cache[i]) { const t = TRACKS[i].build(Object.assign(new Builder(), { plan: m$stellen.STELLEN[i], ziel: m$zieleinfahrt.ZIEL[i]?.bahn })).end(); if (m$stellen.STELLEN[i]) m$teile_bau.schaerfen(t); t.id = i; t.name = TRACKS[i].name; t.region = Math.floor(i / 6); t.land = REGIONS[t.region].land ?? t.region; cache[i] = t; }
+  if (!cache[i].quer) { m$teile_bau.luften(cache[i]); cache[i].quer = m$quer.querPlaetze(cache[i]); m$kristalle.kristalleDazu(cache[i]); } // wo etwas umstürzt: [{ ding, x, halb }]
   return cache[i];
+}
+})();
+
+// ===== js/story2.js
+(() => {
+Object.defineProperties(m$story2, { SZENEN2: { enumerable: true, get: () => SZENEN2 }, auftraege2: { enumerable: true, get: () => auftraege2 }, BRIEFE2: { enumerable: true, get: () => BRIEFE2 } });
+// Kapitel 3 bis 5, Strecken 37 bis 54 (hier 36 bis 53): Szenen, Aufträge, Briefe. Er heißt hier überall noch „Der Gast“.
+// Eine Klammer mit leerem Text gibt es nicht: Was man nur sieht, steht als Bemerkung über der Zeile und wird in buehne.js gebaut.
+const SZENEN2 = {
+  // ---------- 3 Der See ist weg. Ziel: der Spur über den leeren See folgen, zweite Lampe ----------
+  // In den großen Szenen (kap…) hängen Kamera und Figuren an der Nummer der Blase: Reihenfolge und Sprecher nur zusammen mit nachspiel.js ändern
+  kap3: [
+    // Gipfelstation, kurz vor Sonnenaufgang. Kaltes Blaugrau, Nebel bis ans Geländer. Weiter unten brennt klein die Lampe vom Grat.
+    ['mila', 'Endlich wird es hell. Moment mal. Wo ist denn der See?'],
+    // Der Nebel reißt auf: Wo das Wasser war, ist ein braunes Loch, darin schiefe Masten.
+    ['pit', 'Das kann nicht sein! Ich hab das große Tor an der Staumauer abgeschlossen. Dreimal!'],
+    ['mila', 'Dann hat der Gast viermal aufgeschlossen. Er hat den ganzen See abgelassen!'],
+    // Rosa klopft auf die kleine Kiste am Seil.
+    ['rosa', 'Die kleine Lastgondel fährt noch, die hat einen eigenen Motor. Damit kommen wir endlich vom Berg herunter. Aber immer nur einer.'],
+    ['kauz', 'Dann ich zuerst. Meine Hütte steht am Ufer.'],
+    ['bruno', 'An welchem Ufer?'],
+  ],
+  pre36: [
+    ['vera', 'Der Gast hat wieder Vorsprung, {n}. Bis die Steine weggeräumt waren, war er längst unten am See.'],
+    ['pit', 'Seine Spur geht durch das große Tor. Das steht jetzt offen. Fahr einfach hindurch, da ist ja kein Wasser mehr.'],
+    ['hedi', 'Treppen runter: locker bleiben und rollen lassen.'],
+    ['vera', 'Und wenn doch noch Wasser kommt, dann fahr schneller.'],
+  ],
+  post36: [
+    ['mila', 'Auf dem Seegrund liegen lauter Stiefel. Alles linke.'],
+    ['pit', 'Das sind meine! Beim Angeln hab ich immer nur die rechten erwischt.'],
+  ],
+  pre37: [
+    ['selma', 'In den Löchern im Seegrund schwimmen noch Eisschollen. Da kannst du drüberfahren. Die sind mindestens zwanzig Zentimeter dick.'],
+    ['rosa', 'Und wenn nicht?'],
+    ['selma', 'Dann ungefähr zehn.'],
+  ],
+  post37: [
+    // Konrad vor seiner Hütte, der Bootssteg ragt ins Leere.
+    ['kauz', 'Ich bin unten bei meiner Hütte. Sie steht noch. Aber der Gast war hier drin!'],
+    ['kauz', 'Er hat Holz in den Ofen gelegt und die Tür wieder zugemacht.'],
+    ['vera', 'Der bricht ein und heizt?'],
+  ],
+  pre38: [
+    ['kauz', 'Ich koch dem Gast eine Suppe und stell sie vor die Tür. Vielleicht kommt er wieder.'],
+    ['bruno', 'Meine lässt er stehen, und dafür kriegt er noch eine?'],
+    ['kauz', 'Vielleicht hat ihm Salz gefehlt.'],
+    ['bruno', 'Da gehört keins rein! Das ist das Rezept!'],
+  ],
+  post38: [
+    ['mila', 'Du bist kopfüber durch ein Schiff gefahren! Das ist ja nur ein Gerippe.'],
+    ['rosa', 'Das ist nie fertig geworden. Da fehlen vier Schrauben.'],
+    // Rosa schaut in ihre Hand.
+    ['rosa', 'Ach. Die sind das.'],
+  ],
+  pre39: [
+    ['mila', 'Da unten stehen rot-weiße Pfosten in einer langen Reihe. Der Gast fährt genau daran entlang. Hedi, kennst du die?'],
+    ['hedi', 'Fahr ihm einfach nach, {n}.'],
+    ['mila', 'Das war keine Antwort.'],
+  ],
+  post39: [
+    ['mila', 'Schau, was du aufgewirbelt hast! Eine rostige Startnummer 1 und ein halbes Schild. Darauf steht „… & Sohn“.'],
+    ['selma', 'Die Eins hat auch der Gast! Das Schild heb ich auf.'],
+    ['pit', 'Heb die linken Stiefel auch gleich auf.'],
+  ],
+  pre40: [
+    ['pit', 'Ein Gleis! In meinem See! Und keiner hat mir was gesagt.'],
+    ['selma', 'Die Schienen glänzen. Da fährt also oft jemand drauf.'],
+    ['rosa', 'Wenn ein Wagen wartet, roll drauf. Wenn dir einer entgegenkommt, lieber nicht.'],
+  ],
+  post40: [
+    ['gast', 'Guten Morgen, Startnummer zwei. Bitte nicht auf den Schienen halten. Wir haben hier Betrieb.'],
+    ['bruno', 'Frag ihn, was mit der Suppe ist!'],
+    ['vera', 'Er hat aufgelegt. „Betrieb“? Was hat der denn hier für einen Betrieb?'],
+  ],
+  pre41: [
+    // Pit ist jetzt unten, mit Tuba.
+    ['kauz', 'Hinter den Booten hängt die Lampe vom See, {n}. Die zweite von fünf. Mach sie an.'],
+    ['pit', 'Da liegt ja mein Raddampfer! Den hab ich überall gesucht!'],
+    ['vera', 'Auch unten?'],
+    ['pit', 'Wer schaut denn unten?'],
+  ],
+  post41: [
+    ['mila', 'Die zweite Lampe brennt! Ich seh wieder Farben! Also, Braun. Aber schönes Braun.'],
+    ['vera', 'Du hattest ihn fast, {n}! Und dann sagt er „Bitte, nach Ihnen“ und verschwindet durch eine Tür im Schiff.'],
+    ['rosa', 'Eine Tür in einem alten Schiff? Dahinter ist bestimmt ein Gang.'],
+  ],
+  kap3ende: [
+    // Konrads Hütte am trockenen Ufer, Vormittag. Vor der Tür steht die Schüssel, umgedreht, blitzblank. Darunter ein Zettel.
+    ['kauz', 'Die Suppenschüssel ist leer. Und gespült.'],
+    ['bruno', 'Deine hat er gegessen?'],
+    ['kauz', 'Und da liegt ein Zettel: „Danke. Die Hütte nehme ich auch.“'],
+    ['vera', 'Er will dein Haus, Konrad! Er will das ganze Tal!'],
+    ['kauz', 'Immerhin hat er Danke gesagt.'],
+    // Langer Schwenk an den Pfosten entlang, bis zu einer Felswand. Dort geht ein warmes Licht an, durch einen Spalt so hoch wie ein Haus.
+    ['selma', 'Zwei Lampen brennen, {n}, und jetzt wissen wir, wo er steckt: Da drüben im Berg ist Licht! Dort fährst du als Nächstes hin.'],
+  ],
+  // ---------- 4 Das Werk. Ziel: herausfinden, was er baut, und es abstellen, dritte Lampe ----------
+  kap4: [
+    // Mittag, Regen. Am Ende der Pfosten ein eisernes Tor, zwölf Meter hoch, zu. Aus dem Spalt fällt oranges Licht.
+    ['pit', 'Ein Tor. Mitten im Berg. Und dahinter brummt es.'],
+    ['selma', 'Auf meiner alten Karte ist genau hier ein Kaffeefleck.'],
+    ['vera', 'Und was steht unter dem Kaffeefleck?'],
+    // Selma reibt mit dem Ärmel.
+    ['selma', '„Werk“. Ganz klein. Das muss eine alte Fabrik sein.'],
+    ['kauz', 'Da drin ist der Gast. Vielleicht macht er ja nur Frühstück.'],
+    // Das Tor geht von selbst auf. Wärme, Dampf, ein Gong.
+    ['gast', 'Treten Sie ein, Startnummer zwei. Bitte die Füße abstreifen und nichts anfassen.'],
+  ],
+  pre42: [
+    ['selma', 'Die Tür im Schiff war ein Geheimgang, unter dem See hindurch bis in den Berg. Darum ist er schon drin.'],
+    ['vera', 'Fahr hinein und schau, was er da baut, {n}. Wenn das Telefon rauscht: Wir sind trotzdem da.'],
+    ['hedi', 'Licht an! Und gestaunt wird hinterher.'],
+  ],
+  post42: [
+    ['gast', 'Eine Durchsage. Auf dem Laufband bitte rechts fahren und links überholen. Danke.'],
+    ['bruno', 'Er hat Durchsagen!'],
+    ['vera', 'Und eine angenehme Stimme. Das ärgert mich.'],
+  ],
+  pre43: [
+    ['rosa', 'Vorsicht, Laufbänder! Gelbe Pfeile schieben dich vorwärts, rote ziehen dich zurück. Dann bleib einfach am Gas.'],
+    ['bruno', 'So ein Band bräuchte ich in der Wirtsstube. Für die Teller.'],
+  ],
+  post43: [
+    ['mila', 'Am Ende vom Band wirft es Kisten hinaus. Und dich.'],
+    ['rosa', 'Im ganzen Tal ist der Strom weg, und hier läuft alles. Was treibt die Maschinen bloß an?'],
+    ['selma', 'Fahr dem Geklapper nach, {n}. Da müssen die großen Zahnräder sein.'],
+  ],
+  pre44: [
+    ['mila', 'Da drehen sich fünf große Räder. Die treiben das ganze Werk an!'],
+    ['rosa', 'Fünf? So viele hat unsere Seilbahn auch. Schau, ob eins davon eine Kerbe hat.'],
+  ],
+  post44: [
+    ['rosa', 'Eine Kerbe, ein Kratzer und mein Daumen im Fett. Das sind die fünf Räder von unserer Seilbahn!'],
+    ['vera', 'Dann hat er sie nach dem Fest heimlich wieder ausgebaut! Und wir haben so lange danach gesucht!'],
+    ['mila', 'In der Halle hängen alte Rennfotos. Eins fehlt, da ist nur noch ein heller Fleck an der Wand.'],
+    ['bruno', 'Dann soll er halt streichen.'],
+  ],
+  pre45: [
+    ['rosa', 'Irgendwo muss es einen großen Schalter für das Werk geben. Aber erst musst du durch die Stampfen. Die gehen hoch, wenn du kommst, und fallen erst hinter dir.'],
+    ['vera', 'Woher weißt du das?'],
+    ['rosa', 'Ich hab eine Kiste durchgeschoben. Die Kiste ist noch ganz.'],
+  ],
+  post45: [
+    ['pit', 'Bum, bum, zisch. Bum, bum, zisch. Das ist ein Walzer!'],
+    ['vera', 'Pit. Er ist der Böse.'],
+    ['pit', 'Aber er hält den Takt.'],
+  ],
+  pre46: [
+    ['rosa', 'Der große Schalter ist am Ende vom Gleis, {n}. Drück ihn, dann steht das Werk still.'],
+    ['gast', 'Eine Durchsage. Auf Gleis drei kommen gleich fünf Loren. Ich sage es nur.'],
+    ['hedi', 'Nicht umdrehen. Fahren!'],
+  ],
+  post46: [
+    ['mila', 'Auf dem Schalter stand ganz groß: „Nicht drücken“.'],
+    ['rosa', 'Und?'],
+    ['mila', '{n} hat gedrückt! Die Maschinen stehen still! Sogar der Gong!'],
+    ['gast', 'Das war der einzige Knopf mit Schild.'],
+    ['bruno', 'Er klang beleidigt. Endlich!'],
+  ],
+  pre47: [
+    // Konrad mit Mütze und Rucksack, zwei Becher klappern.
+    ['kauz', 'Ich geh jetzt zu ihm und trink einen Tee mit ihm. Einer muss doch mal mit ihm reden.'],
+    ['vera', 'Konrad, der will dein Haus!'],
+    ['kauz', 'Darum nehm ich ja zwei Becher mit.'],
+    ['hedi', 'Fahr du zum großen Ventilator, {n}. Der läuft noch. Dahinter hängt die dritte Lampe.'],
+  ],
+  post47: [
+    ['mila', 'Die dritte Lampe brennt! Am Grat, am See und jetzt im Berg.'],
+    ['hedi', 'Und er lässt ein Gitter herunter und fährt davon, weil er Teebesuch hat! Wer geht denn bei dem zum Tee?'],
+    ['kauz', 'Ich. War nett. Ich hab ihm von den fünf Lampen erzählt. Dass das Tal wieder hell ist, wenn alle brennen. Das hat ihn sehr interessiert.'],
+    ['vera', 'Du hast ihm was erzählt?'],
+  ],
+  kap4ende: [
+    ['gast', 'Danke für den Hinweis mit den Lampen.'],
+    // Zwei Sekunden Stille. Nur Regen. Konrad setzt sich.
+    ['kauz', 'Er hat alle drei ausgemacht. Und ich hab ihm noch Tee nachgeschenkt.'],
+    ['vera', 'Du hast ihm geglaubt, Konrad. Das ist mir lieber als andersrum.'],
+    // Bruno rückt auf der Kiste.
+    ['bruno', 'Hat er wenigstens die Becher gespült?'],
+    ['kauz', 'Ja. Und {n} hat seine Maschinen abgestellt!'],
+    ['bruno', 'Eben. Das kann uns keiner nehmen. Rutsch mal, Konrad. Morgen machen wir die Lampen wieder an.'],
+  ],
+  // ---------- 5 Gegenwind. Ziel: üben, ihn überholen, die Lampen wieder anmachen ----------
+  kap5: [
+    // Waldstation, später Nachmittag, Wind. Ein Tisch aus einer Tür. Selmas Karte, an den Ecken mit vier Kochtöpfen beschwert.
+    ['selma', 'Ich zeichne jetzt alles ein, was der Gast kaputt gemacht oder umgebaut hat. Haltet mal die Karte fest.'],
+    // Rote Striche leuchten einer nach dem anderen auf und werden zu einer Linie vom Gipfel bis ins Dorf.
+    ['vera', 'Die Striche hängen ja alle zusammen! Vom Gipfel bis ins Dorf.'],
+    ['hedi', 'Das ist eine Rennstrecke.'],
+    ['rosa', 'Der macht gar nichts kaputt. Der baut unser ganzes Tal zur Rennstrecke um!'],
+    // Es knistert im Telefon.
+    ['gast', 'Richtig. Das Rennen ist am Samstag um Mitternacht. Ich habe die Eins, mein Gegner hat die Zwei. Bitte pünktlich.'],
+    ['bruno', 'Ein Rennen? Dafür hat er meinen Tisch zersägt?'],
+    ['vera', 'Die Zwei hängt an deinem Motorrad, {n}. Er will gegen dich fahren!'],
+    ['hedi', 'Dann wird jetzt geübt. Bei dem Wetter lernt man am meisten.'],
+  ],
+  pre48: [
+    ['vera', 'Der Gast fährt gerade oben durch den Wald. Fahr ihm nach, {n}. Dann siehst du, wie er fährt.'],
+    ['rosa', 'Kommt der Wind von vorn, bleib am Gas. Kommt er von hinten, halt den Hut fest.'],
+    ['kauz', 'Und ich geh wieder rauf und mach die Lampe am Grat an. Die ist ja wegen mir aus.'],
+    ['bruno', 'Nimm Suppe mit.'],
+  ],
+  post48: [
+    ['kauz', 'Die Lampe am Grat brennt wieder. Diesmal bleib ich daneben sitzen und pass auf.'],
+    ['vera', 'Die ganze Nacht?'],
+    ['kauz', 'Ich hab einen Stuhl und zwei Becher. Man weiß ja nie.'],
+  ],
+  pre49: [
+    ['rosa', 'Pass auf im Wald, {n}. Bei dem Sturm kippt alles um, was nicht festgeschraubt ist.'],
+    ['mila', 'Ein Wald ist nie festgeschraubt.'],
+    ['rosa', 'Sag ich doch seit Jahren.'],
+  ],
+  post49: [
+    ['pit', 'Die Lampe am See brennt auch wieder! Ich halt sie mit beiden Händen fest. Die Tuba mit den Knien.'],
+    ['vera', 'Kannst du so überhaupt spielen?'],
+    ['pit', 'Nur nach links.'],
+  ],
+  pre50: [
+    // Hedi auf der Murmel, Schutzbrille, im Rückenwind.
+    ['hedi', 'Den Sprung hier musst du können, {n}. Den bin ich früher in jedem Rennen gefahren. Einmal ist dabei einer gestürzt.'],
+    ['vera', 'Wer denn?'],
+    ['hedi', 'Lange her.'],
+  ],
+  post50: [
+    ['selma', 'Die Lampe im Berg brennt auch wieder. Gegen den Wind hab ich meine Karte davorgehängt.'],
+    ['vera', 'Eine Karte aus Papier? Vor eine Lampe?'],
+    ['selma', 'Moment.'],
+  ],
+  pre51: [
+    ['rosa', 'Der Gast hat meine Fässer losgemacht! Die rollen jetzt den Hang hinunter. Hol sie ein, {n}!'],
+    ['bruno', 'Was ist da drin?'],
+    ['rosa', 'Regenwasser.'],
+    ['bruno', 'Dann soll er sie behalten.'],
+  ],
+  post51: [
+    ['mila', 'Die Fässer sind in den Graben gefallen, und du bist einfach drübergefahren!'],
+    ['rosa', 'Eine Brücke ohne eine einzige Schraube. Das tut mir weh.'],
+  ],
+  pre52: [
+    ['hedi', 'Hier laufen zwei Wege nebeneinander. Der Gast fährt unten. Nimm den oberen, {n}, dann kannst du ihn überholen!'],
+    ['selma', 'Der untere ist kürzer. Das hab ich ausgerechnet.'],
+    ['rosa', 'Der obere hält. Das hab ich ausprobiert.'],
+  ],
+  post52: [
+    ['mila', 'Da! Auf dem Bild bist du vorn, und er ist hinter dir. Du hast ihn überholt!'],
+    ['gast', 'Sehr ordentlich, Startnummer zwei.'],
+    ['bruno', 'Mehr sagt er nicht? Das ist verdächtig.'],
+    ['hedi', 'Nein. Er freut sich. Er hat endlich einen richtigen Gegner.'],
+  ],
+  pre53: [
+    ['selma', 'Der ganze Hang rutscht! So was sieht man nur alle zehntausend Jahre!'],
+    ['rosa', 'Das ist mein Schuppen!'],
+    ['selma', 'Der rutscht auch.'],
+    ['rosa', 'Unten steht die Waldlampe, {n}, die vierte! Mach sie an, bevor sie auch noch wegrutscht.'],
+  ],
+  post53: [
+    ['rosa', 'Die Waldlampe brennt! Mein Schuppen steht jetzt hundert Meter tiefer. Mit besserer Aussicht.'],
+    ['mila', 'Vier Lampen, und an jeder passt einer von uns auf. Jetzt fehlt nur noch die im Dorf.'],
+    ['pit', 'Hört ihr das Rauschen?'],
+    ['vera', 'Das ist der Sturm.'],
+    ['pit', 'Nein. Das ist mein See! Der Hangrutsch hat ihn losgelassen, und jetzt läuft er ins Dorf!'],
+  ],
+  kap5ende: [
+    // Nächster Morgen, windstill, rosa Licht. Blick von der Waldstation: Wo die Wiesen waren, liegt ein Spiegel. Dächer schauen heraus. Ein Huhn treibt auf einer Tür vorbei.
+    ['mila', 'Der Sturm ist vorbei, und vier Lampen brennen! Aber schaut mal, unser Dorf steht unter Wasser.'],
+    ['selma', 'Das Seewasser war hinter dem Hang gestaut. Und der ist gerutscht.'],
+    ['pit', 'Mein See! Er ist nur umgezogen.'],
+    ['bruno', 'Und meine Kühe?'],
+    // Es knistert im Telefon.
+    ['gast', 'Die stehen trocken. Ich habe sie gestern Abend umgestellt.'],
+    ['bruno', 'Wohin denn? Schnell, {n}, wir müssen ins Dorf!'],
+    // Es ist schon aufgelegt. Schnitt auf Brunos Wirtshaus: Aus dem Fenster schaut eine Kuh.
+  ],
+};
+const auftraege2 = q => [
+  q('p4', 'pit', 36, 'Lauter linke Stiefel', 'Hol meine Stiefel aus dem „Tauwetter“. Höchstens 3 Stürze, sonst schwimmen sie wieder weg.', { t: 'faults', track: 37, n: 3 }, { coins: 400, part: 'falke' }, 'Acht Stück, alles linke. Jetzt fehlen mir nur noch acht Füße.'),
+  q('k5', 'kauz', 37, 'Suppe mit Deckel', 'Bring die Schüssel durchs „Trockendock“ zu meiner Hütte. Höchstens 2 Stürze, sie ist randvoll.', { t: 'faults', track: 38, n: 2 }, { coins: 400, part: 'falke' }, 'Noch warm. Ich stell sie dem Gast vor die Tür. Man weiß ja nie.'),
+  q('m11', 'mila', 39, 'Kein Wasser, viel Luft', 'Bleib auf „Seegrund“ 1,8 Sekunden am Stück in der Luft. Da unten ist noch nie jemand geflogen.', { t: 'trick', track: 39, air: 1.8 }, { coins: 420, part: 'falke' }, 'Das häng ich verkehrt herum auf. Dann sieht’s aus wie Tauchen.'),
+  q('s8', 'selma', 40, 'Ein Gleis ohne Namen', 'Schaff „Das alte Gleis“ in Silberzeit oder schneller. Ich stoppe mit und rechne dann aus, wie lang es ist.', { t: 'time', track: 40, lvl: 2 }, { coins: 420, part: 'falke' }, 'Zweihundertsechsundachtzig Meter. Oder meine Uhr geht vor.'),
+  q('r5', 'rosa', 43, 'Damit es leise läuft', 'Bring Öl übers „Laufband“. Höchstens 2 Stürze. Wenn es schon läuft, dann ordentlich.', { t: 'faults', track: 43, n: 2 }, { coins: 420 }, 'Es quietscht nicht mehr. Jetzt helf ich ihm schon beim Bauen. So weit ist es gekommen.'),
+  q('v9', 'vera', 42, 'Einschreiben ans Werk', 'Sei auf „Einfahrt“ schneller als ich. Das ist ein Einschreiben, das muss heute noch hin.', { t: 'ghost', track: 42 }, { coins: 420 }, 'Zugestellt. Er hat sogar unterschrieben. Mit einem Strich.'),
+  q('p5', 'pit', 45, 'Walzer im Stampfwerk', 'Schaff das „Stampfwerk“ in Silberzeit oder schneller. Ich spiel dazu, und sonst komm ich aus dem Takt.', { t: 'time', track: 45, lvl: 2 }, { coins: 440 }, 'Eins, zwei, zisch. Das wird ein Schlager.'),
+  q('h10', 'hedi', 47, 'Mitten durch', 'Bleib auf „Der große Ventilator“ 2 Sekunden am Stück in der Luft, mit höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 47, air: 2, faults: 1 }, { coins: 450 }, 'Sauber. Bei mir hätte der Ventilator Haare verloren.'),
+  q('b9', 'bruno', 48, 'Deckel drauf', 'Bring Konrad Suppe an die Lampe, über „Holzweg im Sturm“. Höchstens 2 Stürze. Der Deckel fliegt gern weg.', { t: 'faults', track: 48, n: 2 }, { coins: 450 }, 'Suppe ist da, Deckel nicht. Den hat jetzt der Sturm.'),
+  q('m12', 'mila', 49, 'Der Wald verbeugt sich', 'Fahr auf „Windbruch“ 6 m am Stück auf dem Hinterrad. Dann sieht man dahinter alle Bäume auf einmal.', { t: 'trick', track: 49, wheelie: 6 }, { coins: 450 }, 'Du stehst als Einziger gerade. Also fast.'),
+  q('h11', 'hedi', 50, 'Der alte Sprung', 'Bleib auf „Rückenwind“ 2,2 Sekunden in der Luft, mit höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 50, air: 2.2, faults: 1 }, { coins: 470 }, 'So hab ich den auch gemacht. Nur mit mehr Hut.'),
+  q('k6', 'kauz', 52, 'Bleib vorn', 'Schaff „Zwei Wege, ein Hang“ in Silberzeit oder schneller. Wenn du vorn bist, muss der Gast mal dir nachfahren.', { t: 'time', track: 52, lvl: 2 }, { coins: 480 }, 'Er hat geschaut. Ich hab gewinkt. Er hat nicht nicht gewinkt.'),
+];
+const BRIEFE2 = [
+  { id: 'film7', after: 41, who: 'mila', title: 'Milas Film: der leere See', text: 'Was bisher geschah: Der Gast hat den See abgelassen. Auf dem Grund stehen rot-weiße Pfosten, und die führen bis in den Berg. Dort ist er jetzt. Zwei von fünf Lampen brennen wieder.' },
+  { id: 'film8', after: 47, who: 'mila', title: 'Milas Film: im Berg', text: 'Was bisher geschah: Im Berg laufen die Maschinen vom Gast, angetrieben von unseren fünf Seilbahnrädern! Du hast sie abgestellt. Dafür hat er drei Lampen wieder ausgemacht. Was baut er da bloß?' },
+  { id: 'film9', after: 53, who: 'mila', title: 'Milas Film: der Sturm', text: 'Was bisher geschah: Der Gast hat unser Tal zu einer Rennstrecke umgebaut. Am Samstag um Mitternacht will er gegen dich fahren, {n}. Vier Lampen brennen wieder. Aber das Dorf steht unter Wasser.' },
+  { id: 'zettel', after: 41, who: 'gast', title: 'Zettel unter der Schüssel', text: 'Danke. Die Hütte nehme ich auch. Der Löffel liegt links. Er war zu putzen.' },
+];
+})();
+
+// ===== js/story7.js
+(() => {
+Object.defineProperties(m$story7, { STAND7: { enumerable: true, get: () => STAND7 }, PUNKT7: { enumerable: true, get: () => PUNKT7 }, stand7: { enumerable: true, get: () => stand7 }, SZENEN7: { enumerable: true, get: () => SZENEN7 }, auftraege7: { enumerable: true, get: () => auftraege7 }, BRIEFE7: { enumerable: true, get: () => BRIEFE7 } });
+// Kapitel 7 „Die Sonnenseite“, Strecken 61 bis 72 (hier 60 bis 71): Szenen, Aufträge, Briefe und der Stand der Wertung „Tal gegen Tal“.
+// Stand nach jeder Strecke, der Reihe nach 60 bis 71. Gespeichert wird nichts: gültig ist der Eintrag der letzten geschafften Strecke
+const STAND7 = [[0, 1], [1, 1], [1, 2], [2, 2], [3, 2], [3, 3], [3, 4], [4, 4], [5, 4], [5, 5], [5, 5], [6, 5]];
+const PUNKT7 = 'SHSHHSSHHS-H'; // wer den Punkt je Strecke bekam, für die Trauben
+const stand7 = save => { let k = -1; for (let i = 60; i < 72; i++) if (save.tracks[i]?.medal) k = i - 60; else break; return k < 0 ? [0, 0] : STAND7[k]; };
+const SZENEN7 = {
+  // Ziel des Kapitels: den Wettkampf „Tal gegen Tal“ gewinnen, damit Hochkessel wieder auf der Karte steht
+  // Im Werk, vor der Titelkarte
+  vor7: [
+    ['gast', 'Der große Ventilator steht still, Frau Dr. Quarz. Wie bestellt.'],
+    ['selma', 'Es zieht aber immer noch. Und es riecht nach Blumen!'],
+    ['gast', 'Dahinter ist ein alter Stollen. Mein Vater hat ihn vor vielen Jahren zumauern lassen. Weil es zog.'],
+    ['rosa', 'Die Mauer hab ich offen. Dahinter ist Tageslicht!'],
+    ['bruno', 'Moment. Der Berg hat eine andere Seite?'],
+  ],
+
+  // ---------- Klamm ----------
+  pre60: [
+    ['hedi', 'Auf der anderen Seite liegt Sonnwinkel. Da wohnt meine alte Freundin Ottilie. Seit der Stollen zu ist, hab ich nichts mehr von ihr gehört.'],
+    ['hedi', 'Und sie hat noch meinen Siebzehner! Das ist ein Schraubenschlüssel. Nur geliehen.'],
+    ['kauz', 'Hm. Das ist lang geliehen.'],
+    ['hedi', 'Fahr vor, {n}, immer dem Licht nach. Wir kommen zu Fuß. Mit Kuchen.'],
+  ],
+  post60: [
+    ['regl', 'Halt! Gottlieb Regl, Chef vom Motorradverein Sonnwinkel. Woher kommen Sie?'],
+    ['bruno', 'Von drüben. Aus Hochkessel.'],
+    ['regl', 'Das geht nicht. In Hochkessel wohnt keiner mehr. So steht es auf unserer Karte.'],
+    ['bruno', 'Ich wohn da!'],
+    ['regl', 'Dann fahren wir es aus: Tal gegen Tal. Gewinnen Sie, trage ich Hochkessel wieder ein. Es steht eins zu null für uns. Sie haben nicht angeklopft.'],
+  ],
+  pre61: [
+    ['valentina', 'Ich bin Valentina und fahre für Sonnwinkel. Siebzehnmal war ich schon Meisterin!'],
+    ['vera', 'Siebzehnmal! Gegen wen denn?'],
+    ['valentina', 'Gegen niemand. Es war trotzdem jedes Mal knapp.'],
+    ['regl', 'Als Nächstes: der hohe Steg. Nicht drängeln, nicht pfeifen. In den Vogelhäuschen wird gebrütet.'],
+  ],
+  post61: [
+    ['regl', 'Sauber gefahren. Das war nicht vorgesehen. Punkt für Hochkessel, unter Protest.'],
+    ['kauz', 'Wer protestiert?'],
+    ['regl', 'Ich. Bei mir. Ich prüfe das.'],
+    ['valentina', 'Eins zu eins! Endlich fährt mal jemand gegen mich! Heute schlaf ich im Helm.'],
+  ],
+  pre62: [
+    ['rosa', 'Eine Brücke, die sich dreht. Wer denkt sich so was aus?'],
+    ['regl', 'Der Brückenwärter. Er wohnt in der Mitte und will auf beiden Seiten einkaufen.'],
+    ['regl', 'Sie dreht sich rechtzeitig zu Ihnen her. Bitte einfach weiterfahren.'],
+  ],
+  post62: [
+    ['regl', 'Punkt für Sonnwinkel. Sie haben sich mitgedreht. Zwei zu eins für uns.'],
+    ['vera', 'Eure Valentina hat das genauso gemacht!'],
+    ['regl', 'Ja. Aber die dreht andersherum.'],
+    ['mila', 'Der Brückenwärter winkt in meinem Film. Dann merkt er, dass du über seine Wäsche springst.'],
+  ],
+  pre63: [
+    ['selma', 'Hinter den Wasserfällen ist ein Gang. Auf der Karte hier steht dazu nur ein Wort: „nass“.'],
+    ['valentina', 'Ich fahr da mit Badehaube. Das spart vier Hundertstel.'],
+    ['hedi', 'Fahr einfach durch. Ein Motorrad darf gewaschen werden.'],
+  ],
+  post63: [
+    ['regl', 'Nasse Gäste bekommen einen Punkt. Paragraf elf. Das ist Mitleid, keine Leistung. Zwei zu zwei.'],
+    ['selma', 'Hinter dem Wasser sitzen Kristalle, groß wie Brotlaibe! Warum hat uns das keiner gesagt?'],
+    ['regl', 'Die kennen wir. Bei uns heißen sie Grottenlampen.'],
+    ['selma', 'Ich muss mich kurz setzen.'],
+  ],
+  pre64: [
+    ['pit', 'Eine Rinne voll Wasser, von ganz oben bis unten! Wofür ist die?'],
+    ['regl', 'Für das Holz. Und sonntags für die Kinder. Bremsen nützt darin nichts, das habe ich gemessen.'],
+    ['valentina', 'Heut Nacht hab ich geträumt, dass einer neben mir fährt. Das war schön. Ich mein: bedrohlich.'],
+  ],
+  post64: [
+    ['regl', 'Ein Ast hat meine Punktetafel umgeworfen. Dabei ist ein Punkt verrutscht. Zu Ihnen.'],
+    ['bruno', 'Dann schieben Sie ihn halt zurück.'],
+    ['regl', 'Geschrieben ist geschrieben. Drei zu zwei für Hochkessel.'],
+    ['valentina', 'Wir liegen hinten! Das kenn ich nur aus Büchern!'],
+  ],
+  pre65: [
+    ['valentina', 'Jetzt kommt die große Klamm, bis hinunter nach Sonnwinkel. Das dauert. Ich nehm immer ein Butterbrot mit.'],
+    ['kauz', 'Hm. So viel Wasser. Und keiner hat’s geklaut.'],
+    ['gast', 'Ich habe es zurückgebracht, Herr Kauz.'],
+    ['regl', 'Vor dem Dorf bitte die Reifen abputzen.'],
+  ],
+  post65: [
+    ['ottilie', 'Hedi Falk! Ich hab gedacht, ihr seid alle weggezogen!'],
+    ['hedi', 'Ottilie! Schön, dich zu sehen. Wo ist mein Siebzehner?'],
+    ['ottilie', 'Welcher Siebzehner? Kommt erst mal in den Schatten. Wir haben Weinlese.'],
+    ['selma', 'Weinlese? Da oben war gerade noch Frühling!'],
+    ['regl', 'Oben Frühling, unten Ernte. So steht es in unseren Regeln. Und Ihre Reifen sind schmutzig: Punkt für uns. Drei zu drei, Halbzeit.'],
+  ],
+
+  // ---------- Rebhang ----------
+  pre66: [
+    ['regl', 'Zweite Halbzeit. Durch den Weinberg und zum Rathaus. Das Betreten der Trauben ist verboten.'],
+    ['mila', 'Eure Sonnenuhr steht auf zehn nach zehn. Es ist aber schon Mittag.'],
+    ['ottilie', 'Der Schatten ist aufgemalt. Der Gottlieb wollte, dass immer noch Zeit ist.'],
+  ],
+  post66: [
+    ['regl', 'Sie sind über das Rathaus gefahren! Das Dach ist Fußgängerzone!'],
+    ['bruno', 'Wer geht denn auf dem Dach zu Fuß?'],
+    ['regl', 'Niemand. Weil sich alle daran halten. Vier zu drei für Sonnwinkel.'],
+    ['gast', 'Sehr ordentlich begründet.'],
+    ['regl', 'Endlich jemand mit Manieren.'],
+  ],
+  pre67: [
+    ['ottilie', 'Das große Fass muss hinunter ins Dorf. Es ist leer. Da passt du mit dem Motorrad rein.'],
+    ['hedi', 'Ottilie. Das ist ein Fass.'],
+    ['ottilie', 'Eben. Rund ist es schon. Reinfahren, Gas geben, sitzen bleiben.'],
+  ],
+  post67: [
+    ['regl', 'Das war kein Motorradfahren. Das war Obsttransport.'],
+    ['ottilie', 'Mein Fass, mein Punkt. Und den geb ich Hochkessel. Vier zu vier!'],
+    ['regl', 'Ottilie! Du bist bei uns im Verein!'],
+    ['ottilie', 'Ich bin der Kassenwart. Ich darf ausgeben.'],
+  ],
+  pre68: [
+    ['ottilie', 'Die Winde zieht sonst Traubenkisten den Hang rauf. Heute zieht sie dich. Einhaken, sitzen bleiben, fertig.'],
+    ['rosa', 'Und wie hält sie oben an?'],
+    ['ottilie', 'Das ist eine gute Frage.'],
+  ],
+  post68: [
+    ['regl', 'Sie sind weiter geflogen, als mein Blatt lang ist. Ich habe nur Kästchen bis vierzig Meter.'],
+    ['valentina', 'Das will ich auch! Ist das erlaubt?'],
+    ['regl', 'Es ist nicht verboten. Das ist viel schlimmer.'],
+    ['ottilie', 'So weit ist noch keiner geflogen. Punkt für Hochkessel, fünf zu vier! Und die Winde macht jetzt Pause.'],
+  ],
+  pre69: [
+    ['bruno', 'Heute ist Weinlese, und ich koch. Die Ottilie sagt, ich darf nur umrühren.'],
+    ['regl', 'Überall stehen Körbe, Leitern und Leute. Bitte Rücksicht nehmen.'],
+    ['valentina', 'Im Traubenbottich musst du locker bleiben. Das hab ich drei Winter lang geübt. Ohne Trauben.'],
+  ],
+  post69: [
+    ['regl', 'In den Bottich darf man nur barfuß. Punkt für uns. Fünf zu fünf.'],
+    ['hedi', 'Barfuß? Mit dem Motorrad?'],
+    ['regl', 'Auch das Motorrad.'],
+    ['mila', 'Du bist lila, {n}. Bis über die Ohren. Bleib so, ich hol den bunten Film.'],
+  ],
+  // Abend. Oben am Grat brennen fünf Lichter
+  pre70: [
+    ['ottilie', 'Schau mal, da oben am Berg. Fünf Lichter! Seit Kurzem seh ich sie jeden Abend. Vorher war da alles dunkel.'],
+    ['ottilie', 'Darum haben wir gedacht, bei euch wohnt keiner mehr.'],
+    ['kauz', 'Das sind unsere fünf Lampen. Die oberste bin ich.'],
+    ['ottilie', 'Dann wink ich dir ab jetzt.'],
+    ['ottilie', 'Und nun runter in meinen Keller, {n}. Da stehen die Fässer. Das größte steht nicht ganz fest.'],
+  ],
+  post70: [
+    ['regl', 'Im Keller gibt es keinen Punkt. Dort ist es zu dunkel für Gerechtigkeit.'],
+    ['selma', 'Herr Regl, sehen Sie da oben die fünf Lichter? Bei uns wohnt jemand!'],
+    ['regl', 'Ich sehe es. Aber erst wird zu Ende gefahren. Regel ist Regel.'],
+    ['valentina', 'Fünf zu fünf. Morgen fahren wir gegeneinander! Ich hab schon den ganzen Abend Bauchkribbeln.'],
+  ],
+  pre71: [
+    ['regl', 'Die letzte Strecke, vom obersten Weinberg bis auf den Marktplatz. Es steht fünf zu fünf. Wer hier den Punkt holt, gewinnt den Wettkampf.'],
+    ['rosa', 'Und das da ist das Siegerpodest? Das ist vierzehn Meter hoch!'],
+    ['regl', 'Der erste Platz soll ja höher sein als der zweite.'],
+    ['valentina', 'Falls ich gleich komisch schau, {n}: So seh ich aus, wenn ich mich freu.'],
+  ],
+  post71: [
+    ['regl', 'Sechs zu fünf. Den Wettkampf gewinnt … Hochkessel.'],
+    ['valentina', 'Ich hab verloren! Zum ersten Mal! Das ist ja furchtbar aufregend!'],
+    ['vera', 'Morgen tut’s ein bisschen weh. Das gehört dazu.'],
+    ['valentina', 'Fahren wir morgen noch mal? Und übermorgen?'],
+  ],
+
+  // Schluss: am Abend auf dem Marktplatz, direkt nach post71, mit dem Schlussbild. Drei kurze Szenen hintereinander
+  ende7: [
+    ['regl', 'Gewonnen ist gewonnen. Ich trage auf unserer Karte ein: Hochkessel, bewohnt.'],
+    ['gast', 'Mit Stempel, wenn ich bitten darf.'],
+    ['regl', 'Selbstverständlich mit Stempel.'],
+  ],
+  ende7b: [
+    ['ottilie', 'Hier, Hedi, dein Siebzehner. Den hab ich behalten, damit du mich mal besuchen kommst.'],
+    ['hedi', 'Das hättest du auch schreiben können.'],
+    ['vera', 'Hat sie. Elfmal. Die Briefe kamen alle zurück: „Stollen zu“.'],
+    ['gast', 'Der Stollen bleibt jetzt offen, Frau Traub.'],
+    ['gast', 'Auch wenn es zieht.'],
+  ],
+  ende7c: [
+    ['bruno', 'Und was haben wir jetzt gewonnen?'],
+    ['regl', 'Vierzig Körbe Trauben. Der Sieger muss sie heimtragen.'],
+    ['hedi', 'Vierzig Körbe! Daraus mach ich Marmelade.'],
+    ['ottilie', 'Worin denn? Für so viel brauchst du einen riesigen Kessel.'],
+    ['hedi', 'Der ist bestellt.'],
+  ],
+};
+const auftraege7 = q => [
+  q('so1', 'rosa', 60, 'Vierzehn Schrauben', 'Ich hab die Stege nachgezogen. Fahr den „hohen Steg“ mit höchstens 2 Stürzen, dann weiß ich, ob’s hält.', { t: 'faults', track: 61, n: 2 }, { coins: 450 }, 'Hält. Obwohl vierzehn Schrauben übrig waren.'),
+  q('so2', 'mila', 62, 'Der Brückenwärter', 'Schaff bei „Andersherum“ 0,7 Sekunden Flugzeit am Stück. Dann hab ich dich über der Wäscheleine im Bild.', { t: 'trick', track: 62, air: 0.7 }, { coins: 450 }, 'Man sieht dich, die Brücke und sieben Unterhosen. Der Brückenwärter will einen Abzug.'),
+  q('so3', 'selma', 63, 'Grottenlampen', 'Fahr „Hinter dem Vorhang“ mit höchstens 2 Stürzen. Ich hab Messgeräte im Gepäck.', { t: 'faults', track: 63, n: 2 }, { coins: 500 }, 'Hundert Millionen Jahre alt. Der Herr Regl hängt Laternen dran.'),
+  q('so4', 'valentina', 64, 'Zum Vergleich', 'Hol bei „Blütenschnee“ Silber oder besser. Ich will wissen, wie das aussieht, wenn einer mitfährt.', { t: 'time', track: 64, lvl: 2 }, { coins: 550 }, 'Sieht gut aus. Ich hab vergessen zu stoppen. Das ist mir noch nie passiert.'),
+  q('so5', 'regl', 66, 'Fußgängerzone', 'Fahren Sie „Mauerblümchen“ ohne Sturz. Wenn schon über das Dach, dann ordentlich.', { t: 'faults', track: 66, n: 0 }, { coins: 550 }, 'Kein Ziegel verrutscht. Ich habe nachgezählt. Zweimal.'),
+  q('so6', 'ottilie', 67, 'Fässer für die Ernte', 'Hol auf 8 Strecken der Sonnenseite Silber oder besser. Für jede kriegst du ein Fass auf die Karte gemalt.', { t: 'medals', lvl: 2, n: 8, von: 60, bis: 71 }, { coins: 600 }, 'Acht Fässer. Der Gottlieb hat sie eingetragen, als Möbel.'),
+  q('so7', 'bruno', 69, 'Umrühren', 'Fahr die „Weinlese“ mit höchstens 3 Stürzen. Und bring mir vom letzten Bottich was am Reifen mit.', { t: 'faults', track: 69, n: 3 }, { coins: 550 }, 'Nur umgerührt hab ich. Und ein bisschen nachgewürzt. Sag’s keinem.'),
+  q('so8', 'gast', 71, 'Ordnungsgemäß', 'Holen Sie bei „Tal gegen Tal“ Gold. Herr Regl und ich haben dafür ein Formular entworfen.', { t: 'time', track: 71, lvl: 3 }, { coins: 700 }, 'Formular 1, ausgefüllt. Es gibt nur dieses eine. Ich habe es gerahmt.'),
+];
+const BRIEFE7 = [
+  { id: 'elfmal', after: 60, who: 'ottilie', title: 'Zurück an Absender', text: 'Liebe Hedi, das ist jetzt der elfte Brief. Er kommt bestimmt auch zurück. Ich hab deinen Siebzehner noch. Komm ihn holen. Deine Ottilie. (Stempel: Stollen zu.)' },
+  { id: 'satzung', after: 65, who: 'regl', title: 'Aus den Vereinsregeln', text: '§ 1: Gefahren wird bei jedem Wetter außer schlechtem. § 11: Nasse Gäste bekommen einen Punkt. § 23: Kühe auf dem Siegerpodest sind zu grüßen. § 24: Wer gewinnt, trägt heim.' },
+  { id: 'film11', after: 65, who: 'mila', title: 'Milas Film: Sonnwinkel', text: 'Was bisher geschah: Hinter dem Berg wohnen auch Leute! Sie dachten, bei uns in Hochkessel wohnt keiner mehr. Wenn du den Wettkampf „Tal gegen Tal“ gewinnst, stehen wir wieder auf ihrer Karte. Es steht drei zu drei.' },
+  { id: 'tagebuch', after: 70, who: 'valentina', title: 'Trainingstagebuch, Seite 1', text: 'Heute: zwölf Stege, vier Bottiche, eine Winde. Gegner: einer! Mit Ausrufezeichen. Seite 2 bis 400 fang ich morgen neu an.' },
+];
+})();
+
+// ===== js/story.js
+(() => {
+Object.defineProperties(m$story, { PEOPLE: { enumerable: true, get: () => PEOPLE }, portrait: { enumerable: true, get: () => portrait }, SCENES: { enumerable: true, get: () => SCENES }, VORSPIEL: { enumerable: true, get: () => VORSPIEL }, DARUM: { enumerable: true, get: () => DARUM }, ZIEL: { enumerable: true, get: () => ZIEL }, auftrag: { enumerable: true, get: () => auftrag }, QUESTS: { enumerable: true, get: () => QUESTS }, PARTS_NEEDED: { enumerable: true, get: () => PARTS_NEEDED }, BIKE_TEXT: { enumerable: true, get: () => BIKE_TEXT } });
+// Figuren, Geschichte und Aufträge
+
+ // Kapitel 3 bis 5
+ // Kapitel 7. Kapitel 6 kommt später dazu (story3.js), denn dort fällt sein Name
+const PEOPLE = {
+  hedi: { name: 'Hedi Falk', job: 'Werkstattchefin', bg: '#e9b949' },
+  bruno: { name: 'Bruno Knödler', job: 'Hüttenwirt', bg: '#d98e5f' },
+  mila: { name: 'Mila', job: 'Schülerin mit Kamera', bg: '#7cc3b6' },
+  selma: { name: 'Dr. Selma Quarz', job: 'Erforscht Steine', bg: '#9db7dd' },
+  vera: { name: 'Vera Blitz', job: 'Eilkurier', bg: '#e47a86' },
+  kauz: { name: 'Konrad Kauz', job: 'Wärter der Seilbahn', bg: '#8fa08a' },
+  rosa: { name: 'Rosa Ried', job: 'Tischlerin im Sägewerk', bg: '#efb47e' },
+  pit: { name: 'Pit Auer', job: 'Wärter der Staumauer', bg: '#91cbdc' },
+  gast: { name: 'Der Gast', job: 'Keiner kennt ihn', bg: '#3b4152' }, // seinen Namen kennt noch niemand
+  // Hinterm Berg, in Sonnwinkel
+  regl: { name: 'Gottlieb Regl', job: 'Vereinschef in Sonnwinkel', bg: '#d98a94', datei: 'portraits-sonne', bild: 0 },
+  valentina: { name: 'Valentina Reb', job: 'Siebzehnmal Meisterin', bg: '#e8b54a', datei: 'portraits-sonne', bild: 1 },
+  ottilie: { name: 'Ottilie Traub', job: 'Winzerin in Sonnwinkel', bg: '#9cb26a', datei: 'portraits-sonne', bild: 2 },
+};
+
+// Porträts, selbst in Blender gebaut (werkzeug/portraets)
+const portrait = id => { const p = PEOPLE[id], viele = p.bild !== undefined; return `<img class="por" src="img/${viele ? p.datei || 'portraits-rivalen' : 'portrait-' + id}.webp" alt="${p.name}" style="background:${p.bg}${viele ? `;object-position:${(p.bild * 33.3333).toFixed(2)}% 0` : ''}" draggable="false">`; }; // bild: Platz in einem gemeinsamen Bild von vier
+
+// Szenen vor und nach der Fahrt. Strecken zählen ab 0.
+const SCENES = {
+  // Rosas Schanzen und die langen Touren
+  'neu-schanze': [
+    ['hedi', 'Siehst du das Schild „Rosas Schanze“? Rosa vom Sägewerk baut in jeder Gegend eine. Einfach zum Spaß.'],
+    ['hedi', 'Für die Post musst du da nicht rüber. Aber wer drüberfliegt, bekommt von ihr etwas für den Helm.'],
+  ],
+  'neu-tour': [
+    ['bruno', 'Wenn du mal länger fahren willst: In jeder Gegend gibt es jetzt auch eine große Runde.'],
+    ['bruno', 'Unterwegs sind genug Kontrollpunkte. Eil dich nicht. Die Suppe bleibt warm.'],
+  ],
+  'neu-berg': [
+    ['selma', 'Hinter der Kupfergrube ist ein alter Stollen offen. Der Weg geht mitten durch den Berg.'],
+    ['selma', 'Hängt ein Stein tief, roll langsam darunter durch. Liegt einer im Graben, dann mit Schwung drüber.'],
+    ['hedi', 'Und wenn du mit dem Kopf hängen bleibst: Der Stein war zuerst da.'],
+  ],
+  pre112: [
+    ['kauz', 'Unter dem Grat gibt es einen Gang. Ich dachte, den kennt keiner mehr außer mir.'],
+    ['kauz', 'Nimm die Grubenlampe mit. Und wenn vor dir was Rotes leuchtet, dann ist das der Gast. Fahr ihm nach. Er weiß den Weg.'],
+  ],
+  pre113: [
+    ['rosa', 'Bei dem Sturm kommst du oben über den Kamm nicht rüber. Aber drunter durch, da ist es windstill.'],
+    ['bruno', 'Vorhin ist schon einer rein. Mit rotem Licht hinten.'],
+  ],
+  leicht: [
+    ['mila', 'Schau mal, den Stein hab ich am Bach gefunden. In seiner Nähe wiegt alles fast nichts!'],
+    ['mila', 'Steck ihn unter den Sattel und spring. Ich zähl die Saltos mit.'],
+  ],
+  pre100: [['mila', 'Über die Heurampe aufs Dach und dann laufen lassen. Ich film von unten.']],
+  post100: [
+    ['mila', 'So lange war hier noch keiner in der Luft. Ich hab mitgezählt.'],
+    ['bruno', 'Das war mein Scheunendach.'],
+  ],
+  pre101: [['rosa', 'Das Dach hält, das hab ich selbst gebaut. Oben nicht bremsen, unten Vollgas.']],
+  post101: [['rosa', 'Sauber. Zwei Bretter sind hin. Die zieh ich dir nicht ab.']],
+  pre102: [['rosa', 'Der alte Bagger rührt sich seit dreißig Jahren nicht. Den Arm rauf, drüben runter. Schwung brauchst du vorher.']],
+  post102: [['selma', 'Ich habe die Flughöhe gemessen. Und dann noch einmal, weil ich es nicht geglaubt habe.']],
+  pre103: [['pit', 'Der Dampfer ist beim ersten Frost festgefroren. Aufs Deck darf sonst keiner. Heute bin ich grad nicht da.']],
+  post103: [['pit', 'Der Kapitän kommt erst im Frühjahr wieder. So lange passt du auf seine Mütze auf.']],
+  pre104: [['rosa', 'Über die Kuppel von der alten Sternwarte. Das ist meine letzte Schanze. Höher geht’s bei uns nicht.']],
+  post104: [
+    ['rosa', 'Ich hab nicht hingeschaut. Bist du heil?'],
+    ['mila', 'Ich hab hingeschaut. Das kommt in den Film. In voller Länge.'],
+  ],
+  // Talwiesen. Ziel: das erste Rad. Spur: Stofffetzen, dann Lieferzettel, beides führt zu Vera
+  pre0: [
+    ['hedi', 'Willkommen in Hochkessel, {n}! Ich bin Hedi, mir gehört die Werkstatt. Du fährst ab heute die Post, mit meiner alten Maschine.'],
+    ['hedi', 'Unsere Seilbahn steht nämlich still. Jemand hat nachts alle fünf Antriebsräder ausgebaut, an jeder Station eins. Halt unterwegs die Augen offen!'],
+    ['bruno', 'Und ich bin Bruno, der Wirt. Bring bitte meine Einladungen zu den Hütten. Bald ist Lichterfest, da soll das ganze Tal an einem Tisch sitzen.'],
+  ],
+  post0: [
+    ['mila', 'Hallo, ich bin Mila! Ich drehe einen Film über unser Tal. Ab jetzt spielst du die Hauptrolle.'],
+    ['hedi', 'Dann film auch die Seilbahn. Der Dieb hat ein Rad mitgenommen und danach alle Schrauben wieder ordentlich reingedreht. Welcher Dieb macht denn so was?'],
+  ],
+  pre1: [
+    ['bruno', 'Auf der Kuhweide steht die Milch für meine Küche. Bringst du sie mit?'],
+    ['bruno', 'Und ein Brief ist für Konrad Kauz, den Wärter der Seilbahn. Gib ihn ihm bitte selbst. Er kommt sonst nie zum Fest.'],
+  ],
+  pre2: [
+    ['hedi', 'Am Bach hängt ein Stück Stoff am Zaun. Vielleicht ist es vom Dieb! Hol es bitte. Vor den Schanzen brauchst du Schwung, da sind Lücken.'],
+  ],
+  post3: [
+    ['mila', 'Den Stoff kenn ich! In meinem Film hat jemand genau so eine Jacke an. Siehst du den gelben Blitz darauf?'],
+    ['bruno', 'Das ist die Jacke von Vera, dem Eilkurier. Solange die Seilbahn steht, verdient sie mehr Geld. Das wär doch ein Grund!'],
+  ],
+  pre4: [
+    ['selma', 'Guten Tag, ich bin Selma und erforsche Steine. Am Mühlenhang findest du Bergkristalle, auf jeder Strecke drei. Ich brauche sie für meine neue Karte vom Tal.'],
+    ['bruno', 'Diesmal bitte mit Wegen, Frau Doktor. Mit deiner letzten Karte hat einer meine Wirtsstube gesucht.'],
+    ['selma', 'Er saß drin.'],
+  ],
+  pre5: [
+    ['vera', 'Vera Blitz, Eilkurier. Ja, das ist ein Stück von meiner Jacke. Nein, ich hab keine Räder geklaut!'],
+    ['vera', 'Und jetzt zur Bergpost, {n}. Wer zuerst an der Talstation ist, darf sie fahren. Einverstanden?'],
+    ['hedi', 'Mach das, {n}! Und schau dich an der Station gut um.'],
+  ],
+  post5: [
+    ['hedi', 'Da ist ja das erste Rad! Frisch gefettet, auf einem nagelneuen Holzständer. Jetzt fehlen noch vier.'],
+    ['mila', 'Unter dem Ständer klebt ein Lieferzettel. Mit einem gelben Blitz! Den hat also Vera gebracht.'],
+  ],
+
+  // Sägewerk. Ziel: Wer war es? Spur: Rosas Auftragsbuch nennt Konrad
+  pre6: [
+    ['vera', 'Den Holzständer hab ich gebracht, ja. Aber er war leer! Gebaut hat ihn Rosa im Sägewerk. Frag sie doch, wer ihn bestellt hat.'],
+  ],
+  post7: [
+    ['rosa', 'Ich bin Rosa, die Tischlerin. Fünf solche Ständer hab ich gebaut, für jedes Rad einen. Vera hat sie nur ausgeliefert.'],
+    ['hedi', 'Dann war es Vera also nicht. Und wer hat sie bestellt?'],
+    ['rosa', 'Das steht in meinem Auftragsbuch. Ich weiß bloß nicht, wo das liegt.'],
+  ],
+  pre8: [
+    ['rosa', 'Während ich das Buch suche: Für das Fest bau ich einen Tisch für das ganze Tal. Holst du mir Brunos Messschnur? Sie liegt bei den Fässern.'],
+    ['bruno', 'Für jeden Gast ist ein Knoten drin.'],
+    ['rosa', 'Bruno, das ist deine Wäscheleine.'],
+  ],
+  pre9: [['rosa', 'Mir ist es wieder eingefallen: Mein Auftragsbuch liegt hinten bei den Bretterstapeln. Hol es, {n}! Dann wissen wir, wer die fünf Ständer bestellt hat.']],
+  post10: [
+    ['vera', 'Gut, das Buch ist trocken geblieben. Und ich hab die Rechnung dazu gefunden. Schaut mal, wer unterschrieben hat.'],
+    ['rosa', 'Konrad Kauz! Der Wärter von unserer eigenen Seilbahn! Er hat alles bezahlt. Sogar die Schrauben.'],
+  ],
+  pre11: [['vera', 'Also ist Konrad der Räderdieb! Er ist oben an der Waldstation. Fahr du über die Baumstämme, {n}. Ich schneid ihm den Weg ab.']],
+  post11: [
+    ['hedi', 'Konrad ist schon weg. Aber hier steht das zweite Rad! Und an der Tür hängt ein Zettel in seiner Schrift: „Bahn gesperrt“.'],
+    ['hedi', 'Das hat er mir auch am Telefon gesagt. Dass die Bahn gesperrt werden muss.'],
+    ['bruno', 'Und was hast du gesagt?'],
+    ['hedi', 'Dass er sich nicht so anstellen soll. Und dann hab ich aufgelegt.'],
+  ],
+
+  // Kupfergrube. Ziel: Warum hat er es getan? Spur: Wachbuch und Foto zeigen das kaputte Seil
+  pre12: [
+    ['selma', 'Warum baut ein Wärter seine eigene Bahn auseinander? Er schreibt alles in sein Wachbuch. Das liegt in der Grube. Holst du es?'],
+    ['selma', 'Und fahr zügig über die morschen Bretter. Die sacken ab, sobald du drauf bist.'],
+  ],
+  post13: [
+    ['selma', 'Im Wachbuch hat Konrad eine Stelle am Seil der Bahn angekreuzt. Mit drei Ausrufezeichen!'],
+    ['bruno', 'Und Vera hat ihn gerade gesehen, drüben beim Förderband. Nimm mein Fernglas mit, {n}.'],
+  ],
+  pre14: [
+    ['vera', 'Da hinten ist Konrad! Er leuchtet mit seiner Lampe das Seil ab. Drei Schritte, Licht. Drei Schritte, Licht.'],
+    ['vera', 'Am anderen Ende vom Förderband bist du näher dran. Halt mein Telefon ans Fernglas und mach ein Foto von der Stelle.'],
+  ],
+  pre15: [
+    ['vera', 'Hier unten hab ich kein Netz. Bring mein Telefon mit dem Foto zu Mila. Die kann es größer machen. Der kürzeste Weg geht über den Schacht.'],
+    ['hedi', 'Du gibst dein Telefon her? Mich lässt du es nicht mal reparieren!'],
+    ['vera', 'Dabei bleibt es auch.'],
+  ],
+  post16: [
+    ['mila', 'Zeig mal das Foto, ich mach es größer. Da stehen ja lauter Drähte vom Seil ab!'],
+    ['selma', 'Genau an der Stelle, die Konrad angekreuzt hat. Das Seil ist angerissen! Damit darf keine Gondel mehr fahren.'],
+  ],
+  pre17: [['vera', 'Konrad ist also gar kein Dieb. Er wollte nur, dass keiner in die kaputte Bahn steigt! Komm mit zur Grubenstation, {n}. Ich muss mich entschuldigen.']],
+  post17: [
+    ['kauz', 'Konrad Kauz. Ja, ich hab die fünf Räder ausgebaut. Ohne Räder fährt keiner. Das dritte steht hinter dir.'],
+    ['kauz', 'Das Seil ist kaputt. Dreimal hab ich es gesagt. Keiner hat mir geglaubt.'],
+    ['hedi', 'Ich hätte dir zuhören müssen, Konrad. Du hast uns alle beschützt. Es tut mir leid.'],
+    ['vera', 'Und ich hab dich im ganzen Tal einen Dieb genannt. Das nehm ich zurück. Auch im ganzen Tal.'],
+    ['kauz', 'Hm. Ist der Brief da für mich?'],
+  ],
+
+  // Eissee. Ziel: Wo liegt das neue Seil? Spur: Lagerbuch, „Musik“, Foto, schwarze Streifen
+  pre18: [
+    ['kauz', 'Eine Einladung zum Lichterfest. Für mich. Hm. Dann muss bis dahin die Bahn fahren.'],
+    ['kauz', 'Dafür brauchen wir ein neues Seil. Eins gibt es noch im Tal. Wo, das steht im Lagerbuch, drüben am Eissee hinter der Schneeschanze.'],
+    ['hedi', 'Auf dem Eis nur wenig Gas geben, {n}. Sonst dreht das Hinterrad durch.'],
+  ],
+  post19: [
+    ['vera', 'Hier steht es, im Lagerbuch: „Ersatzseil, Trommel sechs. Lagerort: Musik.“ Musik?'],
+    ['kauz', 'Zwei Tonnen Stahl. Was spielt man denn darauf? Fragt mal den Pit. Der hat eine Tuba.'],
+  ],
+  pre20: [
+    ['pit', 'Ich bin Pit, der Wärter der Staumauer. Und die Tuba in der Kapelle! Bring das Lagerbuch über die Hängebrücke zu unserer Probe. Vielleicht weiß da einer, was „Musik“ heißt.'],
+  ],
+  pre21: [
+    ['bruno', 'Im Wärterhaus an der Staumauer hängt ein altes Foto von der Kapelle. Vielleicht hilft uns das. Es hängt hinter meinem Käse.'],
+    ['pit', 'Das Foto hängt da seit dreißig Jahren.'],
+    ['bruno', 'Der Käse ist jünger.'],
+  ],
+  post22: [
+    ['mila', 'Hinten auf dem Foto steht was: „Lager unter der Musikbühne“. Das Seil liegt unter einer Bühne!'],
+    ['pit', 'Davon gibt es zwei, eine hier am See und eine oben am Grat. Die sehen genau gleich aus.'],
+    ['selma', 'Nicht ganz. Auf dem Foto hat der Stein schwarze Streifen. So einen Stein finde ich auf meiner Karte!'],
+  ],
+  pre23: [
+    ['vera', 'Alle warten an der Seestation auf Selmas Karte. Bring sie hin, {n}. Deine Briefe nehm ich so lange.'],
+    ['vera', 'Und die Bergpost teilen wir uns ab jetzt. Ich fahr die langen Wege. Einverstanden?'],
+  ],
+  post23: [
+    ['kauz', 'Das vierte Rad steht hier im Bootshaus. Und, Frau Doktor? Welche Bühne ist es?'],
+    ['selma', 'Die obere! Schwarze Streifen im hellen Stein gibt es nur am Gipfelgrat. Dort liegt das Seil.'],
+    ['bruno', 'Deine Karte kriegt die ganze Wand in meiner Stube. Die mit dem Hirsch drauf.'],
+  ],
+
+  // Gipfelgrat. Ziel: Seil holen, letztes Rad einsetzen, feiern
+  pre24: [['kauz', 'Fahr voraus zur Musikbühne, {n}, immer den Gratweg entlang. Ich komm mit den Leuten von der Bahn nach. Den Schlüssel für das Lager hat Rosa.']],
+  pre25: [
+    ['rosa', 'Hier ist der Schlüssel zum Seillager. Fahr mit den kleinen Lastgondeln hinüber. Die fahren los, sobald du draufrollst.'],
+    ['pit', 'Ein Lager unter unserer Bühne? Ich kenn da oben jede Diele. Eine Tür gibt’s da nicht.'],
+  ],
+  post26: [
+    ['rosa', 'Danke für den Schlüssel, {n}. Pit, rück mal den Notenständer weg. Da ist die Klappe, genau drunter.'],
+    ['pit', 'Das Ersatzseil! Wir sitzen seit zwanzig Jahren drauf! Und ich hab mich gewundert, warum es so dröhnt.'],
+    ['kauz', 'Das ziehen wir heute noch auf. Dann fehlt nur noch das fünfte Rad.'],
+  ],
+  pre27: [
+    ['hedi', 'Über die Sturmkante geht es hinauf zur Gipfelstation. Da hab ich früher mal einen Pokal gewonnen. Kommst du mit, {n}?'],
+    ['hedi', 'Und Konrad: Hier ist der Schlüssel für den Antrieb. Diesmal sagst du, wann die Bahn fährt.'],
+  ],
+  post28: [
+    ['bruno', 'Das Festessen ist oben! Danke, {n}. Jetzt fehlt nur noch die Bahn.'],
+    ['rosa', 'Und die Musik. Pit, den ersten Walzer tanzt du mit mir.'],
+    ['bruno', 'Dann übernehm ich die Tuba. Für einen Walzer reicht meine Luft.'],
+  ],
+  pre29: [
+    ['kauz', 'Das neue Seil ist drauf, vier Räder sind drin. Das fünfte steht oben an der Gipfelstation. Komm, {n}, das setzen wir zusammen ein.'],
+    ['vera', 'Ich fahr mit, {n}. Bis zur letzten Schanze neben dir. Dann sehen wir mal.'],
+  ],
+  post29: [
+    ['kauz', 'Das fünfte Rad sitzt, und das Seil hält. Alles geprüft. Hedi, du darfst einschalten.'],
+    ['hedi', 'Sie fährt! Die Seilbahn fährt wieder! Konrad, die erste Gondel zum Lichterfest gehört dir.'],
+    ['bruno', 'Hierher, {n}, neben Konrad! Jetzt sitzt wirklich das ganze Tal an einem Tisch.'],
+    ['mila', 'Alle herschauen, der Selbstauslöser läuft! Konrad, den Brief kannst du jetzt wegstecken.'],
+    ['kauz', 'Der kommt mit aufs Bild. Da steht mein Name drauf. Sonst steht auf meiner Post immer nur „An die Station“.'],
+  ],
+
+  // ---------- Zweiter Teil, 1 Talwärts. Ziel: ihm nach, erste Lampe anmachen ----------
+  // 31 Das rote Licht
+  pre30: [
+    ['vera', 'Der Gast ist den Berg hinunter, und hinter sich hat er den Weg gesprengt. Wir sitzen hier oben fest. Nur du mit dem Motorrad kommst da noch runter, {n}.'],
+    ['hedi', 'Fahr ihm nach! Er hat ein rotes Rücklicht, das siehst du auch im Dunkeln.'],
+    ['kauz', 'Nimm meine Grubenlampe mit. Unten am Grat hängt eine alte Lampe, die brennt ohne Strom. Mach sie bitte an!'],
+  ],
+  post30: [
+    ['mila', 'Ich hab euch von oben gefilmt. Er hätte dich leicht abhängen können. Aber er hat auf dich gewartet!'],
+    ['vera', 'Wer haut denn ab und wartet dann?'],
+    ['hedi', 'Einer, der will, dass man ihm nachfährt.'],
+  ],
+  // 32 Kantenlauf. Andeutung: Er hält an der Sturmkante, und Hedi weicht aus
+  pre31: [
+    ['vera', 'Ich hab dir mein Telefon in die Tasche gesteckt. Lass es an, dann können wir von hier oben immer mit dir reden.'],
+    ['bruno', 'Wenn du den Gast siehst, frag ihn, warum er meine Suppe stehen gelassen hat.'],
+  ],
+  post31: [
+    ['mila', 'An der Sturmkante hat er angehalten und lange hinuntergeschaut. Hedi, weißt du, warum?'],
+    ['hedi', 'Schöne Aussicht. Wer will Kaffee?'],
+    ['vera', 'Wir haben gar keinen Kaffee. Hedi, du verschweigst uns doch was!'],
+  ],
+  // 33 Wolkenrutsche. Die letzte Schanze ist aus dem Festtisch gebaut
+  pre32: [
+    ['rosa', 'Ich wollt eben unseren Festtisch abwischen. Da ist kein Tisch mehr!'],
+    ['bruno', 'Der war doch gerade noch da. Ich hab mich dran festgehalten.'],
+  ],
+  post32: [
+    ['rosa', 'Die letzte Schanze, über die du gesprungen bist: Das war unser Festtisch! Der Gast hat ihn zersägt. Und leider sehr sauber.'],
+    ['bruno', 'Da ist noch die Kerbe von meinem Platz! Da sitz ich!'],
+    ['rosa', 'Warum baut einer mitten in der Nacht Schanzen?'],
+  ],
+  // 34 Laternenweg. Jeder hat einen anderen Verdacht
+  pre33: [
+    ['selma', 'Was will der Gast bloß hier? Bestimmt meine Bergkristalle!'],
+    ['vera', 'Ach was. Der will die Bergpost.'],
+    ['pit', 'Es ist der Kesselgeist.'],
+    ['mila', 'Pit, den hast du letzten Winter selbst erfunden.'],
+    ['pit', 'Umso schlimmer.'],
+  ],
+  post33: [
+    ['kauz', 'Er macht überall das Licht aus. Aber getan hat er dir noch nichts, {n}. Er grüßt sogar.'],
+    ['vera', 'Das ist ja das Unheimliche.'],
+  ],
+  // 35 Gegenverkehr. Er spricht zum zweiten Mal, übers Telefon
+  pre34: [
+    ['kauz', 'Vielleicht ist er gar nicht böse. Von mir habt ihr auch gedacht, ich wär ein Dieb.'],
+    ['vera', 'Du hattest ja auch alle Räder!'],
+    ['kauz', 'Schon. Aber ich hatte einen Grund. Vielleicht hat er auch einen.'],
+  ],
+  post34: [
+    ['gast', 'Guten Abend, Startnummer zwei. Sie fahren ordentlich. Es wird Ihnen nur nichts nützen.'],
+    ['bruno', 'Das war der Gast! Startnummer zwei? Meint er dich, {n}?'],
+    ['vera', 'Ja. Die Zwei hängt doch seit dem Fest am Motorrad. Die ist also von ihm!'],
+    ['mila', '„Startnummer zwei“? So redet man doch bei einem Rennen!'],
+  ],
+  // 36 Gratbruch. Danach bekommt der Gipfelgrat auf der Karte seine Farbe zurück
+  pre35: [
+    ['kauz', 'Gleich bist du an der alten Lampe. Davon gibt es fünf im Tal: am Grat, am See, im Berg, im Wald und im Dorf.'],
+    ['hedi', 'Dann mach sie an, {n}! Wenn alle fünf brennen, ist unser Tal wieder hell.'],
+  ],
+  post35: [
+    ['mila', 'Geschafft! Die erste von fünf Lampen brennt!'],
+    ['hedi', 'Du hattest ihn fast, {n}! Und dann rutscht genau hinter ihm der Hang herunter. So ein Zufall.'],
+    ['kauz', 'Er hat die Lampe gesehen und brennen lassen. So schlimm kann er nicht sein.'],
+    ['pit', 'Seid mal still. Hört ihr das Gurgeln? So klingt kein See. So klingt ein Abfluss.'],
+  ],
+};
+
+Object.assign(SCENES, m$story2.SZENEN2, m$story7.SZENEN7, m$kapitel8.SZENEN); // Kapitel 3 bis 5, 7 und 8
+
+// Zwischen Strecke 30 und 31: erst das Foto, dann geht im Tal das Licht aus (umschwung.js), dann „Wieder?“
+const VORSPIEL = {
+  foto: [
+    ['mila', 'Das Festfoto ist fertig, alle neun sind drauf. Moment. Wer ist das da hinten bei deinem Motorrad, {n}? Der mit dem schwarzen Helm?'],
+    ['bruno', 'Der sitzt doch hier am Tisch. Eine Suppe hat er auch schon.'],
+    ['vera', 'Ich dachte, den kennt ihr.'],
+    ['rosa', 'Ich nicht. Wer hat den denn eingeladen?'],
+    ['gast', 'Ein schönes Tal. Das hätte ich gern wieder. Packen Sie schon mal.'],
+  ],
+  // hier der Umschwung: Lichter aus, Station für Station
+  wieder: [
+    ['pit', 'Im ganzen Tal ist das Licht aus! Und ich war’s nicht!'],
+    ['bruno', 'Packen? Wir ziehen doch nicht um. Es gibt noch Nachtisch!'],
+    ['vera', '„Wieder“ hat er gesagt. Hat ihm das Tal denn schon mal gehört?'],
+    ['hedi', '{n}, an deinem Motorrad hängt auf einmal eine Startnummer. Die Zwei. Von mir ist die nicht.'],
+    ['bruno', 'Und ich weiß nicht mal, wie er heißt! Auf meinem Zettel steht nur: „Ein Gast, eine Suppe.“'],
+  ],
+};
+
+// Warum fährt man diese Strecke? Ein kurzer Satz je Strecke (0 = Strecke 1). Steht am Start, solange die Strecke noch nicht geschafft ist, und unten auf der Karte. Höchstens 46 Zeichen, damit es dort in eine Zeile passt
+const DARUM = [
+  // Talwiesen, Sägewerk, Kupfergrube, Eissee, Gipfelgrat
+  'Bring Brunos Einladungen zu den Hütten', 'Hol die Milch für Brunos Küche', 'Hol das Stück Stoff vom Zaun am Bach', 'Zeig Mila das Stück Stoff', 'Sammle Kristalle für Selmas Karte', 'Sei vor Vera an der Talstation',
+  'Fahr zum Sägewerk und such Rosa', 'Frag Rosa nach den Holzständern', 'Hol Brunos Messschnur bei den Fässern', 'Hol Rosas Buch bei den Bretterstapeln', 'Bring das Buch trocken über den Bach', 'Such Konrad an der Waldstation',
+  'Hol Konrads Wachbuch aus der Grube', 'Bring das Wachbuch zu Selma', 'Mach ein Foto von Konrads Seil', 'Bring das Foto über den Schacht', 'Zeig Mila das Foto', 'Besuch Konrad an der Grubenstation',
+  'Fahr über das Eis zum Lagerbuch', 'Hol das Lagerbuch hinter der Schneeschanze', 'Frag Pit, was „Musik“ bedeutet', 'Hol das alte Foto aus dem Wärterhaus', 'Bring das alte Foto heil über den See', 'Bring Selmas Karte zur Seestation',
+  'Fahr voraus zur Musikbühne', 'Fahr mit dem Schlüssel hinüber zum Grat', 'Bring Rosa den Schlüssel zur Musikbühne', 'Fahr mit Hedi hinauf zum Gipfel', 'Bring das Festessen auf den Gipfel', 'Bau mit Konrad das letzte Rad ein',
+  // Talwärts, See, Werk, Gegenwind, Land unter
+  'Folge dem roten Rücklicht', 'Bleib am Gast dran', 'Folge dem Gast weiter bergab', 'Folge dem Gast durch die Dunkelheit', 'Fahr dem Gast nach und frag, was er will', 'Mach die Lampe am Grat an',
+  'Fahr durch das offene Tor in den leeren See', 'Fahr über den Seegrund zu Konrads Hütte', 'Folge dem Gast durch das alte Schiff', 'Folge den rot-weißen Pfosten', 'Folge den Schienen am Seegrund', 'Mach die Lampe am See an',
+  'Folge dem Gast in den Berg', 'Schau dir seine Maschinen an', 'Finde heraus, was die Maschinen antreibt', 'Fahr weiter zum großen Schalter', 'Stell die Maschinen ab', 'Mach die Lampe im Werk an',
+  'Folge dem Gast durch den Wald', 'Komm heil durch den Sturm', 'Übe Hedis großen Sprung', 'Hol Rosas Fässer ein', 'Überhol den Gast', 'Mach die Lampe im Wald an',
+  'Schau nach, ob im Tal alles heil ist', 'Hol das Heu für die Kühe', 'Hol Farbe für Mila', 'Fahr über das Mühlrad weiter ins Dorf', 'Mach im Dorf die letzte Lampe an', 'Gewinne das Rennen um unser Tal',
+  // Klamm, Rebhang
+  'Fahr durch den Stollen, immer zum Licht', 'Zeig Valentina, wie du fährst', 'Fahr über die Brücke, die sich dreht', 'Fahr hinter den Wasserfällen hindurch', 'Fahr durch die Wasserrinne bergab', 'Fahr durch die Klamm nach Sonnwinkel',
+  'Fahr durch den Weinberg zum Rathaus', 'Roll Ottilies Fass hinunter ins Dorf', 'Lass dich von der Winde hinaufziehen', 'Fahr mitten durch die Weinlese', 'Fahr durch Ottilies Keller', 'Gewinne den Wettkampf für Hochkessel',
+];
+// Das Ziel auf den Kapitelbildern ab Kapitel 2 (umschwung.js, titel.js)
+const ZIEL = { 2: 'Folge dem Gast und mach die erste Lampe an', 3: 'Folge der Spur vom Gast über den leeren See', 4: 'Finde heraus, was der Gast im Berg baut', 5: 'Übe für das Rennen und überhol den Gast', 6: 'Mach im Dorf die letzte Lampe an', finale: 'Gewinne, dann bleibt das Tal bei uns', 7: 'Gewinne den Wettkampf gegen das Nachbartal' };
+
+const auftrag = (id, who, after, title, text, goal, reward, done) => ({ id, who, after, title, text, goal, reward, done });
+const q = auftrag;
+// after: Strecke, die geschafft sein muss (-1 = von Anfang an)
+const QUESTS = [
+  q('h1', 'hedi', -1, 'Die erste Runde', 'Bring die Einladungen über die Talwiesen. Schaff „Erste Post“.', { t: 'finish', track: 0 }, { coins: 120 }, 'Sogar der Umschlag mit dem losen Klebstreifen ist noch zu. Du bist eingestellt.'),
+  q('b1', 'bruno', 0, 'Milch, keine Butter', 'Hol die Milch von der „Kuhweide“ mit höchstens 3 Stürzen. Butter hab ich genug.', { t: 'faults', track: 1, n: 3 }, { coins: 150, part: 'gams' }, 'Die Milch kommt in den Teig. Das Kettenrad aus dem Keller kriegst du.'),
+  q('m1', 'mila', 1, 'Auf einem Rad', 'Fahr 8 Meter am Stück auf dem Hinterrad. Ich leg mich fürs Foto ins Gras.', { t: 'wheelie', n: 8 }, { coins: 150 }, 'Man sieht dich, die Berge und ganz vorn eine sehr große Ameise.'),
+  q('m7', 'mila', 1, 'Über Wasser', 'Schaff beim „Bachsprung“ 0,9 Sekunden Flugzeit am Stück mit höchstens 2 Stürzen in der Fahrt.', { t: 'trick', track: 2, air: 0.9, faults: 2 }, { coins: 130 }, 'Die Forelle unterm Motorrad hab ich erst zu Hause entdeckt.'),
+  q('h2', 'hedi', 2, 'Drei freie Haken', 'Hol auf 3 Strecken Silber oder Gold. Ich hab noch drei Haken über der Werkbank.', { t: 'medals', lvl: 2, n: 3 }, { coins: 250, part: 'gams' }, 'Passt. Den Zehnerschlüssel häng ich an die Tür.'),
+  q('h7', 'hedi', 2, 'Der Leihmotor', 'Fahr „Heuwagen“ in Silberzeit oder schneller. Ich will wissen, ob sich meine Reparatur gelohnt hat.', { t: 'time', track: 3, lvl: 2 }, { coins: 140 }, 'Hat sich gelohnt. Die übrige Schraube gehört wohl doch zur Sitzbank.'),
+  q('s1', 'selma', 3, 'Die ersten Fundorte', 'Sammle insgesamt 9 Bergkristalle für meine Karte.', { t: 'crystals', n: 9 }, { coins: 200, part: 'gams' }, 'Neun Punkte sind eingetragen. Mit deinem Vergaser hab ich das Papier beschwert.'),
+  q('v1', 'vera', 5, 'Gegenwind', 'Schlag meine Zeit auf „Mühlenhang“. Bergauf zählt der Motor. Bergab zähl ich.', { t: 'ghost', track: 4 }, { coins: 300, part: 'gams' }, 'Gegenwind. Auch bergab.'),
+  q('b2', 'bruno', 5, 'Die Suppe!', 'Bring den Suppentopf über die „Talstation“. Höchstens 2 Stürze, ich hab nur die kleinen Schüsseln mitgegeben.', { t: 'faults', track: 5, n: 2 }, { coins: 200, paint: 'orange' }, 'Für alle hat’s gereicht. Hier, der orange Lack war eigentlich für den Zaun.'),
+  q('m2', 'mila', 6, 'Kopfüber', 'Lande einen Salto. Die Strecke suchst du aus. Ich stell das Mikro ab.', { t: 'flips', n: 1 }, { coins: 250 }, 'Schade um den Ton. Hedi hat gepfiffen.'),
+  q('r1', 'rosa', 6, 'Das Musterbrett', 'Bring mein Muster über den „Wippensteg“. Einmal ins Ziel reicht. Bruno soll sich endlich ein Holz aussuchen.', { t: 'finish', track: 7 }, { coins: 120 }, 'Er nimmt Fichte. Weil die zum Braten passt.'),
+  q('h3', 'hedi', 7, 'Wasserwaage', 'Fahr den „Wippensteg“ mit höchstens 2 Stürzen. Rosa will ihre Wasserwaage wiederhaben.', { t: 'faults', track: 7, n: 2 }, { coins: 220, part: 'gams' }, 'Die Blase sitzt mittig. Bei Rosa hängt das Regal schief.'),
+  q('b3', 'bruno', 8, 'Volle Fässer', 'Fahr die „Fassparade“ mit höchstens 2 Stürzen. Ich möchte Most ausschenken und keinen Schaum.', { t: 'faults', track: 8, n: 2 }, { coins: 240, part: 'wuehler' }, 'Ein Krug für Rosa, einer für mich. Für dich liegt ein Kolben auf dem Tresen.'),
+  q('r2', 'rosa', 8, 'Ohne Schramme', 'Fahr „Bretterstapel“ ohne Sturz. Die Tischplatte ist frisch gehobelt.', { t: 'faults', track: 9, n: 0 }, { coins: 250 }, 'Kein Kratzer. Und jetzt kommt Bruno mit dem Brotmesser.'),
+  q('s2', 'selma', 9, 'Die Probenkiste', 'Sammle insgesamt 24 Bergkristalle. Ich sortiere sie nach Fundort.', { t: 'crystals', n: 24 }, { coins: 300, part: 'wuehler' }, 'Bruno hat sie der Größe nach sortiert. Ich fang noch mal an.'),
+  q('m8', 'mila', 9, 'Die Spiegelung', 'Fahr am „Flößerbach“ in derselben Fahrt 6 m am Stück auf dem Hinterrad und bleib einmal 0,9 Sekunden in der Luft.', { t: 'trick', track: 10, wheelie: 6, air: 0.9 }, { coins: 240 }, 'Auf dem Foto fährt dein Spiegelbild unter der Brücke durch. Das häng ich verkehrt rum auf.'),
+  q('m3', 'mila', 10, 'Luftpost', 'Bleib 1,5 Sekunden am Stück in der Luft. Ich brauch einen Sprung für den Vorspann.', { t: 'air', n: 1.5 }, { coins: 250, paint: 'tuerkis' }, 'Ich hab den Himmel mit deinem neuen Lack verglichen. Türkis kommt hin.'),
+  q('v6', 'vera', 10, 'Die zweite Rechnung', 'Bring eine Kopie von Rosas Rechnung zur „Waldstation“. Silberzeit oder schneller. Ich fahr mit dem Original.', { t: 'time', track: 11, lvl: 2 }, { coins: 200, part: 'gams' }, 'Deine kann man besser lesen. Ich hatte meine im Handschuh.'),
+  q('v2', 'vera', 11, 'Zweite Runde', 'Schlag meine Zeit auf „Holzweg“. Die Linie zwischen den Stämmen hab ich für mich behalten.', { t: 'ghost', track: 6 }, { coins: 350, part: 'wuehler' }, 'Ach. Da geht’s auch lang.'),
+  q('h4', 'hedi', 11, 'Fünf auf einen Streich', 'Hol auf 5 Strecken Gold. Mal sehen, ob mein alter Medaillenständer noch trägt.', { t: 'medals', lvl: 3, n: 5 }, { coins: 400, part: 'gams' }, 'Hält. Die Werkbank drunter biegt sich ein bisschen.'),
+  q('s6', 'selma', 12, 'Dünnschliffe', 'Bring meine Glasplättchen über den „Bröckelsteg“. Höchstens 1 Sturz.', { t: 'faults', track: 13, n: 1 }, { coins: 230 }, 'Nur ein Riss. Der gehört ins Gestein.'),
+  q('b4', 'bruno', 13, 'Pfannkuchenstapel', 'Bring meine Pfannkuchen über den „Bröckelsteg“. Höchstens 2 Stürze, sie sind für die Leute in der Grube.', { t: 'faults', track: 13, n: 2 }, { coins: 280, part: 'wuehler' }, 'Wenn man den obersten umdreht, sieht keiner was.'),
+  q('m4', 'mila', 14, 'Zwei im Kasten', 'Lande 2 Saltos in einer Fahrt. Ich will einen von links und einen von rechts filmen.', { t: 'flipsRun', n: 2 }, { coins: 350 }, 'Für den zweiten musste ich durch einen Bach. Die Kamera war höher als der Bach.'),
+  q('m9', 'mila', 14, 'Die Totale', 'Beim „Schachtsprung“ in einer Fahrt 1 Sekunde am Stück fliegen und 5 m am Stück auf dem Hinterrad fahren.', { t: 'trick', track: 15, air: 1, wheelie: 5 }, { coins: 290 }, 'Oben am Bildrand deine Stiefel, unten dein Schatten. Dazwischen passt das ganze Tal.'),
+  q('h8', 'hedi', 15, 'Die lose Mutter', 'Schaff „Geröllhalde“ in Silberzeit oder schneller. Ich hör mir an, ob da noch was klappert.', { t: 'time', track: 16, lvl: 2 }, { coins: 240, part: 'wuehler' }, 'Es war die Mutter in meiner Jackentasche. Ich sag’s ja ungern.'),
+  q('s3', 'selma', 16, 'Kupferader', 'Sammle insgesamt 42 Bergkristalle. Achte mal auf die feinen grünen Einschlüsse.', { t: 'crystals', n: 42 }, { coins: 400, part: 'wuehler' }, 'In der Probe aus der Grube steckt Kupfer. In der Kiste darunter ein Teil für den Wühler.'),
+  q('v3', 'vera', 17, 'Unter Tage', 'Schlag meine Zeit auf „Lorenweg“. Die Stoppuhr leihe ich dir. Die Ausreden behalt ich.', { t: 'ghost', track: 12 }, { coins: 400, part: 'falke' }, 'Einmal hab ich kurz überlegt, ob die Uhr vorgeht. War ja meine.'),
+  q('k1', 'kauz', 18, 'Ruhige Hand', 'Bring mein Messwerkzeug über „Glatteis“. Höchstens 2 Stürze. Das ist noch vom Bau der Seilbahn.', { t: 'faults', track: 18, n: 2 }, { coins: 300, part: 'falke' }, 'Heil geblieben. Kann ich noch mal vierzig Jahre nehmen.'),
+  q('k3', 'kauz', 18, 'Über die Kuppe', '„Schneeschanze“. Bleib 1 Sekunde am Stück in der Luft, höchstens 1 Sturz in der Fahrt. Mila meint, ich zähle falsch.', { t: 'trick', track: 19, air: 1, faults: 1 }, { coins: 260, part: 'wuehler' }, 'Stimmt auf den Pendelschlag. Die Uhr im Wärterhaus geht noch richtig.'),
+  q('m5', 'mila', 20, 'Das lange Bild', 'Fahr 20 Meter am Stück auf dem Hinterrad. Das wird ein Bild über zwei Seiten.', { t: 'wheelie', n: 20 }, { coins: 350 }, 'Genau in der Buchfalte ist dein Vorderrad. Gut, dass du es nicht brauchst.'),
+  q('p1', 'pit', 20, 'Der Auftakt', 'Fahr „Staumauer“ in Silberzeit oder schneller. Ich probier dazu einen flotten Marsch.', { t: 'time', track: 21, lvl: 2 }, { coins: 250, part: 'wuehler' }, 'Der erste Teil ging gut. Beim zweiten musste ich Luft holen.'),
+  q('b5', 'bruno', 21, 'Der gute Käse', 'Hol meinen Käse von der „Staumauer“. Höchstens 3 Stürze. Der Laib hat schon einen Sprung.', { t: 'faults', track: 21, n: 3 }, { coins: 320, paint: 'violett' }, 'Er riecht, wie er riechen soll. Du jetzt leider auch.'),
+  q('p2', 'pit', 21, 'Zwei Notenständer', 'Schaff „Eisgang“ mit höchstens 2 Stürzen. An den Ständern hängt noch das Notenblatt für den Walzer.', { t: 'faults', track: 22, n: 2 }, { coins: 290, part: 'wuehler' }, 'Zum ersten Mal seh ich auch die zweite Seite. Wir hätten wiederholen sollen.'),
+  q('s4', 'selma', 22, 'Die Karte vom See', 'Sammle insgesamt 60 Bergkristalle. Dann kann ich die Fundorte am See einzeichnen.', { t: 'crystals', n: 60 }, { coins: 450, part: 'falke' }, 'Blau für den See, Rot für die Fundorte. Der Kaffeering bleibt. Da steht sogar die Hütte.'),
+  q('v4', 'vera', 23, 'Auf Augenhöhe', 'Schlag meine Zeit auf „Schneeschanze“. Meine Spur kennst du. Jetzt will ich deine sehen.', { t: 'ghost', track: 19 }, { coins: 450, part: 'falke' }, 'Verdient. Ganz ohne Gegenwind.'),
+  q('h5', 'hedi', 23, 'Meisterklasse', 'Hol auf 12 Strecken Gold. Zwölf waren’s bei meiner ersten Meisterschaft.', { t: 'medals', lvl: 3, n: 12 }, { coins: 600 }, 'Meinen Pokal hab ich schon mal entstaubt.'),
+  q('s7', 'selma', 23, 'Der schwarze Streifen', 'Fahr auf „Gratweg“ 4 m am Stück auf dem Hinterrad. In der Fahrt höchstens 2 Stürze. Ich prüfe die Reifenspur.', { t: 'trick', track: 24, wheelie: 4, faults: 2 }, { coins: 300 }, 'Unter der Lupe ganz eindeutig Gummi. Das streiche ich aus der Karte.'),
+  q('k2', 'kauz', 25, 'Letzte Kontrolle', 'Schau bei der „Gondelfahrt“ nach dem Seil der Lastbahn. Höchstens 3 Stürze.', { t: 'faults', track: 25, n: 3 }, { coins: 400, part: 'falke' }, 'Läuft mittig. Das Ersatzteil aus der alten Winde passt an deinen Falken.'),
+  q('r3', 'rosa', 25, 'Die breite Bank', 'Fahr „Wolkenleiter“ in Silberzeit oder schneller. Bring mir Brunos neue Sitzordnung.', { t: 'time', track: 26, lvl: 2 }, { coins: 310 }, 'Für die Ziehharmonika rechne ich zwei Plätze. Im Sitzen geht die in die Breite.'),
+  q('m6', 'mila', 26, 'Der große Film', 'Lande insgesamt 15 Saltos. Für den Abspann nehm ich die Landungen.', { t: 'flips', n: 15 }, { coins: 500 }, 'Der Abspann ist länger als der Film. Ich lass das so.'),
+  q('h9', 'hedi', 26, 'Hedis Pokalstrecke', 'Schaff „Sturmkante“ mit 1,2 Sekunden Flugzeit am Stück und höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 27, air: 1.2, faults: 1 }, { coins: 400, part: 'falke' }, 'Von da oben sieht man bis in meine Werkstatt. Hatte ich ganz vergessen.'),
+  q('b6', 'bruno', 28, 'Festessen', 'Bring das Festessen über „Polarlicht“. Höchstens 3 Stürze. Oben gibt’s nur eine einzige Tischdecke.', { t: 'faults', track: 28, n: 3 }, { coins: 450, part: 'falke' }, 'Die Decke ist sauber geblieben. Bis ich die Soße aufgetragen hab.'),
+  q('v5', 'vera', 29, 'Das letzte Rennen', 'Schlag meine Zeit auf „Gipfelstation“. Um den Kaffee fahren wir. Wer verliert, kocht.', { t: 'ghost', track: 29 }, { coins: 800 }, 'Du bist schneller als ich. Jetzt ist es raus. Milch?'),
+  q('s5', 'selma', 29, 'Alle neunzig', 'Finde alle 90 Bergkristalle im Tal. Einen Platz in der Vitrine halte ich frei.', { t: 'crystals', n: 90 }, { coins: 1000 }, 'Der schönste heißt jetzt „{n}“. Das Schild hab ich von Hand geschrieben.'),
+  q('h6', 'hedi', 29, 'Der Pokal', 'Hol auf den ersten 30 Strecken Gold. Diesmal geht’s um meinen Pokal.', { t: 'medals', lvl: 3, n: 30 }, { coins: 2000 }, 'Nimm ihn, {n}. Die Delle unterm Henkel ist von der Sturmkante. Lass die bitte drin.'),
+  q('b7', 'bruno', 29, 'Frühstück im Freien', 'Fahr die „Kuhweide“ ohne Sturz. Ich hab die guten Tassen eingepackt. Für die ganze Tischgesellschaft.', { t: 'faults', track: 1, n: 0 }, { coins: 280 }, 'Alle Henkel noch dran. Stell die Kanne auf den flachen Stein.'),
+  q('v7', 'vera', 29, 'Sonntagspost', 'Schaff „Holzweg“ in Silberzeit oder schneller. Ein Brief, zwei Motorräder. Du fährst hin, ich fahr die Antwort zurück.', { t: 'time', track: 6, lvl: 2 }, { coins: 320 }, 'Schon die Antwort von Hedi. Mach du auf.'),
+  q('b8', 'bruno', 30, 'Einmal Suppe, kalt', 'Bring dem Gast seine Suppe über den „Kantenlauf“ hinterher. Höchstens 3 Stürze. Er soll sehen, was er verpasst.', { t: 'faults', track: 31, n: 3 }, { coins: 380, part: 'falke' }, 'Er hat sie wieder stehen lassen? Jetzt nehm ich’s persönlich.'),
+  q('r4', 'rosa', 32, 'Ein Stück vom Tisch', 'Hol mir von der „Wolkenrutsche“ einen Span mit höchstens 2 Stürzen. Ich will wissen, womit der Gast unseren Tisch zersägt hat.', { t: 'faults', track: 32, n: 2 }, { coins: 400, part: 'falke' }, 'Feines Blatt, ruhige Hand. Das ärgert mich am meisten.'),
+  q('m10', 'mila', 33, 'Blaue Funken', 'Fahr auf dem „Laternenweg“ 5 m am Stück auf dem Hinterrad, dann hab ich dich und die Funken vom Gast in einem Bild.', { t: 'trick', track: 33, wheelie: 5 }, { coins: 400 }, 'Du bist scharf. Er ist ein blauer Strich. Immerhin ein schöner.'),
+  q('v8', 'vera', 35, 'Näher ran', 'Schaff „Das rote Licht“ in Silberzeit oder schneller. Vielleicht steht auf dem Rücklicht vom Gast, wie er heißt.', { t: 'time', track: 30, lvl: 2 }, { coins: 420, part: 'falke' }, 'Kein Name. Aber frisch geputzt. Das macht mich ganz nervös.'),
+  q('k4', 'kauz', 35, 'Öl für die Lampe', 'Bring Öl über den „Gratbruch“. Höchstens 1 Sturz. Es ist die gute Kanne.', { t: 'faults', track: 35, n: 1 }, { coins: 420, part: 'falke' }, 'Kein Tropfen daneben. Jetzt brennt sie, bis einer sie ausmacht.'),
+  q('p3', 'pit', 29, 'Der Brückenwalzer', 'Auf der „Hängebrücke“ in einer Fahrt 7 m am Stück auf dem Hinterrad und höchstens 1 Sturz. Ich spiel dir den Takt.', { t: 'trick', track: 20, wheelie: 7, faults: 1 }, { coins: 360 }, 'So leicht möcht ich auch mal übers Parkett kommen.'),
+];
+QUESTS.push(...m$story2.auftraege2(q), ...m$story7.auftraege7(q));
+
+const PARTS_NEEDED = { murmel: 0, gams: 5, wuehler: 7, falke: 9 };
+const BIKE_TEXT = {
+  murmel: 'Hedis alte Werkstattmaschine. Gutmütig und unkaputtbar.',
+  gams: 'Leicht und wendig. Dreht in der Luft besonders willig.',
+  wuehler: 'Beißt sich fest, wo andere durchdrehen. Stark am Hang.',
+  falke: 'Schnell und direkt. Für alle, die Vera ärgern wollen.',
+};
+})();
+
+// ===== js/zielbild.js
+(() => {
+Object.defineProperties(m$zielbild, { zielBauen: { enumerable: true, get: () => zielBauen } });
+// Was am Ziel steht: ein Tor mit Zielflagge und dahinter ein Bauwerk aus der Gegend. Welche Strecke was bekommt, steht in zieleinfahrt.js.
+// Fehlt ein Modell (teil2.glb kommt erst mit Kapitel 3), steht dort das alte Tor.
+
+
+const PI = Math.PI; let karo;
+function stoff(art, wort) {
+  const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 512; c.height = 96; const F = 16, n = 512 / F; x.fillStyle = '#fffdf4'; x.fillRect(0, 0, 512, 96); x.fillStyle = '#1b1b1e';
+  if (art === 'karo') for (let i = 0; i < 16; i++) for (let j = 0; j < 3; j++) { if ((i + j) % 2) x.fillRect(i * 32, j * 32, 32, 32); }
+  else { for (let i = 0; i < n; i++) for (const j of [0, 5]) if ((i + (j ? 1 : 0)) % 2) x.fillRect(i * F, j * F, F, F); x.fillStyle = art; x.fillRect(0, 16, 512, 64); x.fillStyle = '#fffdf4'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '800 56px BC, sans-serif'; x.fillText(wort, 256, 51, 480); }
+  const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+// Tor je Art. Der Fahrer kommt von links, vorn ist z > 0. Hinten darf es wuchtig sein, vorn bleibt es schmal, damit man immer sieht, wer durchfährt
+const TORE = {
+  bogen: A => A.B.add('zielbogen', A.M(A.x, A.y, 0)),
+  fahnen: A => { A.pfosten(5.2, .17); A.tuch(4.75, .95, 'karo'); A.wimpel(A.x - 8, 3.6, A.x, 5.1); A.wimpel(A.x, 5.1, A.x + 9, 3.8); A.stange(A.x - 8, 3.8, -2.5); A.stange(A.x + 9, 4, -2.5); },
+  staemme: A => { for (const z of [-2.45, 2.3]) A.B.add('stamm', A.M(A.x, A.y + 2.4, z, z < 0 ? .3 : .2, z < 0 ? .3 : .2, 5.6, 0, 0, PI / 2)); A.B.add('stamm', A.M(A.x, A.y + 5.1, -.1, .24, .24, 5.9)); A.tuch(4.35, .85, '#8a3a1e'); A.B.add('stapel', A.M(A.x - 4.6, A.b(A.x - 4.6), -4, .8)); },
+  faesser: A => { if (A.wein) { for (let i = 0; i < 5; i++) { A.ding('q_holzfass', A.x, A.y + .5 + i, -2.8, 1.25, i); A.ding('q_holzfass', A.x, A.y + .38 + i * .8, 2.5, .95, i * 2); } for (const [dx, h] of [[-.85, .5], [.85, .5]]) A.ding('q_holzfass', A.x + dx, A.y + h, -3.2, 1.25, dx); A.balken(4.75); A.tuch(4.2, .85, '#7a1f3a'); return; } for (let i = 0; i < 5; i++) { A.B.add('fass', A.M(A.x, A.y + .5 + i, -2.75, .47, .47, 1, 0, i * .7, PI / 2)); A.B.add('fass', A.M(A.x, A.y + .42 + i * .84, 2.42, .3, .3, .84, 0, i, PI / 2)); } for (const [dx, h] of [[-1.05, .5], [1.05, .5], [-.55, 1.5]]) A.B.add('fass', A.M(A.x + dx, A.y + h, -3.1, .47, .47, 1, 0, dx, PI / 2)); A.balken(4.75); A.tuch(4.2, .85, 'karo'); },
+  heu: A => { for (let i = 0; i < 4; i++) { A.B.add('heublock', A.M(A.x + (i % 2 ? .08 : -.06), A.y + .55 + i * 1.1, -3, 1.5 - i * .08, 1.1, 1.3)); A.B.add('heublock', A.M(A.x, A.y + .4 + i * .8, 2.6, .62, .8, .6)); } for (const dx of [-1.5, 1.45]) A.B.add('heublock', A.M(A.x + dx, A.y + .55, -3.1, 1.3, 1.1, 1.3)); A.pfosten(5.1, .13); A.tuch(4.65, .95, '#c2461f'); },
+  maibaum: A => { A.ding('q_maibaum', A.x, A.y + .1, -2.9, 1.05); A.B.add('stuetze', A.M(A.x, A.y + 4.9, 2.35, .15, 5.2, .15)); A.balken(4.85, .1); A.tuch(4.4, .85, '#1f6b46'); A.wimpel(A.x, 5.6, A.x - 9, 3.4, -2.7); A.wimpel(A.x, 5.6, A.x + 9, 3.4, -2.7); A.stange(A.x - 9, 3.6, -2.7); A.stange(A.x + 9, 3.6, -2.7); },
+  geruest: A => { A.B.add('geruest', A.M(A.x, A.b(A.x), -4.3, .62)); A.pfosten(5.2, .2); A.balken(5.1, .2); A.tuch(4.5, 1, 'karo'); for (const z of [-2.35, 2.3]) A.B.add('kiste', A.M(A.x - .75, A.y + .3, z < 0 ? -2.9 : 2.5, .7, .6, z < 0 ? .7 : .4)); },
+  felsen: A => { A.B.add('fels_gross', A.M(A.x + .2, A.y + 1.9, -3.6, 1.05, 3.2, .95, .4)); A.B.add('fels_gross', A.M(A.x - 1.3, A.y + .5, -3.9, .9, 1.4, .8, 1.3)); A.B.add('fels_gross', A.M(A.x + .1, A.y + .12, 2.15, .4, .6, .28, .8)); A.B.add('stuetze', A.M(A.x, A.y + 4.9, 2.4, .17, 5.2, .17)); A.balken(4.85, .16); A.tuch(4.35, .9, '#b0471c'); },
+  eis: A => { A.pfosten(5, .15); for (const [dx, z, s, r] of [[0, -3, 3.9, .3], [-1, -3.4, 2.8, 1.2], [1.1, -3.3, 3.1, 2.2], [0, 2.35, 1.4, .5], [.55, 2.4, .9, 2]]) A.B.add('eiskristall', A.M(A.x + dx, A.y - .1, z, s, s, s, r)); A.balken(4.9, .12); A.tuch(4.4, .9, '#1d6fae'); },
+  laternen: A => { A.pfosten(5.1, .15); A.balken(5, .13); A.tuch(4.5, .85, 'karo'); for (const dx of [-6.5, -3.2, 4, 7.6]) { A.B.add('laterne', A.M(A.x + dx, A.b(A.x + dx), -2.75)); A.schein(A.x + dx + .4, A.b(A.x + dx) + 1.8, -2.45, 2.6); } for (let i = 0; i < 6; i++) A.schein(A.x, A.y + 5.15, -2.2 + i * .88, .95); },
+  mast: A => { A.B.add('n_bannermast', A.M(A.x, A.y, -2.9, .8)); A.B.add('stuetze', A.M(A.x, A.y + 4.9, 2.35, .14, 5.2, .14)); A.balken(4.85, .1); A.tuch(4.4, .85, '#17486e'); A.B.add('n_tau', A.M(A.x - 1.6, A.b(A.x - 1.6), -3.2, 1)); A.B.add('n_reuse', A.M(A.x + 1.7, A.b(A.x + 1.7), -3.3, 1)); },
+  kran: A => { A.B.add('n_dockkran', A.M(A.x - 2.6, A.b(A.x - 2.6), -5.6, .72)); A.pfosten(4.9, .15); A.balken(4.8, .13); A.tuch(4.3, .95, 'karo'); },
+  rohre: A => { for (const z of [-2.7, 2.45]) { const k = z < 0 ? 1 : .5; A.B.add('n_rohr', A.M(A.x, A.y + 2.3, z, 1.25, k, k, 0, PI / 2)); } A.B.add('n_rohr', A.M(A.x + .1, A.y + 4.7, -.1, 1.35, .7, .7, PI / 2)); A.B.add('n_manometer', A.M(A.x - .4, A.y + 3, -2.2, 1)); A.tuch(4.2, .85, '#a53317'); },
+  traeger: A => { for (const z of [-2.75, 2.5]) A.B.add('n_saeule', A.M(A.x, A.y - .1, z, z < 0 ? .3 : .13, .4, z < 0 ? .4 : .2)); A.B.add('n_traeger', A.M(A.x, A.y + 5.7, -.1, .5, .5, .8, PI / 2)); A.tuch(4.35, .85, 'karo'); A.schein(A.x, A.y + 4.9, -2.3, 2, '#ff7a3a'); },
+};
+// Bauwerk dahinter: [Modell, Meter hinter der Linie, Tiefe, Größe, Drehung], dazu Lichter [dx, Höhe, z, Größe]
+const HAEUSER = {
+  huette: [[['huette', 7, -6.6, 1.05, -.12]], [[6, 1.7, -3.9, 3]]], muehle: [[['muehle', 9.5, -7.6, .95, 0]], [[9, 2, -4.6, 3]]], festhuette: [[['w_festhuette', 10.5, -8.6, .85, -.05], ['w_bude', 2.6, -5.2, 1, .1]], [[8, 1.9, -5.6, 4], [12, 1.9, -5.6, 4]]],
+  windmuehle: [[['w_windmuehle', 8.5, -8.2, 1, -.1], ['zaun', 4, -4, 1, 0]], []], wagen: [[['w_wagen', 6.8, -5.6, 1, -.08], ['kiste', 2.4, -4.4, .8, .3]], [[6.4, 1.8, -4.2, 3]]], fassturm: [[['w_fassturm', 9, -7.4, .85, 0]], [[8, 2, -5, 3]]],
+  bude: [[['w_bude', 4.6, -5, 1.25, .08], ['w_bude', 9.4, -5.6, 1.25, -.1]], [[4.6, 1.6, -3.5, 2.6], [9.4, 1.6, -4, 2.6]]], stollen: [[['w_stollen', 9, -8.6, .9, 0], ['lore', 3.4, -4.6, .8, .2]], [[9, 2.2, -5.6, 5]]], lok: [[['w_lok', 8.6, -5.9, .85, 0]], [[3.6, 2, -4.6, 3]]],
+  kota: [[['w_kota', 7, -6.4, 1, 0], ['stapel', 11.6, -5, .7, .2]], [[6.6, 1.2, -3.9, 4]]], lichterbaum: [[['w_lichterbaum', 7, -7, .85, 0]], [[7, 3, -4.6, 7]]], bergstation: [[['w_bergstation', 9, -9, .85, 0]], [[8, 2, -5.6, 3.4]]], leuchtturm: [[['w_leuchtturm', 9.5, -10.5, .85, 0]], [[9.5, 10.4, -9, 6]]],
+  gipfelkreuz: [[['w_gipfelkreuz', 7.5, -6.8, .9, 0], ['w_steinmann', 2.6, -4.6, .5, 0]], []], glockenstuhl: [[['w_glockenstuhl', 6.6, -6.2, 1.15, 0]], [[6.6, 1.8, -4.4, 2.6]]], schuppen: [[['n_schuppen', 7.4, -6.4, 1.1, 0], ['n_rumpf_ruder', 2.8, -5, .7, .4]], [[6.4, 1.9, -3.9, 3]]],
+  kessel: [[['n_boiler', 4.6, -5.4, 1.2, 0], ['n_boiler', 8.2, -5.8, 1.35, .4], ['n_schaltkasten', 11.6, -4.9, 1.1, 0]], [[6.4, 1.4, -4, 4.5, '#ff7a3a']]], tonnen: [[['n_tonne', 3.6, -4.6, 1.3, 0], ['n_tonne', 4.9, -5, 1.3, 1], ['n_kabelrolle', 7.6, -5.2, 1.4, .2], ['n_tonne', 10, -4.8, 1.3, 2], ['n_klavier', 12.6, -5.4, 1.1, .1]], [[7.4, 2.6, -4.4, 4, '#ffb060']]],
+  kirche: [[['w_kirche', 9.5, -12.5, 1, 0], ['zaun', 4, -4.4, 1, 0]], [[8, 3, -9, 4]]], wirtshaus: [[['n_wirtshaus', 10.5, -8.4, .95, 0]], [[8, 2, -4.8, 4], [13, 2, -4.8, 4]]], pavillon: [[['w_pavillon', 7.6, -7.2, .9, 0]], [[7.6, 2.4, -5, 5]]], kloster: [[['w_kloster', 11, -17, .95, 0], ['w_bude', 5, -5, 1.1, .05]], [[5, 1.6, -3.6, 2.6]]],
+};
+const BUNT = ['#d3222a', '#f6bd16', '#2f7fc1', '#fbf6e8', '#3d9a56'].map(c => new v$vendor_three_min_js.Color(c));
+// K: { B, M, g, KIT, glow, name, hoch(x, z) }
+function zielBauen(track, K) {
+  const F = track.finish, art = m$zieleinfahrt.zielArt(track), { B, M, g, KIT } = K, boden = x => track.groundAt(x), A = { B, M, x: F.x, y: F.y, b: boden };
+  const p = (x, y, z, sx, sy, sz) => B.add('stuetze', M(x, y, z, sx, sy, sz));
+  A.pfosten = (h, d) => { p(F.x, F.y + h, -2.4, d, h + .3, d); p(F.x, F.y + h, 2.3, d * .85, h + .3, d * .85); }; A.balken = (h, d = .15) => B.add('stuetze', M(F.x, F.y + h, 2.55, d, 5.2, d, 0, 0, PI / 2)); A.stange = (x, h, z) => p(x, boden(x) + h, z, .1, h + .3, .1);
+  A.tuch = (h, hoehe, wie) => { const t = wie === 'karo' ? karo ||= Object.assign(stoff('karo'), { bleibt: 1 }) : stoff(wie, 'ZIEL'), q = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(4.45, hoehe, 12, 1), new v$vendor_three_min_js.MeshLambertMaterial({ map: t, side: v$vendor_three_min_js.DoubleSide })); const P = q.geometry.attributes.position; for (let i = 0; i < P.count; i++) { const u = P.getX(i) / 2.22; P.setY(i, P.getY(i) - .12 * (1 - u * u)); P.setZ(i, .05 * Math.sin(u * 7)); } q.geometry.computeVertexNormals(); q.rotation.y = -PI / 2; q.position.set(F.x - .06, F.y + h, -.05); if (wie !== 'karo') q.userData.map = t; q.castShadow = true; g.add(q); };
+  // Wimpelkette mit leichtem Durchhang, Höhen über der Linie
+  A.wimpel = (x1, h1, x2, h2, z = -2.45) => { const P = [], C = [], n = Math.round(Math.abs(x2 - x1) / .52), y = k => F.y + h1 + (h2 - h1) * k - Math.sin(k * PI) * .55; for (let i = 0; i < n; i++) { const a = i / n, b = (i + .82) / n, m = (a + b) / 2, c = BUNT[i % 5]; P.push(x1 + (x2 - x1) * a, y(a), z, x1 + (x2 - x1) * b, y(b), z, x1 + (x2 - x1) * m, y(m) - .46, z + .06); for (let j = 0; j < 3; j++) C.push(c.r, c.g, c.b); } const G = new v$vendor_three_min_js.BufferGeometry(); G.setAttribute('position', new v$vendor_three_min_js.Float32BufferAttribute(P, 3)); G.setAttribute('color', new v$vendor_three_min_js.Float32BufferAttribute(C, 3)); G.computeVertexNormals(); g.add(new v$vendor_three_min_js.Mesh(G, new v$vendor_three_min_js.MeshLambertMaterial({ vertexColors: true, side: v$vendor_three_min_js.DoubleSide }))); };
+  A.schein = (x, y, z, s, farbe = '#ffc870') => { const q = K.glow(farbe, s, .55); q.position.set(x, y, z); g.add(q); };
+  A.wein = track.region >= 11; A.ding = (n, x, y, z, s, r = 0) => { const q = K.quer(n); if (q) { q.position.set(x, y, z); q.scale.setScalar(s); q.rotation.y = r; g.add(q); } };
+  // Nur, was auch geladen ist
+  const namen = f => { const N = new Set(), leer = new Proxy({}, { get: (_, k) => k === 'B' ? { add: n => N.add(n) } : k === 'b' ? () => 0 : k === 'M' ? () => 0 : k === 'x' || k === 'y' || k === 'wein' ? 0 : () => 0 }); f(leer); return [...N]; }, da = n => !!KIT[n]?.length;
+  const tor = TORE[art.tor], H = HAEUSER[art.haus]; if (tor && namen(tor).every(da)) tor(A); else TORE.bogen(A);
+  if (H && H[0].every(q => da(q[0]))) { for (const [n, dx, z, s, r] of H[0]) B.add(n, M(F.x + dx, Math.min(boden(F.x + dx), boden(F.x + dx + 2), boden(F.x + dx - 2)) + K.hoch(F.x + dx, z), z, s, s, s, r)); for (const [dx, h, z, s, c] of H[1]) A.schein(F.x + dx, boden(F.x + dx) + h, z, s, c); return false; }
+  return true; // hier steht wie früher die Bergstation
 }
 })();
 
@@ -7124,873 +8175,6 @@ const einholen = track => EINHOLEN[track.id]?.(track) || null;
 const platz = track => { const E = einholen(track); return E?.tor ? [{ x: E.tor + .6, z: E.z, r: 3.4 }] : []; };
 })();
 
-// ===== js/story2.js
-(() => {
-Object.defineProperties(m$story2, { SZENEN2: { enumerable: true, get: () => SZENEN2 }, auftraege2: { enumerable: true, get: () => auftraege2 }, BRIEFE2: { enumerable: true, get: () => BRIEFE2 } });
-// Kapitel 3 bis 5, Strecken 37 bis 54 (hier 36 bis 53): Szenen, Aufträge, Briefe. Er heißt hier überall noch „Der Gast“.
-// Eine Klammer mit leerem Text gibt es nicht: Was man nur sieht, steht als Bemerkung über der Zeile und wird in buehne.js gebaut.
-const SZENEN2 = {
-  // ---------- 3 Der See ist weg ----------
-  kap3: [
-    // Gipfelstation, kurz vor Sonnenaufgang. Kaltes Blaugrau, Nebel bis ans Geländer. Weiter unten brennt klein die Lampe vom Grat.
-    ['mila', 'Neuer Film ist drin. Und jetzt krieg ich den See nicht scharf.'],
-    // Der Nebel reißt auf: Wo das Wasser war, ist ein braunes Loch, darin schiefe Masten.
-    ['pit', 'Das kann nicht sein. Ich hab abgeschlossen. Dreimal.'],
-    ['mila', 'Dann hat er viermal aufgeschlossen. Da ist kein See mehr.'],
-    // Rosa klopft auf die kleine Kiste am Seil.
-    ['rosa', 'Die kleine Lastgondel fährt noch. Die hat ihren eigenen Antrieb. Aber immer nur einer.'],
-    ['kauz', 'Dann ich zuerst. Meine Hütte steht am Ufer.'],
-    ['bruno', 'An welchem Ufer?'],
-  ],
-  pre36: [
-    ['vera', 'Bis die Steine am Grat weggeräumt waren, war er längst unten am See. Du siehst also wieder nur sein Licht.'],
-    ['pit', 'Das große Tor steht offen. Ich hab es sonst nur zum Ölen bewegt. Einen Fingerbreit.'],
-    ['hedi', 'Treppen runter: locker bleiben und rollen lassen.'],
-    ['vera', 'Und wenn da noch Wasser kommt, {n}, dann fahr schneller.'],
-  ],
-  post36: [
-    ['mila', 'Auf dem Grund liegen lauter Stiefel. Alles linke.'],
-    ['pit', 'Meine! Ich hab immer nur die rechten geangelt.'],
-  ],
-  pre37: [
-    ['selma', 'In den Löchern schwimmen noch Eisschollen. Die sind mindestens zwanzig Zentimeter dick.'],
-    ['rosa', 'Und wenn nicht?'],
-    ['selma', 'Dann ungefähr zehn.'],
-  ],
-  post37: [
-    // Konrad vor seiner Hütte, der Bootssteg ragt ins Leere.
-    ['kauz', 'Ich bin unten. Die Hütte steht noch. Der Steg davor geht jetzt vier Meter in die Luft.'],
-    ['kauz', 'Er war hier. Er hat Holz nachgelegt und die Tür wieder zugemacht.'],
-    ['vera', 'Der bricht ein und heizt?'],
-  ],
-  pre38: [
-    ['kauz', 'Ich koch jetzt Suppe. Eine Schüssel stell ich ihm vor die Tür.'],
-    ['bruno', 'Meine lässt er stehen, und dafür kriegt er noch eine?'],
-    ['kauz', 'Vielleicht hat ihm Salz gefehlt.'],
-    ['bruno', 'Da gehört keins rein! Das ist das Rezept!'],
-  ],
-  post38: [
-    ['mila', 'Du bist durch ein Schiff gefahren, das nur aus Rippen besteht. Kopfüber.'],
-    ['rosa', 'Das ist nie fertig geworden. Da fehlen vier Schrauben.'],
-    // Rosa schaut in ihre Hand.
-    ['rosa', 'Ach. Die sind das.'],
-  ],
-  pre39: [
-    ['mila', 'Da unten stecken Pfosten. Rot-weiß, schnurgerade, bis in den Berg. Hedi, kennst du die?'],
-    ['hedi', 'Fahr einfach dran lang, {n}.'],
-  ],
-  post39: [
-    ['mila', 'Du hast was mit hochgewirbelt. Eine verrostete Startnummer 1 und ein halbes Schild: „… & Sohn“.'],
-    ['pit', 'Kommt in die Kiste. Zu den linken Stiefeln.'],
-  ],
-  pre40: [
-    ['pit', 'Ein Gleis! In meinem See! Und keiner hat mich gefragt.'],
-    ['selma', 'Die Schienen sind blank. Da fährt jemand drauf, und zwar oft.'],
-    ['rosa', 'Wenn ein Wagen wartet, steig auf. Wenn einer kommt, steig nicht auf.'],
-  ],
-  post40: [
-    ['gast', 'Guten Morgen, Startnummer zwei. Bitte nicht auf den Schienen halten. Es ist Betrieb.'],
-    ['bruno', 'Frag ihn, was mit der Suppe ist!'],
-    ['vera', 'Er hat aufgelegt. Ganz leise.'],
-  ],
-  pre41: [
-    // Pit ist jetzt unten, mit Tuba.
-    ['pit', 'Da liegt ja mein Raddampfer! Den hab ich überall gesucht!'],
-    ['vera', 'Auch unten?'],
-    ['pit', 'Wer schaut denn unten?'],
-  ],
-  post41: [
-    ['mila', 'Die Lampe am See brennt! Ich seh wieder Farben! Also Braun. Aber schönes Braun.'],
-    ['vera', 'Erst sagt er „Bitte, nach Ihnen“, und dann fährt er durch ein Schiff hindurch.'],
-    // Pit und der Spieler tragen einen rot-weißen Pfosten.
-    ['pit', 'Und den hier haben wir ihm geklaut. Rot-weiß, zwei Meter zehn.'],
-    ['rosa', 'Wozu brauchst du einen Pfosten?'],
-    ['pit', 'Als Notenständer. Der erste, der stehen bleibt, wenn ich tief spiele.'],
-  ],
-  kap3ende: [
-    // Konrads Hütte am trockenen Ufer, Vormittag. Vor der Tür steht die Schüssel, umgedreht, blitzblank. Darunter ein Zettel.
-    ['kauz', 'Die Schüssel ist wieder da. Leer. Und gespült.'],
-    ['bruno', 'Leer?'],
-    ['kauz', 'Da liegt ein Zettel: „Danke. Die Hütte nehme ich auch.“'],
-    ['vera', 'Konrad, er will dir dein Haus wegnehmen.'],
-    ['kauz', 'Immerhin hat er Danke gesagt.'],
-    // Langer Schwenk an den Pfosten entlang, bis zu einer Felswand. Dort geht ein warmes Licht an, durch einen Spalt so hoch wie ein Haus.
-    ['selma', 'Die Pfosten hören nicht am Ufer auf. Die gehen in den Berg. Und im Berg ist Licht.'],
-  ],
-  // ---------- 4 Das Werk ----------
-  kap4: [
-    // Mittag, Regen. Am Ende der Pfosten ein eisernes Tor, zwölf Meter hoch, zu. Aus dem Spalt fällt oranges Licht.
-    ['pit', 'Ein Tor. Mitten im Berg. Und es brummt.'],
-    ['selma', 'Auf meiner Karte ist genau hier der Kaffeering.'],
-    ['vera', 'Und unter dem Kaffeering?'],
-    // Selma reibt mit dem Ärmel.
-    ['selma', 'Da steht „Werk“. Ganz klein.'],
-    ['kauz', 'Vielleicht macht er ja nur Frühstück.'],
-    // Das Tor geht von selbst auf. Wärme, Dampf, ein Gong.
-    ['gast', 'Treten Sie ein, Startnummer zwei. Bitte die Füße abstreifen und nichts anfassen.'],
-  ],
-  pre42: [
-    ['selma', 'Hinter der Tür im Schiff fängt sein Gang an. Der führt unter dem See durch in den Berg. Er ist längst drin.'],
-    ['vera', 'Im Berg rauscht das Telefon. Wenn du uns nicht hörst, sind wir trotzdem da.'],
-    ['hedi', 'Licht an, {n}. Und gestaunt wird hinterher.'],
-  ],
-  post42: [
-    ['gast', 'Eine Durchsage. Auf dem Laufband bitte rechts fahren und links überholen. Danke.'],
-    ['bruno', 'Er hat Durchsagen!'],
-    ['vera', 'Und eine angenehme Stimme. Das ärgert mich.'],
-  ],
-  pre43: [
-    ['rosa', 'Gelbe Pfeile helfen dir. Rote Pfeile ziehen dich zurück. Dann bleib einfach am Gas.'],
-    ['bruno', 'So ein Band bräuchte ich in der Wirtsstube. Für die Teller.'],
-  ],
-  post43: [
-    ['mila', 'Am Ende vom Band wirft er Kisten aus. Und dich.'],
-    ['rosa', 'Das läuft alles ohne Strom aus dem Tal. Womit denn?'],
-    ['selma', 'Folge dem Geklapper.'],
-  ],
-  pre44: [
-    ['mila', 'Da stehen Zahnräder, so groß wie Brunos Stube. Fünf davon treiben alles an.'],
-    ['rosa', 'Fünf? Schau mal, ob eins davon eine Kerbe hat.'],
-  ],
-  post44: [
-    ['rosa', 'Eine Kerbe, ein Kratzer und mein Daumen im Fett. Das sind unsere fünf Räder!'],
-    ['vera', 'Die hast du alle einzeln zurückgeholt, {n}. Und er baut sie einfach ein.'],
-    ['mila', 'In der Halle hängen lauter Bilder mit dem Gesicht zur Wand. Eins fehlt, da ist nur ein heller Fleck.'],
-    ['bruno', 'Dann soll er halt streichen.'],
-  ],
-  pre45: [
-    ['rosa', 'Stampfen. Keine Angst: Die gehen hoch, wenn du kommst, und fallen erst hinter dir.'],
-    ['vera', 'Woher weißt du das?'],
-    ['rosa', 'Ich hab eine Kiste durchgeschoben. Die Kiste ist noch ganz.'],
-  ],
-  post45: [
-    ['pit', 'Bum, bum, zisch. Bum, bum, zisch. Das ist ein Walzer!'],
-    ['vera', 'Pit. Er ist der Böse.'],
-    ['pit', 'Aber er hält den Takt.'],
-  ],
-  pre46: [
-    ['gast', 'Eine Durchsage. Auf Gleis drei kommen gleich fünf Loren. Ich sage es nur.'],
-    ['hedi', 'Nicht umdrehen. Fahren.'],
-  ],
-  post46: [
-    ['mila', 'Auf dem Knopf stand ganz groß: „Nicht drücken“.'],
-    ['rosa', 'Und?'],
-    ['mila', 'Alles ist stehen geblieben! Sogar der Gong!'],
-    ['gast', 'Das war der einzige Knopf mit Schild.'],
-    ['bruno', 'Er klang beleidigt. Endlich!'],
-  ],
-  pre47: [
-    // Konrad mit Mütze und Rucksack, zwei Becher klappern.
-    ['kauz', 'Ich geh zu ihm. Allein. Einer muss mal mit ihm reden.'],
-    ['vera', 'Konrad, der will dein Haus.'],
-    ['kauz', 'Darum nehm ich ja zwei Becher mit.'],
-    ['hedi', 'Fahr du zum Ventilator, {n}. Dahinter hängt die Lampe vom Werk.'],
-  ],
-  post47: [
-    ['mila', 'Die Lampe brennt! Und hinter den Flügeln ist Tageslicht. Da geht es irgendwo hinaus.'],
-    ['rosa', 'Drei Lampen: Grat, See, Werk. Jetzt wird’s gemütlich.'],
-    ['hedi', 'Er warnt dich vor dem Sprung, und dann lässt er das Gitter herunter. Wegen Teebesuch! Wer geht denn bei dem zum Tee?'],
-    ['kauz', 'Ich bin zurück. Wir haben geredet. Ich hab ihm erklärt, wie die Lampen zusammenhängen. Das hat ihn richtig interessiert.'],
-    ['vera', 'Du hast was?'],
-  ],
-  kap4ende: [
-    ['gast', 'Danke für den Hinweis.'],
-    // Zwei Sekunden Stille. Nur Regen. Konrad setzt sich.
-    ['kauz', 'Ich hab ihm noch Tee nachgeschenkt.'],
-    ['vera', 'Lieber einmal zu viel geglaubt, Konrad. Andersrum hatten wir’s schon.'],
-    // Bruno rückt auf der Kiste.
-    ['bruno', 'Hat er wenigstens gespült?'],
-    ['kauz', 'Ja.'],
-    ['bruno', 'Das macht es auch nicht besser. Rutsch, ich setz mich zu dir.'],
-  ],
-  // ---------- 5 Gegenwind ----------
-  kap5: [
-    // Waldstation, später Nachmittag, Wind. Ein Tisch aus einer Tür. Selmas Karte, an den Ecken mit vier Kochtöpfen beschwert.
-    ['selma', 'Ich hab alle Wege eingezeichnet, die er kaputtgemacht hat. Haltet mal die Karte fest.'],
-    // Rote Striche leuchten einer nach dem anderen auf und werden zu einer Linie vom Gipfel bis ins Dorf.
-    ['vera', 'Das sind keine Löcher. Das ist eine Linie.'],
-    ['hedi', 'Das ist eine Rennstrecke.'],
-    ['rosa', 'Der macht gar nichts kaputt. Der baut um!'],
-    // Es knistert im Telefon.
-    ['gast', 'Das Rennen ist am Samstag, um Mitternacht. Startnummer zwei ist schon vergeben. Bitte pünktlich.'],
-    ['bruno', 'Ein Rennen? Dafür hat er meinen Tisch zersägt?'],
-    ['hedi', 'Dann wird jetzt geübt. Bei dem Wetter lernt man am meisten.'],
-  ],
-  pre48: [
-    ['vera', 'Sein Gang hinter dem Gitter kommt oben im Wald wieder heraus. Er ist dir also wieder ein gutes Stück voraus.'],
-    ['rosa', 'Kommt der Wind von vorn, bleib am Gas. Kommt er von hinten, halt den Hut fest.'],
-    ['kauz', 'Und ich geh wieder rauf zur Lampe am Grat. Die hab ich ja auch ausgemacht. Irgendwie.'],
-    ['bruno', 'Nimm Suppe mit.'],
-  ],
-  post48: [
-    ['kauz', 'Sie brennt wieder. Diesmal bleib ich daneben sitzen.'],
-    ['vera', 'Die ganze Nacht?'],
-    ['kauz', 'Ich hab einen Stuhl und zwei Becher. Man weiß ja nie.'],
-  ],
-  pre49: [
-    ['rosa', 'Im Wald kippt gerade alles um, was nicht festgeschraubt ist.'],
-    ['mila', 'Ein Wald ist nie festgeschraubt.'],
-    ['rosa', 'Sag ich doch seit Jahren.'],
-  ],
-  post49: [
-    ['pit', 'Die Lampe am See brennt! Ich halt sie mit beiden Händen fest. Die Tuba mit den Knien.'],
-    ['vera', 'Kannst du so überhaupt spielen?'],
-    ['pit', 'Nur nach links.'],
-  ],
-  pre50: [
-    // Hedi auf der Murmel, Schutzbrille, im Rückenwind.
-    ['mila', 'Hedi! Du bist ja in der Luft!'],
-    ['hedi', 'Mein alter Sprung. Bei so einem hat’s mal einen hingehauen.'],
-    ['vera', 'Wen?'],
-    ['hedi', 'Lange her.'],
-  ],
-  post50: [
-    ['selma', 'Die Lampe im Werk brennt. Ich hab die Karte als Windschutz davorgehängt.'],
-    ['vera', 'Eine Karte aus Papier? Vor eine Lampe?'],
-    ['selma', 'Moment.'],
-  ],
-  pre51: [
-    ['rosa', 'Er hat meine Fässer losgelassen. Alle.'],
-    ['bruno', 'Was ist da drin?'],
-    ['rosa', 'Regenwasser.'],
-    ['bruno', 'Dann soll er sie behalten.'],
-  ],
-  post51: [
-    ['mila', 'Die Fässer sind in den Graben gefallen, und du bist einfach drübergefahren.'],
-    ['rosa', 'Eine Brücke ohne eine einzige Schraube. Das tut mir weh.'],
-  ],
-  pre52: [
-    ['selma', 'Hier laufen zwei Wege nebeneinander. Meiner ist kürzer. Das hab ich ausgerechnet.'],
-    ['rosa', 'Meiner hält. Das hab ich ausprobiert.'],
-    ['hedi', 'Sein Licht ist unten. Nimm den oberen, {n}.'],
-  ],
-  post52: [
-    ['mila', 'Da! Auf dem Bild bist du vorn. Und die blauen Funken sind hinter dir. Hinter dir!'],
-    ['gast', 'Sehr ordentlich, Startnummer zwei.'],
-    ['bruno', 'Mehr sagt er nicht? Das ist verdächtig.'],
-    ['hedi', 'Nein. Das ist Sport.'],
-  ],
-  pre53: [
-    ['selma', 'Der ganze Hang ist unterwegs. So was sieht man nur alle zehntausend Jahre!'],
-    ['rosa', 'Das ist mein Schuppen!'],
-    ['selma', 'Der ist auch unterwegs.'],
-  ],
-  post53: [
-    ['rosa', 'Die Waldlampe brennt. Mein Schuppen steht jetzt hundert Meter tiefer. Mit besserer Aussicht.'],
-    ['mila', 'Vier Lampen, und an jeder sitzt einer von uns.'],
-    ['pit', 'Hört ihr das Rauschen?'],
-    ['vera', 'Das ist der Sturm.'],
-    ['pit', 'Nein. Das kenn ich. Das ist mein See.'],
-  ],
-  kap5ende: [
-    // Nächster Morgen, windstill, rosa Licht. Blick von der Waldstation: Wo die Wiesen waren, liegt ein Spiegel. Dächer schauen heraus. Ein Huhn treibt auf einer Tür vorbei.
-    ['mila', 'Guten Morgen. Ich hab das Tal fotografiert. Es steht auf dem Kopf.'],
-    ['selma', 'Das spiegelt sich. Das ist Wasser.'],
-    ['pit', 'Da ist er ja! Mein See! Er ist nur umgezogen.'],
-    ['bruno', 'Und meine Kühe?'],
-    // Es knistert im Telefon.
-    ['gast', 'Keine Sorge. Die Kühe stehen trocken. Ich habe sie gestern Abend umgestellt.'],
-    ['bruno', 'Wohin umgestellt?'],
-    // Es ist schon aufgelegt. Schnitt auf Brunos Wirtshaus: Aus dem Fenster schaut eine Kuh.
-  ],
-};
-const auftraege2 = q => [
-  q('p4', 'pit', 36, 'Lauter linke Stiefel', 'Hol meine Stiefel aus dem „Tauwetter“. Höchstens 3 Stürze, sonst schwimmen sie wieder weg.', { t: 'faults', track: 37, n: 3 }, { coins: 400, part: 'falke' }, 'Acht Stück, alles linke. Jetzt fehlen mir nur noch acht Füße.'),
-  q('k5', 'kauz', 37, 'Suppe mit Deckel', 'Bring die Schüssel durchs „Trockendock“ zu meiner Hütte. Höchstens 2 Stürze, sie ist randvoll.', { t: 'faults', track: 38, n: 2 }, { coins: 400, part: 'falke' }, 'Noch warm. Ich stell sie ihm vor die Tür. Man weiß ja nie.'),
-  q('m11', 'mila', 39, 'Kein Wasser, viel Luft', 'Bleib auf „Seegrund“ 1,8 Sekunden am Stück in der Luft. Da unten ist noch nie jemand geflogen.', { t: 'trick', track: 39, air: 1.8 }, { coins: 420, part: 'falke' }, 'Das häng ich verkehrt herum auf. Dann sieht’s aus wie Tauchen.'),
-  q('s8', 'selma', 40, 'Ein Gleis ohne Namen', 'Schaff „Das alte Gleis“ in Silberzeit oder schneller. Ich stoppe mit und rechne dann aus, wie lang es ist.', { t: 'time', track: 40, lvl: 2 }, { coins: 420, part: 'falke' }, 'Zweihundertsechsundachtzig Meter. Oder meine Uhr geht vor.'),
-  q('r5', 'rosa', 43, 'Damit es leise läuft', 'Bring Öl übers „Laufband“. Höchstens 2 Stürze. Wenn es schon läuft, dann ordentlich.', { t: 'faults', track: 43, n: 2 }, { coins: 420 }, 'Es quietscht nicht mehr. Jetzt helf ich ihm schon beim Bauen. So weit ist es gekommen.'),
-  q('v9', 'vera', 42, 'Einschreiben ans Werk', 'Sei auf „Einfahrt“ schneller als ich. Das ist ein Einschreiben, das muss heute noch hin.', { t: 'ghost', track: 42 }, { coins: 420 }, 'Zugestellt. Er hat sogar unterschrieben. Mit einem Strich.'),
-  q('p5', 'pit', 45, 'Walzer im Stampfwerk', 'Schaff das „Stampfwerk“ in Silberzeit oder schneller. Sonst komm ich mit der Tuba aus dem Takt.', { t: 'time', track: 45, lvl: 2 }, { coins: 440 }, 'Eins, zwei, zisch. Das wird ein Schlager.'),
-  q('h10', 'hedi', 47, 'Mitten durch', 'Bleib auf „Der große Ventilator“ 2 Sekunden am Stück in der Luft, mit höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 47, air: 2, faults: 1 }, { coins: 450 }, 'Sauber. Bei mir hätte der Ventilator Haare verloren.'),
-  q('b9', 'bruno', 48, 'Deckel drauf', 'Bring Konrad Suppe an die Lampe, über „Holzweg im Sturm“. Höchstens 2 Stürze. Der Deckel fliegt gern weg.', { t: 'faults', track: 48, n: 2 }, { coins: 450 }, 'Suppe ist da, Deckel nicht. Den hat jetzt der Sturm.'),
-  q('m12', 'mila', 49, 'Der Wald verbeugt sich', 'Fahr auf „Windbruch“ 6 m am Stück auf dem Hinterrad. Dann sieht man dahinter alle Bäume auf einmal.', { t: 'trick', track: 49, wheelie: 6 }, { coins: 450 }, 'Du stehst als Einziger gerade. Also fast.'),
-  q('h11', 'hedi', 50, 'Der alte Sprung', 'Bleib auf „Rückenwind“ 2,2 Sekunden in der Luft, mit höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 50, air: 2.2, faults: 1 }, { coins: 470 }, 'So hab ich den auch gemacht. Nur mit mehr Hut.'),
-  q('k6', 'kauz', 52, 'Bleib vorn', 'Schaff „Zwei Wege, ein Hang“ in Silberzeit oder schneller. Wenn du vorn bist, muss er sich mal umschauen.', { t: 'time', track: 52, lvl: 2 }, { coins: 480 }, 'Er hat geschaut. Ich hab gewinkt. Er hat nicht nicht gewinkt.'),
-];
-const BRIEFE2 = [
-  { id: 'zettel', after: 41, who: 'gast', title: 'Zettel unter der Schüssel', text: 'Danke. Die Hütte nehme ich auch. Der Löffel liegt links. Er war zu putzen.' },
-];
-})();
-
-// ===== js/story7.js
-(() => {
-Object.defineProperties(m$story7, { STAND7: { enumerable: true, get: () => STAND7 }, PUNKT7: { enumerable: true, get: () => PUNKT7 }, stand7: { enumerable: true, get: () => stand7 }, SZENEN7: { enumerable: true, get: () => SZENEN7 }, auftraege7: { enumerable: true, get: () => auftraege7 }, BRIEFE7: { enumerable: true, get: () => BRIEFE7 } });
-// Kapitel 7 „Die Sonnenseite“, Strecken 61 bis 72 (hier 60 bis 71): Szenen, Aufträge, Briefe und der Stand der Wertung „Tal gegen Tal“.
-// Stand nach jeder Strecke, der Reihe nach 60 bis 71. Gespeichert wird nichts: gültig ist der Eintrag der letzten geschafften Strecke
-const STAND7 = [[0, 1], [1, 1], [1, 2], [2, 2], [3, 2], [3, 3], [3, 4], [4, 4], [5, 4], [5, 5], [5, 5], [6, 5]];
-const PUNKT7 = 'SHSHHSSHHS-H'; // wer den Punkt je Strecke bekam, für die Trauben
-const stand7 = save => { let k = -1; for (let i = 60; i < 72; i++) if (save.tracks[i]?.medal) k = i - 60; else break; return k < 0 ? [0, 0] : STAND7[k]; };
-const SZENEN7 = {
-  // Im Werk, vor der Titelkarte
-  vor7: [
-    ['gast', 'Der große Ventilator steht still, Frau Dr. Quarz. Wie bestellt.'],
-    ['selma', 'Es zieht aber immer noch. Und es riecht nach Blumen.'],
-    ['gast', 'Das ist der alte Werksstollen dahinter. Mein Vater hat ihn zumauern lassen. Weil es zog.'],
-    ['rosa', 'Die Mauer hab ich offen. Dahinter ist Tageslicht!'],
-    ['bruno', 'Moment. Der Berg hat eine andere Seite?'],
-  ],
-
-  // ---------- Klamm ----------
-  pre60: [
-    ['hedi', 'Die andere Seite. Da wohnt die Ottilie. Die schuldet mir noch einen Siebzehner.'],
-    ['mila', 'Einen was?'],
-    ['hedi', 'Schraubenschlüssel. Den hat sie sich geliehen, kurz bevor der Stollen zu war.'],
-    ['kauz', 'Hm. Das ist lang geliehen.'],
-    ['hedi', 'Fahr vor, {n}. Immer dem Licht nach. Wir kommen zu Fuß. Mit Kuchen.'],
-  ],
-  post60: [
-    ['regl', 'Halt! Wertungszone! Nur für Angemeldete!'],
-    ['regl', 'Aus Hochkessel? Das geht nicht. Hochkessel ist verlassen. Das steht auf unserer Karte.'],
-    ['bruno', 'Ich wohn da.'],
-    ['regl', 'Das ist nicht eingetragen.'],
-    ['regl', 'Gottlieb Regl, Obmann vom Trialverein Sonnwinkel. Wer hier fährt, wird gewertet. Eins zu null für uns. Sie haben nicht angeklopft.'],
-  ],
-  pre61: [
-    ['valentina', 'Valentina Reb. Siebzehnmal Meisterin. Ich bin heute schon zwölf Stege gefahren. Vor dem Frühstück.'],
-    ['vera', 'Siebzehnmal! Gegen wen denn?'],
-    ['valentina', 'Gegen niemand. Es war trotzdem jedes Mal knapp.'],
-    ['regl', 'Der hohe Steg. Nicht drängeln, nicht pfeifen. In den Häuschen wird gebrütet.'],
-  ],
-  post61: [
-    ['regl', 'Der Steg hat gehalten. Das war nicht vorgesehen. Punkt für Hochkessel, unter Protest.'],
-    ['kauz', 'Wer protestiert?'],
-    ['regl', 'Ich. Bei mir. Ich prüfe das.'],
-    ['valentina', 'Eins zu eins! Das hatten wir noch nie. Heute schlaf ich im Helm.'],
-  ],
-  pre62: [
-    ['rosa', 'Eine Brücke, die sich dreht. Wer denkt sich so was aus?'],
-    ['regl', 'Der Brückenwärter. Er wohnt in der Mitte und will auf beiden Seiten einkaufen.'],
-    ['regl', 'Sie dreht sich zu Ihnen her. Bitte weiterfahren. Wer steht, hält den Betrieb auf.'],
-  ],
-  post62: [
-    ['regl', 'Punkt für Sonnwinkel. Sie haben sich mitgedreht.'],
-    ['vera', 'Eure Valentina hat das genauso gemacht!'],
-    ['regl', 'Ja. Aber die dreht andersherum.'],
-    ['mila', 'Der Brückenwärter winkt in meinem Film. Dann merkt er, dass du über seine Wäsche springst.'],
-  ],
-  pre63: [
-    ['selma', 'Hinter den Wasserfällen ist ein Gang. Auf der Karte hier steht dazu nur ein Wort: „nass“.'],
-    ['valentina', 'Ich fahr da mit Badehaube. Das spart vier Hundertstel.'],
-    ['hedi', 'Fahr einfach durch. Ein Motorrad darf gewaschen werden.'],
-  ],
-  post63: [
-    ['regl', 'Nasse Gäste bekommen einen Punkt. Paragraf elf. Das ist Mitleid, keine Leistung.'],
-    ['selma', 'Hinter dem Wasser sitzen Kristalle, groß wie Brotlaibe! Warum hat die nie einer gemeldet?'],
-    ['regl', 'Die kennen wir. Bei uns heißen sie Grottenlampen.'],
-    ['selma', 'Ich muss mich kurz setzen.'],
-  ],
-  pre64: [
-    ['pit', 'Eine Rinne voll Wasser, von ganz oben bis unten! Wofür ist die?'],
-    ['regl', 'Für das Holz. Und sonntags für die Kinder. Bremsen ist darin zwecklos, das habe ich gemessen.'],
-    ['valentina', 'Heut Nacht hab ich geträumt, dass einer neben mir fährt. Das war schön. Ich mein: bedrohlich.'],
-  ],
-  post64: [
-    ['regl', 'Der Ast ist umgefallen. Und meine Wertungstafel. Dabei ist ein Punkt verrutscht. Zu Ihnen.'],
-    ['bruno', 'Dann schieben Sie ihn halt zurück.'],
-    ['regl', 'Geschrieben ist geschrieben. Drei zu zwei für Hochkessel.'],
-    ['valentina', 'Wir liegen hinten! Das kenn ich nur aus Büchern!'],
-  ],
-  pre65: [
-    ['valentina', 'Die große Klamm. Da fährt man eine gute Minute. Ich nehm immer ein Butterbrot mit.'],
-    ['kauz', 'Hm. So viel Wasser. Und keiner hat’s geklaut.'],
-    ['gast', 'Ich habe es zurückgebracht, Herr Kauz.'],
-    ['regl', 'Unten liegt Sonnwinkel. Bitte die Reifen abputzen.'],
-  ],
-  post65: [
-    ['ottilie', 'Hedi Falk! Ich denk, ihr seid alle weggezogen!'],
-    ['hedi', 'Ottilie Traub. Wo ist mein Siebzehner?'],
-    ['ottilie', 'Welcher Siebzehner? Komm erst mal in den Schatten. Wir haben Weinlese.'],
-    ['selma', 'Da oben war gerade noch Frühling!'],
-    ['regl', 'Oben Frühling, unten Ernte. Das steht so in der Satzung. Drei zu drei. Halbzeit.'],
-  ],
-
-  // ---------- Rebhang ----------
-  pre66: [
-    ['regl', 'Zweite Halbzeit. Durch den Weinberg und zum Rathaus. Das Betreten der Trauben ist verboten.'],
-    ['mila', 'Eure Sonnenuhr steht auf zehn nach zehn. Es ist aber schon Mittag.'],
-    ['ottilie', 'Der Schatten ist aufgemalt. Der Gottlieb wollte, dass immer noch Zeit ist.'],
-  ],
-  post66: [
-    ['regl', 'Sie sind über das Rathaus gefahren! Das Dach ist Fußgängerzone!'],
-    ['bruno', 'Wer geht denn auf dem Dach zu Fuß?'],
-    ['regl', 'Niemand. Weil sich alle daran halten. Vier zu drei für Sonnwinkel.'],
-    ['gast', 'Das ist sauber hergeleitet.'],
-    ['regl', 'Endlich jemand mit Manieren.'],
-  ],
-  pre67: [
-    ['ottilie', 'Das große Fass muss runter ins Dorf. Es ist leer. Da passt du rein.'],
-    ['hedi', 'Ottilie. Das ist ein Fass.'],
-    ['ottilie', 'Eben. Rund ist es schon. Reinfahren, Gas geben, sitzen bleiben.'],
-  ],
-  post67: [
-    ['regl', 'Das war kein Motorradfahren. Das war Obsttransport.'],
-    ['ottilie', 'Mein Fass, mein Punkt. Und den geb ich Hochkessel.'],
-    ['regl', 'Ottilie! Du bist bei uns im Verein!'],
-    ['ottilie', 'Ich bin der Kassenwart. Ich darf ausgeben.'],
-  ],
-  pre68: [
-    ['ottilie', 'Die Winde zieht sonst Traubenkisten rauf. Einhaken, sitzen bleiben, fertig.'],
-    ['rosa', 'Und wie hält sie oben an?'],
-    ['ottilie', 'Das ist eine gute Frage.'],
-  ],
-  post68: [
-    ['regl', 'Das ging über mein Blatt hinaus. Ich habe nur Kästchen bis vierzig Meter.'],
-    ['valentina', 'Das will ich auch! Ist das erlaubt?'],
-    ['regl', 'Es ist nicht verboten. Das ist viel schlimmer.'],
-    ['ottilie', 'Fünf zu vier für Hochkessel. Und die Winde macht jetzt Pause.'],
-  ],
-  pre69: [
-    ['bruno', 'Heute ist Weinlese, und ich koch. Die Ottilie sagt, ich darf nur umrühren.'],
-    ['regl', 'Überall stehen Körbe, Leitern und Leute. Es gilt Rücksicht vor Vorfahrt.'],
-    ['valentina', 'Im Traubenbottich musst du locker bleiben. Das hab ich drei Winter lang geübt. Ohne Trauben.'],
-  ],
-  post69: [
-    ['regl', 'In den Bottich darf man nur barfuß. Fünf zu fünf.'],
-    ['hedi', 'Mit dem Motorrad?'],
-    ['regl', 'Auch das Motorrad.'],
-    ['mila', 'Du bist lila, {n}. Bis über die Ohren. Bleib so, ich hol den bunten Film.'],
-  ],
-  // Abend. Oben am Grat brennen fünf Lichter
-  pre70: [
-    ['ottilie', 'Schau mal, da oben am Grat. Fünf Lichter. Seit dem Sommer zähl ich sie jeden Abend.'],
-    ['ottilie', 'Vorher war da immer alles dunkel. Drum haben wir gedacht, da wohnt keiner mehr.'],
-    ['kauz', 'Hm. Das oberste bin ich.'],
-    ['ottilie', 'Dann wink ich dir ab jetzt.'],
-    ['ottilie', 'Und nun runter in den Keller, {n}. Da stehen meine Fässer. Das größte steht nicht ganz fest.'],
-  ],
-  post70: [
-    ['regl', 'Im Keller wird nicht gewertet. Dort ist es zu dunkel für Gerechtigkeit.'],
-    ['selma', 'Herr Regl, sehen Sie die fünf Lichter? Wir sind bewohnt.'],
-    ['regl', 'Ich sehe es. Ich brauche es aber schriftlich.'],
-    ['valentina', 'Fünf zu fünf. Morgen fahren wir gegeneinander! Ich hab schon den ganzen Abend Bauchkribbeln.'],
-  ],
-  pre71: [
-    ['regl', 'Die letzte Wertung. Vom obersten Weinberg bis auf den Marktplatz. Das Siegerpodest habe ich selbst entworfen.'],
-    ['rosa', 'Das ist vierzehn Meter hoch!'],
-    ['regl', 'Der erste Platz soll ja höher sein als der zweite.'],
-    ['valentina', 'Falls ich gleich komisch schau, {n}: So seh ich aus, wenn ich mich freu.'],
-  ],
-  post71: [
-    ['regl', 'Sechs zu fünf. Es gewinnt … Hochkessel.'],
-    ['valentina', 'Ich hab verloren! Zum ersten Mal! Das ist ja furchtbar aufregend!'],
-    ['vera', 'Morgen tut’s ein bisschen weh. Das gehört dazu.'],
-    ['valentina', 'Fahren wir morgen noch mal? Und übermorgen?'],
-  ],
-
-  // Schluss: am Abend auf dem Marktplatz, direkt nach post71, mit dem Schlussbild. Drei kurze Szenen hintereinander
-  ende7: [
-    ['regl', 'Hiermit trage ich ein: Hochkessel, bewohnt.'],
-    ['gast', 'Mit Stempel, wenn ich bitten darf.'],
-    ['regl', 'Selbstverständlich mit Stempel.'],
-  ],
-  ende7b: [
-    ['ottilie', 'Hier. Dein Siebzehner. Den hab ich extra nicht zurückgegeben. Damit du ihn mal holen kommst.'],
-    ['hedi', 'Das hättest du auch schreiben können.'],
-    ['vera', 'Hat sie. Elfmal. Kam alles zurück: „Stollen zu“.'],
-    ['gast', 'Der Stollen bleibt offen, Frau Traub.'],
-    ['gast', 'Auch wenn es zieht.'],
-  ],
-  ende7c: [
-    ['bruno', 'Und was haben wir jetzt gewonnen?'],
-    ['regl', 'Vierzig Körbe Trauben. Der Sieger muss sie heimtragen. So steht es in der Satzung.'],
-    ['hedi', 'Vierzig Körbe! Daraus mach ich Marmelade.'],
-    ['ottilie', 'Worin denn? Für so viel brauchst du einen Kessel.'],
-    ['hedi', 'Der ist bestellt.'],
-  ],
-};
-const auftraege7 = q => [
-  q('so1', 'rosa', 60, 'Vierzehn Schrauben', 'Ich hab die Stege nachgezogen. Fahr den „hohen Steg“ mit höchstens 2 Stürzen, dann weiß ich, ob’s hält.', { t: 'faults', track: 61, n: 2 }, { coins: 450 }, 'Hält. Obwohl vierzehn Schrauben übrig waren.'),
-  q('so2', 'mila', 62, 'Der Brückenwärter', 'Schaff bei „Andersherum“ 0,7 Sekunden Flugzeit am Stück. Dann hab ich dich über der Wäscheleine im Bild.', { t: 'trick', track: 62, air: 0.7 }, { coins: 450 }, 'Man sieht dich, die Brücke und sieben Unterhosen. Der Brückenwärter will einen Abzug.'),
-  q('so3', 'selma', 63, 'Grottenlampen', 'Fahr „Hinter dem Vorhang“ mit höchstens 2 Stürzen. Ich hab Messgeräte im Gepäck.', { t: 'faults', track: 63, n: 2 }, { coins: 500 }, 'Hundert Millionen Jahre alt. Der Herr Regl hängt Laternen dran.'),
-  q('so4', 'valentina', 64, 'Zum Vergleich', 'Hol bei „Blütenschnee“ Silber oder besser. Ich will wissen, wie das aussieht, wenn einer mitfährt.', { t: 'time', track: 64, lvl: 2 }, { coins: 550 }, 'Sieht gut aus. Ich hab vergessen zu stoppen. Das ist mir noch nie passiert.'),
-  q('so5', 'regl', 66, 'Fußgängerzone', 'Fahren Sie „Mauerblümchen“ ohne Sturz. Wenn schon über das Dach, dann ordentlich.', { t: 'faults', track: 66, n: 0 }, { coins: 550 }, 'Kein Ziegel verrutscht. Ich habe nachgezählt. Zweimal.'),
-  q('so6', 'ottilie', 67, 'Fässer für die Ernte', 'Hol auf 8 Strecken der Sonnenseite Silber oder besser. Für jede kriegst du ein Fass auf die Karte gemalt.', { t: 'medals', lvl: 2, n: 8, von: 60, bis: 71 }, { coins: 600 }, 'Acht Fässer. Der Gottlieb hat sie eingetragen, als Möbel.'),
-  q('so7', 'bruno', 69, 'Umrühren', 'Fahr die „Weinlese“ mit höchstens 3 Stürzen. Und bring mir vom letzten Bottich was am Reifen mit.', { t: 'faults', track: 69, n: 3 }, { coins: 550 }, 'Nur umgerührt hab ich. Und ein bisschen nachgewürzt. Sag’s keinem.'),
-  q('so8', 'gast', 71, 'Ordnungsgemäß', 'Holen Sie bei „Tal gegen Tal“ Gold. Herr Regl und ich haben dafür ein Formular entworfen.', { t: 'time', track: 71, lvl: 3 }, { coins: 700 }, 'Formular 1, ausgefüllt. Es gibt nur dieses eine. Ich habe es gerahmt.'),
-];
-const BRIEFE7 = [
-  { id: 'elfmal', after: 60, who: 'ottilie', title: 'Zurück an Absender', text: 'Liebe Hedi, das ist jetzt der elfte Brief. Er kommt bestimmt auch zurück. Ich hab deinen Siebzehner noch. Komm ihn holen. Deine Ottilie. (Stempel: Stollen zu.)' },
-  { id: 'satzung', after: 65, who: 'regl', title: 'Auszug aus der Satzung', text: '§ 1: Gefahren wird bei jedem Wetter außer schlechtem. § 11: Nasse Gäste bekommen einen Punkt. § 23: Kühe auf dem Siegerpodest sind zu grüßen. § 24: Wer gewinnt, trägt heim.' },
-  { id: 'tagebuch', after: 70, who: 'valentina', title: 'Trainingstagebuch, Seite 1', text: 'Heute: zwölf Stege, vier Bottiche, eine Winde. Gegner: einer! Mit Ausrufezeichen. Seite 2 bis 400 fang ich morgen neu an.' },
-];
-})();
-
-// ===== js/story.js
-(() => {
-Object.defineProperties(m$story, { PEOPLE: { enumerable: true, get: () => PEOPLE }, portrait: { enumerable: true, get: () => portrait }, SCENES: { enumerable: true, get: () => SCENES }, VORSPIEL: { enumerable: true, get: () => VORSPIEL }, auftrag: { enumerable: true, get: () => auftrag }, QUESTS: { enumerable: true, get: () => QUESTS }, PARTS_NEEDED: { enumerable: true, get: () => PARTS_NEEDED }, BIKE_TEXT: { enumerable: true, get: () => BIKE_TEXT } });
-// Figuren, Geschichte und Aufträge
-
- // Kapitel 3 bis 5
- // Kapitel 7. Kapitel 6 kommt später dazu (story3.js), denn dort fällt sein Name
-const PEOPLE = {
-  hedi: { name: 'Hedi Falk', job: 'Werkstattchefin', bg: '#e9b949' },
-  bruno: { name: 'Bruno Knödler', job: 'Hüttenwirt', bg: '#d98e5f' },
-  mila: { name: 'Mila', job: 'Schülerin mit Kamera', bg: '#7cc3b6' },
-  selma: { name: 'Dr. Selma Quarz', job: 'Geologin', bg: '#9db7dd' },
-  vera: { name: 'Vera Blitz', job: 'Eilkurier', bg: '#e47a86' },
-  kauz: { name: 'Konrad Kauz', job: 'Einsiedler', bg: '#8fa08a' },
-  rosa: { name: 'Rosa Ried', job: 'Tischlerin am Sägewerk', bg: '#efb47e' },
-  pit: { name: 'Pit Auer', job: 'Wärter der Staumauer', bg: '#91cbdc' },
-  gast: { name: 'Der Gast', job: 'Startnummer 1', bg: '#3b4152' }, // seinen Namen kennt noch niemand
-  // Hinterm Berg, in Sonnwinkel
-  regl: { name: 'Gottlieb Regl', job: 'Obmann in Sonnwinkel', bg: '#d98a94', datei: 'portraits-sonne', bild: 0 },
-  valentina: { name: 'Valentina Reb', job: 'Siebzehnmal Meisterin', bg: '#e8b54a', datei: 'portraits-sonne', bild: 1 },
-  ottilie: { name: 'Ottilie Traub', job: 'Kellermeisterin', bg: '#9cb26a', datei: 'portraits-sonne', bild: 2 },
-};
-
-// Porträts, selbst in Blender gebaut (werkzeug/portraets)
-const portrait = id => { const p = PEOPLE[id], viele = p.bild !== undefined; return `<img class="por" src="img/${viele ? p.datei || 'portraits-rivalen' : 'portrait-' + id}.webp" alt="${p.name}" style="background:${p.bg}${viele ? `;object-position:${(p.bild * 33.3333).toFixed(2)}% 0` : ''}" draggable="false">`; }; // bild: Platz in einem gemeinsamen Bild von vier
-
-// Szenen vor und nach der Fahrt. Strecken zählen ab 0.
-const SCENES = {
-  // Rosas Schanzen und die langen Touren
-  'neu-schanze': [
-    ['hedi', 'Siehst du das Schild an der Scheune? „Rosas Schanze“. Rosa vom Sägewerk baut in jeder Gegend eine. Aus Übermut.'],
-    ['hedi', 'Für die Post musst du da nicht rüber. Aber wer drüber fliegt, kriegt von ihr was auf den Helm.'],
-  ],
-  'neu-tour': [
-    ['bruno', 'Bis hierher war’s immer nur ein Sprung ums Eck. Es gibt auch die große Runde. Da kannst du richtig fahren.'],
-    ['bruno', 'In jeder Gegend eine, und unterwegs sind genug Kontrollpunkte. Eil dich nicht. Die Suppe bleibt warm.'],
-  ],
-  'neu-berg': [
-    ['selma', 'Hinter der Kupfergrube ist ein alter Stollen offen. Ich war gestern drin. Der Weg geht mitten durch den Berg.'],
-    ['selma', 'Ein paar Steine hängen tief. Darunter langsam durchrollen. Steht einer im Graben, dann mit Schwung drüber.'],
-    ['hedi', 'Und wenn du mit dem Kopf hängen bleibst: Der Stein war zuerst da.'],
-  ],
-  pre112: [
-    ['kauz', 'Unter dem Grat gibt es einen Gang. Den kennt keiner mehr außer mir. Dachte ich.'],
-    ['kauz', 'Nimm die Grubenlampe. Und wenn vor dir was Rotes leuchtet: Fahr hinterher. Er weiß den Weg.'],
-  ],
-  pre113: [
-    ['rosa', 'Bei dem Sturm kommst du über den Kamm nicht rüber. Aber drunter durch, da ist es windstill.'],
-    ['bruno', 'Vorhin ist schon einer rein. Mit rotem Licht hinten.'],
-  ],
-  leicht: [
-    ['mila', 'Halt mal. Den hab ich am Bach gefunden. Merkst du’s? In seiner Nähe wiegt alles fast nichts.'],
-    ['mila', 'Steck ihn unter den Sattel und spring. Ich zähl die Saltos mit.'],
-  ],
-  pre100: [['mila', 'Über die Heurampe aufs Dach und dann laufen lassen. Ich film von unten.']],
-  post100: [
-    ['mila', 'So lange war hier noch keiner in der Luft. Ich hab mitgezählt.'],
-    ['bruno', 'Das war mein Scheunendach.'],
-  ],
-  pre101: [['rosa', 'Das Dach hält, das hab ich selbst gebaut. Oben nicht bremsen, unten Vollgas.']],
-  post101: [['rosa', 'Sauber. Zwei Bretter sind hin. Die zieh ich dir nicht ab.']],
-  pre102: [['rosa', 'Der alte Bagger rührt sich seit dreißig Jahren nicht. Den Arm rauf, drüben runter. Schwung brauchst du vorher.']],
-  post102: [['selma', 'Ich habe die Flughöhe gemessen. Und dann noch einmal, weil ich es nicht geglaubt habe.']],
-  pre103: [['pit', 'Der Dampfer ist beim ersten Frost festgefroren. Aufs Deck darf sonst keiner. Heute bin ich grad nicht da.']],
-  post103: [['pit', 'Der Kapitän kommt erst im Frühjahr wieder. So lange passt du auf seine Mütze auf.']],
-  pre104: [['rosa', 'Über die Kuppel von der alten Sternwarte. Das ist meine letzte Schanze. Höher geht’s bei uns nicht.']],
-  post104: [
-    ['rosa', 'Ich hab nicht hingeschaut. Bist du heil?'],
-    ['mila', 'Ich hab hingeschaut. Das kommt in den Film. In voller Länge.'],
-  ],
-  // Talwiesen
-  pre0: [
-    ['hedi', 'Da bist du ja, {n}. Die Maschine gehört mir. Die Post auf dem Sitz gehört dir.'],
-    ['hedi', 'Seit dem Sturm steht die Kesselbahn. Fünf Stationen in Hochkessel, an jeder fehlt das Antriebsrad.'],
-    ['bruno', 'Bring die Einladungen zu den Hütten rauf. Zum Lichterfest sitzen wir alle an einem Tisch. Irgendwie.'],
-  ],
-  post0: [
-    ['mila', 'Darf ich dich für meinen Film aufnehmen? Mit dem Motorrad. Ohne hab ich dich schon.'],
-    ['hedi', 'Mila, film mal die Nabe. Wer klaut ein Rad und dreht danach alle Schrauben wieder rein?'],
-  ],
-  pre1: [['bruno', 'Die Milch von der Weide ist für mich. Konrads Einladung gibst du ihm persönlich. Such ihn da, wo’s zieht.']],
-  pre2: [
-    ['hedi', 'Drüben am Bach hängt ein Fetzen Stoff am Zaun. Bring den mal mit. Für die Lücken holst du vor den Schanzen Schwung.'],
-  ],
-  post3: [
-    ['mila', 'Den Fetzen kenn ich! Auf meiner Aufnahme vom Heuwagen hängt er noch an einer Jacke. Siehst du den gelben Blitz?'],
-    ['bruno', 'Vera vom Eilkurier. Die hätte die Bergpost gern für sich. Ohne Bahn wär das ein hübsches Geschäft.'],
-  ],
-  pre4: [
-    ['selma', 'Sammelst du mir am Mühlenhang Bergkristalle? Drei pro Strecke. Ich zeichne Bruno eine Karte.'],
-    ['bruno', 'Diesmal mit Wegen, Frau Doktor. Neulich hat einer mit deiner Karte die Wirtsstube gesucht.'],
-    ['selma', 'Er saß drin.'],
-  ],
-  pre5: [
-    ['vera', 'Vera Blitz. Den Ärmel kannst du behalten, {n}. Wer zuerst an der Talstation ist, kriegt die Bergpost. Einverstanden?'],
-    ['hedi', 'Ich krieg die Bahn wieder hin, Vera. Was hast du da oben zu schaffen gehabt?'],
-  ],
-  post5: [
-    ['hedi', 'Da ist das erste Rad. Frisch gefettet, auf einem nagelneuen Holzbock.'],
-    ['mila', 'Unterm Bock klebt noch der Lieferzettel. Gelber Blitz. Diesmal sogar scharf.'],
-  ],
-
-  // Sägewerk
-  pre6: [
-    ['vera', 'Du meinst, ich klau fünf Räder und kleb meinen Namen drunter? Fahr zum Sägewerk. Frag Rosa, was ich geladen hatte.'],
-  ],
-  post7: [
-    ['rosa', 'Zeig mal den Zettel. Ja, meine fünf Böcke. Vera hat sie leer über den Wippensteg gefahren.'],
-    ['hedi', 'Und das Rad passt auf den Millimeter. Wer die bestellt hat, kennt die Bahn.'],
-  ],
-  pre8: [
-    ['bruno', 'Rosa will die Maße für den Festtisch. Nimm die Schnur zwischen den Fässern mit. Die mit den Knoten. Ein Knoten pro Gast.'],
-    ['rosa', 'Bruno, das ist eine Wäscheleine.'],
-    ['bruno', 'Und am Ende wird’s schon eng.'],
-  ],
-  pre9: [['rosa', 'Hinten bei den Bretterstapeln liegt mein Auftragsbuch. Bring’s mit. Da steht drin, wer die fünf Böcke bestellt hat.']],
-  post10: [
-    ['vera', 'Du hast das Buch trocken über den Flößerbach gekriegt. Und ich hab den Durchschlag. Schau mal, wer unterschrieben hat.'],
-    ['rosa', 'Konrad Kauz. Der Stationswärter. Bezahlt hat er auch. Sogar die Schrauben.'],
-  ],
-  pre11: [['vera', 'Der Räderdieb ist an der Waldstation! Du nimmst den Weg über die Stämme. Ich fang ihn oben ab.']],
-  post11: [
-    ['hedi', 'Rad zwei. Am Bock steht in Konrads Schrift „Gesperrt“. Das hat er mir am Telefon auch gesagt.'],
-    ['bruno', 'Und was hast du gesagt?'],
-    ['hedi', 'Dass ich die Bahn schon wieder hinkrieg. Dann hab ich aufgelegt.'],
-  ],
-
-  // Kupfergrube
-  pre12: [
-    ['selma', 'Hol mir Konrads Wachbuch aus der Grube. Fahr zügig über die morschen Bretter. Die sacken kurz nach der ersten Berührung ab.'],
-  ],
-  post13: [['bruno', 'Zwischen den Pfannkuchen vom Bröckelsteg lag ein Zettel. Vera braucht mein Fernglas am Förderband.']],
-  pre14: [
-    ['vera', 'Gib mal her. Da hinten ist Konrad. Drei Schritte, Licht aufs Tragseil. Drei Schritte, wieder Licht.'],
-    ['bruno', 'Am anderen Ende vom Förderband seid ihr näher dran. Halt da mal dein Telefon ans Fernglas.'],
-  ],
-  pre15: [
-    ['vera', 'Kein Empfang. Nimm mein Telefon mit über den Schacht. Mila soll sich das Bild ansehen. Ich fahr die Hütten ab.'],
-    ['hedi', 'Dein Telefon? Das gibst du sonst nicht mal zum Reparieren aus der Hand.'],
-    ['vera', 'Bei dir auch weiterhin nicht.'],
-  ],
-  post16: [
-    ['mila', 'Zeig mal, was du über die Halde gebracht hast. Ist das ein Vogel auf dem Seil? Ich hol ihn näher ran.'],
-    ['selma', 'Das sind abstehende Drähte. Genau an der Stelle, die Konrad im Wachbuch markiert hat.'],
-  ],
-  pre17: [['vera', 'Die Hütten wissen Bescheid. Komm mit zur Grubenstation, {n}. Ich muss mich entschuldigen.']],
-  post17: [
-    ['kauz', 'Konrad Kauz. Ja, ich hab alle fünf rausgenommen. Nummer drei steht hinter dir.'],
-    ['kauz', 'Das Tragseil ist angerissen. Dreimal hab ich gewarnt. Keiner hat mir geglaubt. Ohne Räder steigt mir keiner ein.'],
-    ['vera', 'Ich hab „Räderdieb“ durchs ganze Tal gerufen. Das nehm ich zurück. Auch durchs ganze Tal.'],
-    ['hedi', 'Konrad, ich hätte zuhören müssen. Du hast uns alle gerettet. Es tut mir leid.'],
-    ['kauz', 'Hm. Ist das da mein Brief?'],
-  ],
-
-  // Eissee
-  pre18: [
-    ['kauz', 'Ein Platz am Festtisch. Für mich. Hm. Hol mir das Lagerbuch vom Eissee. Da steht drin, wo das Ersatzseil liegt.'],
-    ['hedi', 'Auf dem Eis sachte ans Gas. Da dreht dir das Hinterrad leicht durch.'],
-  ],
-  post19: [
-    ['vera', 'Hier, im Buch von der Schanze. „Ersatzseil, Trommel sechs.“ Unter Lagerort steht bloß „Musik“.'],
-    ['kauz', 'Zwei Tonnen Stahl. Was spielt man denn darauf?'],
-  ],
-  pre20: [['pit', 'Bring das Buch über die Hängebrücke zur Probe. Wir suchen übrigens noch einen an der Tuba. Ich würd gern mal tanzen.']],
-  pre21: [
-    ['bruno', 'Im Wärterhaus an der Staumauer hängt ein Foto von der ersten Probe. Hinterm Käse.'],
-    ['pit', 'Das Bild hängt da seit dreißig Jahren.'],
-    ['bruno', 'Der Käse ist jünger.'],
-  ],
-  post22: [
-    ['mila', 'Gut, dass du das Foto heil durch den Eisgang gekriegt hast. Hinten steht „Lager unter der Musikbühne“.'],
-    ['pit', 'Den Pavillon haben sie zweimal gebaut. Hier am See und oben am Grat. Sogar die schiefe Dachrinne.'],
-    ['selma', 'Diese schwarzen Streifen am Sockel … Mila, kannst du mir das vergrößern?'],
-  ],
-  pre23: [
-    ['vera', 'Gib mir deine Briefe. Du hast schon die Rolle mit Selmas Karte. Wir treffen uns an der Seestation.'],
-    ['vera', 'Und die Bergpost teilen wir uns. Die langen Wege nehm ich. Einverstanden, {n}?'],
-  ],
-  post23: [
-    ['kauz', 'Viertes Rad im Bootshaus. Und, Frau Doktor? Wo graben wir?'],
-    ['selma', 'Nirgends. Diese schwarzen Bänder im hellen Fels gibt’s nur am Gipfelgrat. Da steht die Bühne vom Foto.'],
-    ['bruno', 'Deine Karte kriegt die ganze Wand. Die mit dem Hirsch drauf.'],
-  ],
-
-  // Gipfelgrat
-  pre24: [['kauz', 'Nimm den Gratweg zum Pavillon. Ich schick die Bahnleute mit der Winde nach. Den Schlüssel fürs Lager hat Rosa.']],
-  pre25: [
-    ['rosa', 'Nimm den Schlüssel mit rüber. Die kleinen Lastgondeln laufen. Sie fahren los, sobald du draufrollst.'],
-    ['pit', 'Rosa, wo geht’s denn da in den Keller? Ich kenn jede knarrende Diele da oben. Eine Tür gibt’s da nicht.'],
-  ],
-  post26: [
-    ['rosa', 'Gib mal den Schlüssel, {n}. Pit, rück den Notenständer weg. Die Klappe ist genau drunter.'],
-    ['pit', 'Trommel sechs! Wir sitzen seit zwanzig Jahren auf dem Ersatzseil. Und ich kleb Filz unter die Stühle, weil’s so dröhnt.'],
-  ],
-  pre27: [
-    ['hedi', 'An der Sturmkante hab ich meinen Pokal geholt. Heute fahr ich da mit Werkzeug rauf. Kommst du mit?'],
-    ['kauz', 'Hedi, den Schlüssel für den Antrieb …'],
-    ['hedi', 'Hier. Du sagst, wann wir einschalten.'],
-  ],
-  post28: [
-    ['bruno', 'Danke fürs Festessen, {n}. Rosa, bei dir auf der Bank wär noch Platz für einen Musikanten.'],
-    ['rosa', 'Hab ich so zugeschnitten. Pit, den ersten Walzer tanzt du mit mir.'],
-    ['bruno', 'Ich übernehm die Tuba. Für einen Walzer reicht meine Luft.'],
-  ],
-  pre29: [
-    ['kauz', 'Neues Seil ist drauf. Vier Räder sind drin. Fahr mit Hedi zur Gipfelstation. Das fünfte setzen wir zusammen ein.'],
-    ['vera', 'Unsere Post ist raus, {n}. Bis zur letzten Schanze fahr ich neben dir. Dann sehen wir mal.'],
-  ],
-  post29: [
-    ['kauz', 'Fünftes Rad sitzt. Probefahrt und Prüfung sind durch. Hedi, du kannst.'],
-    ['hedi', 'Sie fährt! Konrad, die erste Gondel zum Lichterfest gehört dir.'],
-    ['bruno', 'Hierher, {n}! Neben Konrad. Rückt zusammen, die Fotografin sitzt mit am Tisch.'],
-    ['mila', 'Selbstauslöser läuft. Konrad, den Brief kannst du jetzt wegstecken.'],
-    ['kauz', 'Der kommt mit aufs Bild. Da steht mein Name drauf. Sonst steht da immer „An die Station“.'],
-  ],
-
-  // ---------- Zweiter Teil, 1 Talwärts ----------
-  // 31 Das rote Licht
-  pre30: [
-    ['kauz', 'Nimm meine Grubenlampe mit. Den Weg runter kennst du ja.'],
-    ['vera', 'Er hat den Weg hinter sich gesprengt. Wir sitzen hier oben fest. Nur du kommst da noch runter, {n}.'],
-    ['hedi', 'Fahr ihm nach. Und fahr sauber.'],
-  ],
-  post30: [
-    ['mila', 'Auf dem Film sind nur blaue Funken. Und einmal er, wie er auf dich wartet.'],
-    ['vera', 'Wer haut denn ab und wartet dann?'],
-    ['hedi', 'Einer, der nicht abhaut.'],
-  ],
-  // 32 Kantenlauf. Andeutung: Er hält an der Sturmkante, und Hedi weicht aus
-  pre31: [
-    ['vera', 'Ich hab dir mein Telefon in die Tasche gesteckt. Lass es an, wir hören hier oben alle mit.'],
-    ['bruno', 'Frag ihn, was mit der Suppe war.'],
-  ],
-  post31: [
-    ['mila', 'Ich hatte ihn im Teleobjektiv. An der Sturmkante ist er stehen geblieben. Einfach so. Hedi, was ist da?'],
-    ['hedi', 'Aussicht. Wer will Kaffee?'],
-    ['vera', 'Wir haben gar keinen Kaffee.'],
-  ],
-  // 33 Wolkenrutsche. Die letzte Schanze ist aus dem Festtisch gebaut
-  pre32: [
-    ['rosa', 'Ich wollt eben den Tisch abwischen. Da ist kein Tisch mehr.'],
-    ['bruno', 'Der war doch gerade noch da. Ich hab mich dran festgehalten.'],
-  ],
-  post32: [
-    ['rosa', 'Die Schanze, über die du gesprungen bist: Lärche, gehobelt, vorn eine Kerbe?'],
-    ['bruno', 'Das ist mein Platz! Da sitz ich!'],
-    ['rosa', 'Er hat unseren Festtisch zersägt. Und leider sehr sauber.'],
-  ],
-  // 34 Laternenweg. Jeder hat einen anderen Verdacht
-  pre33: [
-    ['selma', 'Er ist hinter meinen Bergkristallen her. Warum sonst mitten in der Nacht?'],
-    ['vera', 'Ach was. Der will die Bergpost.'],
-    ['pit', 'Es ist der Kesselgeist.'],
-    ['mila', 'Pit, den hast du letzten Winter selbst erfunden.'],
-    ['pit', 'Umso schlimmer.'],
-  ],
-  post33: [
-    ['kauz', 'Er hätte dich längst abhängen können, {n}. Macht er aber nicht.'],
-    ['vera', 'Das ist ja das Unheimliche.'],
-  ],
-  // 35 Gegenverkehr. Er spricht zum zweiten Mal, übers Telefon
-  pre34: [
-    ['kauz', 'Von mir habt ihr auch gedacht, ich wär’s.'],
-    ['vera', 'Du warst es ja auch.'],
-    ['kauz', 'Schon. Aber anders.'],
-  ],
-  post34: [
-    ['gast', 'Guten Abend, Startnummer zwei. Sie fahren ordentlich. Es wird Ihnen nur nichts nützen.'],
-    ['bruno', 'War er das? Woher hat der Veras Nummer?'],
-    ['vera', 'Die steht auf jedem Paket.'],
-  ],
-  // 36 Gratbruch. Danach bekommt der Gipfelgrat auf der Karte seine Farbe zurück
-  pre35: [
-    ['kauz', 'Unten am Grat hängt die alte Stationslampe. Die hat einen Docht und keinen Stecker. Die geht auch ohne Strom.'],
-    ['hedi', 'Dann mach sie an, {n}.'],
-  ],
-  post35: [
-    ['mila', 'Sie brennt! Ich seh dich von hier! Und dahinter steht er und schaut sich das an.'],
-    ['hedi', 'Du warst schon neben ihm, {n}! Und dann kommt der halbe Hang herunter. Zufällig genau hinter ihm.'],
-    ['kauz', 'Er lässt sie brennen. So schlimm kann er nicht sein.'],
-    ['pit', 'Seid mal still. Hört ihr das Gurgeln? So klingt kein See. So klingt ein Abfluss.'],
-    ['mila', 'Und jetzt ist mein Film voll. Ausgerechnet! Ich leg einen neuen ein, dann geht’s weiter.'],
-  ],
-};
-
-Object.assign(SCENES, m$story2.SZENEN2, m$story7.SZENEN7, m$kapitel8.SZENEN); // Kapitel 3 bis 5, 7 und 8
-
-// Zwischen Strecke 30 und 31: erst das Foto, dann geht im Tal das Licht aus (umschwung.js), dann „Wieder?“
-const VORSPIEL = {
-  foto: [
-    ['mila', 'Der Selbstauslöser hat geklappt. Alle neun drauf. Und wer ist das da hinten bei deinem Motorrad?'],
-    ['bruno', 'Der? Der sitzt doch hier am Tisch. Suppe hat er auch schon.'],
-    ['vera', 'Ich dachte, der gehört zu dir.'],
-    ['rosa', 'Die Bank knarzt bei jedem. Bei ihm nicht.'],
-    ['gast', 'Schönes Tal. Das hätte ich gern wieder. Packen Sie schon mal.'],
-  ],
-  // hier der Umschwung: Lichter aus, Station für Station
-  wieder: [
-    ['bruno', 'Packen? Es gibt noch Nachtisch.'],
-    ['pit', 'Das Licht war ich nicht.'],
-    ['vera', '„Wieder“? Was heißt hier „wieder“?'],
-    ['kauz', 'Vielleicht meint er bloß die Aussicht.'],
-    ['hedi', '{n}, an deinem Motorrad hängt eine Nummer. Die Zwei. Von mir ist die nicht.'],
-  ],
-};
-
-const auftrag = (id, who, after, title, text, goal, reward, done) => ({ id, who, after, title, text, goal, reward, done });
-const q = auftrag;
-// after: Strecke, die geschafft sein muss (-1 = von Anfang an)
-const QUESTS = [
-  q('h1', 'hedi', -1, 'Die erste Runde', 'Bring die Einladungen über die Talwiesen. Schaff „Erste Post“.', { t: 'finish', track: 0 }, { coins: 120 }, 'Sogar der Umschlag mit dem losen Klebstreifen ist noch zu. Du bist eingestellt.'),
-  q('b1', 'bruno', 0, 'Milch, keine Butter', 'Hol die Milch von der „Kuhweide“ mit höchstens 3 Stürzen. Butter hab ich genug.', { t: 'faults', track: 1, n: 3 }, { coins: 150, part: 'gams' }, 'Die Milch kommt in den Teig. Das Kettenrad aus dem Keller kriegst du.'),
-  q('m1', 'mila', 1, 'Auf einem Rad', 'Fahr 8 Meter am Stück auf dem Hinterrad. Ich leg mich fürs Foto ins Gras.', { t: 'wheelie', n: 8 }, { coins: 150 }, 'Man sieht dich, die Berge und ganz vorn eine sehr große Ameise.'),
-  q('m7', 'mila', 1, 'Über Wasser', 'Schaff beim „Bachsprung“ 0,9 Sekunden Flugzeit am Stück mit höchstens 2 Stürzen in der Fahrt.', { t: 'trick', track: 2, air: 0.9, faults: 2 }, { coins: 130 }, 'Die Forelle unterm Motorrad hab ich erst zu Hause entdeckt.'),
-  q('h2', 'hedi', 2, 'Drei freie Haken', 'Hol auf 3 Strecken Silber oder Gold. Ich hab noch drei Haken über der Werkbank.', { t: 'medals', lvl: 2, n: 3 }, { coins: 250, part: 'gams' }, 'Passt. Den Zehnerschlüssel häng ich an die Tür.'),
-  q('h7', 'hedi', 2, 'Der Leihmotor', 'Fahr „Heuwagen“ in Silberzeit oder schneller. Ich will wissen, ob sich die Reparatur gelohnt hat.', { t: 'time', track: 3, lvl: 2 }, { coins: 140 }, 'Hat sich gelohnt. Die übrige Schraube gehört wohl doch zur Sitzbank.'),
-  q('s1', 'selma', 3, 'Die ersten Fundorte', 'Sammle insgesamt 9 Bergkristalle für meine Karte.', { t: 'crystals', n: 9 }, { coins: 200, part: 'gams' }, 'Neun Punkte sind eingetragen. Mit deinem Vergaser hab ich das Papier beschwert.'),
-  q('v1', 'vera', 5, 'Gegenwind', 'Schlag meine Zeit auf „Mühlenhang“. Bergauf zählt der Motor. Bergab zähl ich.', { t: 'ghost', track: 4 }, { coins: 300, part: 'gams' }, 'Gegenwind. Auch bergab.'),
-  q('b2', 'bruno', 5, 'Die Suppe!', 'Bring den Suppentopf über die „Talstation“. Höchstens 2 Stürze, ich hab nur die kleinen Schüsseln mitgegeben.', { t: 'faults', track: 5, n: 2 }, { coins: 200, paint: 'orange' }, 'Für alle hat’s gereicht. Hier, der orange Lack war eigentlich für den Zaun.'),
-  q('m2', 'mila', 6, 'Kopfüber', 'Lande einen Salto. Die Strecke suchst du aus. Ich stell das Mikro ab.', { t: 'flips', n: 1 }, { coins: 250 }, 'Schade um den Ton. Hedi hat gepfiffen.'),
-  q('r1', 'rosa', 6, 'Das Musterbrett', 'Bring mein Muster über den „Wippensteg“. Einmal ins Ziel reicht. Bruno soll sich endlich ein Holz aussuchen.', { t: 'finish', track: 7 }, { coins: 120 }, 'Er nimmt Fichte. Weil die zum Braten passt.'),
-  q('h3', 'hedi', 7, 'Wasserwaage', 'Fahr den „Wippensteg“ mit höchstens 2 Stürzen. Rosa will ihre Wasserwaage wiederhaben.', { t: 'faults', track: 7, n: 2 }, { coins: 220, part: 'gams' }, 'Die Blase sitzt mittig. Bei Rosa hängt das Regal schief.'),
-  q('b3', 'bruno', 8, 'Volle Fässer', 'Fahr die „Fassparade“ mit höchstens 2 Stürzen. Ich möchte Most ausschenken und keinen Schaum.', { t: 'faults', track: 8, n: 2 }, { coins: 240, part: 'wuehler' }, 'Ein Krug für Rosa, einer für mich. Für dich liegt ein Kolben auf dem Tresen.'),
-  q('r2', 'rosa', 8, 'Ohne Schramme', 'Fahr „Bretterstapel“ ohne Sturz. Die Tischplatte ist frisch gehobelt.', { t: 'faults', track: 9, n: 0 }, { coins: 250 }, 'Kein Kratzer. Und jetzt kommt Bruno mit dem Brotmesser.'),
-  q('s2', 'selma', 9, 'Die Probenkiste', 'Sammle insgesamt 24 Bergkristalle. Ich sortiere sie nach Fundort.', { t: 'crystals', n: 24 }, { coins: 300, part: 'wuehler' }, 'Bruno hat sie der Größe nach sortiert. Ich fang noch mal an.'),
-  q('m8', 'mila', 9, 'Die Spiegelung', 'Fahr am „Flößerbach“ in derselben Fahrt 6 m am Stück auf dem Hinterrad und bleib einmal 0,9 Sekunden in der Luft.', { t: 'trick', track: 10, wheelie: 6, air: 0.9 }, { coins: 240 }, 'Auf dem Foto fährt dein Spiegelbild unter der Brücke durch. Das häng ich verkehrt rum auf.'),
-  q('m3', 'mila', 10, 'Luftpost', 'Bleib 1,5 Sekunden am Stück in der Luft. Ich brauch einen Sprung für den Vorspann.', { t: 'air', n: 1.5 }, { coins: 250, paint: 'tuerkis' }, 'Ich hab den Himmel mit deinem neuen Lack verglichen. Türkis kommt hin.'),
-  q('v6', 'vera', 10, 'Zweiter Durchschlag', 'Bring Rosas Beleg zur „Waldstation“. Silberzeit oder schneller. Ich fahr das Original.', { t: 'time', track: 11, lvl: 2 }, { coins: 200, part: 'gams' }, 'Deine Kopie ist lesbarer. Ich hatte die Quittung im Handschuh.'),
-  q('v2', 'vera', 11, 'Zweite Runde', 'Schlag meine Zeit auf „Holzweg“. Die Linie zwischen den Stämmen hab ich für mich behalten.', { t: 'ghost', track: 6 }, { coins: 350, part: 'wuehler' }, 'Ach. Da geht’s auch lang.'),
-  q('h4', 'hedi', 11, 'Fünf auf einen Streich', 'Hol auf 5 Strecken Gold. Mal sehen, ob mein alter Medaillenständer noch trägt.', { t: 'medals', lvl: 3, n: 5 }, { coins: 400, part: 'gams' }, 'Hält. Die Werkbank drunter biegt sich ein bisschen.'),
-  q('s6', 'selma', 12, 'Dünnschliffe', 'Bring meine Glasplättchen über den „Bröckelsteg“. Höchstens 1 Sturz.', { t: 'faults', track: 13, n: 1 }, { coins: 230 }, 'Nur ein Riss. Der gehört ins Gestein.'),
-  q('b4', 'bruno', 13, 'Pfannkuchenstapel', 'Noch eine Ladung Pfannkuchen über den „Bröckelsteg“, bitte. Höchstens 2 Stürze.', { t: 'faults', track: 13, n: 2 }, { coins: 280, part: 'wuehler' }, 'Wenn man den obersten umdreht, sieht keiner was.'),
-  q('m4', 'mila', 14, 'Zwei im Kasten', 'Lande 2 Saltos in einer Fahrt. Ich will einen von links und einen von rechts filmen.', { t: 'flipsRun', n: 2 }, { coins: 350 }, 'Für den zweiten musste ich durch einen Bach. Die Kamera war höher als der Bach.'),
-  q('m9', 'mila', 14, 'Die Totale', 'Beim „Schachtsprung“ in einer Fahrt 1 Sekunde am Stück fliegen und 5 m am Stück auf dem Hinterrad fahren.', { t: 'trick', track: 15, air: 1, wheelie: 5 }, { coins: 290 }, 'Oben am Bildrand deine Stiefel, unten dein Schatten. Dazwischen passt das ganze Tal.'),
-  q('h8', 'hedi', 15, 'Die lose Mutter', 'Schaff „Geröllhalde“ in Silberzeit oder schneller. Ich hör mir an, ob da noch was klappert.', { t: 'time', track: 16, lvl: 2 }, { coins: 240, part: 'wuehler' }, 'Es war die Mutter in meiner Jackentasche. Ich sag’s ja ungern.'),
-  q('s3', 'selma', 16, 'Kupferader', 'Sammle insgesamt 42 Bergkristalle. Achte mal auf die feinen grünen Einschlüsse.', { t: 'crystals', n: 42 }, { coins: 400, part: 'wuehler' }, 'In der Probe aus der Grube steckt Kupfer. In der Kiste darunter ein Teil für den Wühler.'),
-  q('v3', 'vera', 17, 'Unter Tage', 'Schlag meine Zeit auf „Lorenweg“. Die Stoppuhr leihe ich dir. Die Ausreden behalt ich.', { t: 'ghost', track: 12 }, { coins: 400, part: 'falke' }, 'Einmal hab ich kurz überlegt, ob die Uhr vorgeht. War ja meine.'),
-  q('k1', 'kauz', 18, 'Ruhige Hand', 'Bring die Prüflehre über „Glatteis“. Höchstens 2 Stürze. Die ist noch vom Bahnbau.', { t: 'faults', track: 18, n: 2 }, { coins: 300, part: 'falke' }, 'Schließt sauber. Kann ich noch mal vierzig Jahre nehmen.'),
-  q('k3', 'kauz', 18, 'Über die Kuppe', '„Schneeschanze“. Bleib 1 Sekunde am Stück in der Luft, höchstens 1 Sturz in der Fahrt. Mila meint, ich zähle falsch.', { t: 'trick', track: 19, air: 1, faults: 1 }, { coins: 260, part: 'wuehler' }, 'Stimmt auf den Pendelschlag. Die Uhr im Wärterhaus geht noch richtig.'),
-  q('m5', 'mila', 20, 'Das lange Bild', 'Fahr 20 Meter am Stück auf dem Hinterrad. Das wird ein Bild über zwei Seiten.', { t: 'wheelie', n: 20 }, { coins: 350 }, 'Genau in der Buchfalte ist dein Vorderrad. Gut, dass du es nicht brauchst.'),
-  q('p1', 'pit', 20, 'Der Auftakt', 'Fahr „Staumauer“ in Silberzeit oder schneller. Ich probier dazu einen flotten Marsch.', { t: 'time', track: 21, lvl: 2 }, { coins: 250, part: 'wuehler' }, 'Der erste Teil ging gut. Beim zweiten musste ich Luft holen.'),
-  q('b5', 'bruno', 21, 'Der gute Käse', 'Hol meinen Käse von der „Staumauer“. Höchstens 3 Stürze. Der Laib hat schon einen Sprung.', { t: 'faults', track: 21, n: 3 }, { coins: 320, paint: 'violett' }, 'Er riecht, wie er riechen soll. Du jetzt leider auch.'),
-  q('p2', 'pit', 21, 'Zwei Notenständer', 'Schaff „Eisgang“ mit höchstens 2 Stürzen. An den Ständern hängt noch das Notenblatt für den Walzer.', { t: 'faults', track: 22, n: 2 }, { coins: 290, part: 'wuehler' }, 'Zum ersten Mal seh ich auch die zweite Seite. Wir hätten wiederholen sollen.'),
-  q('s4', 'selma', 22, 'Die Karte vom See', 'Sammle insgesamt 60 Bergkristalle. Dann kann ich die Fundorte am See einzeichnen.', { t: 'crystals', n: 60 }, { coins: 450, part: 'falke' }, 'Blau für den See, Rot für die Fundorte. Der Kaffeering bleibt. Da steht sogar die Hütte.'),
-  q('v4', 'vera', 23, 'Auf Augenhöhe', 'Schlag meine Zeit auf „Schneeschanze“. Meine Spur kennst du. Jetzt will ich deine sehen.', { t: 'ghost', track: 19 }, { coins: 450, part: 'falke' }, 'Verdient. Ganz ohne Gegenwind.'),
-  q('h5', 'hedi', 23, 'Meisterklasse', 'Hol auf 12 Strecken Gold. Zwölf waren’s bei meiner ersten Meisterschaft.', { t: 'medals', lvl: 3, n: 12 }, { coins: 600 }, 'Meinen Pokal hab ich schon mal entstaubt.'),
-  q('s7', 'selma', 23, 'Der schwarze Streifen', 'Fahr auf „Gratweg“ 4 m am Stück auf dem Hinterrad. In der Fahrt höchstens 2 Stürze. Ich prüfe die Reifenspur.', { t: 'trick', track: 24, wheelie: 4, faults: 2 }, { coins: 300 }, 'Unter der Lupe ganz eindeutig Gummi. Das streiche ich aus der Karte.'),
-  q('k2', 'kauz', 25, 'Letzte Kontrolle', 'Schau bei der „Gondelfahrt“ nach dem Seil der Lastbahn. Höchstens 3 Stürze.', { t: 'faults', track: 25, n: 3 }, { coins: 400, part: 'falke' }, 'Läuft mittig. Das Ersatzteil aus der alten Winde passt an deinen Falken.'),
-  q('r3', 'rosa', 25, 'Die breite Bank', 'Fahr „Wolkenleiter“ in Silberzeit oder schneller. Bring mir Brunos neue Sitzordnung.', { t: 'time', track: 26, lvl: 2 }, { coins: 310 }, 'Für die Ziehharmonika rechne ich zwei Plätze. Im Sitzen geht die in die Breite.'),
-  q('m6', 'mila', 26, 'Der große Film', 'Lande insgesamt 15 Saltos. Für den Abspann nehm ich die Landungen.', { t: 'flips', n: 15 }, { coins: 500 }, 'Der Abspann ist länger als der Film. Ich lass das so.'),
-  q('h9', 'hedi', 26, 'Hedis Pokalstrecke', 'Schaff „Sturmkante“ mit 1,2 Sekunden Flugzeit am Stück und höchstens 1 Sturz in derselben Fahrt.', { t: 'trick', track: 27, air: 1.2, faults: 1 }, { coins: 400, part: 'falke' }, 'Von da oben sieht man bis in meine Werkstatt. Hatte ich ganz vergessen.'),
-  q('b6', 'bruno', 28, 'Festessen', 'Bring das Festessen über „Polarlicht“. Höchstens 3 Stürze. Oben gibt’s nur eine einzige Tischdecke.', { t: 'faults', track: 28, n: 3 }, { coins: 450, part: 'falke' }, 'Die Decke ist sauber geblieben. Bis ich die Soße aufgetragen hab.'),
-  q('v5', 'vera', 29, 'Das letzte Rennen', 'Schlag meine Zeit auf „Gipfelstation“. Um den Kaffee fahren wir. Wer verliert, kocht.', { t: 'ghost', track: 29 }, { coins: 800 }, 'Du bist schneller als ich. Jetzt ist es raus. Milch?'),
-  q('s5', 'selma', 29, 'Alle neunzig', 'Finde alle 90 Bergkristalle im Tal. Einen Platz in der Vitrine halte ich frei.', { t: 'crystals', n: 90 }, { coins: 1000 }, 'Der schönste heißt jetzt „{n}“. Das Schild hab ich von Hand geschrieben.'),
-  q('h6', 'hedi', 29, 'Der Pokal', 'Hol auf den ersten 30 Strecken Gold. Diesmal geht’s um meinen Pokal.', { t: 'medals', lvl: 3, n: 30 }, { coins: 2000 }, 'Nimm ihn, {n}. Die Delle unterm Henkel ist von der Sturmkante. Lass die bitte drin.'),
-  q('b7', 'bruno', 29, 'Frühstück im Freien', 'Fahr die „Kuhweide“ ohne Sturz. Ich hab die guten Tassen eingepackt. Für die ganze Tischgesellschaft.', { t: 'faults', track: 1, n: 0 }, { coins: 280 }, 'Alle Henkel noch dran. Stell die Kanne auf den flachen Stein.'),
-  q('v7', 'vera', 29, 'Sonntagspost', 'Schaff „Holzweg“ in Silberzeit oder schneller. Ein Brief, zwei Motorräder. Du fährst hin, ich fahr die Antwort zurück.', { t: 'time', track: 6, lvl: 2 }, { coins: 320 }, 'Schon die Antwort von Hedi. Mach du auf.'),
-  q('b8', 'bruno', 30, 'Einmal Suppe, kalt', 'Bring ihm die Suppe über den „Kantenlauf“ hinterher. Höchstens 3 Stürze. Er soll sehen, was er verpasst.', { t: 'faults', track: 31, n: 3 }, { coins: 380, part: 'falke' }, 'Er hat sie wieder stehen lassen? Dann ist er wirklich ein schlechter Mensch.'),
-  q('r4', 'rosa', 32, 'Ein Stück vom Tisch', 'Hol mir von der „Wolkenrutsche“ einen Span mit höchstens 2 Stürzen. Ich will wissen, womit er gesägt hat.', { t: 'faults', track: 32, n: 2 }, { coins: 400, part: 'falke' }, 'Feines Blatt, ruhige Hand. Das ärgert mich am meisten.'),
-  q('m10', 'mila', 33, 'Blaue Funken', 'Fahr auf dem „Laternenweg“ 5 m am Stück auf dem Hinterrad, dann hab ich dich und seine Funken in einem Bild.', { t: 'trick', track: 33, wheelie: 5 }, { coins: 400 }, 'Du bist scharf. Er ist ein blauer Strich. Immerhin ein schöner.'),
-  q('v8', 'vera', 35, 'Näher ran', 'Schaff „Das rote Licht“ in Silberzeit oder schneller. Ich will wissen, was auf seinem Rücklicht steht.', { t: 'time', track: 30, lvl: 2 }, { coins: 420, part: 'falke' }, 'Nichts steht drauf. Frisch geputzt ist es. Das macht mich ganz nervös.'),
-  q('k4', 'kauz', 35, 'Öl für die Lampe', 'Bring Öl über den „Gratbruch“. Höchstens 1 Sturz. Es ist die gute Kanne.', { t: 'faults', track: 35, n: 1 }, { coins: 420, part: 'falke' }, 'Kein Tropfen daneben. Jetzt brennt sie, bis einer sie ausmacht.'),
-  q('p3', 'pit', 29, 'Der Brückenwalzer', 'Auf der „Hängebrücke“ in einer Fahrt 7 m am Stück auf dem Hinterrad und höchstens 1 Sturz. Ich spiel dir den Takt.', { t: 'trick', track: 20, wheelie: 7, faults: 1 }, { coins: 360 }, 'So leicht möcht ich auch mal übers Parkett kommen.'),
-];
-QUESTS.push(...m$story2.auftraege2(q), ...m$story7.auftraege7(q));
-
-const PARTS_NEEDED = { murmel: 0, gams: 5, wuehler: 7, falke: 9 };
-const BIKE_TEXT = {
-  murmel: 'Hedis alte Werkstattmaschine. Gutmütig und unkaputtbar.',
-  gams: 'Leicht und wendig. Dreht in der Luft besonders willig.',
-  wuehler: 'Beißt sich fest, wo andere durchdrehen. Stark am Hang.',
-  falke: 'Schnell und direkt. Für alle, die Vera ärgern wollen.',
-};
-})();
-
 // ===== js/spur.js
 (() => {
 Object.defineProperties(m$spur, { MAX_SPUR: { enumerable: true, get: () => MAX_SPUR }, packen: { enumerable: true, get: () => packen }, auspacken: { enumerable: true, get: () => auspacken }, zeitBei: { enumerable: true, get: () => zeitBei }, ruhig: { enumerable: true, get: () => ruhig } });
@@ -8061,7 +8245,7 @@ Object.defineProperties(m$save, { save: { enumerable: true, get: () => save }, s
 
 const KEY = 'trialmasters-1', POKALE = 'trialmasters-pokale', GALT = 'trialmasters-geist3-', GNEU = 'trialmasters-geist4-', gkey = i => (m$umbau.umgebaut(i) ? GNEU : GALT) + i;
 const TAGE = 'trialmasters-tage'; // Ergebnisse der Tagespost (Nummern ab 200), getrennt von den Strecken der Geschichte, damit sie bei Aufträgen, Kristallen und Freischaltungen nicht mitzählen
-const fresh = () => ({ v: 1, sv: 0, name: '', fahrer: '', namen: [], gid: '', items: { boost: 1, lupe: 1, engel: 1, magnet: 1 }, readLetters: {}, coins: 0, tracks: {}, quests: {}, seen: {}, parts: { gams: 0, wuehler: 0, falke: 0 }, owned: { murmel: true }, up: { murmel: {}, gams: {}, wuehler: {}, falke: {} }, bike: 'murmel', frei: 0, paints: ['rot', 'blau', 'weiss'], huete: [], leicht: {}, tricks: {}, duell: {}, teile: {}, look: { paint: 'rot', suit: 'blau', helmet: 'weiss', hut: '' }, stats: { flips: 0, runs: 0, faults: 0, meters: 0, zeit: 0 }, set: { assist: true, umwelt: 0.8, motor: 0.6, stimme: true, quality: 'auto', swap: false, size: 1, gegner: 0 } });
+const fresh = () => ({ v: 1, sv: 0, name: '', fahrer: '', namen: [], gid: '', items: { boost: 1, lupe: 1, engel: 1, magnet: 1 }, readLetters: {}, coins: 0, tracks: {}, quests: {}, seen: {}, parts: { gams: 0, wuehler: 0, falke: 0 }, owned: { murmel: true }, up: { murmel: {}, gams: {}, wuehler: {}, falke: {} }, bike: 'murmel', frei: 0, paints: ['rot', 'blau', 'weiss'], huete: [], leicht: {}, tricks: {}, duell: {}, teile: {}, look: { paint: 'rot', suit: 'blau', helmet: 'weiss', hut: '' }, stats: { flips: 0, runs: 0, faults: 0, meters: 0, zeit: 0 }, set: { assist: true, umwelt: 0.8, motor: 0.6, musik: 0.8, stimme: true, quality: 'auto', swap: false, size: 1, gegner: 0 } });
 const mix = (base, s) => { for (const k in base) if (s && k in s) { if (base[k] && typeof base[k] === 'object' && !Array.isArray(base[k]) && s[k] && typeof s[k] === 'object') base[k] = { ...base[k], ...s[k] }; else if (typeof s[k] === typeof base[k]) base[k] = s[k]; } return base; };
 // Umgebaute Strecken (umbau.js): alte Bestzeiten und eigene Geister passen nicht mehr, alles andere bleibt. Gilt auch für alte Sicherungscodes
 // Gegner: früher An oder Aus, jetzt die Anzahl. Ohne eigene Wahl fährt man allein
@@ -8451,6 +8635,8 @@ Object.defineProperties(m$teile_bild_f, { ARTEN_F: { enumerable: true, get: () =
 
 
 
+
+
 const PI = Math.PI, STEIN = { stollen: ['#8d7a66', '#a08d78'], grotte: ['#6d7d96', '#8a9ab2'], keller: ['#9a6a50', '#b9805f'] };
 const misch = (a, b, t) => { const p = i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0'); return '#' + p(1) + p(3) + p(5); };
 // Aussehen eines Steins an der Stelle x: im Berg die Farbe der Wand, draußen die der Gegend
@@ -8494,10 +8680,15 @@ function nadel(F, q, c, eis) {
 }
 const zeig = (F, q, c) => q.unten ? nadel(F, q, c, q.art === 'eis') : q.art === 'balken' ? tor(F, q, c) : nase(F, q, c, q.art === 'eis');
 const alle = (d, c, warn) => { const F = new m$teile_form.Form(), L = (c.track.decken || []).filter(q => q.x > d.x - .1 && q.x < d.x + d.w + .1); for (const q of L) { zeig(F, q, c); if (warn && q.art !== 'balken') brett(F, q.x, q.y + 1.32, 1.72); } c.g.add(F.netz()); d.D = L; };
+// Vor der einen knappen Stelle einer Strecke steht ein Schild, 13 m davor. So sieht man sie kommen, bevor der Stein im Bild ist
+function warnschild(d, c) {
+  const x = d.x - 5.9, y = c.track.groundAt(x), F = new m$teile_form.Form(); for (const q of [-.72, .72]) F.art('holz_y').kasten(x + q, y + .95, -2.85, .1, 2.1, .09, '#8a6442', .015); brett(F, x - .56, y + 1.24, -2.74); brett(F, x + .56, y + 1.24, -2.74); c.g.add(F.netz());
+  const t = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(2.1, .66), m$teile_bild_a.schildTafel('Kopf runter!', 330, 104, '#fff3d6', '#b3201a')); t.position.set(x, y + 1.78, -2.74); t.rotation.z = -.02; c.g.add(t);
+}
 // Es rieselt, wenn jemand darunter durchfährt
 const riesel = (d, c, dt) => { if (Math.abs(c.kx - d.x) > 40) return; for (const q of d.D || []) { if (q.unten || q.art === 'balken') continue; const nah = Math.abs(c.x - q.x) < 2.2; if (Math.random() < dt * (nah ? 16 : .5)) c.emit(q.x + (Math.random() - .5) * q.w * .8, q.y + .3, Math.random() * 1.2 - .5, (Math.random() - .5) * .3, -.2, .1, 1, .025 + Math.random() * .035, q.art === 'eis' ? '#e9f8ff' : '#b5a68c', 9); if (nah && !q.war) { q.war = 1; c.klang('kiesel', q.x, .35); } else if (!nah) q.war = 0; } };
 const ARTEN_F = {
-  tief: { fest: (d, c) => alle(d, c, 1), bild: riesel },
+  tief: { fest: (d, c) => { alle(d, c, 1); if (d.knapp) warnschild(d, c); }, bild: riesel },
   hoch: { fest: (d, c) => alle({ ...d, x: d.x }, c) },
   felsgang: { fest: (d, c) => alle(d, c), bild: riesel },
 };
@@ -8672,7 +8863,7 @@ function createTeileBild({ emit, glow, model, wolke, wassertuch, camS }) {
 
 // ===== js/querbild.js
 (() => {
-Object.defineProperties(m$querbild, { QK: { enumerable: true, get: () => QK }, behalten: { enumerable: true, get: () => behalten }, querLaden: { enumerable: true, get: () => querLaden }, createQuerBild: { enumerable: true, get: () => createQuerBild } });
+Object.defineProperties(m$querbild, { QK: { enumerable: true, get: () => QK }, behalten: { enumerable: true, get: () => behalten }, querLaden: { enumerable: true, get: () => querLaden }, querDing: { enumerable: true, get: () => querDing }, createQuerBild: { enumerable: true, get: () => createQuerBild } });
 // Bilder zu den umstürzenden Hindernissen (quer.js): Modelle aus img/quer.glb, Fallen, Federn, Staub, Splitter, Seile, Fahnen, Kamera.
 // Was hier fliegt, wackelt und kullert, ist nur Bild und ändert die Fahrt nicht.
 
@@ -8719,6 +8910,8 @@ async function querLaden(matFor) {
   for (const n of [...g.scene.children, ...g7.scene.children]) { const L = []; n.traverse(o => { if (o.isMesh) L.push([o.geometry, n.name === 'q_laterne' ? 'natur' : o.material.name]); if (o.isMesh && n.name === 'q_laterne') { const c = o.geometry.attributes.color; for (let i = 0; c && i < c.count; i++) c.setXYZ(i, Math.min(1, c.getX(i) * 4.4), Math.min(1, c.getY(i) * 4.2), Math.min(1, c.getZ(i) * 4)); } /* Gusseisen, nicht pechschwarz */ }); QK[n.name] = zusammen(L, matFor, n.scale.x); }
 }
 
+// Eines dieser Dinge als Kulisse (zielbild.js)
+function querDing(n, matFor) { const g = new v$vendor_three_min_js.Group(); for (const [geo, m] of QK[n] || []) { const o = new v$vendor_three_min_js.Mesh(geo, m === 'werk' ? werkstoff() : matFor(m)); o.castShadow = o.receiveShadow = true; g.add(o); } return g.children.length ? g : null; }
 function createQuerBild({ matFor, model, emit, glow, camS }) {
   let L = [], quer = null, W = null, wurzel = null, zeit = 0, blick = 0, staubF = '#cbb893'; const los = []; let holz, eis, brocken, hell = null;
   const mat = n => n === 'werk' ? werkstoff() : matFor(n);
@@ -8922,7 +9115,7 @@ function stueck(t, s, bis, i, letzter) {
   const von = i ? -14 : -1e9, ende = letzter ? 1e9 : bis - s + 14, P = q => { const o = { ...q }; for (const k of ['x', 'x1', 'x2', 'trig', 'bis', 'linie', 'von']) if (typeof o[k] === 'number') o[k] -= s; return o; }, da = x => x - s >= von && x - s <= ende;
   const ground = t.ground.map(g => ({ ice: g.ice, pts: g.pts.filter(p => da(p.x)).map(P) })).filter(g => g.pts.length > 1); if (i) ground[0].pts.unshift({ x: von - .01, y: t.groundAt(s + von) }); if (!letzter) ground.at(-1).pts.push({ x: ende + .01, y: t.groundAt(s + ende) });
   const L = k => t[k].filter(q => da(q.x ?? (q.x1 + q.x2) / 2)).map(P), at = f => x => f(x + s);
-  return { ...t, leben: t.leben?.map(P), id: t.id + i * 7, region: t.reise[i].land, ground, solids: L('solids'), ...(t.decken ? { decken: L('decken') } : {}), ...(t.buckel ? { buckel: L('buckel') } : {}), dyn: L('dyn'), pits: L('pits'), deco: L('deco'), checkpoints: L('checkpoints'), crystals: L('crystals'), jumps: L('jumps'), loops: L('loops'), bauten: [], start: P(t.start), finish: letzter ? P(t.finish) : { x: bis - s, y: t.rideAt(bis) }, ohneZiel: !letzter || t.spass, groundAt: at(t.groundAt), rideAt: at(t.rideAt), slopeAt: at(t.slopeAt) };
+  return { ...t, leben: t.leben?.map(P), id: t.id + i * 7, haupt: t.id, region: t.reise[i].land, ground, solids: L('solids'), ...(t.decken ? { decken: L('decken') } : {}), ...(t.buckel ? { buckel: L('buckel') } : {}), dyn: L('dyn'), pits: L('pits'), deco: L('deco'), checkpoints: L('checkpoints'), crystals: L('crystals'), jumps: L('jumps'), loops: L('loops'), bauten: [], start: P(t.start), finish: letzter ? P(t.finish) : { x: bis - s, y: t.rideAt(bis) }, ohneZiel: !letzter || t.spass, groundAt: at(t.groundAt), rideAt: at(t.rideAt), slopeAt: at(t.slopeAt) };
 }
 // Vom breiten Bergbild nur den sichtbaren Teil in den Grafikspeicher legen
 function ausschnitt(tex, f, mitte) { const b = tex.image, w = Math.round(b.width * f), c = document.createElement('canvas'); c.width = w; c.height = b.height; c.getContext('2d').drawImage(b, Math.round((b.width - w) * mitte), 0, w, b.height, 0, 0, w, b.height); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; return t; }
@@ -9363,6 +9556,7 @@ Object.defineProperties(m$render, { PAINTS: { enumerable: true, get: () => PAINT
 
 
 
+
  
 
 
@@ -9470,7 +9664,8 @@ function createRenderer(canvas) {
   // Wie lange dauert der Flug noch, und wo landet das Motorrad? Rechnet die Wurfbahn bis zum Boden voraus
   function landung(p, v, g) { let t = 0; while (t < 4) { t += .1; const x = p.x + v.x * t, y = p.y + v.y * t - g / 2 * t * t; if (y < W.track.rideAt(x) + .6) return { t, x, y }; } return { t, x: p.x + v.x * t, y: p.y }; }
   function resize() { const w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight; gl.setSize(w, h, false); cam.aspect = w / h; cam.fov = cam.userData.f = cam.aspect < 1 ? 50 : cam.aspect < 1.5 ? 36 : 32; cam.updateProjectionMatrix(); }
-  addEventListener('resize', resize); resize();
+  addEventListener('resize', resize); resize(); let bildNr = 0; // Passt die Zeichenfläche nicht mehr zum Schirm, würde alles in die Breite gezogen (ausrichtung.js)
+  const formatPruefen = () => { if (++bildNr % 20) return; const w = canvas.clientWidth, h = canvas.clientHeight, g = gl.getSize(new v$vendor_three_min_js.Vector2()); if (w && h && (Math.abs(g.x - w) > 1 || Math.abs(g.y - h) > 1)) resize(); };
   const AK = m$action.createAktion({ M, model, matFor, KIT, emit: (...a) => emit(...a), glow: (...a) => glow(...a), camS }); let mitfahrer = [];
   const LB = m$leben.createLeben({ KIT, matFor, AK, emit: (...a) => emit(...a), glow: (...a) => glow(...a), camS, vor: g => gl.compile(g, cam, scene) });
   const TB = m$teile_bild.createTeileBild({ model, emit: (...a) => emit(...a), glow: (...a) => glow(...a), wolke: AK.wolke, wassertuch: th => waterMat(th, true), camS }); // Bauteile ab Kapitel 3
@@ -9524,8 +9719,8 @@ function createRenderer(canvas) {
     for (const d of track.deco) if (d.t === 'legs') for (let x = .4; x < d.w; x += 1.7) for (const z of [-1.7, .95]) B.add('stuetze', M(d.x + x, d.y + d.h, z, .2, d.h + .4, .2));
     for (const d of track.dyn) if (d.t === 'seesaw') B.add('wippbock', M(d.x, d.gy + d.h / 2 - .02, 0, 1, d.h * 1.02, 1)); else if (d.t === 'rope') for (const [x, y] of [[d.x1 - .1, d.y1], [d.x2 + .1, d.y2]]) for (const z of [-2.08, 1.28]) B.add('pfosten', M(x, y, z));
     const flags = track.checkpoints.map(c => { B.add('wegpfahl', M(c.x, c.y, -1.75)); const m = new v$vendor_three_min_js.MeshLambertMaterial({ color: '#f6bd16', vertexColors: true }), f = model('wegschild', { signal: m }); f.position.set(c.x, c.y, -1.75); f.userData.mat = m; g.add(f); return f; });
-    const F = track.finish; if (!track.ohneZiel) { B.add('zielbogen', M(F.x, F.y, 0)); B.add('station', M(F.x + 6.6, F.y, -5.9)); B.add('laterne', M(F.x + 1.4, F.y, -2.5)); } const laternen = laternenBauen(B, track, g); AK.bauen(B, track, g, th); m$umgebung.umgebungBauen(track, land, th, g, B, M); B.build(g, { cast: true });
-    if (!track.ohneZiel) { const c = document.createElement('canvas'); c.width = 512; c.height = 90; const x = c.getContext('2d'); x.fillStyle = '#fbf6e8'; x.fillRect(0, 0, 512, 90); x.strokeStyle = '#d3222a'; x.lineWidth = 8; x.strokeRect(6, 6, 500, 78); x.fillStyle = '#1c1a17'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '800 62px BC, sans-serif'; x.fillText(track.id % 6 === 5 ? track.name : m$tracks.REGIONS[track.region].name, 256, 49, 470); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; const q = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(3, .53), new v$vendor_three_min_js.MeshLambertMaterial({ map: t })); q.position.set(F.x + 5.8, F.y + 3.03, -5.9 + 2.78); q.userData.map = t; g.add(q); }
+    const F = track.finish, station = !track.ohneZiel && m$zielbild.zielBauen(track, { B, M, g, KIT, glow, quer: n => m$querbild.querDing(n, matFor), hoch: () => -.08 }); if (station) B.add('station', M(F.x + 6.6, F.y, -5.9)); if (!track.ohneZiel) B.add('laterne', M(F.x + 1.4, F.y, -2.5)); const laternen = laternenBauen(B, track, g); AK.bauen(B, track, g, th); m$umgebung.umgebungBauen(track, land, th, g, B, M); B.build(g, { cast: true });
+    if (station) { const c = document.createElement('canvas'); c.width = 512; c.height = 90; const x = c.getContext('2d'); x.fillStyle = '#fbf6e8'; x.fillRect(0, 0, 512, 90); x.strokeStyle = '#d3222a'; x.lineWidth = 8; x.strokeRect(6, 6, 500, 78); x.fillStyle = '#1c1a17'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '800 62px BC, sans-serif'; x.fillText(track.id % 6 === 5 ? track.name : m$tracks.REGIONS[track.region].name, 256, 49, 470); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; const q = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(3, .53), new v$vendor_three_min_js.MeshLambertMaterial({ map: t })); q.position.set(F.x + 5.8, F.y + 3.03, -5.9 + 2.78); q.userData.map = t; g.add(q); }
     // Halme: Kante vorn, Rand hinten, wenige neben der Spur
     const H = Batch(); for (let x = -13; x < F.x + 20; x += .2 + r() * .2) { if (inPit(x) || inPit(x + .15) || inPit(x - .15)) continue; const y = land.groundAt(x); if (Math.abs(land.groundAt(x + .2) - y) > .16) continue; if (track.ground.some(q => q.ice && x > q.pts[0].x && x < q.pts[q.pts.length - 1].x)) continue; const k = r(), z = k < .42 ? 2.12 + r() * .2 : k < .9 ? -2.3 - r() * 1.1 : (r() < .5 ? 1.35 : -1.5) + r() * .5; if (z < 2 && m$bauten.amBau(track, x, .2) || m$sonnenbild.drin(track, x) || m$umgebung.offen(track, th, x, .12)) continue; const s = (.55 + r() * .75) * (z > 1.8 ? .8 : 1); H.add((z > -2 && th.tuftV || th.tuft)[Math.floor(r() * (z > -2 && th.tuftV || th.tuft).length)], M(x, y, z, s, s * (z > 0 ? .7 : 1), s, r() * 6)); if (r() < .16) { const e = th.rand || m$landschaft.LAND[track.land].rand, q = .4 + r() * .35; H.add(e[Math.floor(r() * e.length)], M(x, y - .03, k < .5 ? 2.2 + r() * .15 : -2.7 - r() * .9, q, q, q, r() * 6)); } if (r() < .06) { const q = .1 + r() * .16; H.add(th.rocks[Math.floor(r() * th.rocks.length)], M(x, y + q * .3, z > 0 ? 2 : -2.6 - r() * .6, q, q, q, r() * 6), th.rockC); } } H.build(g);
     const cm = matFor('kristall'); const crystals = track.crystals.map(c => { const m = new v$vendor_three_min_js.Mesh(KIT.kristall[0][0], c.selten ? MATS.kristallSelten ||= Object.assign(cm.clone(), { color: new v$vendor_three_min_js.Color('#ff9ac4'), ...(cm.emissive ? { emissive: new v$vendor_three_min_js.Color('#c02a6a') } : {}) }) : cm); m.position.set(c.x, c.y, 0); const gs = glow(c.selten ? '#ffa3cf' : '#7feaff', c.selten ? 2 : 1.7, .55); m.add(gs); g.add(m); return m; });
@@ -9637,7 +9832,7 @@ function createRenderer(canvas) {
     fahrer(art, v = 1) { bike?.reagiere(art, v); }, // kurze Körperreaktion: 'duck' (v < 0: zur Kamera hin), 'uff', 'jubel', 'blick'
     leben: LB, get fund() { return bike?.fund; }, // angeschraubtes Fundstück (fundbild.js)
     dazu(o) { scene?.add(o); }, geste(i, art) { mitfahrer[i]?.rad.reagiere?.(art); }, aufSchirm(x, y, z) { const q = new v$vendor_three_min_js.Vector3(x, y, z).project(cam); return [(q.x + 1) / 2 * innerWidth, (1 - q.y) / 2 * innerHeight]; }, // für rivalen.js
-    frame(dt, pose, ghostPose, focus, posen, tempo = 0) {
+    frame(dt, pose, ghostPose, focus, posen, tempo = 0) { formatPruefen();
       if (!W) return; W.t += dt; W.sky.material.uniforms.t.value = W.t; for (const q of W.raeder) if (q.userData.glocke) q.rotation.z = m$bauten.glockeSchwingt(q, this.sim, dt); else q.rotation.z -= dt * .4; for (const w of waters) w.uniforms.t.value = W.t; const s = this.sim;
       lebenszeichen(dt, pose, s);
       if (pose) { bike.group.visible = true; bike.update(pose.c, pose.r, pose.f, pose.rd, s?.ragdoll, pose.trick); bike.group.position.z = m$action.tiefe(W.track, pose.c.x, pose.c.y, W.merk); }
@@ -9904,7 +10099,7 @@ Object.defineProperties(m$gegner, { FAHRER: { enumerable: true, get: () => FAHRE
 // Gegner mit eigener Physik: Sie fahren in einer eigenen Welt derselben Strecke, stoßen also nie mit dem Spieler zusammen.
 // Als Fahrplan dient eine aufgezeichnete Fahrt. Kräfte halten sie in der Nähe, Federung, Räder, Brücken und Stürze sind echt.
 
-
+ 
 
 
 const FAHRER = {
@@ -9962,7 +10157,7 @@ function createGegner(track, id, plan, saat, nr = 0, stufe = 0, D = null, K = nu
   for (let i = wege.n - 2; i >= 0; i--) { const dx = Math.max(0, wege.x(i + 1) - wege.x(i)), v1 = mind[i + 1] * Math.max(0, wege.x(Math.min(wege.n - 1, i + 2)) - wege.x(i + 1)) * 12, v0 = dx * 12; if (v0 > .5 && v1 > 0) mind[i] = Math.max(mind[i], Math.min(1, Math.sqrt(Math.max(0, v1 * v1 - 2 * 6 * dx)) / v0)); }
   // rueck: Hier rollt die Aufzeichnung an einem Hang noch einmal zurück, um neu Anlauf zu nehmen. Der Gast nimmt da lieber eine andere
   const rueck = []; if (F.gast) for (let i = 0, fern = -1e9; i < wege.n; i++) { const x = wege.x(i); fern = Math.max(fern, x); if (x < fern - .3 && !rueck.some(q => Math.abs(q - fern) < 3) && !(track.loops || []).some(l => Math.abs(l.x - x) < l.r + 2)) rueck.push(fern); } return { wege, frei, mind, rueck }; };
-  let { wege, frei, mind, rueck } = vermessen(auf ? fahrplan(auf) : plan), gaenge = null; // gaenge: Der Gast wechselt unterwegs zwischen gemächlicher, flotter und schnellster Aufzeichnung, dann passt seine Fahrt zu jedem Tempo
+  let { wege, frei, mind, rueck } = vermessen(auf ? fahrplan(m$zieleinfahrt.passend(auf, track)) : plan), gaenge = null; // gaenge: Der Gast wechselt unterwegs zwischen gemächlicher, flotter und schnellster Aufzeichnung, dann passt seine Fahrt zu jedem Tempo
   // Patzer: Stellen, an denen dieser Fahrer stürzen kann, immer nur auf freier Strecke
   const patzer = []; track.checkpoints.forEach((c, k) => { if (r() < F.patzer * .34 && patzer.length < 2) { const bis = track.checkpoints[k + 1]?.x ?? track.finish.x - 12; const kand = []; for (let i = 0; i < wege.n; i++) if (frei[i] && wege.x(i) > c.x + 7 && wege.x(i) < bis - 6) kand.push(i); if (kand.length) patzer.push(kand[Math.floor(r() * kand.length)] / 12); } });
   if (D) for (const p of D.patzer || []) { let b = -1, d = 9; for (let i = 0; i < wege.n; i++) { const q = Math.abs((wege.x(i) - track.start.x) / track.length - p); if (frei[i] && q < d) { d = q; b = i; } } if (b >= 0) patzer.push(b / 12); }
@@ -10072,7 +10267,7 @@ function createGegner(track, id, plan, saat, nr = 0, stufe = 0, D = null, K = nu
   }
   // Sucht die Aufzeichnung, deren Tempo hier am besten passt, und steigt um, wo beide gleich über den Boden rollen
   function schalten(v) {
-    if (!gaenge) { gaenge = [m$mitfahrer.GEMACH[track.id], m$mitfahrer.FLOTT[track.id]].filter(Boolean).map(fahrplan).concat(plan || []).filter(w => w.x(w.n - 1) > track.finish.x - 5).map(vermessen); gaenge.ruhe = 0; } if (gaenge.length < 2 || e.t > wege.dauer - 1.5 || --gaenge.ruhe > 0) return;
+    if (!gaenge) { gaenge = [m$mitfahrer.GEMACH[track.id], m$mitfahrer.FLOTT[track.id]].filter(Boolean).map(q => fahrplan(m$zieleinfahrt.passend(q, track))).concat(plan || []).filter(w => w.x(w.n - 1) > track.finish.x - 5).map(vermessen); gaenge.ruhe = 0; } if (gaenge.length < 2 || e.t > wege.dauer - 1.5 || --gaenge.ruhe > 0) return;
     const x = wege.an(e.t).x, i = Math.min(wege.n - 1, Math.floor(e.t * 12)), tempo = (w, i) => (w.x(i + 16) - w.x(i)) * .75, passt = (q, g) => Math.abs(Math.log(Math.max(1, v) / Math.max(1, q))) + (g.some(a => a > x - 1 && a < x + 50) ? 5 : 0); if (!frei[i] || mind[i] >= 1) return;
     let best = null, wert = passt(tempo(wege, i), rueck) - .16; for (const g of gaenge) if (g.wege !== wege) { let j = 0; while (j < g.wege.n - 1 && g.wege.x(j + 1) < x) j++; const q = passt(tempo(g.wege, j), g.rueck); if (q < wert && g.frei[j] && g.mind[j] < 1) { const dx = g.wege.x(j + 1) - g.wege.x(j), t = (j + (dx > .02 ? clamp((x - g.wege.x(j)) / dx, 0, 1) : 0)) / 12, a = wege.an(e.t), b = g.wege.an(t); if (b.vx > 1 && Math.abs(a.y - b.y) < .12 && Math.abs(norm(a.a - b.a)) < .2) { best = { g, t, k: a.vx * k / b.vx }; wert = q; } } }
     if (best) { ({ wege, frei, mind, rueck } = best.g); e.t = best.t; k = clamp(best.k, .1, 2); gaenge.ruhe = 6; e.dauer = wege.dauer; }
@@ -10670,8 +10865,8 @@ const effekte = ({ ton, rausch, zw }) => ({
 
 // ===== js/audio.js
 (() => {
-Object.defineProperties(m$audio, { sausen: { enumerable: true, get: () => sausen }, raum: { enumerable: true, get: () => raum }, unlock: { enumerable: true, get: () => unlock }, setVolumes: { enumerable: true, get: () => setVolumes }, stille: { enumerable: true, get: () => stille }, stumm: { enumerable: true, get: () => stumm }, suspend: { enumerable: true, get: () => suspend }, engine: { enumerable: true, get: () => engine }, fahrt: { enumerable: true, get: () => fahrt }, grollen: { enumerable: true, get: () => grollen }, summen: { enumerable: true, get: () => summen }, surren: { enumerable: true, get: () => surren }, umwelt: { enumerable: true, get: () => umwelt }, play: { enumerable: true, get: () => play }, probe: { enumerable: true, get: () => probe }, KLAENGE: { enumerable: true, get: () => KLAENGE }, bereit: { enumerable: true, get: () => bereit }, dazu: { enumerable: true, get: () => dazu }, stimme: { enumerable: true, get: () => stimme }, jubel: { enumerable: true, get: () => jubel } });
-// Alle Klänge entstehen im Gerät: Motor, Umgebung, Untergrund, Effekte live, Stimmen und Jubel vorab gerechnet (stimmen.js). Keine Musik, keine Aufnahmen.
+Object.defineProperties(m$audio, { sausen: { enumerable: true, get: () => sausen }, raum: { enumerable: true, get: () => raum }, unlock: { enumerable: true, get: () => unlock }, setVolumes: { enumerable: true, get: () => setVolumes }, stille: { enumerable: true, get: () => stille }, kanal: { enumerable: true, get: () => kanal }, stumm: { enumerable: true, get: () => stumm }, suspend: { enumerable: true, get: () => suspend }, engine: { enumerable: true, get: () => engine }, fahrt: { enumerable: true, get: () => fahrt }, grollen: { enumerable: true, get: () => grollen }, summen: { enumerable: true, get: () => summen }, surren: { enumerable: true, get: () => surren }, umwelt: { enumerable: true, get: () => umwelt }, play: { enumerable: true, get: () => play }, probe: { enumerable: true, get: () => probe }, KLAENGE: { enumerable: true, get: () => KLAENGE }, bereit: { enumerable: true, get: () => bereit }, dazu: { enumerable: true, get: () => dazu }, stimme: { enumerable: true, get: () => stimme }, jubel: { enumerable: true, get: () => jubel } });
+// Alle Klänge entstehen im Gerät: Motor, Umgebung, Untergrund, Effekte live, Stimmen und Jubel vorab gerechnet (stimmen.js). Die Musik steht in musik.js.
   
 // Grundverhältnis der drei Gruppen: Umgebung, Geräusche beim Fahren und Ereignisse, Motor (gemessen mit probe 'mix')
 const UMW = 1.15, FX = .95, MOT = 1.85, ROLL = .27, FAHRTWIND = .15, STIM = 1.7, JUB = 1;
@@ -10707,6 +10902,7 @@ function start(c) { K = kette(c); N = { weiss: rauschen(c, 2, 'weiss'), rosa: ra
 function setVolumes(v) { vols = { ...vols, ...v }; if (K) { const t = K.c.currentTime; K.umw.gain.setTargetAtTime(vols.umwelt * UMW, t, .05); K.fx.gain.setTargetAtTime(vols.umwelt * FX, t, .05); K.mot.gain.setTargetAtTime(vols.motor * MOT, t, .05); K.stim.gain.setTargetAtTime(vols.umwelt * STIM, t, .05); K.jub.gain.setTargetAtTime(vols.umwelt * JUB, t, .05); } }
 // Umgebungsgeräusche verstummen lassen
 function stille(an) { if (K) K.umw.gain.setTargetAtTime(an ? 0 : vols.umwelt * UMW, K.c.currentTime, an ? .12 : .6); }
+const kanal = () => K && { c: K.c, ein: K.end }; // Anschluss für die Musik, am Verdichter der Fahrgeräusche vorbei, sonst pumpt sie mit dem Motor
 const stumm = () => ac?.state === 'suspended';
 function suspend(on) { if (ac) (on ? ac.suspend() : ac.resume()).catch(() => {}); }
 
@@ -11083,8 +11279,8 @@ function nachtragen() {
 (() => {
 Object.defineProperties(m$titel, { titelkarte: { enumerable: true, get: () => titelkarte } });
 // Titelkarten ab Kapitel 3 (aufgerufen von kapitelkarte in umschwung.js): ein gemaltes Bild hinter dem Namen, dazu ein eigener Klang.
-// Sie laufen neun Sekunden und lassen sich nach 1,2 Sekunden wegtippen.
-
+// Sie laufen gut sechs Sekunden und lassen sich nach 0,8 Sekunden wegtippen.
+ 
 
 const T2 = Math.PI * 2, klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = k => { k = klemm(k); return k * k * (3 - 2 * k); }, zufall = s => () => { s = s * 16807 % 2147483647; return s / 2147483647; };
 // ---------- Klänge ----------
@@ -11169,15 +11365,16 @@ function huhn(px, py, m, w, t) {
   const n = Math.sin(t * 2.2) > .6 ? 3 : 0; x.strokeStyle = '#e39a2e'; x.lineWidth = 3; x.beginPath(); x.moveTo(-4, -12); x.lineTo(-4, 2); x.moveTo(6, -12); x.lineTo(6, 2); x.stroke(); x.fillStyle = '#fffaf0'; x.beginPath(); x.moveTo(30, -44); x.quadraticCurveTo(38, -18, 12, -11); x.quadraticCurveTo(-18, -8, -20, -32); x.quadraticCurveTo(-21, -46, -17, -54 + n); x.lineTo(-7, -50 + n); x.quadraticCurveTo(-4, -34, 10, -33); x.quadraticCurveTo(24, -33, 30, -44); x.fill(); x.fillStyle = '#e6d9bd'; x.beginPath(); x.ellipse(9, -24, 11, 7, -.25, 0, 7); x.fill();
   x.fillStyle = '#fffaf0'; x.beginPath(); x.arc(-14, -54 + n, 8.5, 0, 7); x.fill(); x.fillStyle = '#d3302a'; for (const [a, b] of [[-18, -62], [-13, -64], [-8, -61]]) { x.beginPath(); x.arc(a, b + n, 3.6, 0, 7); x.fill(); } x.beginPath(); x.ellipse(-20, -47 + n, 2.4, 4.2, 0, 0, 7); x.fill(); x.fillStyle = '#f0a52c'; x.beginPath(); x.moveTo(-21, -57 + n); x.lineTo(-31, -53 + n); x.lineTo(-21, -51 + n); x.fill(); x.fillStyle = '#1b1b1b'; x.beginPath(); x.arc(-17, -56 + n, 1.7, 0, 7); x.fill(); x.restore();
 }
+const TEMPO = 1.4; // die Karten sind auf neun Sekunden gemalt, laufen aber in gut sechs
 const NAME = { 3: 'Der See ist weg', 4: 'Das Werk', 5: 'Gegenwind', 6: 'Land unter', 7: 'Die Sonnenseite' };
 function titelkarte(ui, fertig, { nr }) {
-  const B = BILD[nr], o = document.createElement('div'); o.className = `kapitel bunt ${B.hell ? 'hell' : ''} ${B.einrasten ? 'rast' : ''} ${B.schatten ? 'schat' : ''}`; o.style.setProperty('--f', B.farbe); o.innerHTML = `<canvas></canvas><div class="kn"><small>${B.zeile || 'Kapitel ' + nr}</small><h1><img src="./img/logo-${B.logo || nr}.webp" alt="Trialmasters: ${B.name || NAME[nr]}" width="1520" height="755" draggable="false"></h1></div><span>Tippen für weiter</span>`; ui.append(o);
+  const B = BILD[nr], o = document.createElement('div'); o.className = `kapitel bunt ${B.hell ? 'hell' : ''} ${B.einrasten ? 'rast' : ''} ${B.schatten ? 'schat' : ''}`; o.style.setProperty('--f', B.farbe); o.innerHTML = `<canvas></canvas><div class="kn"><small>${B.zeile || 'Kapitel ' + nr}</small><h1><img src="./img/logo-${B.logo || nr}.webp" alt="Trialmasters: ${B.name || NAME[nr]}" width="1520" height="755" draggable="false"></h1></div>${m$story.ZIEL[nr] ? `<p class="kz"><b>Dein Ziel:</b> ${m$story.ZIEL[nr]}</p>` : ''}<span>Tippen für weiter</span>`; ui.append(o);
   const cv = o.querySelector('canvas'), img = o.querySelector('img'), d = Math.min(1.5, devicePixelRatio || 1), S = B.bauen(), P = [...B.spaeter || []], c = cv.getContext('2d'); let raf = 0, t0 = 0, aus = false, schlag = B.takt?.[0];
   const mass = () => { const b = o.clientWidth, h = o.clientHeight; cv.width = b * d; cv.height = h * d; c.setTransform(d, 0, 0, d, 0, 0); const r = img.getBoundingClientRect(), q = o.getBoundingClientRect(); S.R = { x: r.left - q.left, y: r.top - q.top, b: r.width, h: r.height }; }; mass(); img.addEventListener('load', mass); addEventListener('resize', mass);
   for (const k of B.klang) m$audio.play(k);
   const ende = () => { if (aus) return; aus = true; o.classList.add('weg'); setTimeout(() => { cancelAnimationFrame(raf); removeEventListener('resize', mass); fertig(); }, 650); };
-  const bild = now => { raf = requestAnimationFrame(bild); t0 ||= now; const t = (now - t0) / 1000; x = c; W = o.clientWidth; H = o.clientHeight; E = Math.max(W, H) / 1000; B.malen(S, t, img); while (P.length && t > P[0][0]) m$audio.play(P.shift()[1]); if (B.takt && t > schlag && t < 7.6) { schlag += B.takt[1]; m$audio.play(B.takt[2]); } if (t > (B.dauer || 9)) ende(); };
-  raf = requestAnimationFrame(bild); o.addEventListener('click', e => { e.stopPropagation(); if (t0 && performance.now() - t0 > 1200) ende(); });
+  const bild = now => { raf = requestAnimationFrame(bild); t0 ||= now; const t = (now - t0) / 1000 * TEMPO; x = c; W = o.clientWidth; H = o.clientHeight; E = Math.max(W, H) / 1000; B.malen(S, t, img); while (P.length && t > P[0][0]) m$audio.play(P.shift()[1]); if (B.takt && t > schlag && t < 7.6) { schlag += B.takt[1]; m$audio.play(B.takt[2]); } if (t > (B.dauer || 9)) ende(); };
+  raf = requestAnimationFrame(bild); o.addEventListener('click', e => { e.stopPropagation(); if (t0 && performance.now() - t0 > 800) ende(); });
 }
 })();
 
@@ -11185,7 +11382,7 @@ function titelkarte(ui, fertig, { nr }) {
 (() => {
 Object.defineProperties(m$umschwung, { kapitelkarte: { enumerable: true, get: () => kapitelkarte }, umschwung: { enumerable: true, get: () => umschwung } });
 // Der Umschwung nach dem Lichterfest: Station für Station geht im Tal das Licht aus. Rund sieben Sekunden, ohne Text, antippbar.
- 
+  
 
 const HAUS = '<svg viewBox="0 0 120 96" aria-hidden="true"><path d="M8 40 60 10l52 30v8H8z" fill="#1a2229"/><path d="M16 46h88v46H16z" fill="#26313a"/><g class="fe"><path d="M26 56h16v14H26zM52 56h16v14H52zM78 56h16v14H78z"/></g><path d="M50 76h20v16H50z" fill="#141a20"/><circle cx="60" cy="31" r="8" fill="none" stroke="#3b4954" stroke-width="4"/></svg>';
 const GONDEL = '<svg viewBox="0 0 60 74" aria-hidden="true"><path d="M18 4h24v5H18zM28 8q6 10 2 20h-4q4-10-1-20z" fill="#22282d"/><rect x="3" y="27" width="54" height="44" rx="8" fill="#c9242b"/><path class="fe" d="M8 34h13v16H8zM23.500 34h13v16h-13zM39 34h13v16H39z"/><path d="M3 54h54v5H3zM1 25h58v5H1z" fill="#fbf4e2"/></svg>';
@@ -11196,8 +11393,8 @@ const AUS = [1.75, 2.2, 2.65, 3.1, 4.0], ENDE = 7.4;
 // o: { nr } ab Kapitel 3, dort bekommt jedes Kapitel sein eigenes Bild (titel.js)
 function kapitelkarte(ui, fertig, wahl) {
   if (wahl) return m$titel.titelkarte(ui, fertig, wahl);
-  const o = document.createElement('div'); o.className = 'kapitel'; o.innerHTML = `<div class="rauch"><i></i><i></i><i></i></div><em></em><div class="kn"><small>Kapitel 2</small><h1><img src="./img/logo-2.webp" alt="Trialmasters: Der Gast" width="1520" height="775" draggable="false"></h1></div><span>Tippen für weiter</span>`; ui.append(o);
-  m$audio.play('mystik'); const t0 = performance.now(); let aus = false; const ende = () => { if (aus) return; aus = true; o.classList.add('weg'); setTimeout(fertig, 650); }; o.addEventListener('click', e => { e.stopPropagation(); if (performance.now() - t0 > 1200) ende(); }); setTimeout(ende, 9000);
+  const o = document.createElement('div'); o.className = 'kapitel'; o.innerHTML = `<div class="rauch"><i></i><i></i><i></i></div><em></em><div class="kn"><small>Kapitel 2</small><h1><img src="./img/logo-2.webp" alt="Trialmasters: Der Gast" width="1520" height="775" draggable="false"></h1></div><p class="kz"><b>Dein Ziel:</b> ${m$story.ZIEL[2]}</p><span>Tippen für weiter</span>`; ui.append(o);
+  m$audio.play('mystik'); const t0 = performance.now(); let aus = false; const ende = () => { if (aus) return; aus = true; o.classList.add('weg'); setTimeout(fertig, 650); }; o.addEventListener('click', e => { e.stopPropagation(); if (performance.now() - t0 > 800) ende(); }); setTimeout(ende, 6800);
 }
 function umschwung(ui, fertig) {
   new Image().src = './img/logo-2.webp'; // gleich gebraucht: Titelkarte von Kapitel 2
@@ -11237,35 +11434,35 @@ Object.defineProperties(m$zusatz, { BRIEFE: { enumerable: true, get: () => BRIEF
 const BRIEFE = [
   {
     id: 'anschrift', after: 1, who: 'bruno', title: 'Für die Posttasche',
-    text: 'Falls du Konrad triffst, {n}, gib ihm den Brief persönlich. Letztes Jahr hab ich die Einladung an die Station geschickt. Da hat er sie ordentlich ausgehängt und ist zu Hause geblieben.',
+    text: 'Gib Konrad die Einladung bitte selbst in die Hand, {n}. Letztes Jahr hab ich sie an die Station geschickt. Da dachte er, sie ist für alle, hat sie ausgehängt und ist zu Hause geblieben.',
   },
   {
     id: 'rand', after: 4, who: 'mila', title: 'Unten links',
     text: 'Ich sollte für die Schule ein Tier in Bewegung fotografieren. Die Kuh hat sich den ganzen Vormittag nicht gerührt. Unten links fliegst du durchs Bild. Ich geb’s jetzt so ab.',
   },
   {
-    id: 'breite', after: 8, who: 'rosa', title: 'Eine Frage an den Wirt',
-    text: 'Bruno, fünfzig Zentimeter pro Gast hast du gesagt. Ich hab dich beim Knödelessen vermessen. Mit Ellbogen kommst du auf zweiundachtzig. Was davon soll ich weglassen?',
+    id: 'film1', after: 5, who: 'mila', title: 'Milas Film: das erste Rad',
+    text: 'Was bisher geschah: Unsere Seilbahn steht still, weil jemand alle fünf Räder ausgebaut hat. Das erste hast du gefunden. Alle Spuren führen zu Vera. Aber stimmt das auch? Rosa im Sägewerk weiß vielleicht mehr.',
   },
   {
-    id: 'eckplatz', after: 10, who: 'bruno', title: 'An die Tischlerei',
-    text: 'Liebe Rosa, setz mich ans Eck. Dann ragt ein Ellbogen in den Gang. Auf der Seite trag ich sowieso die Teller vorbei.',
+    id: 'film2', after: 11, who: 'mila', title: 'Milas Film: Konrad war’s',
+    text: 'Was bisher geschah: Vera hat nur geliefert. Konrad Kauz hat die Räder ausgebaut, der Wärter der Seilbahn! Zwei haben wir wieder. Jetzt müssen wir herausfinden, warum er das gemacht hat.',
   },
   {
-    id: 'legende', after: 13, who: 'selma', title: 'Zeichenerklärung',
-    text: 'Auf der neuen Karte steht ein kleines Dreieck für einen Gipfel. Das große Dreieck am Bröckelsteg hat Bruno eingezeichnet. Dort gibt es angeblich den besten Nusskuchen der Grube. Ich prüfe das.',
+    id: 'film3', after: 17, who: 'mila', title: 'Milas Film: kein Dieb',
+    text: 'Was bisher geschah: Konrad wollte uns nur beschützen. Das Seil der Bahn ist kaputt, und keiner hat ihm geglaubt. Drei Räder haben wir. Jetzt brauchen wir ein neues Seil. Im Lagerbuch am Eissee steht, wo eins liegt.',
   },
   {
     id: 'aushang', after: 17, who: 'vera', title: 'Berichtigung',
-    text: 'An allen fünf Stationen hängt jetzt mein Aushang über Konrad. Den unten hab ich zweimal geschrieben. Beim ersten konnte man vom Weg aus meinen Namen nicht lesen.',
+    text: 'An allen fünf Stationen hängt jetzt ein Zettel von mir: „Konrad Kauz ist kein Dieb. Ich hab mich geirrt. Vera Blitz.“ Den Namen hab ich extra groß geschrieben.',
   },
   {
     id: 'platz', after: 20, who: 'pit', title: 'Suche Aushilfe',
-    text: 'Eine Tuba ist frei für genau einen Walzer. Die tiefen Stellen hab ich eingekreist. Wer den Rest auslässt, kriegt von mir einen Fensterplatz bei der nächsten Probe.',
+    text: 'Wer kann beim Lichterfest meine Tuba spielen, genau einen Walzer lang? Ich würd gern auch mal tanzen. Die tiefen Stellen hab ich eingekreist.',
   },
   {
-    id: 'hirsch', after: 23, who: 'selma', title: 'Standortwechsel',
-    text: 'Meine Karte hängt. Den Hirsch wollte Bruno erst in die Küche hängen. Jetzt trägt er im Flur die Motorradhelme. Auch deinen, wenn du magst.',
+    id: 'film4', after: 23, who: 'mila', title: 'Milas Film: das Seil',
+    text: 'Was bisher geschah: Das neue Seil liegt unter der Musikbühne oben am Gipfelgrat. Vier Räder haben wir. Wenn das Seil drauf ist und das fünfte Rad sitzt, fährt die Bahn. Dann feiern wir alle zusammen!',
   },
   {
     id: 'tasche', after: 27, who: 'hedi', title: 'Motor an',
@@ -11274,6 +11471,10 @@ const BRIEFE = [
   {
     id: 'antwort', after: 29, who: 'kauz', title: 'An {n}, persönlich',
     text: 'Nächsten Sonntag fahr ich die erste Runde mit der Bahn. Wenn du vorn bei mir sitzen willst, klopf zweimal an die Scheibe. Ich hab schon einen zweiten Becher hier. Konrad',
+  },
+  {
+    id: 'film6', after: 35, who: 'mila', title: 'Milas Film: der Gast',
+    text: 'Was bisher geschah: Beim Lichterfest saß ein Fremder mit schwarzem Helm am Tisch. Er will unser Tal haben und hat alle Lichter ausgemacht. Du fährst seinem roten Rücklicht nach. Die erste von fünf Lampen brennt wieder.',
   },
 ];
 
@@ -11312,13 +11513,13 @@ const RIVALEN2 = {
 // kette: wer sich in der Staffel ablöst, Wechsel an den Kontrollpunkten. fahnen: Fahnen statt Laternen. tipp: statt des Tipps zur Regel. kurz: was er in der Pause tut
 const DUELLE2 = [
   { id: 'resi3', wer: 'resi', nach: 38, vor: ['resi1'], strecke: 38, regel: 'jagen', titel: 'Finderlohn', satz: 'Resi fährt drei Sekunden vor dir los, mit vollem Anhänger. Hol sie ein.', taler: 380, revanche: 1, ziel: [1.22, 1.17, 1.11] },
-  { id: 'toni3', wer: 'toni', nach: 43, vor: ['toni1'], strecke: 43, regel: 'sprint', titel: 'Rolltreppe', satz: 'Wer zuerst im Ziel ist, gewinnt. Die Bänder laufen für beide gleich.', taler: 400, revanche: 1, ziel: [1.22, 1.17, 1.11] },
-  { id: 'leni3', wer: 'leni', nach: 50, vor: ['leni1'], strecke: 50, regel: 'luft', titel: 'Mit Schal', satz: 'Wer länger in der Luft ist, gewinnt. Eine Sekunde schenkt sie dir, wegen dem Schal.', taler: 430, revanche: 1, gabe: 1, hopp: 0, ziel: [1.25, 1.2, 1.15] },
-  { id: 'xaver3', wer: 'xaver', nach: 51, vor: ['xaver1'], strecke: 51, regel: 'federn', titel: 'Hm.', satz: 'Jeder Sturz kostet eine Feder. Xaver stürzt nie. Sei vor ihm da, mit einer Feder.', taler: 430, revanche: 1, ziel: [1.2, 1.15, 1.1], tipp: 'Tipp: Xaver ist langsam. Ein Sturz ist erlaubt, der zweite kostet die letzte Feder.' },
-  { id: 'gast3', wer: 'gast', nach: 57, vor: ['gast1'], strecke: 57, regel: 'kaffee', titel: 'Pause am Schild', satz: 'Er fährt weit voraus und liest unterwegs alle Schilder. Komm vor ihm an.', taler: 480, revanche: 1, ziel: [1.2, 1.15, 1.09], kurz: 'Er liest ein Schild', tipp: 'Tipp: Lass dich vom großen Abstand nicht ärgern. Vor dem Schild holst du alles auf.' },
+  { id: 'toni3', wer: 'toni', nach: 43, vor: ['toni1'], strecke: 43, regel: 'sprint', titel: 'Rolltreppe', satz: 'Wer zuerst im Ziel ist, gewinnt. Die Bänder laufen für beide gleich.', taler: 400, revanche: 1, ziel: [1.27, 1.22, 1.16] },
+  { id: 'leni3', wer: 'leni', nach: 50, vor: ['leni1'], strecke: 50, regel: 'luft', titel: 'Mit Schal', satz: 'Wer länger in der Luft ist, gewinnt. Eine Sekunde schenkt sie dir, wegen dem Schal.', taler: 430, revanche: 1, gabe: 1, hopp: 2, ziel: [1.25, 1.2, 1.15] },
+  { id: 'xaver3', wer: 'xaver', nach: 51, vor: ['xaver1'], strecke: 51, regel: 'federn', federn: 3, titel: 'Hm.', satz: 'Jeder Sturz kostet eine Feder. Xaver stürzt nie. Sei vor ihm da, mit einer Feder.', taler: 430, revanche: 1, ziel: [1.36, 1.32, 1.27], tipp: 'Tipp: Xaver ist langsam. Zwei Stürze sind erlaubt, der dritte kostet die letzte Feder.' },
+  { id: 'gast3', wer: 'gast', nach: 57, vor: ['gast1'], strecke: 57, regel: 'kaffee', rast: 9, titel: 'Pause am Schild', satz: 'Er fährt weit voraus und liest unterwegs alle Schilder. Komm vor ihm an.', taler: 480, revanche: 1, ziel: [1.2, 1.15, 1.09], kurz: 'Er liest ein Schild', tipp: 'Tipp: Lass dich vom großen Abstand nicht ärgern. Vor dem Schild holst du alles auf.' },
   { id: 'alle1', wer: 'toni', nach: 58, vor: ['toni1', 'resi1', 'xaver1', 'leni1'], strecke: 58, regel: 'staffel', kette: ['toni', 'resi', 'xaver', 'leni'], titel: 'Vier gegen einen', satz: 'Toni, Resi, Xaver und Leni wechseln sich ab. Sei vor Leni im Ziel.', taler: 550, revanche: 1, ziel: [1.2, 1.15, 1.09], tipp: 'Tipp: Bei jedem Wechsel stehen sie kurz. Da kommst du vorbei.' },
-  { id: 'val1', wer: 'valentina', nach: 64, strecke: 64, regel: 'sprint', titel: 'Der erste Gegner', satz: 'Wer zuerst im Ziel ist, gewinnt.', taler: 460, ziel: [1.24, 1.18, 1.1] },
-  { id: 'ott1', wer: 'ottilie', nach: 67, strecke: 67, regel: 'gejagt', titel: 'Ottilie kommt', satz: 'Du fährst zuerst los. Bleib bis ins Ziel vor Ottilie.', taler: 460, ziel: [1.26, 1.2, 1.12], tipp: 'Tipp: Ottilie ist langsam, aber sie hält nicht an. Lieber ruhig fahren als stürzen.' },
+  { id: 'val1', wer: 'valentina', nach: 64, strecke: 64, regel: 'sprint', titel: 'Der erste Gegner', satz: 'Wer zuerst im Ziel ist, gewinnt.', taler: 460, ziel: [1.17, 1.10, 1.06] },
+  { id: 'ott1', wer: 'ottilie', nach: 67, strecke: 67, regel: 'gejagt', titel: 'Ottilie kommt', satz: 'Du fährst zuerst los. Bleib bis ins Ziel vor Ottilie.', taler: 460, ziel: [1.17, 1.10, 1.05], tipp: 'Tipp: Ottilie ist langsam, aber sie hält nicht an. Lieber ruhig fahren als stürzen.' },
   { id: 'val2', wer: 'valentina', nach: 71, vor: ['val1'], strecke: 71, regel: 'laternen', fahnen: 1, titel: 'Drei Fahnen', satz: 'Bist du zuerst an einer Fahne, gehört sie dir. Zwei von drei gewinnen.', taler: 520, revanche: 1, ziel: [1.32, 1.26, 1.18], tipp: 'Tipp: Zwei Fahnen reichen. Die erste holt, wer schnell wegkommt.' },
 ];
 const SZENEN2 = {
@@ -11415,7 +11616,7 @@ Object.defineProperties(m$rivalen, { VIERER: { enumerable: true, get: () => VIER
 
  
 
-
+ 
 
  // Kapitel 3 bis 7
 
@@ -11447,17 +11648,17 @@ const RENNER = { name: 'Hedis Rennmaschine', text: 'Tank, Höcker und Auspuff vo
 // satz: die Regel in einem Satz. ziel: Zielzeit der Rivalen im Verhältnis zur eigenen Bestzeit, je nach Medaille auf der Strecke (Bronze, Silber, Gold)
 const DUELLE = [
   { id: 'toni1', wer: 'toni', nach: 2, strecke: 0, regel: 'sprint', titel: 'Der richtige Postbote', satz: 'Wer zuerst im Ziel ist, gewinnt.', taler: 200, ziel: [1.30, 1.24, 1.16] },
-  { id: 'resi1', wer: 'resi', nach: 5, strecke: 4, regel: 'jagen', titel: 'Drei Sekunden für Resi', satz: 'Resi fährt drei Sekunden vor dir los. Hol sie ein.', taler: 220, ziel: [1.40, 1.34, 1.26] },
-  { id: 'xaver1', wer: 'xaver', nach: 8, strecke: 7, regel: 'gejagt', titel: 'Er holt dich schon', satz: 'Du fährst zuerst los. Bleib bis ins Ziel vor Xaver.', taler: 240, ziel: [1.26, 1.22, 1.15] },
+  { id: 'resi1', wer: 'resi', nach: 5, strecke: 4, regel: 'jagen', titel: 'Drei Sekunden für Resi', satz: 'Resi fährt drei Sekunden vor dir los. Hol sie ein.', taler: 220, ziel: [1.25, 1.17, 1.09] },
+  { id: 'xaver1', wer: 'xaver', nach: 8, strecke: 7, regel: 'gejagt', titel: 'Er holt dich schon', satz: 'Du fährst zuerst los. Bleib bis ins Ziel vor Xaver.', taler: 240, ziel: [1.25, 1.18, 1.12] },
   { id: 'toni2', wer: 'toni', nach: 12, vor: ['toni1', 'resi1'], strecke: 12, regel: 'staffel', titel: 'Zwei gegen einen', satz: 'Erst fährt Toni, ab der Hälfte Resi. Sei vor Resi im Ziel.', taler: 260, revanche: 1, ziel: [1.27, 1.21, 1.15] },
   { id: 'leni1', wer: 'leni', nach: 15, strecke: 15, regel: 'luft', titel: 'Fliegen', satz: 'Wer länger in der Luft ist, gewinnt. Alle Sprünge zählen zusammen, nach einem Sturz nur die bis zum Kontrollpunkt.', taler: 280, ziel: [1.3, 1.25, 1.2] },
-  { id: 'vera1', wer: 'vera', nach: 18, strecke: 18, regel: 'federn', titel: 'Zwei Federn', satz: 'Jeder Sturz kostet eine Feder. Wer keine mehr hat, hat verloren.', taler: 300, ziel: [1.25, 1.2, 1.14] },
+  { id: 'vera1', wer: 'vera', nach: 18, strecke: 18, regel: 'federn', titel: 'Zwei Federn', satz: 'Jeder Sturz kostet eine Feder. Wer keine mehr hat, hat verloren.', taler: 300, ziel: [1.17, 1.10, 1.05] },
   { id: 'resi2', wer: 'resi', nach: 20, vor: ['resi1'], strecke: 20, regel: 'kaffee', titel: 'Kaffeepause', satz: 'Resi fährt weit voraus und macht unterwegs Pause. Komm vor ihr an.', taler: 300, revanche: 1, ziel: [1.3, 1.25, 1.19] },
   { id: 'xaver2', wer: 'xaver', nach: 22, vor: ['xaver1'], strecke: 22, regel: 'suppe', titel: 'Zwei Töpfe Suppe', satz: 'Jeder hat sechs Löffel im Topf. Wer mehr ins Ziel bringt, gewinnt.', taler: 320, revanche: 1, ziel: [1.35, 1.3, 1.25] },
   { id: 'vera2', wer: 'vera', nach: 25, vor: ['vera1'], strecke: 24, regel: 'tausch', titel: 'Getauscht', satz: 'Du fährst Veras Falken, sie fährt deins. Wer zuerst im Ziel ist, gewinnt.', taler: 340, revanche: 1, ziel: [1.2, 1.15, 1.09] },
   { id: 'leni2', wer: 'leni', nach: 27, vor: ['leni1'], strecke: 19, regel: 'salto', titel: 'Fliegen, mit Drehen', satz: 'Wer mehr Saltos landet, gewinnt. Bei Gleichstand du.', taler: 360, revanche: 1, ziel: [1.3, 1.25, 1.2] },
   { id: 'hedi1', wer: 'hedi', nach: 28, strecke: 27, regel: 'murmel', titel: 'Zweimal Murmel', satz: 'Beide auf der Murmel, keine Power-Ups. Wer zuerst im Ziel ist, gewinnt.', taler: 400, ziel: [1.49, 1.45, 1.4] },
-  { id: 'gast1', wer: 'gast', nach: 33, strecke: 33, regel: 'laternen', titel: 'Drei Laternen', satz: 'Bist du zuerst an einer Laterne, geht sie an. Zwei von drei gewinnen.', taler: 450, ziel: [1.24, 1.19, 1.13] },
+  { id: 'gast1', wer: 'gast', nach: 33, strecke: 33, regel: 'laternen', titel: 'Drei Laternen', satz: 'Bist du zuerst an einer Laterne, geht sie an. Zwei von drei gewinnen.', taler: 450, ziel: [1.18, 1.12, 1.06] },
   { id: 'gast2', wer: 'gast', nach: 35, vor: ['gast1'], strecke: 31, regel: 'dran', titel: 'Nicht aus den Augen', satz: 'Bleib an seinem Licht dran. Ist er zu lange zu weit weg, ist er fort.', taler: 450, revanche: 1, ziel: [1.2, 1.15, 1.09] },
   { id: 'hedi2', wer: 'hedi', nach: 28, vor: ['voll'], strecke: 5, regel: 'umgekehrt', titel: 'Vorsprung ist nur höflich', satz: 'Du hast die Rennmaschine, Hedi die Murmel und einen großen Vorsprung. Hol sie ein.', taler: 500, revanche: 1, ziel: [1.2, 1.15, 1.08] },
   ...m$rivalen2.DUELLE2,
@@ -11667,13 +11868,15 @@ const ruhig = () => m$save.save.stats.runs > (m$save.save.duell._?.r ?? -1);
 function gezeigt(f) { m$save.save.duell._ = { r: m$save.save.stats.runs }; if (f.faden === 'voll') m$save.save.teile.renner = 1; m$save.store(); }
 
 // ---------- Ablauf ----------
-const zeitVon = i => m$save.save.tracks[i]?.time || 0;
+const KNAPP = .13, zeitVon = i => m$save.save.tracks[i]?.time || 0;
 // Beginnt ein Duell. o: { zeit: eigene Bestzeit, medaille, verloren, saat, rad } nur für Prüfungen, sonst aus dem Spielstand
 function createDuell(id, track, o = {}) {
-  const d = duellVon(id), wer = d.wer, regel = d.regel, saat = o.saat ?? Math.floor(Math.random() * 1e6), rec = m$mitfahrer.FLOTT[d.strecke], plan = m$gegner.fahrplan(rec), verloren = o.verloren ?? st(id).v ?? 0, med = o.medaille ?? (m$save.save.tracks[d.strecke]?.medal || 1), best = (o.zeit ?? zeitVon(d.strecke)) || plan.dauer * 1.45;
-  const Z = Math.max(plan.dauer * 1.02, best * (d.ziel[klemm(med, 1, 3) - 1] + .06 * Math.min(6, verloren))), x0 = track.start.x, L = track.length, anteil = x => klemm((x - x0) / L, 0, 1), eigenes = { ding: RIVALEN[wer].ding };
+  const d = duellVon(id), wer = d.wer, regel = d.regel, saat = o.saat ?? Math.floor(Math.random() * 1e6), rec = m$mitfahrer.FLOTT[d.strecke], plan = m$gegner.fahrplan(m$zieleinfahrt.passend(rec, track)), pleiten = o.verloren ?? st(id).v ?? 0, verloren = Math.max(0, pleiten - 1), med = o.medaille ?? (m$save.save.tracks[d.strecke]?.medal || 1), best = (o.zeit ?? zeitVon(d.strecke)) || plan.dauer * 1.45;
+  // Ein Teil fürs Motorrad soll man sich verdienen: Der Rivale fährt knapp hinter der eigenen Bestzeit (KNAPP weniger Luft als in der Liste) und nie langsamer als ein ordentlicher Lauf,
+  // auch wenn die eigene Zeit noch schlecht ist. Erst nach der zweiten Niederlage wird er Stück für Stück gemütlicher
+  const Z = Math.max(plan.dauer * .84, Math.min(best * (Math.max(.94, d.ziel[klemm(med, 1, 3) - 1] - KNAPP) + .05 * Math.min(8, verloren)), plan.dauer * ((regel === 'murmel' ? 1.85 : id === 'xaver1' ? 1.75 : 1.6) + .1 * pleiten))), x0 = track.start.x, L = track.length, anteil = x => klemm((x - x0) / L, 0, 1), eigenes = { ding: RIVALEN[wer].ding };
   let rnd = saat; const zufall = () => (rnd = (rnd * 16807 + 11) % 2147483647) / 2147483647; for (let i = 0; i < 4; i++) zufall();
-  const D = { d, id, wer, regel, track, gegner: [], blase: null, aus: false, sieg: null, uhr: 0, warte: 0, zaehlt: 0, luft: 0, saltos: 0, stuerze: 0, federn: [2, 2], suppe: [6, 6], licht: 1, laternen: [], ansage: [], keineBoni: regel === 'murmel', spieler: null, gabe: 0, vorn: null, gesten: [] };
+  const D = { d, id, wer, regel, track, gegner: [], blase: null, aus: false, sieg: null, uhr: 0, warte: 0, zaehlt: 0, luft: 0, saltos: 0, stuerze: 0, federn: [d.federn ? d.federn + (pleiten > 2) : 2, 2], suppe: [6, 6], licht: 1, laternen: [], ansage: [], keineBoni: regel === 'murmel', spieler: null, gabe: 0, vorn: null, gesten: [] };
   // Das eigene Motorrad im Duell
   if (regel === 'murmel') D.spieler = { bike: 'murmel', up: m$save.save.up.murmel || {} }; if (regel === 'tausch') D.spieler = { bike: 'falke', up: { motor: 3, reifen: 3, fahrwerk: 3, balance: 3 }, look: { paint: 'gelb', teile: ['blitz'], kleid: '' } }; if (regel === 'umgekehrt') D.spieler = { look: { kleid: 'renner' } }; if (regel === 'suppe') D.spieler = { look: { teile: ['topf'] } };
   // ---- Prognose: Wie lange braucht der Spieler wohl? Danach richtet sich, wer am Ende vorn ist
@@ -11693,15 +11896,15 @@ function createDuell(id, track, o = {}) {
   const neu = (w, nr, opt) => { const g = m$gegner.createGegner(track, w, plan, saat + nr * 31, nr, 0, { lauf: LAUF[w], weg: 1.9, lahm: Math.max(.24, .36 - .04 * verloren), ohne: D.keineBoni || regel === 'tausch', ...opt }); g.look = { ...g.look, ...eigen(w).look, ...opt.look }; g.wer = w; g.halt = !!opt.halt; D.gegner.push(g); return g; };
   const HEIL = { xaver: 1, hedi: 1, gast: 1, leni: 1 }, patz = n => n && !HEIL[wer] ? [.32 + zufall() * .3] : [];
   // Niemand wartet: Wer dem Spieler davonfährt, macht irgendwann einen Fehler. Wer nie stürzt, nimmt es dafür unterwegs gemütlicher
-  const fehler = { takt: { frust: 4 + verloren, geduld: 1.6 } }, gemuetlich = { lahm: .22, ...(verloren || med < 3 ? { takt: { plan: [m$mitfahrer.GEMACH, m$mitfahrer.GEMACH] } } : {}) };
-  if (regel === 'sprint') neu(wer, 0, { stil: { rad: 1 }, patzer: [.42 + zufall() * .18], takt: { frust: 1, geduld: 2.2 } });
+  const fehler = { takt: { frust: med > 1 && !pleiten ? 1 : 3 + verloren, geduld: 1.6 } }, gemuetlich = { lahm: .22, ...(verloren || med < 3 ? { takt: { plan: [m$mitfahrer.GEMACH, m$mitfahrer.GEMACH] } } : {}) };
+  if (regel === 'sprint') neu(wer, 0, { stil: { rad: 1 }, patzer: pleiten || med < 2 ? [.42 + zufall() * .18] : [], takt: { frust: pleiten ? 1 : 0, geduld: 2.2 } });
   else if (regel === 'jagen') neu(wer, 0, { lauf: (e, px, t) => { const w = weich(.1, .85, u(px)); return 17 * (1 - w) + ende(e) * w; }, patzer: verloren ? patz(1) : [] });
-  else if (regel === 'gejagt') neu(wer, 0, { ...fehler, halt: true, lauf: (e, px, t) => { const a = weich(.02, .35, u(px)), b = weich(.68, .92, u(px)); return (-18 * (1 - a) + (-5.5 + 2.5 * welle(t, 11, ph)) * a) * (1 - b) + ende(e, 4.5, -16, 9) * b; } });
+  else if (regel === 'gejagt') neu(wer, 0, { ...fehler, ...(wer === 'xaver' && (pleiten > 1 || med < 2) ? { ...gemuetlich, lahm: .16, takt: { ...fehler.takt, plan: [m$mitfahrer.GEMACH, m$mitfahrer.GEMACH] } } : {}), halt: true, lauf: (e, px, t) => { const a = weich(.02, .35, u(px)), b = weich(.68, .92, u(px)); return (-18 * (1 - a) + (-5.5 + 2.5 * welle(t, 11, ph)) * a) * (1 - b) + ende(e, 4.5, -16, 9) * b; } });
   else if (regel === 'staffel') if (d.kette) staffette(d.kette); else { const cps = track.checkpoints, m = cps.reduce((b, c, k) => Math.abs(anteil(c.x) - .5) < Math.abs(anteil(cps[b].x) - .5) ? k : b, 0); D.wechsel = cps[m].x; const a = neu('toni', 0, { stil: { rad: 1 }, patzer: verloren ? [.2 + zufall() * .15] : [], lauf: (e, px, t) => 7 * Math.exp(-t / 6) + 3 + 3 * welle(t, 10, ph), steht: e => e.x > D.wechsel + 3.5 }), b = neu('resi', 1, { ab: m, halt: true }); D.stab = [a, b]; }
   else if (regel === 'luft') { neu(wer, 0, { heil: true, stil: { hopp: Math.max(0, (d.hopp ?? 4) - 2 * verloren) }, lauf: (e, px, t) => 3 * welle(t, 15, ph) + 1.5 }); D.gabe = (d.gabe || 0) + Math.max(0, verloren - 1) * 1.5; }
-  else if (regel === 'federn') neu(wer, 0, wer === 'xaver' ? { heil: true, ...gemuetlich } : { patzer: [.34 + zufall() * .2, ...(verloren || zufall() < .5 ? [.72 + zufall() * .1] : [])] });
-  else if (regel === 'kaffee') { const e = neu(wer, 0, { lauf: (e, px, t) => D.kaffee === 2 ? misch(px, -7, e, .55, .8) : 34, steht: (e, px, t) => { if (D.kaffee === 2) return false; if (e.x < e.rast - 1) return false; if (!D.kaffee) { D.kaffee = 1; D.kanne = t; sprich(e, 'pause', true); } if (px > e.x + 6 || t > D.kanne + 13) { D.kaffee = 2; sprich(e, 'weiter', true); return false; } return true; } }); D.rast = e.rast; }
-  else if (regel === 'suppe') { neu(wer, 0, { heil: true, look: { teile: ['topf'] }, lauf: (e, px, t) => misch(px, -6 + 2 * welle(t, 13, ph), e, .5, .85) }); D.schluck = [.25, .48, .7].map(q => q + zufall() * .12); if (verloren) D.schluck.push(.84); if (verloren > 2) D.schluck.push(.9); }
+  else if (regel === 'federn') neu(wer, 0, wer === 'xaver' ? { heil: true, ...gemuetlich } : { patzer: [...(pleiten || zufall() < .4 ? [.34 + zufall() * .2] : []), ...(verloren ? [.72 + zufall() * .1] : [])] });
+  else if (regel === 'kaffee') { const e = neu(wer, 0, { lauf: (e, px, t) => D.kaffee === 2 ? misch(px, -7, e, .55, .8) : 34, steht: (e, px, t) => { if (D.kaffee === 2) return false; if (e.x < e.rast - 1) return false; if (!D.kaffee) { D.kaffee = 1; D.kanne = t; sprich(e, 'pause', true); } if (px > e.x + 6 || t > D.kanne + (d.rast || 13)) { D.kaffee = 2; sprich(e, 'weiter', true); return false; } return true; } }); D.rast = e.rast; }
+  else if (regel === 'suppe') { neu(wer, 0, { heil: true, look: { teile: ['topf'] }, lauf: (e, px, t) => misch(px, -6 + 2 * welle(t, 13, ph), e, .5, .85) }); D.schluck = (pleiten ? [.25, .48, .7] : [.3, .62]).map(q => q + zufall() * .12); if (verloren) D.schluck.push(.84); if (verloren > 2) D.schluck.push(.9); }
   else if (regel === 'tausch') neu(wer, 0, { look: { ...o.look?.tausch, bike: o.rad || m$save.save.bike, paint: m$save.save.look.paint, teile: teile().filter(k => !['lampe', 'schal'].includes(k)) }, patzer: verloren > 1 ? patz(1) : [] });
   else if (regel === 'salto') { neu(wer, 0, { heil: true, stil: { salto: Math.max(0, ((o.geuebt ?? m$save.save.stats.flips) >= 40 ? 3 : (o.geuebt ?? m$save.save.stats.flips) >= 8 ? 2 : 1) - (verloren >> 1)) }, lauf: (e, px, t) => 3 * welle(t, 15, ph) + 1 }); }
   else if (regel === 'murmel') neu(wer, 0, { ...fehler });
@@ -11789,12 +11992,12 @@ const DING = {
 
 // ---------- Anzeige während der Fahrt ----------
 const bildVon = w => m$story.portrait(w).replace('class="por"', 'class="por klein"'), anrede = w => m$story.PEOPLE[w].wem || ({ gast: 'dem Gast' }[w] || m$story.PEOPLE[w].name.split(' ')[0]), rufname = w => m$story.PEOPLE[w].ruf || (w === 'gast' ? 'Der Gast' : m$story.PEOPLE[w].name.split(' ')[0]), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const vorDemStart = D => `<span class="sn">${esc(D.d.titel)}</span><span class="duv">${bildVon(D.wer)}${regelBild(D.d)}</span><b class="dus">${esc(D.d.satz)}</b>${D.d.wer && (st(D.id).v || 0) > 1 ? `<small>${rufname(D.wer)} macht es dir heute etwas leichter.</small>` : ''}<small>Gas geben, dann geht es los</small>`;
+const vorDemStart = D => `<span class="sn">${esc(D.d.titel)}</span><span class="duv">${bildVon(D.wer)}${regelBild(D.d)}</span><b class="dus">${esc(D.d.satz)}</b>${D.d.wer && (st(D.id).v || 0) > 2 ? `<small>${rufname(D.wer)} macht es dir heute etwas leichter.</small>` : ''}<small>Gas geben, dann geht es los</small>`;
 function stand(D, S) { // [Haupttext, darunter, vorn?]
   const e = faehrt(D), d = e.x - S.chassis.getPosition().x, n = rufname(e.wer), m = d > .5 ? [`${Math.round(d)} m`, `hinter ${anrede(e.wer)}`, false] : d < -.5 ? [`${Math.round(-d)} m`, `vor ${anrede(e.wer)}`, true] : ['Gleichauf', `mit ${anrede(e.wer)}`, true], paar = (a, b, x = '') => `<u class="dp"><i>Du</i>${a}${x}</u><u class="dp"><i>${n}</i>${b}${x}</u>`, svg = q => `<svg viewBox="-12 -20 24 40">${q}</svg>`;
   switch (D.regel) {
     case 'luft': { const ich = D.luft + D.gabe + (S.airTime > .35 && !S.crashed ? S.airTime : 0); return [paar(zahl(ich), zahl(e.luft), ' s'), '', ich >= e.luft]; } case 'salto': return [paar(D.saltos, e.saltos), '', D.saltos >= e.saltos]; case 'suppe': return [paar(D.suppe[0], D.suppe[1]), `Löffel · ${m[0]} ${d > .5 ? 'dahinter' : 'davor'}`, D.suppe[0] >= D.suppe[1]];
-    case 'federn': return [paar([1, 2].map(k => svg(feder(0, 0, D.federn[0] >= k))).join(''), [1, 2].map(k => svg(feder(0, 0, D.federn[1] >= k))).join('')), `${m[0]} ${m[1]}`, D.federn[0] > D.federn[1] || (D.federn[0] === D.federn[1] && m[2])]; case 'laternen': return [`<u class="dl">${D.laternen.map(l => D.d.fahnen ? `<svg viewBox="-6 -66 54 68">${wimpel(0, 0, l.wer === 'du' ? ICH : l.wer ? IHRE : '#c9cfcb')}</svg>` : `<svg viewBox="-20 -66 40 68">${lampe(0, 0, l.wer === 'du' ? 1 : l.wer ? 0 : undefined)}</svg>`).join('')}</u>`, `${m[0]} ${m[1]}`, D.laternen.filter(l => l.wer === 'du').length > D.laternen.filter(l => l.wer === 'er').length];
+    case 'federn': return [paar([1, 2, 3, 4].slice(0, Math.max(2, D.federn[0] + D.stuerze)).map(k => svg(feder(0, 0, D.federn[0] >= k))).join(''), [1, 2].map(k => svg(feder(0, 0, D.federn[1] >= k))).join('')), `${m[0]} ${m[1]}`, D.federn[0] > D.federn[1] || (D.federn[0] === D.federn[1] && m[2])]; case 'laternen': return [`<u class="dl">${D.laternen.map(l => D.d.fahnen ? `<svg viewBox="-6 -66 54 68">${wimpel(0, 0, l.wer === 'du' ? ICH : l.wer ? IHRE : '#c9cfcb')}</svg>` : `<svg viewBox="-20 -66 40 68">${lampe(0, 0, l.wer === 'du' ? 1 : l.wer ? 0 : undefined)}</svg>`).join('')}</u>`, `${m[0]} ${m[1]}`, D.laternen.filter(l => l.wer === 'du').length > D.laternen.filter(l => l.wer === 'er').length];
     case 'dran': return [`<u class="dm"><i style="width:${Math.round(D.licht * 100)}%"></i></u>`, D.licht < .45 ? 'Schneller, sein Licht wird schwach!' : `${m[0]} bis zu seinem Licht`, D.licht > .45]; case 'gejagt': return D.gegner[0].halt ? ['Losfahren!', `${n} wartet noch`, true] : m; case 'jagen': case 'umgekehrt': return D.warte > 0 ? [Math.ceil(D.warte), `Gleich geht es los`, false] : m; case 'kaffee': return D.kaffee === 1 ? [m[0], d > 0 ? D.d.kurz || 'Resi trinkt Kaffee' : 'vorbei!', d < 0] : m;
   } return m;
 }
@@ -11837,7 +12040,7 @@ function karte(id) {
 const TIPP = { sprint: 'Tipp: Ein sauberer Lauf ist schneller als ein wilder. Jeder Sturz kostet dich ein paar Sekunden.', jagen: 'Tipp: Nicht hetzen. Resi wird zur Mitte hin langsamer.', gejagt: 'Tipp: Xaver ist langsam, aber er bleibt nie liegen. Lieber ruhig fahren als stürzen.', staffel: 'Tipp: Toni gibt am Anfang alles und lässt dann nach. Überhol ihn vor der Übergabe.', luft: 'Tipp: Mit Schwung über jede Kuppe. Auch kleine Hüpfer zählen, wenn sie lang genug sind.', federn: 'Tipp: Vera fährt schnell, aber sie rutscht auch mal weg. Bleib einfach oben.', kaffee: 'Tipp: Lass dich vom großen Abstand nicht ärgern. An der Kaffeekanne holst du alles auf.', suppe: 'Tipp: Vor der Landung das Motorrad gerade stellen, dann bleibt die Suppe im Topf.', tausch: 'Tipp: Der Falke zieht stark. Gib am Anfang nur halb Gas.', salto: 'Tipp: In der Luft zurück gedrückt halten und kurz vor der Landung loslassen.', murmel: 'Tipp: Die Murmel braucht Anlauf. Schwung mitnehmen, wo es bergab geht.', laternen: 'Tipp: Zwei Laternen reichen. Die erste holt, wer schnell wegkommt.', dran: 'Tipp: Nach einem Sturz gleich weiter. Er wartet kurz, aber nicht ewig.', umgekehrt: 'Tipp: Vorn trödelt Hedi ein bisschen. Lass dir Zeit und bleib oben.' };
 function ergebnis(r) {
   const d = r.d, w = d.wer, ri = Math.floor(d.strecke / 6), truhe = dann => r.chest ? X.chest(() => { r.chest = 0; dann(); }) : dann(), weiter = () => r.erst ? X.scene('dank-' + d.id, () => r.ding ? gabe(d.wer, () => X.heim(ri)) : X.heim(ri), null, r.ding ? 'Ansehen' : 'Zur Karte') : X.heim(ri);
-  X.show(`<div class="shade" style="background:#0c1f1c88"><div class="card duerg ${r.sieg ? 'ja' : ''}"><div class="duc">${m$story.portrait(w)}<div><b class="jub">${r.sieg ? 'Gewonnen!' : 'Diesmal nicht'}</b><h2>${esc(d.titel)}</h2><p class="ren">${esc(r.text)}</p>${r.spruch ? `<p class="zit">„${esc(r.spruch)}“</p>` : ''}</div></div><div class="lohn"><b>${X.ICON.coin}+${X.num(r.coins)} Taler</b>${r.lohn.map(([n, z]) => `<span>${n} <i>${z}</i></span>`).join('')}</div>${r.sieg ? '' : `<p>${d.tipp || TIPP[d.regel]}</p>${r.v > 1 ? `<p class="dup">${rufname(w)} fährt beim nächsten Mal etwas gemütlicher.</p>` : ''}`}
+  X.show(`<div class="shade" style="background:#0c1f1c88"><div class="card duerg ${r.sieg ? 'ja' : ''}"><div class="duc">${m$story.portrait(w)}<div><b class="jub">${r.sieg ? 'Gewonnen!' : 'Diesmal nicht'}</b><h2>${esc(d.titel)}</h2><p class="ren">${esc(r.text)}</p>${r.spruch ? `<p class="zit">„${esc(r.spruch)}“</p>` : ''}</div></div><div class="lohn"><b>${X.ICON.coin}+${X.num(r.coins)} Taler</b>${r.lohn.map(([n, z]) => `<span>${n} <i>${z}</i></span>`).join('')}</div>${r.sieg ? '' : `<p>${d.tipp || TIPP[d.regel]}</p>${r.v > 2 ? `<p class="dup">${rufname(w)} fährt beim nächsten Mal etwas gemütlicher.</p>` : ''}`}
     <div class="act">${r.sieg ? `<button class="sign" data-a="go">${r.chest ? 'Fundkiste öffnen' : 'Weiter'}</button>${r.erst ? '' : '<button class="btn" data-a="neu">Noch einmal</button>'}` : '<button class="sign" data-a="neu">Noch einmal</button><button class="btn hell" data-a="go">Zur Karte</button>'}</div></div></div>`, { go: () => truhe(weiter), neu: () => truhe(() => fahre(d)) });
 }
 // Das Erinnerungsstück am eigenen Motorrad zeigen
@@ -11922,52 +12125,53 @@ Object.defineProperties(m$story3, { SCHILD: { enumerable: true, get: () => SCHIL
  
 const SCHILD = 'Finster & Sohn'; // an jeder Haustür
 const SZENEN3 = {
-  // ---------- 6 Land unter ----------
+  // ---------- 6 Land unter. Ziel: letzte Lampe im Dorf, dann das Rennen ----------
   kap6: [
     // Brunos Wirtsstube. Am Tisch vier Kühe, kauend, jede mit karierter Serviette. Bruno steht in der Tür, das Wasser reicht ihm bis zum Knöchel.
     ['bruno', 'In meiner Stube stehen Kühe. Am Tisch.'],
-    ['vera', 'Er hat ihnen Servietten umgebunden.'],
+    ['vera', 'Der Gast hat ihnen sogar Servietten umgebunden.'],
     ['bruno', 'Die guten! Die karierten!'],
     // Schwenk durchs Fenster auf die Dorfstraße: An jeder Haustür ein nagelneues Schild.
-    ['mila', 'Und an jeder Haustür hängt ein neues Schild. „Finster & Sohn“.'],
+    ['mila', 'Und an jeder Haustür hängt ein neues Schild: „Finster & Sohn“. Als ob ihm schon alles gehört!'],
     // Selma hält das rostige halbe Schild aus Kapitel 3 daneben. Es passt genau.
-    ['selma', '„… & Sohn“. Da ist ja die andere Hälfte.'],
-    ['pit', 'Finster? Heißt der so?'],
-    ['hedi', 'So heißt er.'],
-    ['bruno', 'Du kennst den?'],
+    ['selma', 'Das ist das Schild vom Seegrund! Da stand nur noch „… & Sohn“. Hier ist die andere Hälfte.'],
+    ['pit', 'Finster? Heißt der Gast so?'],
+    ['hedi', 'Ja. „Finster & Sohn“ war die Firma von seinem Vater. Und der Sohn, das ist er.'],
+    ['bruno', 'Hedi! Du kennst den?'],
     ['hedi', 'Ich mach mal Kaffee.'],
   ],
   pre54: [
-    ['bruno', 'Wo sonst die Buckel sind, ist jetzt ein Teich. Mehrere.'],
-    ['pit', 'Knietief. Fahr durch, nicht drumrum. Es gibt kein Drumrum.'],
+    ['bruno', 'Schaust du nach, ob draußen alles heil ist, {n}? Die Kuhweide ist jetzt ein Teich. Mehrere.'],
+    ['pit', 'Nur knietief. Fahr durch, nicht drumrum. Es gibt kein Drumrum.'],
   ],
   post54: [
-    ['mila', 'Du hast so gespritzt, dass alle vier Kühe ans Fenster gekommen sind.'],
+    ['mila', 'Alles heil! Und du hast so gespritzt, dass alle vier Kühe ans Fenster gekommen sind.'],
     ['bruno', 'Weg vom Fenster! Die atmen mir die Scheiben voll!'],
   ],
   pre55: [
-    ['rosa', 'Das Heu schwimmt weg. Ich hab Flöße druntergeschraubt.'],
+    ['rosa', 'Die Kühe haben Hunger, und ihr Heu schwimmt weg. Ich hab Flöße druntergeschraubt. Hol es, {n}!'],
     ['selma', 'Und die tragen ein Motorrad?'],
     ['rosa', 'Die tragen Bruno mit Topf. Dann tragen die alles.'],
   ],
   post55: [
-    ['gast', 'Frau Ried, Ihre Flöße halten. Ich habe mir erlaubt, eins auszuprobieren.'],
+    ['gast', 'Frau Ried, Ihre Flöße halten gut. Ich habe mir erlaubt, eins auszuprobieren.'],
     ['rosa', 'Hat der mich gerade gelobt?'],
     ['vera', 'Er hat deinen Tisch zersägt.'],
     ['rosa', 'Ja. Aber er versteht was davon.'],
   ],
   pre56: [
+    ['mila', 'Kannst du mir vom anderen Ufer Farbe holen, {n}? Viel. Und bitte nicht fragen, wozu.'],
     ['pit', 'Der Bach ist jetzt so breit wie mein See. Und ich hab keinen Schlüssel dafür.'],
-    ['hedi', 'Die Boote wackeln erst, dann heben sie. Bleib am Gas.'],
+    ['hedi', 'Fahr über die Boote. Erst wackeln sie, dann heben sie dich hoch. Bleib am Gas.'],
   ],
   post56: [
-    ['mila', 'Ich brauch Farbe. Viel. Und keiner fragt, wozu.'],
-    ['vera', 'Wozu?'],
-    ['mila', 'Vera.'],
+    ['mila', 'Danke für die Farbe!'],
+    ['vera', 'Wozu brauchst du die denn?'],
+    ['mila', 'Vera. Schau heute Nacht einfach nicht aus dem Fenster.'],
   ],
   pre57: [
     // Samstagmorgen, frisch gewaschene Luft. Jedes Türschild ist über Nacht übermalt.
-    ['vera', 'An meiner Tür steht „Finster & Huhn“.'],
+    ['vera', 'Jemand hat alle Schilder übermalt! An meiner Tür steht jetzt „Finster & Huhn“.'],
     ['bruno', 'An meiner auch. Mit Huhn drauf.'],
     ['mila', 'Ich hab die ganze Nacht geschlafen. Fragt meinen Pinsel.'],
     ['pit', 'Das Huhn ist gut getroffen.'],
@@ -11976,41 +12180,41 @@ const SZENEN3 = {
     ['gast', 'Zu den Schildern: Das Huhn darf bleiben.'],
     ['bruno', 'Er hat Humor?'],
     ['hedi', 'Hatte er mal.'],
-    ['pit', 'Das große Tor ist übrigens wieder zu. Der Regen füllt mir den See. Viermal abgeschlossen.'],
+    ['pit', 'Und mein großes Tor ist wieder zu. Jetzt füllt der Regen den See. Ich hab viermal abgeschlossen.'],
   ],
   pre58: [
     // Der Pokal steht auf dem Tisch. Selma mit Hämmerchen und Lupe.
-    ['selma', 'Auf dem Pokal steht was. Die Delle sitzt genau drauf. Ich klopf sie raus.'],
+    ['selma', 'Heute Nacht ist das Rennen. Und auf Hedis altem Pokal steht der Name Finster! Leider ist da eine Delle. Ich klopf sie raus.'],
     ['hedi', 'Die Delle sollte drinbleiben.'],
     ['selma', 'Ich mach sie hinterher wieder rein.'],
-    ['bruno', 'Fahr du so lange, {n}. Und mach unten an der Talstation das Licht an.'],
+    ['bruno', 'Fahr du so lange quer durchs Tal, {n}, und mach die letzte Lampe an! Sie hängt an der Talstation im Dorf.'],
   ],
   post58: [
-    ['mila', 'Fünf Lampen! Das ganze Tal leuchtet!'],
+    ['mila', 'Alle fünf Lampen brennen! Das ganze Tal leuchtet!'],
     ['bruno', 'Das ganze Tal ist nass. Aber es leuchtet.'],
-    ['selma', 'Ich hab die Schrift frei. Setzt euch lieber hin.'],
+    ['selma', 'Und ich kann jetzt lesen, was auf dem Pokal steht. Setzt euch lieber hin.'],
     ['bruno', 'Da sitzen Kühe.'],
   ],
   kap6ende: [
     // Samstagabend, Wirtsstube, Lichterkette spiegelt sich im Wasser vor dem Fenster. Alle um den Tisch, dazwischen die Kühe. Der Pokal glänzt.
-    ['selma', '„Wer den Finster schlägt, dem gehört der Kessel, bis Finster ihn zurückgewinnt.“'],
-    ['selma', '„Es zählt nur mit Gegner. Tritt keiner an, gehört er wieder Finster.“'],
+    ['selma', 'Auf dem Pokal steht: „Wer den Finster schlägt, dem gehört der Kessel.“'],
+    ['selma', '„Bis er ihn zurückgewinnt. Oder bis keiner mehr gegen ihn antritt.“'],
     ['vera', 'Welcher Kessel?'],
     // Selma dreht die alte Karte um. Über dem ganzen Tal steht in Zierschrift: „Der Kessel“.
-    ['selma', 'Das Tal. Hier steht: „dem gehört der Kessel“. Hedi, dir gehört seit damals das ganze Tal.'],
-    ['hedi', 'Ich hab gewartet, dass sie ihn liefern. Ich wollt Marmelade drin kochen.'],
+    ['selma', 'So heißt unser Tal auf der alten Karte! Hedi, du hast damals das ganze Tal gewonnen!'],
+    ['hedi', 'Ich dachte, das ist ein Kochtopf, für Marmelade. Ich wart bis heute, dass sie ihn liefern.'],
     // Lange Pause. Eine Kuh kaut. Hedi zieht die Schublade auf und legt ein Foto hin: sie selbst mit der Sieben, daneben ein junger Mann mit der Eins, der Helm unterm Arm.
-    ['mila', 'Das passt genau auf den hellen Fleck an seiner Wand.'],
-    ['hedi', 'August Finster. Das Rennen haben wir jedes Jahr gefahren. Und einmal hab ich gewonnen.'],
-    ['kauz', 'Und wenn heute Nacht keiner antritt?'],
-    ['vera', 'Dann gehört ihm alles. Auch dein Haus.'],
+    ['mila', 'Das bist ja du, mit dem Gast! Das ist das Foto, das an seiner Wand fehlt.'],
+    ['hedi', 'August Finster. Einmal hab ich ein Rennen gegen ihn gewonnen. Danach war er weg.'],
+    ['kauz', 'Und wenn heute Nacht keiner gegen ihn fährt?'],
+    ['vera', 'Dann gehört ihm das ganze Tal. Auch dein Haus.'],
     // Alle schauen auf das Motorrad des Spielers. Am Lenker hängt seit dem Fest die Zwei.
-    ['hedi', 'Dann ist es ja gut, dass schon eine Nummer dranhängt.'],
+    ['hedi', 'Alle fünf Lampen brennen, der Weg ist hell. Fährst du heute Nacht für uns, {n}?'],
   ],
   // ---------- 60 Das Kesselrennen: Gondel, Rennen, Straße, Tisch ----------
   gondel: [
     // Rosa steht unten und schließt die Klappe.
-    ['rosa', 'Die trägt eigentlich nur einen. Für heute hab ich vier Schrauben mehr genommen. Eine pro Person.'],
+    ['rosa', 'Die Gondel zum Start trägt eigentlich nur einen. Für heute hab ich vier Schrauben mehr genommen. Eine pro Person.'],
     ['gast', 'Sehr umsichtig, Frau Ried.'],
     // Sie fahren. Fünf Sekunden nur Rollen und Wind. Konrad hält seine Mütze fest.
     ['kauz', 'Bei uns ist noch Platz am Tisch. Auch ohne Rennen.'],
@@ -12018,34 +12222,35 @@ const SZENEN3 = {
     // Fünf Sekunden. Er denkt wirklich nach.
     ['gast', 'Nein.'],
     // Draußen zieht der Grat vorbei, die Sturmkante. Beide schauen hinaus, jeder zu seiner Seite.
-    ['hedi', 'Da vorn ist es gewesen. Ich hab’s gehört, August. Und ich bin weitergefahren.'],
-    ['gast', 'Ich weiß. Ich hab Ihnen nachgesehen.'],
+    ['hedi', 'Da ist die Sturmkante. Da bist du damals im Rennen gestürzt, August. Ich hab es gehört. Und ich bin weitergefahren.'],
+    ['gast', 'Ich weiß. Ich habe Ihnen nachgesehen.'],
     ['kauz', 'Und dann?'],
-    ['gast', 'Dann bin ich zu Fuß hinuntergegangen. Unten wurde schon gefeiert.'],
+    ['gast', 'Dann bin ich zu Fuß hinuntergegangen. Unten wurde schon gefeiert. Nach mir hat keiner gefragt.'],
     // Lange Pause. Die Gondel ruckt und hält. Konrad klappert im Rucksack.
-    ['kauz', 'Ich hab vier Becher mit. Man weiß ja nie.'],
+    ['kauz', 'Heute hab ich vier Becher mit. Man weiß ja nie.'],
   ],
   pre59: [
     // Gipfelstation, Mitternacht, Polarlicht. Zwei Motorräder nebeneinander, drei Laternen an einer Leine. Alle Lampen im Tal brennen.
-    ['kauz', 'Drei Laternen. Bei der dritten geht’s los.'],
-    ['gast', 'Ich fahre bei der zweiten. Ich sage es nur.'],
-    ['hedi', 'Fahr sauber, {n}. Ich steh an der Sturmkante. Diesmal bleib ich stehen.'],
+    ['kauz', 'Vom Gipfel bis ins Dorf. Wer zuerst unten ist, gewinnt das Tal. Bei der dritten Laterne geht’s los.'],
+    ['gast', 'Ich fahre schon bei der zweiten. Ich sage es nur.'],
+    ['hedi', 'Fahr sauber, {n}. Ich steh an der Sturmkante. Wenn heute einer stürzt, bleib ich bei ihm.'],
   ],
   sieg: [
-    ['gast', 'Sie haben gewartet.'],
+    ['gast', 'Sie haben gewonnen. Und Sie haben auf mich gewartet. Das hat damals keiner getan.'],
     // Hinter der Kurve kommen alle angerannt, Bruno mit dem Kochlöffel, eine Kuh mit Serviette.
-    ['bruno', 'Ziehen Sie die Stiefel aus, bevor Sie sich setzen. Das ist kein Schlamm.'],
+    ['bruno', 'Stiefel aus, bevor Sie sich an den Tisch setzen! Das ist kein Schlamm.'],
     ['gast', 'Das habe ich bemerkt.'],
-    ['selma', 'Es zählt mit Gegner. Und es hat gezählt!'],
-    ['gast', 'Dann gehört der Kessel weiter Frau Falk. Ich halte mich an das, was auf dem Pokal steht.'],
-    ['hedi', 'Gut. Dann hilfst du beim Aufräumen, August.'],
+    ['selma', 'Geschafft, {n}! Das Tal bleibt bei uns!'],
+    ['gast', 'Der Kessel gehört weiter Frau Falk. So steht es auf dem Pokal, und daran halte ich mich.'],
+    ['hedi', 'Ich hätte damals anhalten sollen, August. Es tut mir leid.'],
+    ['hedi', 'So. Und jetzt hilfst du beim Aufräumen.'],
   ],
   post59: [
     // Gipfelstation, Sonnenaufgang. Der neue lange Tisch. Alle sitzen, am Ende der Bank ist ein halber Meter frei. Er steht daneben, den Helm unterm Arm, in Socken.
-    ['rosa', 'Die Bank ist einen halben Meter zu lang geworden. So ein Pech.'],
+    ['rosa', 'Die neue Bank ist einen halben Meter zu lang geworden. Da passt noch einer hin. So ein Pech.'],
     ['bruno', 'Aber eingeladen ist er nicht.'],
     // Er faltet ein vergilbtes Blatt auf: Brunos Einladung zum Lichterfest, mit Loch vom Reißnagel.
-    ['gast', 'Doch.'],
+    ['gast', 'Doch. Hier ist meine Einladung zum Lichterfest.'],
     ['kauz', 'Die hing bei mir an der Station! Die ist vom letzten Jahr.'],
     ['bruno', 'Dann ist er ja nur ein Jahr zu spät.'],
     // Er setzt sich. Die Bank knarzt. Bruno stellt ihm eine Schüssel hin, alle schauen zu, wie er probiert.
@@ -12053,15 +12258,15 @@ const SZENEN3 = {
     // Zwei Sekunden Stille.
     ['bruno', 'Endlich sagt’s mal einer.'],
     // Mila mit Stativ.
-    ['mila', 'Alle zusammenrücken! Zehn Stück, und diesmal mit Absicht!'],
+    ['mila', 'Alle zusammenrücken! Zehn Leute, und diesmal gehören alle dazu!'],
     ['gast', 'Soll ich den Helm wieder aufsetzen?'],
     ['mila', 'Bloß nicht.'],
     // Klick.
   ],
   danach59: [
-    ['gast', 'Hinter dem großen Ventilator ist übrigens noch ein Stollen. Da war ich lange nicht.'],
+    ['gast', 'Übrigens: Im Berg, hinter dem großen Ventilator, ist noch ein alter Stollen. Da war ich lange nicht.'],
     ['selma', 'Wohin führt der?'],
-    ['gast', 'Auf die Sonnenseite.'],
+    ['gast', 'Auf die andere Seite vom Berg. Auf die Sonnenseite.'],
   ],
 };
 const AUFTRAEGE3 = [
@@ -12071,6 +12276,7 @@ const AUFTRAEGE3 = [
   m$story.auftrag('v10', 'vera', 58, 'Post für Huhn', 'Sei auf „Quer durchs Tal“ schneller als ich. Heute gibt es an jeder Tür etwas abzugeben. Alles an „Huhn“.', { t: 'ghost', track: 58 }, { coins: 520 }, 'Das Huhn hat unterschrieben. Besser als mancher andere.'),
 ];
 const BRIEFE3 = [
+  { id: 'film10', after: 58, who: 'mila', title: 'Milas Film: der Pokal', text: 'Was bisher geschah: Der Gast heißt August Finster. Früher gehörte ihm das Tal. Hedi hat es ihm in einem Rennen abgewonnen und wusste es nicht mal! Heute Nacht will er es zurückgewinnen. Du fährst für uns, {n}!' },
   { id: 'einladung', after: 58, who: 'gast', title: 'Einladung zum Kesselrennen', text: 'Samstag, Mitternacht, Gipfelstation. Start bei der dritten Laterne. Ich fahre bei der zweiten. Zuschauer willkommen, bitte warme Schuhe. A. Finster' },
 ];
 // Drei Stufen, jede wird einmal belohnt. Um den Kessel geht es dabei nicht mehr
@@ -12130,9 +12336,10 @@ async function aufbau(X) {
   B.himmel = th => { th = { panC: '#ffffff', ...th }; B.th = th; himmel = m$stimmung.himmelBauen(th); himmel.renderOrder = -10; s.add(himmel); s.fog = new v$vendor_three_min_js.Fog(th.fog, th.near, th.far);
     sonne = B.sonne = new v$vendor_three_min_js.DirectionalLight(th.sun, th.sunI); sonne.position.set(...(th.von || [-9, 15, 10])); sonne.castShadow = true; sonne.shadow.mapSize.set(1536, 1536); const w = th.schatten || 11; Object.assign(sonne.shadow.camera, { left: -w, right: w, top: w, bottom: -w, near: 1, far: 60 }); sonne.shadow.bias = -.0006; sonne.shadow.normalBias = .03; hemi = B.hemi = new v$vendor_three_min_js.HemisphereLight(...th.hemi); s.add(sonne, sonne.target, hemi);
     const e = new v$vendor_three_min_js.Scene(), c = k => new v$vendor_three_min_js.Color(k), b = (f, i, x, y, z, u, v, d) => { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.BoxGeometry(u, v, d), new v$vendor_three_min_js.MeshBasicMaterial({ color: c(f).multiplyScalar(i) })); m.position.set(x, y, z); e.add(m); }; e.background = c(th.sky[1]); b(th.hemi[1], .5, 0, -6, 0, 60, 1, 60); b(th.sun, Math.min(7, th.sunI * 2.2), -8, 11, 7, 7, 1, 7); b('#ffffff', th.night ? .5 : 2, 9, 6, 8, 1, 6, 9); b(th.sky[0], .8, 0, 14, 0, 40, 1, 40); umwelt = pmrem.fromScene(e, .03); e.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); s.environment = umwelt.texture; s.environmentIntensity = th.umwelt ?? (th.night ? .55 : .62); return B; };
+  B.schattenAuf = (x, y, z) => { const [a, b, c] = B.th.von || [-9, 15, 10]; sonne.position.set(x + a, y + b, z + c); sonne.target.position.set(x, y, z); }; // Die Schatten reichen nur ein paar Meter weit: bei einem anderen Schauplatz mitnehmen
   B.berge = (nr, x, y, z, k = 1, th = B.th) => { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(420, 115), m$stimmung.bergMat(th, ST['berge-' + nr])); m.position.set(x, y, z); m.scale.setScalar(k); m.renderOrder = -8; m.frustumCulled = false; s.add(m); return m; };
   // Boden aus den gemalten Bodenbildern: hoch(x, z) gibt die Höhe, f(x, z) eine Färbung
-  B.boden = (nr, x0, x1, z0, z1, o = {}) => { const nx = o.nx || 60, nz = o.nz || 40, p = [], u = [], c = [], ix = [], F = new v$vendor_three_min_js.Color(), hoch = o.hoch || (() => 0), k = o.kachel || 5; for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const x = mix(x0, x1, i / nx), z = mix(z1, z0, (j / nz) ** (o.eng || 1)); p.push(x, hoch(x, z), z); u.push(x / k, -z / k); F.set(o.f ? o.f(x, z) : o.farbe || '#ffffff'); c.push(F.r, F.g, F.b); if (i && j) { const a = (j - 1) * (nx + 1) + i - 1, d = a + nx + 1; ix.push(a, a + 1, d + 1, a, d + 1, d); } }
+  B.boden = (nr, x0, x1, z0, z1, o = {}) => { const nx = o.nx || 60, nz = o.nz || 40, p = [], u = [], c = [], ix = [], F = new v$vendor_three_min_js.Color(), hoch = o.hoch || (() => 0), k = o.kachel || 5; let q0 = 0; for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const x = mix(x0, x1, i / nx), z = mix(z1, z0, (j / nz) ** (o.eng || 1)); p.push(x, hoch(x, z), z); const v = j ? u[(q0 = (j - 1) * (nx + 1) + i) * 2 + 1] + Math.hypot(p[q0 * 3 + 2] - z, hoch(x, z) - p[q0 * 3 + 1]) / k : -z / k; u.push(x / k, v); /* v folgt der Oberfläche, sonst zieht sich das Bild an steilen Wänden in die Länge */ F.set(o.f ? o.f(x, z) : o.farbe || '#ffffff'); c.push(F.r, F.g, F.b); if (i && j) { const a = (j - 1) * (nx + 1) + i - 1, d = a + nx + 1; ix.push(a, a + 1, d + 1, a, d + 1, d); } }
     const g = new v$vendor_three_min_js.BufferGeometry(); g.setAttribute('position', new v$vendor_three_min_js.Float32BufferAttribute(p, 3)); g.setAttribute('uv', new v$vendor_three_min_js.Float32BufferAttribute(u, 2)); g.setAttribute('color', new v$vendor_three_min_js.Float32BufferAttribute(c, 3)); g.setIndex(ix); g.computeVertexNormals(); const m = new v$vendor_three_min_js.Mesh(g, nr === null ? new v$vendor_three_min_js.MeshLambertMaterial({ vertexColors: true }) : new v$vendor_three_min_js.MeshLambertMaterial({ map: typeof nr === 'string' ? ST[nr] : ST['oben-' + nr], vertexColors: true })); m.receiveShadow = true; B.hoch = hoch; s.add(m); return m; };
   B.wasser = (x0, x1, z0, z1, y, farbe = '#3f7f8c', op = .82, rau = .1) => { const g = new v$vendor_three_min_js.PlaneGeometry(x1 - x0, z1 - z0, 40, 40).rotateX(-PI / 2), m = new v$vendor_three_min_js.Mesh(g, new v$vendor_three_min_js.MeshStandardMaterial({ color: farbe, roughness: rau, metalness: .25, transparent: op < 1, opacity: op, envMapIntensity: 1.4 })); m.position.set((x0 + x1) / 2, y, (z0 + z1) / 2); m.receiveShadow = true; s.add(m); const P = g.attributes.position, n = g.attributes.normal; tun.push((dt, t) => { for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i); n.setXYZ(i, .05 * sin(x * 1.3 + t * 1.1 + z) + .03 * sin(x * 3.1 - t * 1.7), 1, .05 * sin(z * 1.7 - t * .9 + x * .6) + .03 * sin(z * 4 + t * 2)); } n.needsUpdate = true; }); return m; };
 
@@ -12141,6 +12348,8 @@ async function aufbau(X) {
   B.gibt = n => !!(FERN[n] || KIT[n]?.length || m$querbild.QK[n]);
   // Nimmt den ersten Namen, den es gibt: aus dem großen Baukasten, den Wahrzeichen, dem Finale oder teil2
   B.stell = (namen, x = 0, y = 0, z = 0, k = 1, ry = 0, wo) => { for (const n of [namen].flat()) { if (FERN[n]) { const g = new v$vendor_three_min_js.Group(); g.add(FERN[n].clone()); return setz(g, x, y, z, k, ry, wo); } if (KIT[n]?.length) return setz(K.model(n), x, y, z, k, ry, wo); if (m$querbild.QK[n]) { const g = new v$vendor_three_min_js.Group(); for (const [geo, m] of m$querbild.QK[n]) { const o = new v$vendor_three_min_js.Mesh(geo, K.matFor(m)); o.castShadow = o.receiveShadow = true; g.add(o); } return setz(g, x, y, z, k, ry, wo); } } return setz(new v$vendor_three_min_js.Group(), x, y, z, k, ry, wo); };
+  // Legt etwas auf den Boden: gekippt um rz, der tiefste Punkt liegt um tief im Grund
+  B.leg = (namen, x, z, k = 1, ry = 0, rz = 0, hoch = B.hoch, tief = .06, rx = 0) => { const g = B.stell(namen, x, 0, z, k, ry); g.rotation.set(rx, ry, rz, 'YZX'); g.updateMatrixWorld(true); const b = new v$vendor_three_min_js.Box3().setFromObject(g, true); g.position.y = (hoch?.(x, z) || 0) - b.min.y - tief * k; return g; };
   B.netz = (f, wo) => { const N = new m$bauten.Netz(), g = new v$vendor_three_min_js.Group(); f(N.auf('farbe'), N); N.fertig(g, m$bauten.eigen); (wo || s).add(g); return g; };
   B.bild = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; t.anisotropy = 4; return t; };
   B.blatt = (w, h, t, x, y, z, ry = 0, wo, hell) => { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(w, h), new (hell ? v$vendor_three_min_js.MeshBasicMaterial : v$vendor_three_min_js.MeshLambertMaterial)({ map: t, transparent: true, side: v$vendor_three_min_js.DoubleSide })); m.userData.map = t; m.receiveShadow = !hell; m.position.set(x, y, z); m.rotation.y = ry; (wo || s).add(m); return m; };
@@ -12148,8 +12357,10 @@ async function aufbau(X) {
   B.lampe = (f, i, weit, x, y, z, wo) => { const l = new v$vendor_three_min_js.PointLight(f, i, weit, 1.6); l.position.set(x, y, z); (wo || s).add(l); return l; };
   B.fleck = (x, z, r, y = .02, op = .45, wo) => { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.CircleGeometry(r, 20).rotateX(-PI / 2), new v$vendor_three_min_js.MeshBasicMaterial({ map: K.blob, color: '#0a1210', transparent: true, opacity: op, depthWrite: false })); m.position.set(x, y, z); m.renderOrder = 1; (wo || s).add(m); return m; };
   B.kette = (a, b, tief, n, farben = ['#ffd27a', '#ff9a6a', '#9fe0c0', '#ffe9b8'], gr = .55) => { const P = i => { const k = i / n; return new v$vendor_three_min_js.Vector3(mix(a[0], b[0], k), mix(a[1], b[1], k) - tief * sin(k * PI), mix(a[2], b[2], k)); }, L = []; const seil = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.TubeGeometry(new v$vendor_three_min_js.CatmullRomCurve3(Array.from({ length: n + 1 }, (_, i) => P(i))), n * 2, .012, 4), new v$vendor_three_min_js.MeshLambertMaterial({ color: '#241d1a' })); s.add(seil); for (let i = 1; i < n; i++) { const p = P(i); L.push(B.schein(farben[i % farben.length], gr, .95, p.x, p.y - .06, p.z)); } return L; };
-  // Spiegelbild im stillen Wasser: dieselben Dinge kopfüber. Vor den Figuren aufrufen
-  B.spiegel = (y = 0) => { const g = new v$vendor_three_min_js.Group(); for (const o of [...s.children]) if (!o.isLight && o !== himmel && !o.isSprite && !o.userData.ohne) { const q = o.clone(); q.traverse(k => { k.castShadow = k.receiveShadow = false; }); g.add(q); } g.scale.y = -1; g.position.y = 2 * y; s.add(g); return g; };
+  // Spiegelbild im stillen Wasser: dieselben Dinge kopfüber, abgeschnitten an der Wasserlinie (sonst ragt kopfüber heraus, was unter Wasser steht), dazu der Himmel. Vor den Figuren aufrufen
+  B.spiegel = (y = 0) => { gl.localClippingEnabled = true; const g = new v$vendor_three_min_js.Group(), P = [new v$vendor_three_min_js.Plane(new v$vendor_three_min_js.Vector3(0, -1, 0), y)], M = new Map(), mat = m => M.get(m) || (M.set(m, Object.assign(m.clone(), { clippingPlanes: P, onBeforeCompile: m.onBeforeCompile, customProgramCacheKey: m.customProgramCacheKey, userData: {} })), M.get(m)); g.userData.spiegel = 1;
+    for (const o of [...s.children]) if (!o.isLight && o !== himmel && o !== dunst && !o.userData.ohne) { const q = o.clone(); q.traverse(k => { k.userData = {}; k.castShadow = k.receiveShadow = false; if (k.isMesh || k.isSprite) { k.material = mat(k.material); if (k.isSprite) k.material.opacity *= .55; } }); g.add(q); } g.scale.y = -1; g.position.y = 2 * y; s.add(g);
+    const h = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(590, 32, 10, 0, PI * 2, 0, PI / 2), himmel.material); h.scale.y = -1; h.renderOrder = -9; h.frustumCulled = false; h.userData.spiegel = 1; s.add(h); tun.push(() => h.position.set(cam.position.x, 2 * y - cam.position.y, cam.position.z)); return g; };
 
   // ---------- Figuren ----------
   // dreh: 0 nach rechts, -PI/2 zum Betrachter. art: Haltung aus leute.js
@@ -12169,27 +12380,35 @@ async function aufbau(X) {
 
   // ---------- Kamera ----------
   const kam = { a: null, b: null, t: 0, n: 1 }, K0 = [new v$vendor_three_min_js.Vector3(0, 2, 9), new v$vendor_three_min_js.Vector3(0, 1, 0)], ziel = new v$vendor_three_min_js.Vector3(); let rand = 46;
-  // Fahrt nach p mit Blick auf l in n Sekunden; ohne n sofort. w: Blickwinkel waagrecht in Grad
-  B.blick = (p, l, n = 0, w) => { const b = [new v$vendor_three_min_js.Vector3(...p), new v$vendor_three_min_js.Vector3(...l), w || rand]; if (!n || !kam.b) { K0[0].copy(b[0]); K0[1].copy(b[1]); rand = b[2]; kam.a = kam.b = b; kam.t = kam.n = 1; } else { kam.a = [K0[0].clone(), K0[1].clone(), rand]; kam.b = b; kam.t = 0; kam.n = n; } };
+  // Fahrt nach p mit Blick auf l in n Sekunden; ohne n sofort. w: Blickwinkel waagrecht in Grad. zug: danach rückt die Kamera ganz langsam um diesen Anteil näher, damit kein Bild steht
+  // Wer bei einer Naheinstellung nur mit Arm oder halbem Kopf im Bild wäre, steht bis zur nächsten Einstellung außerhalb (Ebene 5 sieht die Kamera nicht)
+  const abseits = (q, ja) => { if (!!q.abseits === ja) return; q.abseits = ja; q.g.traverse(o => { if (!o.isLight) o.layers.set(ja ? 5 : 0); }); };
+  B.blick = (p, l, n = 0, w, zug = 0) => { for (const q of leute) abseits(q, false); const b = [new v$vendor_three_min_js.Vector3(...p), new v$vendor_three_min_js.Vector3(...l), w || rand]; if (!n || !kam.b) { K0[0].copy(b[0]); K0[1].copy(b[1]); rand = b[2]; kam.a = kam.b = b; kam.t = kam.n = 1; } else { kam.a = [K0[0].clone(), K0[1].clone(), rand]; kam.b = b; kam.t = 0; kam.n = n; } kam.zug = zug; };
+  // Einstellung auf Leute: wer ist Name, Figur, Punkt oder eine Liste davon. von: aus welcher Richtung in Grad (0 vorn, 90 von rechts), rand: Platz neben den Äußersten, w: Blickwinkel,
+  // hoch: Kamera über Augenhöhe, tief: Bildmitte unter Augenhöhe, quer: Bildmitte nach rechts, n: Fahrt in Sekunden statt Schnitt
+  B.nah = (wer, o = {}) => { const L = Array.isArray(wer) && typeof wer[0] !== 'number' ? wer : [wer], a = (o.von || 0) * PI / 180, rx = cos(a), rz = -sin(a), P = L.map(q => Array.isArray(q) ? new v$vendor_three_min_js.Vector3(...q) : B.augen(typeof q === 'string' ? B.finde(q) : q)), R = P.map(p => p.x * rx + p.z * rz), F = P.map(p => p.x * sin(a) + p.z * cos(a)), m = (Math.min(...R) + Math.max(...R)) / 2 + (o.quer || 0), half = (Math.max(...R) - Math.min(...R)) / 2 + (o.rand ?? .8), w = o.w || 38, d = half / Math.tan(w * PI / 360) + Math.max(...F), y = P.reduce((q, p) => q + p.y, 0) / P.length, t = y - (o.tief ?? .21 * half - .05), f = (Math.min(...F) + Math.max(...F)) / 2, ort = k => [m * rx + k * sin(a), m * rz + k * cos(a)], [cx, cz] = ort(d), [lx, lz] = ort(f); B.blick([cx, y + (o.hoch ?? .08), cz], [lx, t, lz], o.n || 0, w, o.zug ?? .05);
+    if (!o.n) for (const q of leute) if (!L.includes(q) && !L.includes(q.id) && !q.ziel && q.g.visible) { const x = q.g.position.x - cx, z = q.g.position.z - cz, tiefe = -(x * sin(a) + z * cos(a)), seite = Math.abs(x * rx + z * rz), kante = tiefe * Math.tan(w * PI / 360); if (tiefe > .3 && seite + .17 > kante && seite - .6 < kante) abseits(q, true); } };
+  B.augen = q => { const p = q.g.getWorldPosition(new v$vendor_three_min_js.Vector3()), M = q.f.masse, k = q.g.scale.y; p.y += k * (/sitz/.test(q.art) ? .46 + .095 * M.g + M.auge - M.hy : M.auge); return p; };
   const v1 = new v$vendor_three_min_js.Vector2();
   function kamera(dt) {
-    if (kam.b) { kam.t += dt; const k = weich(kam.t / kam.n); K0[0].lerpVectors(kam.a[0], kam.b[0], k); K0[1].lerpVectors(kam.a[1], kam.b[1], k); rand = mix(kam.a[2], kam.b[2], k); }
+    if (kam.b) { kam.t += dt; if (kam.zug && kam.t >= kam.n) { const [p, l, w] = kam.b, z = kam.zug; kam.a = kam.b; kam.b = [p.clone().lerp(l, z), l, w]; kam.t = 0; kam.n = 9; kam.zug = 0; } const k = weich(kam.t / kam.n); K0[0].lerpVectors(kam.a[0], kam.b[0], k); K0[1].lerpVectors(kam.a[1], kam.b[1], k); rand = mix(kam.a[2], kam.b[2], k); }
     gl.getSize(v1); const a = v1.x / v1.y, q = B.t, d = K0[0].distanceTo(K0[1]) * .012; cam.aspect = a; cam.fov = Math.min(66, 2 * Math.atan(Math.tan(rand * PI / 360) / Math.max(.62, a)) * 180 / PI); cam.position.copy(K0[0]); cam.position.x += d * sin(q * .21); cam.position.y += d * .6 * sin(q * .17 + 1); if (B.ruck > 0) { B.ruck -= dt; cam.position.x += sin(q * 61) * .05 * B.ruck; cam.position.y += sin(q * 53) * .07 * B.ruck; } ziel.copy(K0[1]); cam.lookAt(ziel);
     B.hub += ((spricht ? .115 : 0) - B.hub) * (1 - Math.exp(-dt * 4)); cam.setViewOffset(v1.x, v1.y, 0, B.hub * v1.y, v1.x, v1.y); cam.updateProjectionMatrix(); himmel?.position.copy(cam.position);
   }
 
   // ---------- Ablauf ----------
-  let spricht = false, dunkel = 1, dunkelZiel = 1, dunkelN = 1, redner = null; deck.style.opacity = 1; B.tun = f => { tun.push(f); return () => { const i = tun.indexOf(f); if (i >= 0) tun.splice(i, 1); }; };
+  let spricht = false, dunkel = 1, dunkelZiel = 1, dunkelN = 1, redner = null, satz = 0; deck.style.opacity = 1; B.tun = f => { tun.push(f); return () => { const i = tun.indexOf(f); if (i >= 0) tun.splice(i, 1); }; };
   // Übergang: f(k) läuft n Sekunden lang mit k von 0 bis 1
   B.lauf = (n, f) => { let t = 0; const weg = B.tun(dt => { t += dt; f(weich(t / n), t); if (t >= n) weg(); }); f(0, 0); };
   B.nach = (n, f) => { let t = 0; const weg = B.tun(dt => { t += dt; if (t >= n) { weg(); f(); } }); };
+  B.dann = (n, f) => { const z = satz; B.nach(n, () => { if (satz === z) f(); }); }; // wie nach, aber nur solange noch dieselbe Zeile gesprochen wird
   B.blende = (k, n = .6) => { dunkelZiel = k; dunkelN = n; }; // 1: schwarz
   // Wartet n Sekunden; antippen geht weiter
   B.warte = (n, ab = .35) => new Promise(ok => { wartende.push({ t: 0, n, ab, ok }); });
   const weiter = () => { const w = wartende[0]; if (w && w.t >= w.ab) { wartende.shift(); w.ok(true); } }, tippt = () => { if (!spricht) weiter(); }, taste = e => { if (!spricht && !e.repeat && /^(Space|Enter|ArrowUp|KeyW)$/.test(e.code)) weiter(); };
   addEventListener('pointerdown', tippt); addEventListener('keydown', taste);
   // Zeilen sprechen. Wer dran ist, redet auch auf der Bühne, die anderen schauen hin. bild[i]: was bei Zeile i geschieht
-  B.sprich = (zeilen, ende = 'Tippen für weiter', bild = {}) => new Promise(ok => { spricht = true; const einer = k => { if (redner) { if (redner.art === 'redet') redner.bis = 0; redner = null; } if (k < 0) { spricht = false; for (const q of leute) q.f.blick(null); return; } const q = B.finde(zeilen[k][0]) || zeilen[k][0] === 'gast' && B.finde('august'); if (q && q.g.visible) { redner = q; if (!/^sitz/.test(q.ruhe)) q.zeigt('redet', Math.min(5, 1.2 + zeilen[k][1].length * .045)); for (const o of leute) if (o !== q && !o.fest) o.blick(q); } bild[k]?.(); }; X.scene(null, ok, zeilen, ende, einer); });
+  B.sprich = (zeilen, ende = 'Tippen für weiter', bild = {}) => new Promise(ok => { spricht = true; const einer = k => { satz++; if (redner) { if (redner.art === 'redet') redner.bis = 0; redner = null; } if (k < 0) { spricht = false; for (const q of leute) q.f.blick(null); return; } const q = B.finde(zeilen[k][0]) || zeilen[k][0] === 'gast' && B.finde('august'); if (q && q.g.visible) { redner = q; abseits(q, false); if (!/^sitz/.test(q.ruhe)) q.zeigt('redet', Math.min(5, 1.2 + zeilen[k][1].length * .045)); const zu = []; for (const o of leute) if (o !== q && !o.fest) { o.blick(q); if (o.art === 'steht' && o.g.visible) zu.push(o); } zu[(k * 5 + 1) % zu.length]?.zeigt('hoert', 2.8); } bild[k]?.(); }; X.scene(null, ok, zeilen, ende, einer); });
   function szene(dt) {
     B.t += dt; for (const w of wartende.slice(0, 1)) if ((w.t += dt) >= w.n) { wartende.shift(); w.ok(false); }
     for (const f of [...tun]) f(dt, B.t);
@@ -12201,7 +12420,7 @@ async function aufbau(X) {
   B.szene = szene; let zu = false;
   B.los = (n = .8) => { gl.compile(s, cam); X.G.buehne(B); B.blende(0, n); };
   B.kahl = () => { deck.style.opacity = dunkel = 0; }; // ohne schwarzes Bild davor
-  B.ende = () => { if (zu) return; zu = true; X.G.buehne(null); removeEventListener('pointerdown', tippt); removeEventListener('keydown', taste); B.weg.forEach(f => f()); leute.forEach(q => q.f.dispose()); s.traverse(o => K.drop(o)); umwelt?.dispose(); pmrem.dispose(); setTimeout(() => { deck.style.transition = 'opacity .5s'; deck.style.opacity = 0; setTimeout(() => deck.remove(), 550); }, 60); };
+  B.ende = () => { if (zu) return; zu = true; X.G.buehne(null); removeEventListener('pointerdown', tippt); removeEventListener('keydown', taste); B.weg.forEach(f => f()); leute.forEach(q => q.f.dispose()); s.traverse(o => K.drop(o)); gl.localClippingEnabled = false; umwelt?.dispose(); pmrem.dispose(); setTimeout(() => { deck.style.transition = 'opacity .5s'; deck.style.opacity = 0; setTimeout(() => deck.remove(), 550); }, 60); };
   B.kopf = m$story.portrait; B.gl = gl; return B;
 }
 })();
@@ -12229,73 +12448,106 @@ const karo = (B, n = 12) => B.bild(256, 256, (c, w) => { const q = w / n; c.fill
 // Schürze einer Kuh: kariertes Dreieck vorn am Hals
 const serviette = (B, kuh) => { const g = new v$vendor_three_min_js.BufferGeometry(); g.setAttribute('position', new v$vendor_three_min_js.Float32BufferAttribute([.93, 1.17, .30, .93, 1.17, -.30, 1.02, .55, 0], 3)); g.setAttribute('uv', new v$vendor_three_min_js.Float32BufferAttribute([0, 1, 1, 1, .5, 0], 2)); g.setIndex([0, 1, 2]); g.computeVertexNormals(); const m = new v$vendor_three_min_js.Mesh(g, new v$vendor_three_min_js.MeshLambertMaterial({ map: B.karo ||= karo(B, 8), side: v$vendor_three_min_js.DoubleSide })); kuh.add(m); return kuh; };
 const kuh = (B, x, y, z, ry, mit) => { const g = B.stell('kuh', x, y, z, 1, ry), ph = m$buehne.zuf(0, 6); if (mit) serviette(B, g); B.tun((dt, t) => { g.rotation.x = .018 * sin(t * 3.1 + ph); g.position.y = y + .012 * Math.abs(sin(t * 2.2 + ph)); }); return g; };
-const beleg = { pokal: N => { const f = '#e8b23a'; N.rohr([0, 0, 0], [0, .05, 0], .13, .12, 14, f, 3).rohr([0, .05, 0], [0, .2, 0], .035, .03, 10, f).rohr([0, .2, 0], [0, .30, 0], .06, .15, 16, f).rohr([0, .30, 0], [0, .46, 0], .15, .17, 16, f); for (const s of [-1, 1]) N.balken(s * .16, .42, s * .27, .36, .03, -.015, .015, f).balken(s * .27, .36, s * .15, .26, .03, -.015, .015, f); } };
+const beleg = { pokal: N => { const f = '#e8b23a'; N.rohr([0, 0, 0], [0, .05, 0], .13, .12, 14, f, 3).rohr([0, .05, 0], [0, .2, 0], .035, .03, 10, f).rohr([0, .2, 0], [0, .30, 0], .06, .15, 16, f).rohr([0, .30, 0], [0, .46, 0], .15, .17, 16, f); for (const s of [-1, 1]) { const P = [[.150, .43], [.205, .445], [.255, .42], [.268, .365], [.235, .315], [.175, .295], [.125, .325]]; for (let i = 1; i < P.length; i++) N.rohr([s * P[i - 1][0], P[i - 1][1], 0], [s * P[i][0], P[i][1], 0], .014, .014, 8, f, 3); } } };
 const pokal = (B, x, y, z, k = 1) => { const g = B.netz((N, X) => { beleg.pokal(X.auf('lack')); }); g.position.set(x, y, z); g.scale.setScalar(k); return g; };
 const zahnrad = (B, r, f, g, art = 'lack') => B.netz((N, X) => { X.auf(art); const n = Math.round(r * 11); for (let j = 0; j < n; j++) { const a = j / n * PI * 2, b = PI / n * .55, e = r + .16; N.eck4([cos(a - b) * r * .97, sin(a - b) * r * .97, .1], [cos(a + b) * r * .97, sin(a + b) * r * .97, .1], [cos(a + b * .6) * e, sin(a + b * .6) * e, .1], [cos(a - b * .6) * e, sin(a - b * .6) * e, .1], f[0]); } N.ring(0, 0, .12, r * .72, r, 40, f[1], 1, 0, PI * 2, .2); N.ring(0, 0, .14, 0.05, r * .24, 20, f[2], 1, 0, PI * 2, .2); for (let j = 0; j < 5; j++) { const a = j / 5 * PI * 2; N.balken(0, 0, cos(a) * r * .75, sin(a) * r * .75, .16, 0, .1, f[0]); } }, g);
 // Sturmlaterne zum Hinstellen, 34 cm hoch, und ein Kochtopf mit Deckel
 const sturmlampe = (B, x, y, z, k = 1, wo) => { const g = B.netz((N, X) => { X.auf('lack'); N.rohr([0, 0, 0], [0, .05, 0], .1, .09, 14, '#a8302a', 3).rohr([0, .24, 0], [0, .31, 0], .085, .03, 14, '#a8302a', 2); for (const a of [0, 1.57, 3.14, 4.71]) N.rohr([cos(a) * .085, .04, sin(a) * .085], [cos(a) * .08, .25, sin(a) * .08], .007, .007, 5, '#3b3f42'); N.ring(0, .3, 0, .075, .088, 16, '#3b3f42', 1, 0, PI); X.auf('glut').rohr([0, .05, 0], [0, .24, 0], .058, .05, 12, '#ffe2a0'); }, wo); g.position.set(x, y, z); g.scale.setScalar(k); return g; };
 const kochtopf = (B, x, y, z, f = '#c9242b') => { const g = B.netz((N, X) => { X.auf('lack'); N.rohr([0, 0, 0], [0, .15, 0], .12, .13, 18, f, 1).rohr([0, .15, 0], [0, .17, 0], .137, .11, 18, '#e9e2d2', 2).rohr([0, .17, 0], [0, .2, 0], .02, .028, 8, '#33302c', 2); for (const s of [-1, 1]) N.quader(s * .15 - .03, s * .15 + .03, .1, .115, -.035, .035, '#33302c', ''); }); g.position.set(x, y, z); return g; };
+// Papier, das jemand mit beiden Händen vor sich hält
+const inHand = (q, m, dy = .06, dx = .02) => { const o = q.f.halte('beide'); m.position.set(dx, dy, 0); m.rotation.set(0, PI / 2, 0); o.add(m); return m; };
+// Alle auf einmal: Blickrichtung zu einem Punkt, Haltung
+const alle = (B, art, x, z, wer = B.leute) => wer.forEach((q, i) => { if (x !== undefined) q.g.rotation.y = Math.atan2(-(z - q.g.position.z), x - q.g.position.x); q.bleibt(Array.isArray(art) ? art[i % art.length] : art); });
+// Rosas Feldtelefon: Holzkasten mit Kurbel, der Hörer liegt quer obenauf und hüpft, wenn jemand dran ist
+const telefon = (B, x, y, z, ry = 0) => { const g = B.netz((N, X) => { X.auf('lack'); N.quader(-.15, .15, 0, .17, -.09, .09, '#7a4a28', ''); N.quader(-.16, .16, .17, .19, -.1, .1, '#5a3418', ''); for (const s of [-1, 1]) N.quader(s * .07 - .015, s * .07 + .015, .19, .22, -.03, .03, '#2a2a2c', 'u'); N.rohr([.15, .09, 0], [.2, .09, 0], .012, .012, 8, '#c9a15a', 2).rohr([.2, .09, 0], [.2, .15, 0], .01, .01, 8, '#c9a15a', 2); N.scheibe(0, .09, .092, .045, 16, '#e9e2d2').scheibe(0, .09, .094, .014, 10, '#2a2a2c'); }), h = B.netz((N, X) => { X.auf('lack'); N.rohr([-.1, .02, 0], [.1, .02, 0], .017, .017, 10, '#1d1f22', 0); for (const s of [-1, 1]) N.rohr([s * .11, .03, 0], [s * .11, -.03, 0], .03, .042, 12, '#1d1f22', 3); }, g); g.position.set(x, y, z); g.rotation.y = ry; h.position.y = .245; let an = 0; B.tun((dt, t) => { an = Math.max(0, an - dt); const k = Math.min(1, an) * Math.abs(sin(t * 21)); h.position.y = .245 + .02 * k; h.rotation.z = .1 * k * sin(t * 13); }); g.klingelt = (n = 1.4) => { an = n; }; return g; };
 const sag = (B, L, a, b, ende, bild) => B.sprich(L.slice(a, b), ende, bild);
 
 // ---------- 3 Der See ist weg ----------
 SZ.kap3 = async (B, L, ende) => {
-  B.himmel({ sky: ['#33506e', '#8ba3b3', '#e3cdb8'], fog: '#93a5b0', near: 7, far: 34, sun: '#dfe6f2', sunI: 1.5, hemi: ['#b6c8da', '#6a6a62', 1.25], panC: '#9fb2c4', sonne: [.35, .05, .02, .5], von: [8, 13, 10] }); const pan = B.berge(3, 0, -4, -330, 1.3);
+  B.himmel({ sky: ['#33506e', '#8ba3b3', '#e3cdb8'], fog: '#93a5b0', near: 7, far: 34, sun: '#ffe9d2', sunI: 1.9, hemi: ['#b6c8da', '#6a6a62', 1.25], panC: '#9fb2c4', sonne: [.35, .05, .02, .5], von: [8, 13, 10] }); const pan = B.berge(3, 0, -4, -330, 1.3); void pan;
   const tief = (x, z) => { if (z > -3.4) return -.35; const d = -z - 3.4, r = Math.hypot(x * .42, z + 88); return Math.max(-31 + 1.2 * sin(x * .13) * sin(z * .17) - 6 * Math.exp(-r * r / 700), -.35 - d * 1.55) + Math.max(0, (Math.abs(x) - 62) * .55) + Math.max(0, (-z - 150) * .5); };
-  B.boden('stein', -140, 140, -200, 7, { nx: 80, nz: 80, eng: 1.4, kachel: 9, hoch: tief, f: (x, z) => { const y = tief(x, z); return y > -4 ? '#e8eef4' : y < -23 ? (sin(x * .5) * sin(z * .6) > .2 ? '#a07a50' : '#8d6a45') : '#8f9a8a'; } });
+  B.boden('stein', -140, 140, -200, 24, { nx: 90, nz: 90, eng: 1.4, kachel: 9, hoch: tief, f: (x, z) => { const y = tief(x, z); return y > -4 ? '#e8eef4' : y < -23 ? (sin(x * .5) * sin(z * .6) > .2 ? '#a07a50' : '#8d6a45') : '#8f9a8a'; } });
+  B.wasser(-70, 70, -140, -26, -36.3, '#7fa0b0', .9, .06); // nur in den Mulden steht noch etwas
   B.netz(N => { bretter(N, -7, 7, 0, -2.6, 5, .34, .08, ['#b9a184', '#ad9678', '#c2ab8e']); gelaender(N, -7, 3.2, 0, -2.45, '#8d7355'); N.quader(3.6, 3.8, 0, 3.6, -2.5, -2.3, '#5a3f28', ''); N.quader(3.4, 5.7, 3.5, 3.72, -2.55, -2.25, '#5a3f28', ''); N.balken(4.6, 3.6, 46, -26, .05, -2.43, -2.38, '#1d2225'); });
-  B.stell('w_bergstation', -11.5, .2, -3.5, .8, .5); const gon = B.stell('gondel', 4.75, 1.65, -2.6, .8);
-  for (const [n, x, z, k, r] of [['n_rumpf_segler', -13, -78, 2.6, .32], ['n_rumpf_kutter', 9, -92, 2.6, -.26], ['n_rumpf_ruder', 24, -74, 2.6, .4], ['n_rumpf_segler', -34, -104, 2.6, -.36], ['q_boot', 1, -62, 3, .5]]) { const b = B.stell([n, 'boot'], x, tief(x, z) - .5, z, k, r * 3); b.rotation.z = r; }
-  licht(B, '#ffae52', -30, -7, -70, 9); const F = schwaden(B, 26, i => [m$buehne.zuf(-34, 34), m$buehne.zuf(-9, 1.5), m$buehne.zuf(-38, -5)], 24, '#c3d0d8', .62); let auf = 0; B.tun(dt => { for (const m of F) { m.position.x = m.userData.x + sin(B.t * .15 + m.userData.i) * 1.5 + m.userData.v * 90 * auf; m.material.opacity = m.userData.op * (1 - auf); } });
-  const mila = B.wer('mila', -1.5, 0, 0, VOR - .5, 'filmt'); B.wer('pit', -.35, 0, -.5, VOR, 'schaut'); B.wer('kauz', .85, 0, -.1, VOR + .15); B.wer('bruno', 2.1, 0, .2, VOR + .3); B.wer('rosa', 3.7, 0, -.6, VOR + .5);
-  B.blick([-.2, 1.9, 7.6], [.7, 1.25, -1]); B.los(1.4); await B.warte(1.6);
-  await sag(B, L, 0, 1); B.blick([-4.5, 6.2, 8], [1.5, -8.5, -46], 2.6); for (const q of B.leute) { q.g.rotation.y = PI / 2 + m$buehne.zuf(-.3, .3); q.ruhe = q.art = 'staunt'; } B.lauf(2.6, k => { auf = k; B.s.fog.near = m$buehne.mix(7, 40, k); B.s.fog.far = m$buehne.mix(34, 330, k); }); play('gluckern'); play('windstoss', { v: .5 }); await B.warte(3.2);
-  await sag(B, L, 1, 3); for (const q of B.leute) { q.g.rotation.y = VOR + (q.g.position.x - 1) * .12; q.ruhe = q.art = 'steht'; } B.blick([2.2, 1.9, 6.6], [2, 1.25, -1.2], 1.6); mila.ruhe = 'staunt';
-  await sag(B, L, 3, L.length, ende, { 0: () => { play('tap'); B.lauf(.6, k => { gon.rotation.z = .12 * sin(k * 9) * (1 - k); }); } });
+  B.stell('station', -4, -.4, 15.5, 1, PI); const gon = B.stell('gondel', 4.75, 1.65, -2.6, .8);
+  // Der Grund: die Boote auf der Seite, dazu, was in vierzig Jahren alles hineingefallen ist
+  for (const [n, x, z, k, r] of [['n_rumpf_segler', -20, -76, 2.6, .42], ['n_rumpf_kutter', 8, -86, 2.6, -.34], ['n_rumpf_ruder', 27, -66, 2.6, .3], ['n_rumpf_segler', -42, -104, 2.6, -.46], ['n_rumpf_ruder', -3, -58, 2.6, .24], ['n_anker', -9, -64, .8, .5], ['n_fund_sessel', 14, -60, 2.6, .1], ['n_fund_wanne', -13, -56, 2.6, .16], ['n_fund_rad', 5, -64, 2.4, 1.2], ['n_reuse', 20, -74, 3, .2]]) B.leg(n, x, z, k, r * 5 + 1, r, tief, .12);
+  for (let i = 0; i < 26; i++) { const x = -52 + (i * 37) % 104, z = -50 - (i * 29) % 62; if (Math.hypot(x + 20, z + 76) > 13 && Math.hypot(x - 8, z + 86) > 13) B.leg(['fels_a', 'fels_b', 'fels_c'][i % 3], x, z, 1 + (i * 7 % 10) * .16, i, 0, tief, .4); }
+  licht(B, '#ffae52', -30, -7, -110, 9); const F = schwaden(B, 26, i => [m$buehne.zuf(-34, 34), m$buehne.zuf(-9, 1.5), m$buehne.zuf(-38, -5)], 24, '#c3d0d8', .62); let auf = 0; B.tun(dt => { for (const m of F) { m.position.x = m.userData.x + sin(B.t * .15 + m.userData.i) * 1.5 + m.userData.v * 90 * auf; m.material.opacity = m.userData.op * (1 - auf); } });
+  const mila = B.wer('mila', -1.45, 0, -.5, VOR + .1, 'filmt'), pit = B.wer('pit', -.35, 0, -.8, VOR + .1, 'schaut'), kauz = B.wer('kauz', .85, 0, -.6, VOR - .1), bruno = B.wer('bruno', 2.0, 0, -.35, VOR - .25), rosa = B.wer('rosa', 3.75, 0, -1.25, .35);
+  B.blick([-1.6, 2.2, 7.4], [.9, 1.35, -1], 0, 46, .06); B.los(1); await B.warte(1.1);
+  await sag(B, L, 0, 1, undefined, { 0: () => { B.nah(['mila', 'pit'], { von: -18, rand: .7 }); mila.bleibt('steht'); pit.bleibt('steht'); } });
+  // Der Nebel reißt auf
+  alle(B, 'staunt', 2, -40); mila.bleibt('filmt'); B.blick([1.2, 3.4, 5.6], [.6, 1.0, -8]); B.blick([-1.5, 5.6, 3.4], [-2, -10.5, -46], 2.4, 50, .1); B.lauf(2.2, k => { auf = k; B.s.fog.near = m$buehne.mix(7, 60, k); B.s.fog.far = m$buehne.mix(34, 360, k); }); play('gluckern'); play('windstoss', { v: .5 }); await B.warte(2.7);
+  await sag(B, L, 1, 3, undefined, { 0: () => { B.nah(['pit', 'mila', 'kauz'], { von: 172, rand: .55, w: 36, hoch: .3 }); pit.ruhe = 'kopfschuettelt'; }, 1: () => { B.blick([-14, -20, -34], [-4, -28.5, -76], 0, 50); B.blick([-5, -20, -36], [2, -28.5, -78], 9, 50); } });
+  alle(B, 'steht', 1.4, 6); rosa.g.rotation.y = -.5; mila.g.rotation.y = VOR + .5; pit.g.rotation.y = VOR + .4; kauz.g.rotation.y = VOR + .45; bruno.g.rotation.y = VOR + .3;
+  await sag(B, L, 3, L.length, ende, { 0: () => { B.nah(['rosa', 'bruno'], { rand: .8, von: 8, quer: .35 }); rosa.zeigt('zeigt', 3); play('tap'); B.lauf(1.4, k => { gon.rotation.z = .1 * sin(k * 14) * (1 - k); }); }, 1: () => { B.nah(['kauz', 'bruno'], { rand: .7, von: -14 }); kauz.g.rotation.y = VOR + .3; }, 2: () => { B.nah('bruno', { rand: .72, quer: .1, von: -8 }); bruno.g.rotation.y = VOR - .45; } });
 };
 // Die leere Schüssel, und ein Licht, wo keins sein kann
 SZ.kap3ende = async (B, L, ende) => {
-  B.himmel({ sky: ['#5b9bcb', '#c3dfe6', '#f7ecd2'], fog: '#c9d8d4', near: 24, far: 130, sun: '#fff1d2', sunI: 2.9, hemi: ['#d2e6f5', '#8a7452', 1.4], von: [-8, 14, 11], schatten: 12 });
-  const hoch = (x, z) => Math.max(0, m$buehne.weich((-z - 40) / 7) * 30 + m$buehne.weich((-z - 52) / 20) * 16) + .18 * sin(x * .5) * sin(z * .6) * m$buehne.klemm((-z - 4) / 5);
-  B.berge(0, 0, 12, -260, 1); B.boden('stein', -70, 90, -76, 12, { nx: 90, nz: 90, kachel: 5, hoch, f: (x, z) => z < -39 ? '#9aa19c' : z > 1.4 + .5 * sin(x) ? '#a9b06a' : (sin(x * 1.7) * sin(z * 2.1) > .3 ? '#c39a66' : '#ad8351') });
-  B.stell('huette', -4.6, 0, -3.1, .95, .28); B.stell('steg', 3.3, .55, -2.3, 1, -.15); { const b = B.stell(['n_rumpf_ruder', 'q_boot'], 7.6, 0, -6.4, .9, .7); b.rotation.z = .22; } B.stell(['n_rumpf_segler', 'boot'], 16, 0, -15, 1.1, -.5).rotation.z = -.3;
-  B.netz(N => N.quader(-3.7, -2.35, 0, .16, -.55, .15, '#8d8a80', 'u')); const topf = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.24, 24, 12, 0, PI * 2, 0, PI / 2), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#f5efe2', roughness: .22, side: v$vendor_three_min_js.DoubleSide })); topf.position.set(-3.0, .165, -.2); topf.castShadow = true; const fuss = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.CylinderGeometry(.1, .1, .04, 18), topf.material); fuss.position.y = .24; topf.add(fuss); B.s.add(topf);
-  B.blatt(.3, .22, B.bild(180, 130, (c, w, h) => { c.fillStyle = '#fffbe9'; c.fillRect(0, 0, w, h); c.fillStyle = '#23304a'; c.font = 'italic 700 34px BC, serif'; c.fillText('Danke.', 20, 48); c.fillRect(20, 70, 130, 5); c.fillRect(20, 92, 96, 5); }), -2.62, .2, .02, 0).rotation.x = -PI / 2 + .1;
-  const P = []; for (let i = 0; i < 12; i++) { const x = 5 + i * 1.5 + i * i * .06, z = -5 - i * 2.9; P.push([x, z]); B.stell(['n_rotweiss', 'pfosten'], x, hoch(x, z), z, 1.35); }
-  const sx = P[11][0] + 1.6, sz = -46.4; const spalt = B.netz((N, X) => { X.auf('glut'); const Z = [[.1, 0], [.75, 2.6], [.5, 5], [.95, 7.4], [.35, 10.4]]; for (let i = 0; i < 4; i++) { const [a, y] = Z[i], [b, v] = Z[i + 1], o = .35 * sin(i * 2.1), p = .35 * sin(i * 2.1 + 2.1); X.eck4([o - a, y, 0], [o + a, y, 0], [p + b, v, 0], [p - b, v, 0], '#ffb457'); } }); spalt.position.set(sx, -.1, -40.1); spalt.rotation.x = -.235; spalt.visible = false; const li = licht(B, '#ff9a3c', sx, 4.6, -38.5, 24), pl = B.lampe('#ff9a45', 0, 40, sx, 5, -34); li.an(0);
-  B.wer('kauz', -2.15, 0, .55, VOR - .35, 'steht'); B.wer('bruno', -1.05, 0, .1, VOR - .2); B.wer('vera', .05, 0, .35, VOR); B.wer('selma', 1.25, 0, .15, VOR + .1);
-  B.blick([-3.7, .85, 2.7], [-3.15, .42, -.6]); B.los(1); await B.warte(1.8); B.blick([-.7, 1.75, 6.9], [-1.1, 1.15, -.6], 2.2); await B.warte(1.5);
-  await sag(B, L, 0, 5); B.finde('selma').ruhe = 'zeigt'; B.finde('selma').g.rotation.y = .5; B.blick([3.5, 3.2, 3], [12, 2.6, -20], 2.6); await B.warte(2.6); B.blick([13, 4.4, -13], [sx - 1, 4.6, sz], 3.2); await B.warte(2.6); play('stampf'); spalt.visible = true; B.lauf(1.4, k => { li.an(k * (.85 + .15 * sin(B.t * 9))); pl.intensity = 900 * k; }); await B.warte(1.7);
-  await sag(B, L, 5, L.length, ende);
+  B.himmel({ sky: ['#5b9bcb', '#c3dfe6', '#f7ecd2'], fog: '#c9d8d4', near: 24, far: 150, sun: '#ffeccb', sunI: 2.9, hemi: ['#d2e6f5', '#8a7452', 1.4], von: [-8, 14, 11], schatten: 12 });
+  const hoch = (x, z) => { const w = -z - 40 - 1.6 * sin(x * .19) - .7 * sin(x * .53 + 1); return Math.max(0, m$buehne.weich(w / 9) * 24 + m$buehne.weich((w - 11) / 22) * 20) + .18 * sin(x * .5) * sin(z * .6) * m$buehne.klemm((-z - 4) / 5); }, wand = (x, y) => { let a = -39, b = -72; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; if (hoch(x, m) < y) a = m; else b = m; } return a; };
+  B.berge(0, 0, 12, -260, 1); B.boden('stein', -70, 90, -76, 14, { nx: 100, nz: 110, kachel: 5, hoch, f: (x, z) => z < -40 ? '#a9aca4' : z > 1.4 + .5 * sin(x) ? '#a9b06a' : (sin(x * 1.7) * sin(z * 2.1) > .3 ? '#c39a66' : '#ad8351') });
+  B.stell('huette', -4.6, 0, -3.1, .95, .28); B.stell('steg', 3.6, .55, -3.4, 1, -.15); B.leg('n_rumpf_ruder', 19, -9, 1, .7, .2); B.leg(['n_rumpf_segler', 'boot'], 1.5, -18, 1, 2.8, -.3);  for (const [n, x, z, k] of [['w_schilf', -.6, -5.2, 1.2], ['w_schilf', .1, -5.6, 1], ['w_schilf', 6.6, -1.6, 1.1], ['fels_b', 7.6, -3, .5], ['fels_a', -7.4, 1.6, .6], ['busch_1', -8.2, -1.2, .8], ['gras_0', -1.4, 2.2, 1], ['gras_1', 1.1, 2.6, 1], ['gras_2', 3, 1.9, 1], ['w_gaensebluemchen', -3.9, 2, 1], ['w_mohn', 4.3, 2.4, .8]]) B.stell(n, x, hoch(x, z), z, k, x);
+  B.netz(N => N.quader(-3.75, -2.45, 0, .16, -.55, .15, '#8d8a80', 'u')); const topf = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.24, 24, 12, 0, PI * 2, 0, PI / 2), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#f5efe2', roughness: .22, side: v$vendor_three_min_js.DoubleSide })); topf.position.set(-3.3, .165, -.2); topf.castShadow = true; const fuss = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.CylinderGeometry(.1, .1, .04, 18), topf.material); fuss.position.y = .24; topf.add(fuss); B.s.add(topf);
+  // Der Zettel lehnt an der Schüssel
+  B.blatt(.40, .28, B.bild(400, 280, (c, w, h) => { c.fillStyle = '#fffbe9'; c.fillRect(0, 0, w, h); c.fillStyle = '#23304a'; c.font = 'italic 700 74px BC, serif'; c.fillText('Danke.', 34, 88); c.font = 'italic 700 48px BC, serif'; c.fillText('Die Hütte', 34, 168); c.fillText('nehme ich auch.', 34, 228); }), -2.86, .28, -.12, .16).rotation.x = -.28;
+  const P = []; for (let i = 0; i < 12; i++) { const x = 6.4 + i * 1.5 + i * i * .05, z = -5 - i * 2.9; P.push([x, z]); B.stell(['n_rotweiss', 'pfosten'], x, hoch(x, z), z, 1.35); }
+  // Der Spalt liegt auf der Felswand, gezackt und so hoch wie ein Haus
+  const sx = P[11][0] + 1.6, sz = wand(sx, 4); const spalt = B.netz((N, X) => { X.auf('glut'); let v = null; for (let i = 0; i <= 11; i++) { const y = .1 + i * .95, m = sx + .34 * sin(i * 2.3) + .05 * i, h = (.10 + .26 * sin(i / 11 * PI)) * (i % 2 ? 1 : .72) * (i === 11 ? 0 : 1), a = [m - h, y, wand(m - h, y) + .12], b = [m + h, y, wand(m + h, y) + .12]; if (v) X.eck4(v[0], v[1], b, a, i < 3 || i > 9 ? '#ff9a3c' : '#ffc873'); v = [a, b]; } }); spalt.visible = false; const li = [1.4, 4.4, 7.6].map((y, i) => B.schein('#ff9a3c', [9, 13, 9][i], 0, sx, y, wand(sx, y) + 1.6)), pl = B.lampe('#ff9a45', 0, 34, sx, 4.4, sz + 5);
+  const kauz = B.wer('kauz', -1.75, 0, .1, VOR + .9, 'winkt'), bruno = B.wer('bruno', -.65, 0, -.35, VOR + .8, 'klatscht'), vera = B.wer('vera', .45, 0, -.1, VOR + .7, 'winkt'), selma = B.wer('selma', 1.6, 0, -.35, VOR + .6, 'jubelt'); alle(B, ['winkt', 'klatscht', 'winkt', 'jubelt'], 6, 1.6);
+  // Unten angekommen: Die Leute warten schon
+  const du = B.rad(B.look, 9.5, 0, 1.7, PI), hell = B.schein('#fff6e0', 1.2, .7, .9, .95, 0, du.g); hell.position.set(.9, .95, 0); B.lauf(1.7, k => { du.g.position.x = m$buehne.mix(9.5, 3.9, 1 - (1 - k) ** 2); du.roll = 9 * (1 - k); }); B.blick([2.0, 1.7, 8.6], [1.4, 1.1, -.6], 0, 48, .06); B.los(.7); m$audio.jubel(.3); await B.warte(1.9, .6);
+  B.leute.forEach((q, i) => { q.g.rotation.y = VOR - [.9, .5, .3, .2][i]; q.bleibt('steht'); }); B.blick([-2.5, 1.0, 2.5], [-3.05, .42, -.4], 0, 34, .12); await B.warte(1.1, .3);
+  await sag(B, L, 0, 5, undefined, { 0: () => { B.blick([-1.6, 1.5, 3.9], [-2.8, 1.05, -.3], 1, 41, .05); kauz.zeigt('zeigt', 3); }, 1: () => B.nah(['bruno', 'kauz'], { rand: .55, von: -10 }), 2: () => { B.blick([-2.75, .62, .95], [-2.95, .32, -.2], 0, 36, .06); }, 3: () => { B.nah(['vera', 'bruno'], { rand: .7, von: 12 }); }, 4: () => { B.nah('kauz', { rand: .68, von: -6, quer: -.14 }); kauz.g.rotation.y = VOR + .15; } });
+  alle(B, 'steht', 9, -9); selma.bleibt('zeigt'); B.blick([1.2, 2.3, 4.0], [5.6, 1.3, -8], 0, 48); B.blick([9.5, 3.6, -7], [17, 3.0, -30], 2.6, 46); await B.warte(2.3, .6); B.blick([17, 3.6, -19], [sx - .4, 4.6, sz], 2.4, 46, .08); await B.warte(1.2, .4); play('stampf'); spalt.visible = true; let an = 0; B.tun((dt, t) => { const f = an * (.88 + .12 * sin(t * 9) * sin(t * 5)); li.forEach(q => { q.material.opacity = .42 * f; }); pl.intensity = 420 * f; }); B.lauf(1.2, k => { an = k; }); await B.warte(1.5, .4);
+  vera.g.rotation.y = VOR + .9; selma.g.rotation.y = VOR + .55;
+  await sag(B, L, 5, L.length, ende, { 0: () => { B.nah(['selma', 'vera'], { rand: .7, von: 14 }); B.dann(1.9, () => B.blick([15.5, 3.4, -17], [sx - .4, 4.4, sz], 0, 44, .14)); } });
 };
 
 // ---------- 4 Das Werk ----------
 function tor(B, offen = 0) {
   const N8 = 4, H = 12, g = new v$vendor_three_min_js.Group(); B.s.add(g); const F = [1, -1].map(s => { const w = new v$vendor_three_min_js.Group(); w.position.set(s * N8, 0, 0); g.add(w); B.netz((N, X) => { X.auf('lack'); const a = s > 0 ? -N8 + .06 : 0, b = s > 0 ? 0 : N8 - .06; for (let i = 0; i < 4; i++) { const p = m$buehne.mix(a, b, i / 4), q = m$buehne.mix(a, b, (i + 1) / 4); N.quader(p + .02, q - .02, 0, H, -.14, .14, ['#3d4a50', '#37444a', '#424f55', '#394549'][i], ''); } for (const y of [.5, 3.4, 6.3, 9.2, 11.4]) { N.quader(a, b, y - .2, y + .2, .14, .26, '#2a3338', 'h'); for (let i = 0; i < 9; i++) N.scheibe(m$buehne.mix(a, b, (i + .5) / 9), y, .27, .07, 6, '#8b979c', 1.1, .7); } N.balken(a, .7, b, 3.2, .26, .14, .24, '#2a3338').balken(a, 6.5, b, 9, .26, .14, .24, '#2a3338'); }, w); return w; });
   B.netz((N, X) => { for (const s of [-1, 1]) for (let y = 0; y < 13; y += 1.3) N.quader(s > 0 ? N8 : -N8 - 1.3, s > 0 ? N8 + 1.3 : -N8, y, y + 1.26, -.8, .7, ['#7d8076', '#737770', '#868a80'][Math.floor(y * 3) % 3], ''); N.quader(-N8 - 1.5, N8 + 1.5, H + 1, H + 2.4, -.9, .85, '#6f736b', ''); N.quader(-2.6, 2.6, H + 1.2, H + 2.2, .85, .98, '#2b3439', ''); }, g);
-  const o = { g, auf(k) { F[0].rotation.y = 1.85 * k; F[1].rotation.y = -1.85 * k; } }; o.auf(offen); return o;
+  const o = { g, auf(k) { F[0].rotation.y = 1.42 * k; F[1].rotation.y = -1.42 * k; } }; o.auf(offen); return o;
 }
 SZ.kap4 = async (B, L, ende) => {
-  B.himmel({ sky: ['#4a5b66', '#7d8c92', '#a3aca9'], fog: '#87959a', near: 15, far: 80, sun: '#d8e0e4', sunI: 1.5, hemi: ['#b9c8ce', '#5d5646', 1.35], panC: '#8b9aa0', von: [-6, 15, 11], schatten: 13 }); B.berge(0, 0, 26, -240, 1.1);
+  B.himmel({ sky: ['#4a5b66', '#7d8c92', '#a3aca9'], fog: '#87959a', near: 15, far: 80, sun: '#e4e2da', sunI: 1.6, hemi: ['#b9c8ce', '#5d5646', 1.35], panC: '#8b9aa0', von: [-6, 15, 11], schatten: 13 }); B.berge(0, 0, 26, -240, 1.1);
   const hoch = (x, z) => { const w = m$buehne.weich((-z - 7.2) / 1.2) * (Math.abs(x) > 4.9 ? 1 : 0); return w * (17 + 3 * sin(x * .5)) + m$buehne.weich((-z - 9) / 1) * (Math.abs(x) > 4.9 ? 9 : 0) + .1 * sin(x) * sin(z * 1.3); };
-  B.boden('stein', -34, 34, -22, 10, { nx: 100, nz: 60, kachel: 4.5, hoch, f: (x, z) => z < -7.1 ? '#7f8783' : sin(x * 2) * sin(z * 1.6) > .2 ? '#8a6f4e' : '#775d3f' }); for (const [x, z, k, r] of [[-7.4, -5, 1.3, .4], [7.6, -4.6, 1.1, 2], [-9.8, -2.4, .8, 1], [9.9, -1.6, .7, 3]]) B.stell('fels_a', x, .3, z, k, r);
+  B.boden('stein', -34, 34, -22, 16, { nx: 100, nz: 76, kachel: 4.5, hoch, f: (x, z) => z < -7.1 ? '#7f8783' : sin(x * 2) * sin(z * 1.6) > .2 ? '#8a6f4e' : '#775d3f' }); for (const [x, z, k, r] of [[-7.4, -5, 1.3, .4], [7.6, -4.6, 1.1, 2], [-9.8, -2.4, .8, 1], [9.9, -1.6, .7, 3], [-6.9, 2.6, .5, 1], [7.4, 1.2, .45, 2]]) B.stell('fels_a', x, .3 * k, z, k, r);
+  for (const [n, x, z, k] of [['n_tonne', 6.3, -5.9, .9], ['kiste', -6.1, -5.9, .8], ['kiste', -6.9, -6.3, .6], ['n_kabelrolle', 7.6, -6.2, 1], ['busch_2', -8.6, .4, .7], ['farn', 6.2, -2.2, 1], ['farn', -6.2, -1, 1]]) B.leg(n, x, z, k, x);
+  B.wasser(-16, 16, -6.8, 14, -.045, '#59686c', .7, .06); // Pfützen stehen nur in den Mulden, so hat keine eine gerade Kante
   const t = tor(B); t.g.position.z = -8.4; B.netz((N, X) => { X.auf('glut').eck4([-4.2, 0, -14.5], [4.2, 0, -14.5], [4.2, 13, -14.5], [-4.2, 13, -14.5], '#a8451a', [1.5, 1.5, .22, .22]); }); [[-2.4, 3.2, 2.3, -13.6], [1.5, 5.6, 1.9, -13.9], [2.9, 2.0, 1.5, -13.2], [-1.2, 8.3, 1.7, -14]].forEach(([x, y, r, z], i) => { const g = new v$vendor_three_min_js.Group(); g.position.set(x, y, z); B.s.add(g); zahnrad(B, r, ['#3a1a10', '#2c140d', '#40200f'], g, 'glut'); B.tun(dt => { g.rotation.z += dt * (i % 2 ? 1 : -1) * 1.1 / r; }); }); B.netz(N => { bretter(N, -4, 4, .04, -14.4, -8.6, .5, .08, ['#4a3d33', '#51443a']); }); const schlitz = B.netz((N, X) => { X.auf('glut').quader(-.07, .07, 0, 12, -8.42, -8.2, '#ffab4a', ''); });
-  const li = licht(B, '#ff8a34', 0, 1.6, -12.4, 9), pl = B.lampe('#ff9a4a', 26, 30, 0, 4, -6.6); li.an(.35); for (const x of [-4.6, 4.6]) { B.stell(['n_haengelampe', 'laterne'], x, 5.6, -7.2, 1); B.schein('#ffb45a', 2.4, .6, x, 5.2, -7); }
-  for (let i = 0; i < 6; i++) B.stell(['n_rotweiss', 'pfosten'], (i % 2 ? 3 : -3) - (i % 2 ? -1 : 1) * i * .25, 0, -4.8 + i * 2, 1.1); B.regen(300, '#c4d2d8'); B.wasser(-3.2, 1.4, .3, 2.6, .015 + .02, '#59686c', .6, .06);
-  B.wer('vera', -2.6, 0, -.1, VOR + .35); const selma = B.wer('selma', -1.35, 0, .5, VOR + .2), pit = B.wer('pit', 1.35, 0, .2, VOR - .2), kauz = B.wer('kauz', 2.6, 0, -.3, VOR - .4); pit.g.rotation.y = 1.2;
-  B.blick([0, 1.2, 12], [0, 6.2, -8]); B.los(1.2); play('dampf', { v: .5 }); await B.warte(2.4); B.blick([.3, 1.5, 7.7], [0, 2.1, -4], 2.2); await B.warte(1.6); pit.g.rotation.y = VOR - .2;
-  await sag(B, L, 0, 5, undefined, { 3: () => selma.zeigt('schaut', 3) }); for (const q of B.leute) { q.zeigt('erschrickt', 1.6); q.g.rotation.y = q.g.position.x < 0 ? .9 : PI - .9; } play('altestor'); play('glocke'); B.ruck = 1; B.blick([0, 1.3, 9.6], [0, 4, -8], 2.6); schlitz.visible = false; let dampf = 1; B.tun(dt => { if (dampf && Math.random() < dt * 22) B.puff(m$buehne.zuf(-3.4, 3.4), m$buehne.zuf(.1, .5), -7.6, m$buehne.zuf(-.4, .4), m$buehne.zuf(.4, 1.3), m$buehne.zuf(1.2, 3.4), m$buehne.zuf(1.6, 3), m$buehne.zuf(1, 2.2), '#ffd9b0', 1.6); });
-  B.lauf(3, k => { t.auf(k); li.an(.35 + .6 * k); pl.intensity = 26 + 190 * k; }); await B.warte(2.2); play('dampf'); await B.warte(1.2); dampf = .5; for (const q of B.leute) q.bleibt('staunt'); await sag(B, L, 5, L.length, ende);
+  const li = licht(B, '#ff8a34', 0, 1.6, -12.4, 9), pl = B.lampe('#ff9a4a', 26, 30, 0, 4, -6.6); li.an(.35); for (const x of [-5.75, 5.75]) { B.stell(['n_haengelampe', 'laterne'], x, 5.2, -7.0, 1); B.schein('#ffb45a', 2.2, .55, x, 4.75, -6.8); B.lampe('#ffc27a', 7, 9, x * .9, 4.2, -5.4); }
+  // Selmas Pfosten führen links und rechts zum Tor, neben den Leuten vorbei
+  for (let i = 0; i < 4; i++) for (const s of [-1, 1]) B.stell(['n_rotweiss', 'pfosten'], s * (4.55 + i * .5), 0, -5.6 + i * 2.5, 1.1); B.regen(300, '#c4d2d8');
+  const vera = B.wer('vera', -2.3, 0, -.2, 0), selma = B.wer('selma', -1.05, 0, .25, 0), pit = B.wer('pit', .85, 0, .05, 0), kauz = B.wer('kauz', 2.1, 0, -.3, 0); alle(B, 'staunt', 0, -9); alle(B, 'steht', 0, -9, [vera, kauz]);
+  const karte = B.bild(760, 400, c => { karteMalen(c, 760, 400); c.strokeStyle = '#6b3d1c'; c.lineWidth = 13; c.globalAlpha = .7; c.beginPath(); c.arc(395, 215, 74, .2, 6.1); c.stroke(); c.lineWidth = 5; c.beginPath(); c.arc(398, 219, 62, 0, 7); c.stroke(); c.globalAlpha = 1; c.fillStyle = '#5a1f14'; c.font = 'italic 800 34px BC, serif'; c.textAlign = 'center'; c.fillText('Werk', 376, 214); }), blatt = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(.52, .3), new v$vendor_three_min_js.MeshLambertMaterial({ map: karte, side: v$vendor_three_min_js.DoubleSide })); blatt.userData.map = karte; inHand(selma, blatt, .1); blatt.visible = false;
+  const kx = 300, gross = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(1.9, 1), new v$vendor_three_min_js.MeshBasicMaterial({ map: karte, color: '#e9dcc4' })); gross.position.set(kx, 1.5, 0); B.s.add(gross); // dieselbe Karte groß, zum Lesen
+  B.blick([.3, 1.0, 9.4], [0, 4.3, -8], 0, 56); B.los(.9); play('dampf', { v: .5 }); await B.warte(1.5); alle(B, 'steht', 0, 9); vera.g.rotation.y = VOR + .4; selma.g.rotation.y = VOR + .3; pit.g.rotation.y = VOR - .25; kauz.g.rotation.y = VOR - .4; selma.bleibt('traegt'); blatt.visible = true;
+  await sag(B, L, 0, 5, undefined, { 0: () => { B.nah(['pit', 'kauz'], { rand: .7, von: 10 }); }, 1: () => { B.nah('selma', { rand: .95, von: -8, tief: .16 }); B.dann(1.5, () => B.blick([kx - .02, 1.55, 1.9], [kx, 1.42, 0], 0, 40, .12)); }, 2: () => { B.nah(['vera', 'selma'], { rand: .65, von: 14 }); selma.g.rotation.y = VOR - .2; }, 3: () => { B.blick([kx + .02, 1.52, 1.5], [kx + .02, 1.42, 0], 0, 40); B.blick([kx + .04, 1.48, .62], [kx + .04, 1.43, 0], 2.2, 40); }, 4: () => { B.nah('kauz', { rand: .85, von: -10 }); } });
+  // Das Tor geht auf
+  blatt.visible = false; alle(B, 'steht', 0, -9); for (const q of B.leute) q.zeigt('erschrickt', 1.4); play('altestor'); play('glocke'); B.ruck = 1; B.blick([.5, 1.7, 7.4], [0, 2.9, -8], 0, 52); B.blick([.2, 1.5, 6.2], [0, 3.0, -8], 4.5, 52); schlitz.visible = false; let dampf = 1; B.tun(dt => { if (dampf && Math.random() < dt * 22 * dampf) B.puff(m$buehne.zuf(-3.4, 3.4), m$buehne.zuf(.1, .5), -7.6, m$buehne.zuf(-.4, .4), m$buehne.zuf(.4, 1.3), m$buehne.zuf(1.2, 3.4), m$buehne.zuf(1.6, 3), m$buehne.zuf(.8, 1.7), '#ffd9b0', 1.4); });
+  B.lauf(2.4, k => { t.auf(k); li.an(.35 + .6 * k); pl.intensity = 26 + 170 * k; }); await B.warte(1.6); play('dampf'); await B.warte(.9); dampf = .35; alle(B, ['steht', 'staunt', 'staunt', 'huthoch']); kauz.bleibt('steht');
+  await sag(B, L, 5, L.length, ende, { 0: () => B.dann(2.6, () => { B.nah(['vera', 'selma', 'pit', 'kauz'], { rand: .7, von: 178, w: 44 }); }) });
 };
 // Drei Lampen, drei Klacks. Dann bleibt nur Konrads Grubenlampe
 SZ.kap4ende = async (B, L, ende) => {
-  B.himmel({ ...NACHT, sunI: .75, hemi: ['#7f96c0', '#2c3140', .75], near: 10, far: 90, von: [6, 14, 8] }); B.berge(3, 0, 2, -220, 1.05, { ...B.th, panC: '#42567c' }); B.boden('stein', -40, 40, -60, 9, { kachel: 4.5, hoch: (x, z) => z < -5 ? -(-z - 5) * .28 : .05 * sin(x * 2) * sin(z), f: (x, z) => sin(x * 1.9) * sin(z * 1.4) > .25 ? '#8b7355' : '#776049' });
-  const t = tor(B); t.g.position.set(-7.6, 0, -4.6); t.g.rotation.y = .75; const grat = licht(B, '#ffb45a', 21, 17.5, -110, 9), see = licht(B, '#ffb45a', -3, -.5, -70, 7); licht(B, '#ff9a3c', -30, 12, -120, 3).an(0);
-  const docht = sturmlampe(B, .1, .0, 1.0, 1.2); const hell = licht(B, '#ffbe6a', .1, .18, 1.02, 2.2), pl = B.lampe('#ffb45e', 9, 14, .1, .75, 1.7);
-  const sitz = [['pit', -2.75, -.1, .7], ['vera', -1.85, -.75, .35], ['kauz', -.8, -.35, .15], ['bruno', .75, -.8, -.1], ['rosa', 1.85, -.5, -.35], ['hedi', 2.85, .1, -.7]].map(([id, x, z, d]) => { kiste(B, x, z, .46, d); return B.wer(id, x + .02, 0, z + .06, VOR + d, 'sitzt'); }); B.wer('selma', -3.5, 0, -1.1, VOR + .7); B.wer('mila', 3.6, 0, -1.1, VOR - .7);
-  const kauz = B.finde('kauz'), bruno = B.finde('bruno'), grub = licht(B, '#ffd08a', -.76, .66, .22, .9), gl = B.lampe('#ffc67a', 0, 8, -.6, .95, 1.0); sturmlampe(B, -.76, .56, .18, .55); grub.an(0); B.regen(150, '#8ea6c4');
-  B.blick([.3, 1.7, 7.2], [.3, 2.15, -6]); B.los(1.6); B.tun((dt, z) => { if (an) { const f = .92 + .08 * sin(z * 11) * sin(z * 7); hell.an(f); pl.intensity = 9 * f; } }); let an = true; await B.warte(3, 1); play('klack', { x: 6 }); grat.an(0); B.leute.forEach(q => q.f.blick(21, 17.5, -110)); await B.warte(1.5, .5); play('klack', { x: -2 }); see.an(0); B.leute.forEach(q => q.f.blick(-3, -.5, -70)); await B.warte(1.5, .5);
-  B.blick([.1, 1.55, 5.6], [.05, 1.0, -.4], 1.8); kauz.blick([.1, .4, .95]); an = false; { const weg = B.tun((dt, z) => { const f = sin(z * 43) + sin(z * 29) > .1 ? .9 : .25; hell.an(f); pl.intensity = 9 * f; }); await B.warte(2, .6); weg(); } play('klack'); hell.an(0); pl.intensity = 0; docht.traverse(o => { if (o.material?.isMeshBasicMaterial) o.visible = false; }); B.leute.forEach(q => { q.f.blick(null); }); B.lauf(1.4, k => { grub.an(k); gl.intensity = 4.2 * k; }); await B.warte(1.6, .5); m$audio.summen(.22); await B.warte(1, .3); m$audio.summen(0);
-  await sag(B, L, 0, 1); await B.warte(2); await sag(B, L, 1, 3); B.lauf(1, k => { bruno.g.position.x = m$buehne.mix(.77, .55, k); }); play('knarzt', { v: .4 }); await sag(B, L, 3, L.length, ende, { 2: () => B.lauf(1.4, k => { bruno.g.position.x = m$buehne.mix(.55, .12, k); }) });
+  B.himmel({ ...NACHT, sunI: .85, hemi: ['#8ea4cc', '#3a3a44', .85], near: 10, far: 90, von: [6, 14, 8] }); B.berge(3, 0, 2, -220, 1.05, { ...B.th, panC: '#42567c' }); B.boden('stein', -40, 40, -60, 12, { kachel: 4.5, hoch: (x, z) => z < -5 ? -(-z - 5) * .28 : .05 * sin(x * 2) * sin(z), f: (x, z) => sin(x * 1.9) * sin(z * 1.4) > .25 ? '#8b7355' : '#776049' });
+  const t = tor(B); t.g.position.set(-8.6, 0, -4.6); t.g.rotation.y = .75; const grat = licht(B, '#ffb45a', 21, 17.5, -110, 9), see = licht(B, '#ffb45a', -3, -.5, -70, 7);
+  for (const [n, x, z, k] of [['fels_a', 5.2, -2.6, .7], ['fels_b', 6.1, -1.7, .5], ['farn', -4.8, .6, 1], ['farn', 4.4, 1.2, .9]]) B.leg(n, x, z, k, x);
+  const lx = .1, lz = .95, docht = sturmlampe(B, lx, .02, lz, 1.2), hell = licht(B, '#ffbe6a', lx, .2, lz + .02, 1.7), pl = B.lampe('#ffb45e', 11, 15, lx, .8, lz + .55);
+  // Kisten im Halbkreis um die Laterne. Neben Konrad steht eine zweite, frei
+  [['pit', -2.65, .05, .75], ['vera', -1.85, -.55, .45], ['kauz', -.95, -.8, .15], [null, -.45, -.8, .15], ['bruno', .85, -.8, -.12], ['rosa', 1.75, -.5, -.42], ['hedi', 2.55, .1, -.75]].forEach(([id, x, z, d]) => { kiste(B, x, z, .46, d); if (id) B.wer(id, x + .03 * sin(d), 0, z + .05, VOR + d, 'sitzt'); }); B.wer('selma', -3.0, 0, -1.25, VOR + .6); B.wer('mila', 2.85, 0, -1.2, VOR - .6);
+  const kauz = B.finde('kauz'), bruno = B.finde('bruno'), grub = sturmlampe(B, -.89, .61, -.47, .62), gs = B.schein('#ffd08a', .75, 0, -.89, .72, -.40), gl = B.lampe('#ffc67a', 0, 9, -.7, 1.05, .45); grub.traverse(o => { if (o.material?.isMeshBasicMaterial) { o.visible = false; grub.docht = o; } }); B.regen(150, '#8ea6c4');
+  const hin = (x, y, z) => B.leute.forEach(q => q.f.blick(x, y, z)); let an = true; B.tun((dt, z) => { if (an) { const f = .92 + .08 * sin(z * 11) * sin(z * 7); hell.an(f * .8); pl.intensity = 11 * f; } });
+  B.blick([.2, 1.75, 7.9], [.1, 1.75, -6], 0, 50, .05); B.los(1); await B.warte(1.7, .8); play('klack', { x: 6 }); grat.an(0); hin(21, 17.5, -110); await B.warte(1.0, .3); play('klack', { x: -2 }); see.an(0); hin(-3, -.5, -70); await B.warte(1.0, .3);
+  // Die letzte flackert
+  hin(lx, .3, lz); B.blick([.55, .8, 3.5], [.0, .68, .2], 0, 44, .1); an = false; { const weg = B.tun((dt, z) => { const f = sin(z * 43) + sin(z * 29) > .1 ? .85 : .2; hell.an(f * .8); pl.intensity = 11 * f; }); await B.warte(1.3, .4); weg(); } play('klack'); hell.an(0); pl.intensity = 0; docht.traverse(o => { if (o.material?.isMeshBasicMaterial) o.visible = false; }); await B.warte(.7, .2);
+  B.leute.forEach(q => q.f.blick(null)); if (grub.docht) grub.docht.visible = true; B.blick([-.3, 1.35, 2.6], [-.75, .95, -.7], 0, 42); B.blick([-.05, 1.7, 7.2], [-.05, 1.15, -.6], 4.5, 50); B.lauf(1.1, k => { gs.material.opacity = .5 * k; gl.intensity = 7.5 * k; }); await B.warte(1.1, .4); m$audio.summen(.22); await B.warte(.8, .3); m$audio.summen(0);
+  await sag(B, L, 0, 1); await B.warte(.9, .3); await sag(B, L, 1, L.length, ende, { 0: () => B.nah('kauz', { rand: .85, von: 8, quer: .1 }), 1: () => { B.nah(['vera', 'kauz'], { rand: .6, von: 12 }); }, 2: () => { B.nah(['bruno', 'rosa'], { rand: .65, von: -14 }); }, 3: () => { B.nah('kauz', { rand: .75, von: 16 }); }, 4: () => {
+    // Bruno steht auf, geht hinüber und setzt sich dazu
+    B.blick([.35, 1.5, 3.9], [-.05, .95, -.7], 0, 44, .1); play('knarzt', { v: .4 }); B.nach(.7, () => { bruno.fest = 1; bruno.ruhe = 'sitzt'; bruno.geh(-.42, 0, -.74, 1.3, 'laeuft', VOR + .15); B.nach(1.3, () => { play('knarzt', { v: .5 }); kauz.zeigt('sitzt', 1); kauz.g.rotation.y = VOR + .45; bruno.f.blick(-.95, 1.2, -.6); }); }); } });
 };
 
 // ---------- 5 Gegenwind ----------
@@ -12307,62 +12559,96 @@ function karteMalen(c, w, h, rot = 0, eins = 0) {
   for (let i = 0; i < n; i++) { const k = m$buehne.klemm(rot * n - i); if (k <= 0) break; const [ax, ay] = W[i], [bx, by] = W[i + 1], r = eins ? 0 : .16, e = m$buehne.mix(r, 1 - r, k); c.lineWidth = eins ? 15 : 11; c.beginPath(); c.moveTo(m$buehne.mix(ax, bx, r), m$buehne.mix(ay, by, r)); c.lineTo(m$buehne.mix(ax, bx, e), m$buehne.mix(ay, by, e)); c.stroke(); }
 }
 SZ.kap5 = async (B, L, ende) => {
-  B.himmel({ sky: ['#6b8fb0', '#e6c391', '#fbe2b0'], fog: '#dcc091', near: 18, far: 90, sun: '#ffd49a', sunI: 3.1, hemi: ['#ffe6c4', '#73552f', 1.25], von: [-11, 10, 9], sonne: [-.4, .1, .03, .8] }); B.berge(1, 0, 14, -230, 1); B.boden(1, -40, 40, -50, 10, { kachel: 5, hoch: (x, z) => z < -5 ? (-z - 5) * .13 : 0 });
-  const V = ['laub_a', 'laub_b', 'laub_c', 'tanne_a', 'kiefer_a'], baeume = Array.from({ length: 22 }, (_, i) => { const x = -26 + (i * 31) % 53, z = -8 - (i * 37) % 22; return B.stell(V[i % 5], x, z < -5 ? (-z - 5) * .13 : 0, z, m$buehne.zuf(.9, 1.5), i); }); B.tun((dt, t) => { baeume.forEach((b, i) => { b.rotation.z = -.07 - .035 * sin(t * 1.7 + i); }); if (Math.random() < dt * 9) B.puff(-9, m$buehne.zuf(.6, 4.5), m$buehne.zuf(-4, 3), m$buehne.zuf(5, 8), m$buehne.zuf(-.4, .6), m$buehne.zuf(-.3, .3), 3, .16, ['#d0702a', '#e09a2e', '#b8482a'][Math.floor(m$buehne.zuf(0, 3))], 0, .25); });
-  B.stell('w_baumhaus', -9.5, .1, -7.5, .8, .4); B.netz(N => { for (const x of [-1.05, 1.05]) for (const z of [-.42, .42]) N.quader(x - .06, x + .06, 0, .78, z - .06, z + .06, '#5a4028', 'u'); N.quader(-1.32, 1.32, .76, .84, -.68, .68, '#94512f', ''); for (const [a, b] of [[-1.15, -.12], [.12, 1.15]]) N.quader(a, b, .84, .852, -.5, .5, '#86472a', 'u'); N.rohr([1.2, .86, 0], [1.2, .92, 0], .03, .05, 10, '#e0b04a', 2); });
-  const cv = document.createElement('canvas'); cv.width = 760; cv.height = 400; const c = cv.getContext('2d'); karteMalen(c, 760, 400); const tx = new v$vendor_three_min_js.CanvasTexture(cv); tx.colorSpace = v$vendor_three_min_js.SRGBColorSpace; tx.anisotropy = 4; const ka = B.blatt(1.9, 1.0, tx, 0, .875, 0); ka.rotation.x = -PI / 2; ka.material.transparent = false; for (const [x, z] of [[-.93, -.46], [.93, -.46], [-.93, .46], [.93, .46]]) kochtopf(B, x, .86, z, z < 0 ? '#c9242b' : '#2f6f8a');
-  B.wer('bruno', -2.05, 0, -.35, VOR + .7); const selma = B.wer('selma', -.95, 0, -1.05, VOR + .15, 'redet'); B.wer('vera', 0, 0, -1.2, VOR, 'schaut'); B.wer('hedi', .95, 0, -1.05, VOR - .1); B.wer('rosa', 2.05, 0, -.4, VOR - .6); B.leute.forEach(q => q.f.blick(0, .86, 0)); selma.ruhe = 'schaut'; const rot = (k, e) => { karteMalen(c, 760, 400, k, e); tx.needsUpdate = true; };
-  B.blick([0, 1.85, 5.5], [0, 1.2, -.9]); B.los(1); play('windstoss'); await B.warte(1.8); await sag(B, L, 0, 1); B.blick([0, 2.75, 1.25], [0, .82, .02], 1.6); await B.warte(1.5); { let alt = 0; B.lauf(2.6, (k, t) => { const n = Math.ceil(k * 9); if (n !== alt) { alt = n; if (n) play('wrench', { v: .25 }); } rot(k, 0); }); } await B.warte(2.9, 1); rot(1, 0);
-  await sag(B, L, 1, 3, undefined, { 1: () => { rot(1, 1); play('peitsche', { v: .5 }); } }); B.blick([.1, 1.75, 5.2], [.05, 1.2, -.9], 1.5); await sag(B, L, 3, 4); m$audio.summen(.2); await B.warte(.9, .3); m$audio.summen(0); B.finde('vera').zeigt('hoert', 5); await sag(B, L, 4, L.length, ende);
+  B.himmel({ sky: ['#6b8fb0', '#e6c391', '#fbe2b0'], fog: '#dcc091', near: 18, far: 90, sun: '#ffd49a', sunI: 3.0, hemi: ['#ffe9cf', '#73552f', 1.3], von: [-11, 10, 9], sonne: [-.4, .1, .03, .8] }); B.berge(1, 0, 14, -230, 1); const hoch = (x, z) => (z < -5 ? (-z - 5) * .13 : 0) + .5 * sin(x * .21 + z * .1) * m$buehne.klemm((-z - 5) / 10); B.boden(1, -40, 40, -56, 10, { nx: 70, kachel: 5, hoch });
+  // Jeder Baum hat Platz: keiner wächst im anderen, keiner genau hinter einem Kopf
+  const V = ['laub_a', 'tanne_a', 'laub_b', 'kiefer_a', 'laub_c', 'tanne_b'], baeume = [[-3.6, -9], [3.9, -10], [-9.8, -12.5], [9.4, -13], [.3, -15], [-6, -17], [6.2, -18], [-15, -16], [15.5, -17], [-1.8, -22], [-11, -22], [11.5, -23], [4.2, -26], [-19, -24], [20, -25], [-7, -28], [16, -32], [-15, -33], [0, -34], [8, -36]].map(([x, z], i) => B.stell(V[i % 6], x, hoch(x, z) - .05, z, 1 + (i * 7 % 5) * .1, i)); B.tun((dt, t) => { baeume.forEach((b, i) => { b.rotation.z = -.05 - .03 * sin(t * 1.7 + i); }); if (Math.random() < dt * 12) B.puff(-9, m$buehne.zuf(.8, 4.5), m$buehne.zuf(-6, .3), m$buehne.zuf(5, 8), m$buehne.zuf(-.4, .6), m$buehne.zuf(-.3, .3), 3, .085, ['#d0702a', '#e09a2e', '#b8482a'][Math.floor(m$buehne.zuf(0, 3))], 0, .25); });
+  [['busch_0', -5.2, -5.6, .8], ['busch_2', 5.8, -6, .8], ['farn_rot', -2.9, -3.6, 1], ['farn_rot', 3.1, -4.2, 1.1], ['farn_rot', .7, -5.2, .9], ['pilze', -3.4, 1.7, 1.3], ['pilze', 3.6, 1.2, 1.2], ['lb_stumpf', 4.6, -2.4, .5], ['stapel', -6.4, -3.4, .6], ['w_kuerbis', 3.0, 1.9, .7], ['fels_c', 7, -3.6, .6]].forEach(([n, x, z, k], i) => B.leg(n, x, z, k, i * 1.3)); B.stell('w_baumhaus', 13.5, hoch(13.5, -9), -9, .8, -.3);
+  // Ein Tisch aus einer Tür: Griff und Bänder sind noch dran
+  B.netz(N => { for (const x of [-1.2, 1.2]) for (const z of [-.5, .5]) N.quader(x - .06, x + .06, 0, .76, z - .06, z + .06, '#5a4028', 'u'); bretter(N, -1.5, 1.5, .84, -.78, .78, .26, .08, ['#94512f', '#8a4a2a', '#9c5834']); for (const x of [-1.38, 1.38]) N.quader(x - .05, x + .05, .84, .853, -.74, -.28, '#3a3f42', 'u'); });
+  const cv = document.createElement('canvas'); cv.width = 760; cv.height = 400; const c = cv.getContext('2d'); karteMalen(c, 760, 400); const tx = new v$vendor_three_min_js.CanvasTexture(cv); tx.colorSpace = v$vendor_three_min_js.SRGBColorSpace; tx.anisotropy = 4; const ka = B.blatt(1.9, 1.0, tx, -.12, .862, 0); ka.rotation.x = -PI / 2; ka.material.transparent = false; for (const [x, z] of [[-1.10, -.55], [.86, -.55], [-1.10, .55], [.86, .55]]) kochtopf(B, x, .862, z, z < 0 ? '#c9242b' : '#2f6f8a'); const tel = telefon(B, 1.16, .853, .05, -.35);
+  const bruno = B.wer('bruno', -2.15, 0, -.35, VOR + .75), selma = B.wer('selma', -1.1, 0, -1.2, VOR + .2), vera = B.wer('vera', -.1, 0, -1.3, VOR), hedi = B.wer('hedi', .9, 0, -1.2, VOR - .15), rosa = B.wer('rosa', 2.1, 0, -.45, VOR - .65); B.leute.forEach(q => q.f.blick(-.1, .86, 0)); selma.bleibt('lehnt'); vera.bleibt('lehnt'); const rot = (k, e) => { karteMalen(c, 760, 400, k, e); tx.needsUpdate = true; };
+  B.blick([-.6, 1.95, 6.6], [0, 1.25, -.9], 0, 46, .1); B.los(.9); play('windstoss'); await B.warte(1.1);
+  await sag(B, L, 0, 1, undefined, { 0: () => { B.nah(['selma', 'vera'], { rand: .75, von: -10 }); selma.bleibt('steht'); } }); selma.bleibt('zeigt'); B.blick([-.12, 2.75, 1.3], [-.12, .80, .06], 0, 50); B.blick([-.12, 2.5, 1.15], [-.12, .80, .06], 3.4, 50); { let alt = 0; B.lauf(1.7, k => { const n = Math.ceil(k * 9); if (n !== alt) { alt = n; if (n) play('wrench', { v: .25 }); } rot(k, 0); }); } await B.warte(1.9, .6); rot(1, 0);
+  await sag(B, L, 1, 4, undefined, { 0: () => { rot(1, 1); play('peitsche', { v: .5 }); }, 1: () => { B.nah(['hedi', 'vera'], { rand: .65, von: 14, quer: .2 }); vera.bleibt('steht'); selma.bleibt('steht'); B.leute.forEach(q => q !== hedi && q.blick(hedi)); }, 2: () => { B.nah(['rosa', 'hedi'], { rand: .75, von: 18 }); } }); play('fernglocke', { v: .3 }); tel.klingelt(2.4); m$audio.summen(.2); B.blick([2.0, 1.5, 2.1], [.85, 1.2, -.4], 0, 44, .1); await B.warte(.8, .3); m$audio.summen(0); alle(B, 'steht', 1.16, .05); B.leute.forEach(q => q.f.blick(1.16, .95, .05)); vera.zeigt('hoert', 5);
+  await sag(B, L, 4, L.length, ende, { 0: () => B.dann(2.6, () => B.nah(['selma', 'vera', 'hedi', 'rosa'], { rand: .7, w: 42 })), 1: () => { B.nah('bruno', { rand: .9, von: 12 }); bruno.g.rotation.y = VOR + .5; bruno.ruhe = 'kopfschuettelt'; }, 2: () => { B.nah(['hedi', 'vera'], { rand: .6, von: 6 }); hedi.g.rotation.y = VOR + .1; vera.g.rotation.y = VOR + .3; hedi.f.blick(null); } });
 };
 // Das Tal steht auf dem Kopf
 SZ.kap5ende = async (B, L, ende) => {
   B.himmel({ sky: ['#7f9cc9', '#f0b8b4', '#ffe0c2'], fog: '#efc3b6', near: 40, far: 210, sun: '#ffd3b0', sunI: 2.4, hemi: ['#ffdcd8', '#8a7a7c', 1.3], sonne: [.28, .05, .035, .9], von: [9, 9, 8], schatten: 14 }); B.berge(0, 0, 3, -240, 1.05);
-  const H = ['haus_a', 'haus_b']; [[-13, -17, 0, .3, -2.5], [-6.5, -25, 1, -.2, -1.7], [3.2, -19, 0, .15, -2.9], [9.5, -30, 1, .5, -1.9], [16, -24, 0, -.3, -2.6], [-21, -32, 1, .6, -1.8]].forEach(([x, z, h, r, y]) => B.stell(H[h], x, y, z, 1.15, r)); B.stell('kirche', -1.5, -3.4, -40, 1.35, .12); for (let i = 0; i < 26; i++) B.stell(['laub_a', 'laub_d', 'tanne_a', 'laub_b'][i % 4], -34 + (i * 47) % 70, -1.6 - (i % 3) * .5, -26 - (i * 31) % 34, m$buehne.zuf(1, 1.5), i); for (const x of [-8, -4.4, -.8]) B.stell('zaun', x, -.62, -9 - x * .1, 1.2, .04);
-  B.boden(0, -110, 110, -120, -62, { nx: 40, nz: 16, kachel: 12, hoch: (x, z) => m$buehne.weich((-z - 62) / 40) * (6 + 3 * sin(x * .06)) - .6 }); B.spiegel(0); B.wasser(-120, 120, -120, 12, 0, '#8fb2c4', .42, .05);
-  B.netz(N => { bretter(N, 1.2, 9, 1.5, .4, 4.4, .34); for (const x of [1.5, 4, 7]) N.quader(x - .1, x + .1, -1, 1.5, .5, .7, '#5d4128', ''); gelaender(N, 1.3, 8.6, 1.5, .5); });
-  const floss = new v$vendor_three_min_js.Group(); B.s.add(floss); const tuer = B.stell(['n_schuppentuer', 'brett_a'], 0, .06, 0, .9, 0, floss); tuer.rotation.x = -PI / 2; tuer.position.z = .9; B.stell(['n_huhn', 'vogel'], 0, .12, 0, 1.5, -.5, floss); B.tun((dt, t) => { floss.position.set(-9 + t * .62, .02 * sin(t * 1.5), -3.6 + .3 * sin(t * .3)); floss.rotation.set(.03 * sin(t * 1.1), .25 * sin(t * .2), .03 * sin(t * 1.4)); }); B.nach(3, () => play('huhn7'));
-  const D = -PI * .68; B.wer('mila', 2.3, 1.5, 1.5, D, 'filmt').ruhe = 'steht'; B.wer('selma', 3.35, 1.5, 1.2, D); B.wer('pit', 4.45, 1.5, 1.55, D, 'staunt'); B.wer('bruno', 5.6, 1.5, 1.25, D - .1);
-  const wx = 200; B.wasser(wx - 14, wx + 14, -8, 12, .0, '#7fa3b4', .8, .05); const wh = B.stell(['n_wirtshaus', 'haus_a'], wx, -.5, -3, 1); void wh;
-  B.blick([-3, 2.7, 9.5], [-2.4, 1.3, -12], 0, 50); B.los(1.6); play('vogelchor'); await B.warte(3.6); B.blick([1.4, 3.1, 8.4], [3.0, 2.45, -2], 2.4, 48); await B.warte(1.6); await sag(B, L, 0, 3); play('fernglocke', { v: .3 }); await sag(B, L, 3, 4); m$audio.summen(.2); await B.warte(.8, .3); m$audio.summen(0); await sag(B, L, 4, L.length, 'Tippen für weiter');
-  play('klack', { v: .5 }); const box = new v$vendor_three_min_js.Box3().setFromObject(wh), fy = B.gibt('n_wirtshaus') ? 3.45 : 3, fx = wx - 1.6; /* mitten im zweiten Fenster, wie die Kühe in gegend2.js */ B.stell(['n_kuhkopf', 'kuh'], fx, fy, B.gibt('n_wirtshaus') ? -.45 : box.max.z - .18, 1.18, 0).rotation.y = B.gibt('n_kuhkopf') ? 0 : VOR; B.blick([wx - 3, 2.9, box.max.z + 8.4], [wx - 1.2, fy - .2, box.max.z], 0, 46); B.blick([wx - 2, 3.3, box.max.z + 4.4], [fx, fy, box.max.z], 3.2); await B.warte(1.1, .5); play('muhfern', { v: 1 }); await B.warte(2.6); B.blende(1, .5); await B.warte(.6, .6);
+  const H = ['haus_a', 'haus_b']; [[-13, -17, 0, .3, -2.5], [-6.5, -25, 1, -.2, -1.7], [3.2, -19, 0, .15, -2.9], [9.5, -30, 1, .5, -1.9], [16, -24, 0, -.3, -2.6], [-21, -32, 1, .6, -1.8]].forEach(([x, z, h, r, y]) => B.stell(H[h], x, y, z, 1.15, r)); B.stell('kirche', -1.5, -3.4, -40, 1.35, .12); for (let i = 0; i < 26; i++) { const x = -34 + (i * 47) % 70, z = -26 - (i * 31) % 34; if (Math.abs(x + 1.5) > 7 || z < -46) B.stell(['laub_a', 'laub_d', 'tanne_a', 'laub_b'][i % 4], x, -1.6 - (i % 3) * .5, z, m$buehne.zuf(1, 1.5), i); } for (const x of [-8, -4.4, -.8]) B.stell('zaun', x, -.62, -9 - x * .1, 1.2, .04);
+  B.boden(0, -110, 110, -120, -62, { nx: 40, nz: 16, kachel: 12, hoch: (x, z) => m$buehne.weich((-z - 62) / 40) * (6 + 3 * sin(x * .06)) - .6 }); B.spiegel(0); B.wasser(-120, 120, -120, 16, 0, '#8fb2c4', .34, .05);
+  B.netz(N => { bretter(N, 1.2, 9, 1.5, .4, 4.4, .34); for (const x of [1.5, 5, 8.5]) for (const z of [.6, 4.2]) N.quader(x - .1, x + .1, -1, 1.42, z - .1, z + .1, '#5d4128', ''); N.quader(1.2, 9, 1.3, 1.42, .45, .6, '#5d4128', '').quader(1.2, 9, 1.3, 1.42, 4.2, 4.35, '#5d4128', ''); gelaender(N, 1.3, 8.6, 1.5, .5); }); const tel = telefon(B, 6.55, 2.58, .5); 
+  // Das Huhn kommt auf seiner Tür angetrieben und bleibt vor dem Steg liegen
+  const floss = new v$vendor_three_min_js.Group(); B.s.add(floss); const tuer = B.stell(['n_schuppentuer', 'brett_a'], 0, .06, 0, .9, 0, floss); tuer.rotation.x = -PI / 2; tuer.position.z = .9; const huhn = B.stell(['n_huhn', 'vogel'], 0, .12, 0, 1.5, -.5, floss); B.tun((dt, t) => { const k = 1 - Math.exp(-t * .16); floss.position.set(m$buehne.mix(-9.5, -.9, k), .02 * sin(t * 1.5), m$buehne.mix(-3.4, -1.2, k)); floss.rotation.set(.03 * sin(t * 1.1), .25 * sin(t * .2) - .5 * k, .03 * sin(t * 1.4)); huhn.position.y = .12 + .03 * Math.max(0, sin(t * 5)) * (sin(t * .9) > .6 ? 1 : 0); }); B.nach(1.6, () => play('huhn7'));
+  const D = VOR - .25, mila = B.wer('mila', 2.5, 1.5, 1.5, D, 'filmt'), selma = B.wer('selma', 3.5, 1.5, 1.15, D), pit = B.wer('pit', 4.5, 1.5, 1.5, D, 'staunt'), bruno = B.wer('bruno', 5.55, 1.5, 1.2, D); alle(B, ['filmt', 'schaut', 'staunt', 'steht'], -3, -14);
+  const wx = 200; B.boden(0, wx - 14, wx + 14, -16, -4, { nx: 8, nz: 8, hoch: () => -.5 }); B.wasser(wx - 14, wx + 14, -8, 12, .0, '#7fa3b4', .8, .05); const wh = B.stell(['n_wirtshaus', 'haus_a'], wx, -.5, -3, 1);
+  // Erst vor allem das Spiegelbild, dann hebt sich der Blick
+  B.blick([-2.6, 1.9, 9.5], [-2.2, -.2, -12], 0, 36); B.los(.9); play('vogelchor'); await B.warte(1.0, .5); B.blick([-3, 2.7, 9.5], [-2.0, 1.5, -12], 1.9, 50, .04); await B.warte(2.0, .4); alle(B, 'steht', -1, 9);
+  await sag(B, L, 0, 3, undefined, { 0: () => { B.nah(['mila', 'selma'], { rand: .75, von: -14 }); }, 1: () => { B.nah(['selma', 'mila'], { rand: .65, von: 10 }); selma.zeigt('zeigt', 2); }, 2: () => { B.nah(['pit', 'selma', 'bruno'], { rand: .6, von: -6 }); pit.bleibt('jubelt'); } }); pit.bleibt('steht');
+  await sag(B, L, 3, 4, undefined, { 0: () => { B.nah('bruno', { rand: .9, von: 10, quer: .1 }); } }); play('fernglocke', { v: .3 }); tel.klingelt(2.2); m$audio.summen(.2); B.leute.forEach(q => q.f.blick(6.55, 2.8, .5)); B.blick([5.3, 3.1, 4.3], [6.15, 2.85, .6], 0, 42, .1); await B.warte(.8, .3); m$audio.summen(0);
+  await sag(B, L, 4, L.length, 'Tippen für weiter', { 0: () => B.dann(2.4, () => { B.blick([-4.4, 2.6, 8.4], [.4, 1.9, -2], 0, 52, .05); }), 1: () => { B.nah(['bruno', 'pit'], { rand: .6, von: 12, quer: .2 }); bruno.g.rotation.y = VOR + .35; bruno.f.blick(6.55, 2.8, .5); } });
+  play('klack', { v: .5 }); const box = new v$vendor_three_min_js.Box3().setFromObject(wh), fy = B.gibt('n_wirtshaus') ? 3.45 : 3, fx = wx - 1.6; /* mitten im zweiten Fenster, wie die Kühe in gegend2.js */ const kk = B.stell(['n_kuhkopf', 'kuh'], fx, fy, B.gibt('n_wirtshaus') ? -.45 : box.max.z - .18, 1.18, 0); kk.rotation.y = B.gibt('n_kuhkopf') ? 0 : VOR; const kr = kk.rotation.y; B.tun((dt, t) => { kk.rotation.z = .05 * sin(t * 2.3); kk.rotation.y = kr + .10 * sin(t * .9); }); B.blick([wx - 3, 2.9, box.max.z + 8.4], [wx - 1.2, fy - .2, box.max.z], 0, 46); B.blick([wx - 2, 3.3, box.max.z + 4.6], [fx, fy, box.max.z], 1.8); await B.warte(.8, .3); play('muhfern', { v: 1 }); await B.warte(1.5, .4); B.blende(1, .4); await B.warte(.4, .4);
 };
 
 // ---------- 6 Land unter ----------
 // Brunos Wirtsstube. abend: Lampen und Lichterkette statt Tageslicht
-function stube(B, abend) {
-  const w = 6.4, zh = -3.3, H = 3.3, FEN = [[-1.5, -.1], [1.5, -.1]]; B.netz((N, X) => {
-    bretter(N, -w, w, 0, zh, 4.5, .32, .06, ['#8d765c', '#846d54', '#978067']); for (let x = -w; x < w; x += .42) { const f = ['#a08a70', '#978166', '#a9937a'][Math.round((x + w) / .42) % 3], fen = FEN.some(([m]) => x + .42 > m - .75 && x < m + .75), tuer = x > -5.2 && x < -3.9; if (tuer) { N.quader(x, x + .42, 2.35, H, zh - .1, zh, f, 'h'); continue; } if (fen) { N.quader(x, x + .42, 0, 1.05, zh - .1, zh, f, 'h'); N.quader(x, x + .42, 2.3, H, zh - .1, zh, f, 'h'); } else N.quader(x, x + .42, 0, H, zh - .1, zh, f, 'h', .95); }
-    N.quader(-w, w, 0, .16, zh, zh + .04, '#5b3f27', 'h'); N.quader(-w, w, .98, 1.06, zh, zh + .05, '#6b4a2e', 'h'); for (const [m] of FEN) { N.quader(m - .82, m + .82, 1.0, 1.1, zh, zh + .14, '#5b3f27', 'h'); N.quader(m - .82, m + .82, 2.3, 2.4, zh, zh + .1, '#5b3f27', 'h'); for (const s of [-.78, 0, .78]) N.quader(m + s - .035, m + s + .035, 1.1, 2.3, zh - .02, zh + .06, '#5b3f27', 'h'); N.quader(m - .78, m + .78, 1.68, 1.74, zh - .02, zh + .06, '#5b3f27', 'h'); for (const s of [-1, 1]) for (let i = 0; i < 4; i++) N.quader(m + s * (.82 - i * .07) - .035, m + s * (.82 - i * .07) + .035, 1.12, 2.42, zh + .1 + (i % 2) * .03, zh + .13 + (i % 2) * .03, i % 2 ? '#c9242b' : '#e6ded0', 'h'); }
-    N.quader(-5.25, -5.12, 0, 2.4, zh, zh + .1, '#5b3f27', 'h').quader(-3.95, -3.8, 0, 2.4, zh, zh + .1, '#5b3f27', 'h'); for (const x of [-4.8, -1.6, 1.6, 4.8]) N.quader(x - .12, x + .12, H - .24, H, zh, 4, '#5b3f27', 'o'); for (const s of [-1, 1]) N.quader(s > 0 ? w : -w - .1, s > 0 ? w + .1 : -w, 0, H, zh, 4.5, '#97826a', s > 0 ? 'r' : 'l', .85);
+function stube(B, abend, nass = .13) {
+  const w = 6.4, zh = -3.3, H = 3.3, FEN = [[-1.5, -.1], [1.5, -.1]], LUECKE = [[-2.28, -.72, 1.05, 2.35], [.72, 2.28, 1.05, 2.35], [-5.16, -3.92, 0, 2.35]], F = ['#a08a70', '#978166', '#a9937a'];
+  // Wand, Decke und Balken werfen keinen Schatten: Das Licht der Stube kommt von vorn, sonst lägen Streifen auf allem
+  const raum = B.netz((N, X) => {
+    for (let x = -w, i = 0; x < w - .01; x += .4, i++) { const f = F[i * 5 % 3]; let a = x; const L = LUECKE.filter(q => q[0] < x + .4 && q[1] > x), k = .95 + .05 * (i % 2); // jedes Brett genau bis an Fenster und Tür
+      for (const [l, r, u, o] of L) { if (l > a) N.quader(a, l, 0, H, zh - .1, zh, f, 'h', k); const p = Math.max(a, l), q = Math.min(x + .4, r); if (u > 0) N.quader(p, q, 0, u, zh - .1, zh, f, 'h', k); N.quader(p, q, o, H, zh - .1, zh, f, 'h', k); a = q; } if (a < x + .4) N.quader(a, x + .4, 0, H, zh - .1, zh, f, 'h', k); }
+    N.quader(-w, -5.16, 0, .16, zh, zh + .04, '#5b3f27', 'h').quader(-3.92, w, 0, .16, zh, zh + .04, '#5b3f27', 'h'); for (const [a, b] of [[-w, -5.2], [-3.88, w]]) N.quader(a, b, .98, 1.06, zh, zh + .05, '#6b4a2e', 'h');
+    for (const [m] of FEN) { N.quader(m - .86, m + .86, 1.0, 1.1, zh, zh + .14, '#5b3f27', 'h'); N.quader(m - .82, m + .82, 2.3, 2.4, zh, zh + .1, '#5b3f27', 'h'); for (const s of [-.78, 0, .78]) N.quader(m + s - .035, m + s + .035, 1.1, 2.3, zh - .02, zh + .06, '#5b3f27', 'h'); N.quader(m - .78, m + .78, 1.68, 1.74, zh - .02, zh + .06, '#5b3f27', 'h'); for (const s of [-1, 1]) for (let i = 0; i < 4; i++) N.quader(m + s * (.82 - i * .07) - .035, m + s * (.82 - i * .07) + .035, 1.12, 2.42, zh + .1 + (i % 2) * .03, zh + .13 + (i % 2) * .03, i % 2 ? '#c9242b' : '#e6ded0', 'h'); N.quader(m - .95, m + .95, 2.42, 2.46, zh + .1, zh + .16, '#3f2b1a', 'h'); }
+    N.quader(-5.25, -5.12, 0, 2.4, zh, zh + .1, '#5b3f27', 'h').quader(-3.96, -3.82, 0, 2.4, zh, zh + .1, '#5b3f27', 'h').quader(-5.25, -3.82, 2.3, 2.42, zh, zh + .1, '#5b3f27', 'h'); for (const x of [-4.8, -1.6, 1.6, 4.8]) N.quader(x - .12, x + .12, H - .24, H, zh, 7, '#5b3f27', 'o'); for (const s of [-1, 1]) N.quader(s > 0 ? w : -w - .1, s > 0 ? w + .1 : -w, 0, H, zh, 7, '#97826a', s > 0 ? 'r' : 'l', .85);
+    for (let z = zh; z < 6.9; z += .5) N.quader(-w, w, H, H + .06, z, z + .49, F[Math.round(z * 2 + 9) % 3], 'o', 1.25);
     N.quader(3.4, 5.6, 1.75, 1.82, zh, zh + .3, '#6b4a2e', ''); for (let i = 0; i < 6; i++) N.rohr([3.65 + i * .36, 1.82, zh + .15], [3.65 + i * .36, 2.02, zh + .15], .09, .1, 10, ['#d8d2c4', '#7b9aa8', '#c9a15a'][i % 3], 0);
-    X.auf('glut').eck4([-w, 0, zh - 1.6], [w, 0, zh - 1.6], [w, 3, zh - 1.6], [-w, 3, zh - 1.6], abend ? '#1c3157' : '#c3dbe2', [.9, .9, 1.1, 1.1]); });
-  B.stell('q_hut', 5.9, 1.9, -1, 1); const tisch = B.netz(N => { for (const x of [-1.75, 1.75]) for (const z of [-.35, .55]) N.quader(x - .06, x + .06, 0, .8, z - .06, z + .06, '#5a4028', 'u'); N.quader(-2.05, 2.05, .78, .84, -.55, .75, '#7d5733', ''); }); { const t = karo(B, 16); t.wrapS = t.wrapT = v$vendor_three_min_js.RepeatWrapping; t.repeat.set(3, 1); const d = B.blatt(3.7, 1.32, t, 0, .846, .1); d.rotation.x = -PI / 2; const e = B.blatt(3.7, .28, t, 0, .70, .765); void e; }
-  const li = B.schein('#ffcf7a', 1.6, .8, 0, 2.35, .1); B.netz(N => N.rohr([0, 2.4, .1], [0, 2.62, .1], .32, .06, 16, '#3a5a4a')); B.lampe('#ffc27a', abend ? 13 : 8, 12, 0, 2.25, 1.0); void li; return { tisch, zh };
+    X.auf('glut').eck4([-w, 0, zh - 1.6], [w, 0, zh - 1.6], [w, 3, zh - 1.6], [-w, 3, zh - 1.6], abend ? '#33456b' : '#c3dbe2', [.9, .9, 1.1, 1.1]); }); raum.traverse(o => { o.castShadow = false; });
+  for (const [n, x, z, k, y] of [['q_holzfass', 5.7, -2.7, .9, .39], ['q_holzfass', 4.95, -2.85, .8, .35], ['kiste', -3.2, -3.0, .5, .25], ['q_kranz', 0, zh + .13, .42, 1.95]]) { const g = B.stell(n, x, y, z, k, x); if (n === 'q_kranz') g.rotation.set(PI / 2, 0, 0); }
+  const tisch = B.netz(N => { for (const x of [-1.75, 1.75]) for (const z of [-.35, .55]) N.quader(x - .06, x + .06, 0, .8, z - .06, z + .06, '#5a4028', 'u'); N.quader(-2.05, 2.05, .78, .84, -.55, .75, '#7d5733', ''); }); { const t = karo(B, 16); t.wrapS = t.wrapT = v$vendor_three_min_js.RepeatWrapping; t.repeat.set(3, 1); const d = B.blatt(3.7, 1.32, t, 0, .846, .1); d.rotation.x = -PI / 2; const t2 = t.clone(); t2.repeat.set(3, .21); t2.needsUpdate = true; B.blatt(3.7, .28, t2, 0, .705, .765); B.blatt(3.7, .28, t2, 0, .705, -.565); }
+  B.schein('#ffcf7a', 1.6, .8, 0, 2.35, .1); B.netz(N => N.rohr([0, 2.4, .1], [0, 2.62, .1], .32, .06, 16, '#3a5a4a').rohr([0, 2.62, .1], [0, H, .1], .012, .012, 6, '#22282d')); B.lampe(abend ? '#ffd6a4' : '#ffc27a', abend ? 11 : 8, 12, 0, 2.25, 1.0); if (abend) B.kette([-5.6, 2.9, -2.9], [5.6, 2.9, -2.9], .45, 22);
+  // Das Wasser im Haus: eine spiegelnde Fläche statt eines Schleiers über dem Boden. Unter der Fläche ahnt man die Dielen
+  B.spiegel(nass); const boden = B.netz(N => bretter(N, -w, w, 0, zh, 7, .32, .06, ['#8d765c', '#846d54', '#978067'])); boden.userData.fest = 1; boden.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); Object.assign(o.material, { transparent: true, opacity: .42, depthWrite: false }); o.material.userData = {}; o.renderOrder = -2; o.castShadow = false; } }); const wasser = B.wasser(-w, w, zh, 7, nass, abend ? '#6b6a6a' : '#9db4b2', .30, .04); wasser.renderOrder = 1;
+  // Ringe um alles, was im Wasser steht
+  const ringe = []; B.tun((dt, t) => { if (Math.random() < dt * 5) { const q = B.leute.filter(o => o.g.visible && Math.abs(o.g.position.x) < w)[Math.floor(m$buehne.zuf(0, B.leute.length))]; if (q) { let r = ringe.find(o => o.t > 1.8); if (!r && ringe.length < 8) { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.RingGeometry(.9, 1, 28).rotateX(-PI / 2), new v$vendor_three_min_js.MeshBasicMaterial({ color: '#f4fbff', transparent: true, opacity: 0, depthWrite: false })); m.renderOrder = 2; B.s.add(m); ringe.push(r = { m }); } if (r) { r.t = 0; r.m.position.set(q.g.position.x + m$buehne.zuf(-.1, .1), nass + .004, q.g.position.z); } } } for (const r of ringe) { r.t += dt; const k = m$buehne.klemm(r.t / 1.8); r.m.scale.setScalar(.12 + .5 * k); r.m.material.opacity = .3 * (1 - k); } });
+  return { tisch, zh, nass };
 }
 const TAGSTUBE = { sky: ['#8fb0c0', '#d5e2e2', '#f1ead8'], fog: '#cfdad8', near: 30, far: 120, sun: '#fff0d8', sunI: 2, hemi: ['#ffeeda', '#8c7050', 1.5], von: [-3, 9, 10], schatten: 8 };
 SZ.kap6 = async (B, L, ende) => {
-  const { SCHILD } = await Promise.resolve(m$story3); B.himmel(TAGSTUBE); stube(B); B.wasser(-6.4, 6.4, -3.3, 4.5, .13, '#8fb0b0', .5, .05); for (const [x, z] of [[-1.55, -1.25], [-.5, -1.45], [.55, -1.3]]) kuh(B, x, 0, z - .35, VOR + m$buehne.zuf(-.12, .12), 1); kuh(B, 3.0, 0, .1, PI, 1); for (const x of [-1.4, -.4, .6, 1.4]) sache(B, 'teller', x, .855, .1, 1);
-  const bruno = B.wer('bruno', -4.5, .0, -2.2, VOR + .7, 'staunt'); B.wer('vera', -3.5, 0, -1.3, VOR + .55); B.wer('pit', -2.75, 0, .35, VOR + .35); const selma = B.wer('selma', -5.0, 0, .3, VOR + .5); const hedi = B.wer('hedi', 4.3, 0, -1.6, VOR - .5); B.wer('mila', 1.95, 0, -2.75, VOR);
-  // Draußen: eine Haustür mit neuem Schild
-  const ax = 60; B.boden(0, ax - 12, ax + 14, -14, 8, { nx: 20, nz: 16, hoch: () => -.4 }); B.wasser(ax - 14, ax + 16, -14, 8, 0, '#8fb0b8', .72, .05); for (let i = 0; i < 4; i++) B.stell(i % 2 ? 'haus_b' : 'haus_a', ax + i * 6.4, -.35, -3.6 - i * 1.6, 1.1, -.1); const schild = (w, h, teil) => B.bild(640, 200, (c, W, H) => { c.fillStyle = teil ? '#8a5a3c' : '#22303a'; c.fillRect(0, 0, W, H); c.strokeStyle = teil ? '#6d3f27' : '#e2b13c'; c.lineWidth = 10; c.strokeRect(14, 14, W - 28, H - 28); c.fillStyle = teil ? '#f0dfbf' : '#f3d27a'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 96px BC, sans-serif'; c.fillText(SCHILD, W / 2, H / 2 + 6, W - 70); if (teil) { c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.moveTo(0, 0); c.lineTo(W * .56, 0); for (let i = 0; i <= 8; i++) c.lineTo(W * (.56 + (i % 2 ? .03 : -.02)), H * i / 8); c.lineTo(0, H); c.fill(); } });
-  const neu = schild(640, 200, 0); for (let i = 0; i < 4; i++) B.blatt(1.2, .375, neu, ax + i * 6.4 - .26, 1.93, -3.6 - i * 1.6 + 2.62, -.1);
-  B.blick([.4, 1.75, 5.7], [-.2, 1.15, -1.2]); B.los(1); play('gluckern', { v: .4 }); await B.warte(1.2); play('muhfern', { v: .8 }); await B.warte(1.4); B.blick([-1.3, 1.75, 4.9], [-1.5, 1.2, -1.2], 1.8); await sag(B, L, 0, 3); B.blick([ax + 1.1, 1.9, 4.4], [ax + .9, 1.8, -2]); B.blick([ax + .5, 2.2, 2.4], [ax + .3, 2.2, -2], 5); play('tropfen'); await B.warte(1.2); await sag(B, L, 3, 4);
-  B.blick([-4.1, 1.6, 3.5], [-4.0, 1.3, -.6]); const halb = B.blatt(.62, .195, schild(640, 200, 1), 0, 0, 0); halb.position.set(-4.75, 1.12, .75); halb.rotation.set(-.1, .1, .05); B.lauf(.9, k => { halb.position.y = m$buehne.mix(.8, 1.18, k); }); await sag(B, L, 4, 6); B.blick([5.5, 1.7, 2.3], [4.1, 1.25, -1.8], 1.6); halb.visible = false; hedi.g.rotation.y = VOR; await sag(B, L, 6, L.length, ende, { 0: () => {}, 2: () => { B.nach(2.2, () => { hedi.geh(6.1, 0, -1.9, 2.4, 'steht'); }); } }); void bruno; void selma;
+  const { SCHILD } = await Promise.resolve(m$story3); B.himmel(TAGSTUBE); stube(B); const kue = [[-1.5, -1.6, .06], [-.45, -1.75, -.05], [.6, -1.62, -.1]].map(([x, z, d]) => kuh(B, x, 0, z, VOR + d, 1)); kue.push(kuh(B, 3.2, 0, .1, PI, 1)); for (const x of [-1.4, -.4, .6, 1.4]) sache(B, 'teller', x, .855, .1, 1);
+  // Kauen: Der Kopf nickt ein wenig, jede in ihrem Takt. Eine Ente schwimmt durchs Bild
+  B.tun((dt, t) => kue.forEach((k, i) => { k.rotation.z = .022 * sin(t * 4.2 + i * 1.7); })); const ente = B.stell('n_ente', -2, .13, 1.7, 1, 0); B.tun((dt, t) => { ente.position.set(.6 - 1.7 * cos(t * .13), .13 + .008 * sin(t * 2.4), 1.75 + .25 * sin(t * .31)); ente.rotation.y = sin(t * .13) > 0 ? .2 * sin(t * .7) : PI + .2 * sin(t * .7); });
+  const bruno = B.wer('bruno', -4.5, 0, -2.15, VOR + .6, 'staunt'), vera = B.wer('vera', -3.45, 0, -1.55, VOR + .5), pit = B.wer('pit', -2.75, 0, -.55, VOR + .5), selma = B.wer('selma', -5.45, 0, -1.0, VOR + .6), hedi = B.wer('hedi', 4.75, 0, -1.3, VOR - .55), mila = B.wer('mila', 2.75, 0, -2.2, VOR - .2);
+  // Draußen: an jeder Haustür dasselbe neue Schild
+  const ax = 60, spiel = new v$vendor_three_min_js.Group(); B.boden(0, ax - 14, ax + 22, -24, 8, { nx: 20, nz: 16, hoch: (x, z) => z < -13 ? (-z - 13) * .5 - .4 : -.4 }); B.wasser(ax - 16, ax + 26, -15, 9, 0, '#8fb0b8', .72, .05); void spiel; for (let i = 0; i < 3; i++) B.stell('haus_a', ax + i * 6.4, -.35, -3.6 - i * 1.6, 1.1, -.1); for (const [n, x, z] of [['laub_a', 3.3, -9], ['tanne_a', -4.8, -7], ['laub_b', 9.6, -11.5], ['tanne_b', 17, -10]]) B.stell(n, ax + x, -.4, z, 1.1, x);
+  const schild = (w, h, teil) => B.bild(teil ? 320 : 640, 200, (c, W, H) => { if (teil) c.translate(-320, 0), W = 640; c.fillStyle = teil ? '#8a5a3c' : '#22303a'; c.fillRect(0, 0, W, H); c.strokeStyle = teil ? '#6d3f27' : '#e2b13c'; c.lineWidth = 10; c.strokeRect(14, 14, W - 28, H - 28); c.fillStyle = teil ? '#f0dfbf' : '#f3d27a'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 96px BC, sans-serif'; c.fillText(SCHILD, W / 2, H / 2 + 6, W - 70); if (teil) { c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.moveTo(0, 0); c.lineTo(W * .56, 0); for (let i = 0; i <= 8; i++) c.lineTo(W * (.56 + (i % 2 ? .03 : -.02)), H * i / 8); c.lineTo(0, H); c.fill(); } });
+  const neu = schild(640, 200, 0); for (let i = 0; i < 3; i++) B.blatt(1.2, .375, neu, ax + i * 6.4 - .26, 1.93, -3.6 - i * 1.6 + 2.62, -.1);
+  B.blick([.7, 1.9, 6.5], [-.2, 1.25, -1.2], 0, 60, .08); B.los(.9); play('gluckern', { v: .4 }); await B.warte(.9); play('muhfern', { v: .8 }); await B.warte(.7, .2);
+  await sag(B, L, 0, 3, undefined, { 0: () => { B.nah(['bruno', 'vera'], { rand: .62, von: 8, quer: -.18 }); }, 1: () => { B.blick([-.5, 1.55, 2.3], [-.45, 1.12, -1.2], 0, 50, .1); }, 2: () => { B.nah('bruno', { rand: .85, von: 14 }); bruno.ruhe = 'kopfschuettelt'; } });
+  B.blick([ax + 4.6, 2.0, 6.6], [ax + 3.6, 1.7, -4], 0, 54); B.blick([ax + .9, 2.15, 3.0], [ax + .1, 2.0, -1.2], 3.4, 48, .06); B.leute.forEach(q => { q.art = q.ruhe; }); play('tropfen'); await B.warte(.7, .2); await sag(B, L, 3, 4);
+  bruno.bleibt('steht'); const halb = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(.42, .2625), new v$vendor_three_min_js.MeshLambertMaterial({ map: schild(640, 200, 1), transparent: true, side: v$vendor_three_min_js.DoubleSide })); halb.userData.map = halb.material.map; inHand(selma, halb, .08); selma.bleibt('traegt');
+  await sag(B, L, 4, L.length, ende, { 0: () => { B.nah('selma', { rand: .75, von: 14, tief: .12 }); }, 1: () => { B.nah(['pit', 'vera'], { rand: .65, von: 16 }); }, 2: () => { B.nah('hedi', { rand: .9, von: 10, quer: -.1 }); hedi.f.blick(null); hedi.fest = 1; }, 3: () => { B.nah(['bruno', 'vera', 'pit'], { rand: .5, von: 22 }); bruno.zeigt('staunt', 3); }, 4: () => { B.nah('hedi', { rand: 1.1, von: -6, quer: .15 }); B.dann(1.3, () => { hedi.fest = 1; hedi.f.blick(null); hedi.geh(7.4, 0, -1.5, 3, 'laeuft'); }); } }); void mila;
 };
 SZ.kap6ende = async (B, L, ende) => {
-  B.himmel({ ...TAGSTUBE, sky: ['#0b1536', '#1d3a66', '#3a5f80'], fog: '#22314a', sun: '#ffcf96', sunI: 1.1, hemi: ['#ffdcb0', '#5a4030', .95], night: true }); stube(B, 1); B.kette([-5.6, 2.9, -2.9], [5.6, 2.9, -2.9], .45, 22); B.wasser(-6.4, 6.4, -3.3, 4.5, .06, '#5b7480', .42, .05); kuh(B, -2.75, 0, -2.5, VOR + .3, 1); kuh(B, 2.7, 0, -2.6, VOR - .3, 1); kuh(B, 4.6, 0, -.8, PI + .3, 1); const po = pokal(B, .85, .85, .15, 1.0); B.schein('#ffe6a0', .5, .5, .95, 1.28, .3);
-  const seite = (h, f) => { const c = document.createElement('canvas'); c.width = 760; c.height = 400; f(c.getContext('2d')); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(1.3, .68), new v$vendor_three_min_js.MeshLambertMaterial({ map: t })); m.userData.map = t; m.rotation.x = h ? PI / 2 : -PI / 2; return m; }, ka = new v$vendor_three_min_js.Group(); ka.add(seite(0, c => { karteMalen(c, 760, 400); })); const kopf = seite(1, c => { karteMalen(c, 760, 400); c.fillStyle = '#ecd9aacc'; c.fillRect(110, 120, 540, 160); c.strokeStyle = '#7a2a18'; c.lineWidth = 5; c.strokeRect(118, 128, 524, 144); c.fillStyle = '#7a2a18'; c.textAlign = 'center'; c.font = 'italic 800 122px BC, serif'; c.fillText('Der Kessel', 380, 244); }); kopf.position.y = -.004; ka.add(kopf); ka.position.set(-.35, .86, .12); B.s.add(ka);
-  B.wer('kauz', -2.35, 0, -.1, VOR + .85); B.wer('bruno', -1.55, 0, -1.15, VOR + .3); const selma = B.wer('selma', -.55, 0, -1.1, VOR); const hedi = B.wer('hedi', .7, 0, -1.1, VOR - .05); B.wer('vera', 1.6, 0, -1.1, VOR - .3); B.wer('mila', 2.4, 0, -.1, VOR - .8); B.wer('pit', -3.5, 0, -1.1, VOR + .7); B.wer('rosa', 3.3, 0, -1.2, VOR - .6);
-  const du = B.rad({ ...B.look }, -4.3, 0, 1.9, .35); du.ohne(); B.blatt(.36, .32, B.bild(120, 110, (c, w, h) => { c.fillStyle = CREME; c.fillRect(0, 0, w, h); c.strokeStyle = ROT; c.lineWidth = 9; c.strokeRect(6, 6, w - 12, h - 12); c.fillStyle = ROT; c.textAlign = 'center'; c.font = '800 100px BC, sans-serif'; c.fillText('2', w / 2, 92); }), .84, 1.02, .12, .5, du.g);
-  B.blick([.2, 1.9, 5.8], [0, 1.2, -1]); B.los(1.2); await B.warte(1.8); B.blick([.5, 1.65, 4.3], [.15, 1.15, -.8], 2.2); await sag(B, L, 0, 3); selma.zeigt('schaut', 2); B.blick([-.35, 2.15, 1.15], [-.35, .86, .08], 1.4); await B.warte(.9, .3); play('riss', { v: .15 }); B.lauf(.9, k => { ka.rotation.x = PI * k; ka.position.y = .86 + .5 * sin(k * PI); }); await B.warte(1.8, .8); await sag(B, L, 3, 4); B.blick([.5, 1.65, 4.0], [.3, 1.2, -.9], 1.5); await sag(B, L, 4, 5);
+  B.himmel({ ...TAGSTUBE, sky: ['#0b1536', '#1d3a66', '#3a5f80'], fog: '#22314a', sun: '#ffcf96', sunI: 1.1, hemi: ['#ffe4c4', '#5a4030', 1.05], night: true }); stube(B, 1, .05); kuh(B, -2.75, 0, -2.45, VOR + .3, 1); kuh(B, 2.45, 0, -2.5, VOR - .25, 1); kuh(B, 5.3, 0, -1.9, VOR - .5, 1); const po = pokal(B, 1.12, .85, .1, 1.0); B.schein('#ffe6a0', .5, .4, 1.2, 1.28, .25);
+  const seite = (h, f) => { const c = document.createElement('canvas'); c.width = 760; c.height = 400; f(c.getContext('2d')); const t = new v$vendor_three_min_js.CanvasTexture(c); t.colorSpace = v$vendor_three_min_js.SRGBColorSpace; t.anisotropy = 4; const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(1.3, .68), new v$vendor_three_min_js.MeshLambertMaterial({ map: t })); m.userData.map = t; m.rotation.x = h ? PI / 2 : -PI / 2; return m; }, ka = new v$vendor_three_min_js.Group(); ka.add(seite(0, c => { karteMalen(c, 760, 400); })); const kopf = seite(1, c => { karteMalen(c, 760, 400); c.fillStyle = '#ecd9aacc'; c.fillRect(110, 120, 540, 160); c.strokeStyle = '#7a2a18'; c.lineWidth = 5; c.strokeRect(118, 128, 524, 144); c.fillStyle = '#7a2a18'; c.textAlign = 'center'; c.font = 'italic 800 122px BC, serif'; c.fillText('Der Kessel', 380, 244); }); kopf.position.y = -.004; ka.add(kopf); ka.position.set(-.4, .86, .12); B.s.add(ka);
+  const kauz = B.wer('kauz', -2.55, 0, -.35, VOR + .85), bruno = B.wer('bruno', -1.6, 0, -1.2, VOR + .3), selma = B.wer('selma', -.6, 0, -1.15, VOR + .1), hedi = B.wer('hedi', .45, 0, -1.15, VOR), vera = B.wer('vera', 1.6, 0, -1.2, VOR - .25), mila = B.wer('mila', 2.55, 0, -.4, VOR - .8), pit = B.wer('pit', -3.55, 0, -1.4, VOR + .7), rosa = B.wer('rosa', 3.45, 0, -1.25, VOR - .6);
+  // Das Motorrad des Spielers steht schon bereit, die Zwei hängt vorn am Lenker
+  const du = B.rad({ ...B.look }, -4.4, 0, 1.75, .1); du.ohne(); const zwei = B.blatt(.30, .27, B.bild(120, 108, (c, w, h) => { c.fillStyle = CREME; c.fillRect(0, 0, w, h); c.strokeStyle = ROT; c.lineWidth = 9; c.strokeRect(6, 6, w - 12, h - 12); c.fillStyle = ROT; c.textAlign = 'center'; c.font = '800 96px BC, sans-serif'; c.fillText('2', w / 2, 89); }), .50, .93, .17, 0, du.g); zwei.rotation.x = -.12;
+  B.blick([.5, 1.95, 6.3], [.1, 1.3, -1], 0, 56, .08); B.los(1); await B.warte(1.3);
+  await sag(B, L, 0, 3, undefined, { 0: () => { B.nah(['selma', [1.12, 1.45, .1]], { rand: .45, von: 4, quer: .1 }); B.dann(1.6, () => { B.blick([1.25, 1.42, 1.75], [1.05, 1.12, .1], 0, 40, .16); }); selma.bleibt('zeigt'); selma.g.rotation.y = VOR + .8; }, 1: () => { B.nah(['selma', 'hedi'], { rand: .7, von: -10 }); selma.bleibt('steht'); selma.g.rotation.y = VOR + .1; }, 2: () => { B.nah(['vera', 'hedi'], { rand: .7, von: -12 }); } });
+  selma.zeigt('lehnt', 3); B.blick([-.4, 2.25, 1.1], [-.4, .86, -.12], 0, 54, .1); play('riss', { v: .15 }); B.nach(.35, () => B.lauf(.7, k => { ka.rotation.x = PI * k; ka.position.y = .86 + .5 * sin(k * PI); })); await B.warte(1.7, .9);
+  await sag(B, L, 3, 5, undefined, { 0: () => B.dann(1.2, () => B.nah(['selma', 'hedi'], { rand: .75, von: -6 })), 1: () => { B.nah('hedi', { rand: .75, von: 8, quer: .12 }); hedi.bleibt('redet'); } }); hedi.bleibt('steht');
   // Das Foto: aufgenommen aus derselben Kulisse, dann vergilbt
-  await B.warte(1.5); play('muhfern', { v: .4 }); play('knarzt', { v: .4 }); await B.warte(1.2); const foto = fotoDamals(B); const fb = B.blatt(.62, .45, foto, .55, .87, .42); fb.rotation.set(-PI / 2, 0, .1); B.lauf(.7, k => { fb.position.z = m$buehne.mix(-.4, .42, k); }); B.blick([.55, 1.72, 1.05], [.55, .87, .36], 1.6); po.position.x = 1.35; await B.warte(1.6); await sag(B, L, 5, 6); B.blick([.6, 1.6, 3.6], [.55, 1.25, -.9], 1.5); await sag(B, L, 6, 9); B.blick([-1.6, 1.5, 4.6], [-3.6, .95, 1.6], 1.8); B.leute.forEach(q => { q.fest = 1; q.f.blick(-4, .9, 1.9); }); await B.warte(1.8); await sag(B, L, 9, L.length, ende); void hedi;
+  play('muhfern', { v: .4 }); play('knarzt', { v: .4 }); po.position.x = 1.55; hedi.zeigt('lehnt', 2.4); B.leute.forEach(q => q.f.blick(.5, .87, .4)); const foto = fotoDamals(B); const fb = B.blatt(.62, .45, foto, .5, .872, -.4); fb.rotation.set(-PI / 2, 0, .1); B.lauf(.8, k => { fb.position.z = m$buehne.mix(-.45, .42, k); }); B.blick([.5, 2.0, 1.5], [.5, .87, .3], 0, 40); B.blick([.52, 1.68, .98], [.5, .87, .37], 1.5, 40, .06); await B.warte(1.5, .7);
+  await sag(B, L, 5, 9, undefined, { 0: () => B.dann(1.9, () => B.nah(['mila', 'vera'], { rand: .6, von: 14 })), 1: () => { B.nah(['hedi', 'selma'], { rand: .75, von: 8 }); B.dann(2.2, () => B.blick([.62, 1.42, .72], [.60, .87, .36], 0, 34, .1)); }, 2: () => { B.nah(['kauz', 'bruno'], { rand: .65, von: 16 }); }, 3: () => { B.nah(['vera', 'mila'], { rand: .65, von: -8 }); } });
+  B.leute.forEach(q => { q.fest = 1; q.f.blick(-4.2, .9, 1.9); q.g.rotation.y = Math.atan2(-(1.9 - q.g.position.z), -4.2 - q.g.position.x) * .5 + q.g.rotation.y * .5; }); pit.g.visible = false; /* stünde ohne Kopf im Bild */ B.blick([-2.4, 1.25, 4.7], [-3.9, .85, 1.7], 0, 42); B.blick([-3.0, 1.15, 4.0], [-4.0, .82, 1.75], 3, 40, .08); await B.warte(.9, .3);
+  await sag(B, L, 9, L.length, ende, { 0: () => B.dann(1.4, () => { hedi.fest = 1; B.nah(['hedi', 'selma', 'vera'], { rand: .7, von: -10 }); hedi.ruhe = 'lacht'; }) }); void [kauz, bruno, pit, rosa, mila, vera];
 };
 // Hedi mit der Sieben, neben ihr ein Mann mit der Eins, der Helm unterm Arm. Einmal gezeichnet, dann Papier
 function fotoDamals(B) {
   const s = new v$vendor_three_min_js.Scene(), cam = new v$vendor_three_min_js.PerspectiveCamera(30, 1.38, .1, 400), gl = B.gl; s.background = new v$vendor_three_min_js.Color('#dcd6c4'); s.add(new v$vendor_three_min_js.HemisphereLight('#ffffff', '#8a8068', 2.2)); const d = new v$vendor_three_min_js.DirectionalLight('#fff6e0', 2.4); d.position.set(-3, 5, 6); s.add(d); const H = B.s, neu = [];
-  const f = (id, x, dr, art) => { const q = B.wer(id, x, 0, 0, dr, art, s); q.f.pose(art, 0); q.f.pose(art, 1); B.leute.pop(); neu.push(q); return q; }, nr = (n, x) => B.blatt(.27, .27, B.bild(96, 96, (c, w) => { c.fillStyle = '#fff'; c.beginPath(); c.arc(w / 2, w / 2, w / 2 - 3, 0, 7); c.fill(); c.fillStyle = '#222'; c.textAlign = 'center'; c.font = '800 76px BC, sans-serif'; c.fillText(n, w / 2, 75); }), x, 1.12, .24, 0, s, 1); f('hedi', -.42, VOR + .15, 'steht'); f('august', .44, VOR - .15, 'steht'); nr('7', -.40); nr('1', .42); const helm = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.16, 20, 14), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#15181c', roughness: .25 })); helm.position.set(.86, 1.0, .14); s.add(helm);
+  const f = (id, x, dr, art) => { const q = B.wer(id, x, 0, 0, dr, art, s); q.f.pose(art, 0); q.f.pose(art, 1); B.leute.pop(); neu.push(q); return q; }, nr = (n, x) => B.blatt(.27, .27, B.bild(96, 96, (c, w) => { c.fillStyle = '#fff'; c.beginPath(); c.arc(w / 2, w / 2, w / 2 - 3, 0, 7); c.fill(); c.fillStyle = '#222'; c.textAlign = 'center'; c.font = '800 76px BC, sans-serif'; c.fillText(n, w / 2, 75); }), x, 1.12, .24, 0, s, 1); f('hedi', -.42, VOR + .15, 'steht'); f('august', .44, VOR - .15, 'steht'); nr('7', -.40); nr('1', .42); const helm = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.16, 20, 14), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#15181c', roughness: .25 })); helm.position.set(.76, .93, .12); s.add(helm);
   const fern = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(60, 17), new v$vendor_three_min_js.MeshBasicMaterial({ map: B.K.ST['berge-0'], transparent: true })); fern.position.set(0, 5, -30); s.add(fern); const bo = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(80, 40).rotateX(-PI / 2), new v$vendor_three_min_js.MeshLambertMaterial({ color: '#9a9a80' })); s.add(bo); cam.position.set(0, 1.45, 3.9); cam.lookAt(0, 1.18, 0); cam.updateProjectionMatrix();
   const W = 512, HO = 370, rt = new v$vendor_three_min_js.WebGLRenderTarget(W, HO, { samples: 4 }), px = new Uint8Array(W * HO * 4); rt.texture.colorSpace = v$vendor_three_min_js.SRGBColorSpace; gl.setRenderTarget(rt); gl.render(s, cam); gl.readRenderTargetPixels(rt, 0, 0, W, HO, px); gl.setRenderTarget(null); rt.dispose(); neu.forEach(q => q.f.dispose()); s.traverse(o => B.K.drop(o)); void H;
   return B.bild(560, 410, (c, w, h) => { c.fillStyle = '#efe3c4'; c.fillRect(0, 0, w, h); const im = c.createImageData(W, HO); for (let y = 0; y < HO; y++) for (let x = 0; x < W; x++) { const a = ((HO - 1 - y) * W + x) * 4, b = (y * W + x) * 4, l = m$buehne.klemm((px[a] * .35 + px[a + 1] * .52 + px[a + 2] * .13) / 255 * 1.05 + .04 + ((x * 7 + y * 13) % 11 - 5) * .004); im.data[b] = 255 * Math.pow(l, .92); im.data[b + 1] = 236 * Math.pow(l, 1.02); im.data[b + 2] = 196 * Math.pow(l, 1.18); im.data[b + 3] = 255; } c.putImageData(im, 24, 20); });
@@ -12370,49 +12656,76 @@ function fotoDamals(B) {
 
 // ---------- Das Finale: vier Leute in einer Lastgondel ----------
 SZ.gondel = async (B, L, ende) => {
-  B.himmel({ ...NACHT, sunI: .7, near: 30, far: 260, mond: [.34, .30, .035, .8] }); const p1 = B.berge(4, 0, 4, -250, 1.15, { ...B.th, panC: '#4d6596' }), p2 = B.berge(3, 60, -16, -190, 1, { ...B.th, panC: '#2c3d60' }); const see = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(500, 40), new v$vendor_three_min_js.MeshBasicMaterial({ color: '#0c1a34', fog: false })); see.position.set(0, -24.2, -100); s_(B, see); const tal = new v$vendor_three_min_js.Group(); B.s.add(tal); [[-24, -2.9, .9], [-12, -3.6, 1.2], [1, -2.6, .8], [12, -3.7, 1.3], [25, -3, 1]].forEach(([x, y, k]) => { B.schein('#ffb85e', 3.4 * k, .95, x, y, -80, tal); B.schein('#fff0c8', 1 * k, 1, x, y, -79.8, tal); const m = B.schein('#ffb85e', 3 * k, .5, x, -8.8 - y + 1.2, -80, tal); m.scale.y *= 1.9; });
-  const g = new v$vendor_three_min_js.Group(); B.s.add(g); B.netz((N, X) => { bretter(N, -1.75, 1.75, 0, -.95, .95, .27, .1); for (const s of [-1, 1]) { N.quader(s * 1.75 - .05, s * 1.75 + .05, 0, 2.5, -.95, -.83, '#7c2a24', ''); N.quader(s * 1.75 - .05, s * 1.75 + .05, 0, 2.5, .83, .95, '#7c2a24', ''); N.quader(s > 0 ? 1.68 : -1.78, s > 0 ? 1.78 : -1.68, .06, .95, -.9, .9, '#a8302a', ''); N.quader(s > 0 ? 1.1 : -1.66, s > 0 ? 1.66 : -1.1, .4, .46, -.85, .85, '#8a5f38', ''); N.quader(s > 0 ? 1.14 : -1.24, s > 0 ? 1.24 : -1.14, 0, .4, -.8, .8, '#6d4a2b', ''); } N.quader(-1.7, 1.7, .06, .82, -.95, -.88, '#a8302a', ''); N.quader(-1.8, 1.8, .82, .9, -1, -.84, CREME, ''); N.quader(-1.7, 1.7, .06, .26, .9, .95, '#a8302a', ''); N.quader(-1.95, 1.95, 2.5, 2.62, -1.05, 1.05, '#7c2a24', ''); N.quader(-.05, .05, 2.6, 7, -.05, .05, '#22282d', ''); N.balken(-1.9, 2.5, 0, 3.6, .06, -.03, .03, '#22282d').balken(1.9, 2.5, 0, 3.6, .06, -.03, .03, '#22282d'); }, g);
-  sturmlampe(B, 0, 1.95, -.05, 1, g); const la = B.schein('#ffcf86', 1.5, .8, 0, 2.1, -.05, g), pl = B.lampe('#ffbf72', 7, 7, 0, 1.95, .25, g); const hedi = B.wer('hedi', -1.35, 0, -.42, .12, 'sitzt', g), kauz = B.wer('kauz', -1.35, 0, .36, .1, 'sitzt', g), gast = B.wer('gast', 1.3, 0, .42, PI + .05, 'sitzt', g); B.du(1.36, 0, -.46, PI - .1, 1, g); const rosa = B.wer('rosa', -.1, -.55, 1.75, PI * .5, 'steht'); rosa.fest = 1;
+  B.himmel({ ...NACHT, sunI: .7, near: 30, far: 260, mond: [.34, .30, .035, .8] }); const p1 = B.berge(4, 0, 4, -250, 1.15, { ...B.th, panC: '#4d6596' }), p2 = B.berge(3, 60, -16, -190, 1, { ...B.th, panC: '#2c3d60' }); for (const p of [p1, p2]) for (const x of [-420, 420]) { const q = p.clone(); q.position.set(x, 0, 0); q.scale.set(-1, 1, 1); p.add(q); } // links und rechts gespiegelt weiter, damit auch der Blick zur Seite Berge hat
+  // Der See unten: läuft am fernen Ufer weich aus, in der Mitte liegt der Mondschein
+  const see = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(1500, 90), new v$vendor_three_min_js.MeshBasicMaterial({ map: B.bild(4, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#24365c00'); g.addColorStop(.04, '#22335888'); g.addColorStop(.09, '#1a2a4c'); g.addColorStop(1, '#0c1a34'); c.fillStyle = g; c.fillRect(0, 0, w, h); }), transparent: true, depthWrite: false, fog: false })); see.position.set(0, -48.4, -100); s_(B, see); { const m = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(60, 26), new v$vendor_three_min_js.MeshBasicMaterial({ map: B.bild(256, 256, (c, w) => { for (let i = 0; i < 80; i++) { const b = 16 + i * 1.1, k = sin(i * 2.3); c.fillStyle = `rgba(190,205,235,${.34 * (1 - i / 80) * Math.min(1, i / 6)})`; c.fillRect(w / 2 + 10 * k - b * (.6 + .4 * sin(i * 5.1)), i * 3.1, b * 2 * (.6 + .4 * sin(i * 3.7)), 1.5); } }), transparent: true, depthWrite: false, fog: false })); m.position.set(3, -19.5, -99); s_(B, m); } schwaden(B, 26, i => [-300 + i * 24, -3.8, -98], 30, '#5c6f9c', .22);
+  const tal = new v$vendor_three_min_js.Group(); B.s.add(tal); [[-24, -5.6, .9], [-12, -6.4, 1.2], [1, -5.3, .8], [12, -6.5, 1.3], [25, -5.7, 1]].forEach(([x, y, k]) => { B.schein('#ffb85e', 3.4 * k, .95, x, y, -80, tal); B.schein('#fff0c8', 1 * k, 1, x, y, -79.8, tal); const m = B.schein('#ffb85e', 3 * k, .4, x, -14.5 - y + 1.2, -80, tal); m.scale.y *= 1.9; });
+  const g = new v$vendor_three_min_js.Group(); B.s.add(g); B.netz((N, X) => { bretter(N, -1.75, 1.75, 0, -.95, .95, .27, .1); for (const s of [-1, 1]) { N.quader(s * 1.75 - .05, s * 1.75 + .05, 0, 2.5, -.95, -.83, '#7c2a24', ''); N.quader(s * 1.75 - .05, s * 1.75 + .05, 0, 2.5, .83, .95, '#7c2a24', ''); N.quader(s > 0 ? 1.68 : -1.78, s > 0 ? 1.78 : -1.68, .06, .95, -.9, .9, '#a8302a', ''); N.quader(s > 0 ? 1.1 : -1.66, s > 0 ? 1.66 : -1.1, .4, .46, -.85, .85, '#8a5f38', ''); N.quader(s > 0 ? 1.14 : -1.24, s > 0 ? 1.24 : -1.14, 0, .4, -.8, .8, '#6d4a2b', ''); } N.quader(-1.7, 1.7, .06, .82, -.95, -.88, '#a8302a', ''); N.quader(-1.8, 1.8, .82, .9, -1, -.84, CREME, ''); N.quader(-1.7, 1.7, .06, .26, .9, .95, '#a8302a', ''); N.quader(-1.95, 1.95, 2.5, 2.62, -1.05, 1.05, '#7c2a24', ''); N.quader(-.05, .05, 2.6, 5, -.05, .05, '#22282d', ''); N.balken(-1.9, 2.5, 0, 3.6, .06, -.03, .03, '#22282d').balken(1.9, 2.5, 0, 3.6, .06, -.03, .03, '#22282d'); N.quader(-.34, .34, 4.92, 5.06, -.07, .07, '#3a4248', ''); for (const s of [-1, 1]) N.rohr([s * .24, 5.13, -.05], [s * .24, 5.13, .05], .13, .13, 14, '#4c5a60', 3); }, g); B.netz(N => N.rohr([-60, 5.28, 0], [60, 5.28, 0], .035, .035, 6, '#1a2026'));
+  // Die Laderampe, auf der Rosa steht. Sie bleibt zurück, wenn es losgeht
+  const rampe = new v$vendor_three_min_js.Group(); B.s.add(rampe); B.netz(N => { bretter(N, -3.6, 1.6, -.02, 1.15, 2.9, .3, .1); for (const [x, z] of [[-3.4, 1.4], [-3.4, 2.7], [1.4, 2.7]]) N.quader(x - .08, x + .08, -5, .02, z - .08, z + .08, '#4a3524', 'u'); for (const x of [-3.5, -2.6]) N.quader(x - .05, x + .05, 0, 1.0, 1.2, 1.3, '#5b3f27', 'u'); N.quader(-3.6, -2.5, .95, 1.05, 1.18, 1.32, '#6b4a2e', ''); }, rampe);
+  sturmlampe(B, 0, 1.95, -.05, 1, g); const la = B.schein('#ffcf86', 1.5, .8, 0, 2.1, -.05, g), pl = B.lampe('#ffbf72', 7, 7, 0, 1.95, .25, g); const hedi = B.wer('hedi', -1.35, 0, -.42, .12, 'sitzt', g), kauz = B.wer('kauz', -1.35, 0, .38, .1, 'sitzt', g), gast = B.wer('gast', 1.3, 0, .42, PI + .05, 'sitzt', g); B.du(1.36, 0, -.46, PI - .1, 1, g); const rosa = B.wer('rosa', -.75, 0, 1.65, PI * .5 - .75, 'steht', rampe); rosa.fest = 1;
   let faehrt = 0, ruck = 0; B.tun((dt, t) => { g.rotation.z = (.012 * faehrt + ruck) * sin(t * 1.7); g.position.y = .03 * sin(t * 2.6) * faehrt; p2.position.x -= dt * 2.6 * faehrt; p1.position.x -= dt * .7 * faehrt; p2.position.y += dt * .35 * faehrt; tal.position.x -= dt * .22 * faehrt; tal.position.y -= dt * .04 * faehrt; la.material.opacity = .75 + .06 * sin(t * 9) * sin(t * 5); pl.intensity = 7 + .5 * sin(t * 9); ruck *= 1 - dt * .9; });
-  B.blick([0, 1.55, 4.7], [0, 1.05, -.2], 0, 46); B.los(1.4); await B.warte(1); await sag(B, L, 0, 2); play('klack'); rosa.zeigt('winkt', 3); await B.warte(.9, .3); play('seil'); B.lauf(2, k => { faehrt = k; rosa.g.position.y = -.55 - 3.4 * k; rosa.g.position.x = -.1 - 1.5 * k; }); await B.warte(2.1, 2); rosa.g.visible = false; play('boe', { v: .3 }); B.blick([0, 1.5, 4.0], [0, 1.1, -.4], 4); await B.warte(4); await sag(B, L, 2, 4); gast.blick([0, .2, .4]); await B.warte(4.5, .8); await sag(B, L, 4, 5); B.blick([-.35, 1.62, 3.5], [-.1, 1.15, -1.5], 5); hedi.blick([-8, .5, -30]); gast.blick([9, 1, -30]); await B.warte(2.4, .5);
-  await sag(B, L, 5, 9); gast.blick([6, 0, -30]); hedi.blick([-6, 0, -30]); B.blick([0, 1.75, 3.9], [0, .75, -4], 4); await B.warte(4.5, .8); ruck = .07; faehrt = 0; B.ruck = .8; play('klack'); play('knarzt'); await B.warte(1.4, .4); play('blech', { v: .3 }); B.blick([0, 1.5, 4.0], [0, 1.1, -.4], 1.6); await sag(B, L, 9, L.length, ende);
+  const links = o => B.nah(['kauz', 'hedi'], { rand: .62, von: 52, w: 40, ...o }), rechts = o => B.nah('gast', { rand: .8, von: -42, w: 40, quer: -.18, ...o });
+  B.blick([1.9, 1.75, 5.6], [-.15, 1.15, -.1], 0, 48, .06); B.los(1.2); await B.warte(.7, .3); await sag(B, L, 0, 2, undefined, { 1: () => { rechts(); } });
+  B.blick([.3, 1.65, 6.6], [-.1, 1.3, -.2], 0, 50); play('klack'); rosa.zeigt('winkt', 3); await B.warte(.7, .3); play('seil'); B.lauf(2.4, k => { faehrt = k; rampe.position.set(-5.5 * k * k, -2.2 * k * k, 0); }); await B.warte(2.1, 1.6); rampe.visible = false; rosa.g.visible = false;
+  // Von draußen: die kleine Gondel über dem dunklen See
+  play('boe', { v: .3 }); B.blick([4.5, 2.6, 12.5], [.2, 2.0, -4], 0, 52); B.blick([1.5, 2.2, 10.5], [0, 1.9, -4], 3.4, 52); await B.warte(2.5, .8); await sag(B, L, 2, 4, undefined, { 0: () => links(), 1: () => rechts() });
+  gast.blick([0, .2, .4]); B.nah('gast', { rand: .62, von: -35, w: 36, quer: -.1, zug: .16 }); await B.warte(1.9, .6); await sag(B, L, 4, 5); links({ von: 50 }); hedi.blick([-8, .5, -30]); await B.warte(1.0, .4);
+  await sag(B, L, 5, 9, undefined, { 0: () => { B.nah('hedi', { rand: .75, von: 38, quer: .25 }); B.dann(.1, () => hedi.blick([-6, .6, -30])); }, 1: () => { rechts({ von: -30 }); B.dann(.1, () => gast.blick([7, .8, -30])); }, 2: () => links({ von: 44 }), 3: () => { B.blick([0, 1.7, 4.9], [0, 1.05, -.4], 0, 48, .07); } });
+  gast.blick([6, 0, -30]); hedi.blick([-6, 0, -30]); B.blick([0, 1.75, 4.0], [0, .85, -4], 2.4, 52); await B.warte(2.3, .8); ruck = .07; faehrt = 0; B.ruck = .8; play('klack'); play('knarzt'); await B.warte(.8, .3); play('blech', { v: .3 });
+  // Konrad holt die Becher heraus
+  const becher = B.netz((N, X) => { X.auf('lack'); for (let i = 0; i < 4; i++) N.rohr([0, i * .035 - .02, 0], [0, i * .035 + .05, 0], .036, .042, 14, ['#c9d2d6', '#aebac0'][i % 2], 2); }, kauz.f.halte('hand_r')); becher.position.set(0, .06, 0); B.leute.forEach(q => q.f.blick(null)); await sag(B, L, 9, L.length, ende, { 0: () => { links({ von: 56, rand: .55, tief: .16 }); hedi.fest = 0; } });
 };
 const s_ = (B, o) => { B.s.add(o); return o; };
 
 // ---------- Nach dem Ziel: Wer wartet, hat gewonnen ----------
 SZ.sieg = async (B, L, ende) => {
-  B.himmel({ sky: ['#26306a', '#a8648c', '#ffb078'], fog: '#8a6a8c', near: 24, far: 130, sun: '#ffc094', sunI: 2.7, sunPos: [-30, 17, 22], hemi: ['#d0c0f0', '#6d6468', 1.5], stern: .4, sonne: [.2, .03, .032, 1.1] }); B.berge(4, 0, 8, -230, 1.05, { ...B.th, panC: '#c08fb0' }); /* Morgendämmerung wie im Ziel der Strecke */ B.boden(0, -40, 40, -40, 9, { kachel: 5, hoch: (x, z) => z < -6 ? (-z - 6) * .1 : 0, farbe: '#b8b0b4', f: (x, z) => Math.abs(z - .1 + .35 * sin(x * .7)) < 1.25 ? '#c4a684' : '#b2b2ac' });
-  for (const [n, x, z, k, r] of [['haus_a', -9, -10, 1, .2], ['haus_b', 7.4, -11, 1, -.2], ['haus_a', 14.5, -9, 1, -.3], ['kirche', -1.5, -19, 1.2, .1]]) B.stell(n, x, z < -6 ? (-z - 6) * .1 - .1 : 0, z, k, r); B.kette([-9, 3.9, -4.6], [0, 4.1, -4.6], .8, 16); B.kette([0, 4.1, -4.6], [9, 3.9, -4.6], .8, 16); for (const x of [-9, 0, 9]) B.netz(N => N.quader(x - .07, x + .07, 0, 4.2, -4.67, -4.53, '#4a3524', 'u')); for (const x of [-6, 6.4]) { B.stell('laterne', x, 0, -2.4); B.schein('#ffc870', 3, .7, x + .4, 1.8, -2.2); B.lampe('#ffbf70', 9, 9, x + .4, 1.9, -1.6); }
-  const hx = -1.4, hz = -1.5; B.stell(['n_misthaufen', 'q_kieshaufen'], hx, 0, hz, 1.05, .3); const rad = B.rad(GAST, hx - .95, 1.0, hz + .35, 0); rad.ohne(); rad.g.rotation.set(.18, .2, -.95); const rot = B.schein('#ff2616', .9, .95, hx - 1.52, 1.98, hz + .4); B.tun(dt => { if (Math.random() < dt * 5) B.puff(hx + m$buehne.zuf(-.9, .9), m$buehne.zuf(.5, 1), hz + m$buehne.zuf(-.2, .5), m$buehne.zuf(-.15, .15), m$buehne.zuf(.35, .7), 0, 2.4, .7, '#c9d2d8', 1.4); });
-  const du = B.rad(B.look, 1.2, 0, .35, 0), du2 = B.schein('#fff6e0', 1.4, .8, 0, 0, 0, du.g); du2.position.set(.9, .95, 0); const er = B.wer('gast', hx + .2, -1.1, hz + .6, VOR + .35, 'steht'), herr = B.wer('august', hx + .2, .72, hz + .6, VOR + .35, 'steht'); herr.g.visible = false; const halme = (q, n) => { const k = q.f.knochen('kopf'); for (let i = 0; i < n; i++) { const h = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.BoxGeometry(.007, .15, .007), new v$vendor_three_min_js.MeshLambertMaterial({ color: '#e7c65a' })); h.position.set(.02 + m$buehne.zuf(-.05, .06), .2 + m$buehne.zuf(-.01, .03), m$buehne.zuf(-.08, .08)); h.rotation.set(m$buehne.zuf(-1.2, 1.2), 0, m$buehne.zuf(-1.2, 1.2)); k.add(h); } }; halme(herr, 7); halme(er, 5);
-  B.blick([.7, 1.8, 8.4], [1.1, 1.1, -1.2]); B.los(.5); du.roll = 6; B.lauf(2, k => { du.g.position.x = m$buehne.mix(1.2, 4.6, 1 - (1 - k) ** 2); du.roll = 7 * (1 - k); }); await B.warte(2.1, 1); B.blick([.6, 1.75, 7.4], [1, 1.05, -1], 2.4); B.lauf(1.5, k => { du.g.rotation.y = PI * k; du.g.position.z = .35 + .5 * sin(k * PI); }); await B.warte(1.8, .6); B.lauf(1, k => { du.g.position.x = m$buehne.mix(4.6, 3.5, k); du.roll = 2.4 * (1 - k); }); await B.warte(1.4, .5); B.blick([-.4, 1.8, 5.4], [-.5, 1.45, -1], 1.6);
-  play('crumble', { v: .5 }); for (let i = 0; i < 34; i++) B.puff(hx + m$buehne.zuf(-.5, .8), m$buehne.zuf(.6, 1.2), hz + .8, m$buehne.zuf(-2.4, 2.4), m$buehne.zuf(1.5, 4), m$buehne.zuf(0, 2), 1.2, .09, ['#d9b65a', '#8a6a3a', '#e7cf7c'][i % 3], 0, 8); B.lauf(1.2, k => { er.g.position.y = m$buehne.mix(-1.1, .72, k); }); await B.warte(1.8, 1.2); er.g.visible = false; herr.g.visible = true; play('tap'); herr.zeigt('hutzieht', .1); await B.warte(1.3, .4);
-  Object.assign(m$story.PEOPLE.gast, { datei: 'portraits-sonne', bild: 3, bg: '#a9cfe8' }); await sag(B, L, 0, 1); // ab hier ohne Helm, wie in story3.js play('menschen', { v: .5 }); jubel(.4); [['bruno', .6, -.9, 9.6], ['hedi', 1.55, -1.3, 10.6], ['selma', -2.95, -.3, -9.6], ['vera', 2.4, -1.7, 11.6], ['rosa', -3.8, -.8, -10.8], ['pit', 4.75, -1.5, 12.8], ['mila', -4.5, -1.6, -11.8], ['kauz', 5.7, -1.2, 13.8]].forEach(([id, x, z, vx], i) => { const q = B.wer(id, vx, 0, z - .4, VOR); q.geh(x, 0, z, 1.7 + i * .13, 'huepft', VOR + (x > hx ? -.35 : .35)); }); const k7 = B.stell('kuh', 15, 0, -2.6, 1, PI); serviette(B, k7); B.lauf(3.4, k => { k7.position.x = mix(15, 7.2, k); k7.position.y = .09 * Math.abs(sin(k * 22)) * (1 - k); k7.rotation.y = mix(PI, PI + .4, k); }); { const kl = new T.Object3D(); void kl; } B.blick([.6, 1.85, 7.0], [.5, 1.1, -1.2], 2); await B.warte(2.8, 1.4);
-  await sag(B, L, 1, L.length); play('fanfare'); m$audio.jubel(1); B.leute.forEach(q => { if (q.id !== 'august' && q.id !== 'gast') q.bleibt(['jubelt', 'klatscht', 'huepft', 'feuert'][Math.floor(m$buehne.zuf(0, 4))]); }); B.blick([.8, 2.0, 11], [.6, 4.6, -4], 3.4); let fw = 1; const F = ['#ffd27a', '#ff7a5a', '#8fe0ff', '#b7f07a', '#ff9ae0']; B.tun(dt => { if (fw > 0 && Math.random() < dt * 2.4) { const x = m$buehne.zuf(-17, 19), y = m$buehne.zuf(14, 21), f = F[Math.floor(m$buehne.zuf(0, 5))]; play('rakete', { x, v: .7 }); const S = [], w = B.schein(f, 15, .9, x, y, -30); B.lauf(.5, k => { w.material.opacity = .9 * (1 - k); }); for (let i = 0; i < 26; i++) S.push([B.schein(i % 4 ? f : '#fff6dc', 1.7, 1, x, y, -30), m$buehne.zuf(0, 6.28), m$buehne.zuf(3, 6.4)]); B.lauf(1.7, (k, t) => { for (const [q, a, r] of S) { const e = 1 - Math.exp(-t * 2.6); q.position.set(x + cos(a) * r * e, y + sin(a) * r * e - t * t * 1.1, -30); q.material.opacity = 1 - k ** 3; if (k >= 1) q.visible = false; } }); } }); await B.warte(5.5, 1); fw = 0; void ende; void rot;
+  B.himmel({ sky: ['#26306a', '#a8648c', '#ffb078'], fog: '#8a6a8c', near: 24, far: 130, sun: '#ffc094', sunI: 2.7, sunPos: [-30, 17, 22], hemi: ['#d0c0f0', '#6d6468', 1.5], stern: .4, sonne: [.2, .03, .032, 1.1] }); B.berge(4, 0, 8, -230, 1.05, { ...B.th, panC: '#c08fb0' }); /* Morgendämmerung wie im Ziel der Strecke */ B.boden(0, -40, 40, -40, 9, { kachel: 5, hoch: (x, z) => z < -6 ? (-z - 6) * .1 : 0, farbe: '#b8b0b4', f: (x, z) => Math.abs(z - .9 + .35 * sin(x * .7)) < 1.25 ? '#c4a684' : '#b2b2ac' });
+  for (const [n, x, z, k, r] of [['haus_a', -9, -10, 1, .2], ['haus_b', 7.4, -11, 1, -.2], ['haus_a', 14.5, -9, 1, -.3], ['kirche', -1.5, -19, 1.2, .1], ['laub_a', -14, -12, 1.1, 0], ['tanne_a', 11, -15, 1.1, 0], ['laub_b', 3.4, -14, 1, 2]]) B.stell(n, x, z < -6 ? (-z - 6) * .1 - .1 : 0, z, k, r); B.kette([-9, 3.9, -4.6], [0, 4.1, -4.6], .8, 16); B.kette([0, 4.1, -4.6], [9, 3.9, -4.6], .8, 16); for (const x of [-9, 0, 9]) B.netz(N => N.quader(x - .07, x + .07, 0, 4.2, -4.67, -4.53, '#4a3524', 'u')); for (const x of [-6.8, 6.9]) { B.stell('laterne', x, 0, -3.0); B.schein('#ffc870', 3, .7, x + .4, 1.8, -2.8); B.lampe('#ffbf70', 9, 9, x + .4, 1.9, -2.2); }
+  const hx = -1.4, hz = -1.5; B.stell(['n_misthaufen', 'q_kieshaufen'], hx, 0, hz, 1.05, .3); const rad = B.rad(GAST, hx - .95, 1.0, hz + .35, 0); rad.ohne(); rad.g.rotation.set(.18, .2, -.95); B.schein('#ff2616', .9, .95, hx - 1.52, 1.98, hz + .4); B.tun(dt => { if (Math.random() < dt * 4) B.puff(hx + m$buehne.zuf(-.9, .9), m$buehne.zuf(.5, 1), hz + m$buehne.zuf(-.5, .1), m$buehne.zuf(-.15, .15), m$buehne.zuf(.35, .7), 0, 2.4, .6, '#c9d2d8', 1.4); });
+  // Der Spieler kommt vom Ziel zurückgerollt und bleibt neben dem Misthaufen stehen
+  const du = B.rad(B.look, 8, 0, .95, PI), du2 = B.schein('#fff6e0', 1.2, .7, 0, 0, 0, du.g); du2.position.set(.9, .95, 0); const er = B.wer('gast', hx + .2, -1.1, hz + .6, VOR + .35, 'steht'), herr = B.wer('august', hx + .2, .72, hz + .6, VOR + .35, 'steht'); herr.g.visible = false; er.frei = herr.frei = 1; // steckt mit Absicht bis zu den Knien im Mist
+  const halme = (q, n) => { const k = q.f.knochen('kopf'); for (let i = 0; i < n; i++) { const h = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.BoxGeometry(.007, .15, .007), new v$vendor_three_min_js.MeshLambertMaterial({ color: '#e7c65a' })); h.position.set(.02 + m$buehne.zuf(-.05, .06), .2 + m$buehne.zuf(-.01, .03), m$buehne.zuf(-.08, .08)); h.rotation.set(m$buehne.zuf(-1.2, 1.2), 0, m$buehne.zuf(-1.2, 1.2)); k.add(h); } }; halme(herr, 7); halme(er, 5);
+  B.blick([1.9, 1.75, 8.6], [1.6, 1.25, -1.2], 0, 58); B.los(.5); du.roll = 7; B.lauf(1.9, k => { du.g.position.x = m$buehne.mix(8, 4.4, 1 - (1 - k) ** 2); du.roll = 7 * (1 - k); }); await B.warte(2.0, .9);
+  B.blick([-.5, 2.0, 4.6], [-1.0, 1.55, -1], 0, 46, .06); play('crumble', { v: .5 }); for (let i = 0; i < 34; i++) B.puff(hx + m$buehne.zuf(-.5, .8), m$buehne.zuf(.6, 1.2), hz + .8, m$buehne.zuf(-2.4, 2.4), m$buehne.zuf(1.5, 4), m$buehne.zuf(0, 2), 1.2, .09, ['#d9b65a', '#8a6a3a', '#e7cf7c'][i % 3], 0, 8); B.lauf(1.0, k => { er.g.position.y = m$buehne.mix(-1.1, .72, k); }); await B.warte(1.5, 1.0); er.g.visible = false; herr.g.visible = true; B.leute.splice(B.leute.indexOf(er), 1); play('tap'); herr.zeigt('hutzieht', 1.4); await B.warte(1.1, .4);
+  Object.assign(m$story.PEOPLE.gast, { datei: 'portraits-sonne', bild: 3, bg: '#a9cfe8' }); /* ab hier ohne Helm, wie in story3.js */ await sag(B, L, 0, 1, undefined, { 0: () => { B.nah('august', { rand: .95, von: 12, quer: .2 }); herr.blick([2.5, 1.2, 1.1]); } });
+  // Das ganze Dorf kommt angerannt, die Kuh mit Serviette hinterher
+  B.blick([.1, 1.95, 9.0], [0, 1.45, -1.2], 0, 65, .06); play('menschen', { v: .5 }); m$audio.jubel(.4); [['bruno', 1.35, -1.2, 9.6], ['hedi', 2.2, -1.6, 10.6], ['selma', -3.8, -.6, -9.0], ['vera', 2.95, -1.2, 11.6], ['rosa', -5.0, -.8, -11.4], ['pit', 5.75, -1.5, 12.8], ['mila', -4.4, -1.2, -10.2], ['kauz', -5.6, -1.4, -12.6]].forEach(([id, x, z, vx], i) => { const q = B.wer(id, vx, 0, z - .4, VOR); q.geh(x, 0, z, 1.5 + i * .12, 'laeuft', VOR + (x > hx ? -.45 : .45)); }); const k7 = B.stell('kuh', 15, 0, -3.0, 1, PI); serviette(B, k7); B.lauf(3.0, k => { k7.position.x = m$buehne.mix(15, 3.95, k); k7.position.z = m$buehne.mix(-3.4, -2.3, k); k7.position.y = .09 * Math.abs(sin(k * 22)) * (1 - k); k7.rotation.y = m$buehne.mix(PI, PI * 1.5 - .15, m$buehne.weich(k * 2 - 1)); }); await B.warte(2.5, 1.2); B.leute.forEach(q => { if (q !== herr) q.bleibt('steht'); });
+  await sag(B, L, 1, L.length, undefined, { 0: () => { B.nah(['bruno', 'hedi'], { rand: .55, von: -8, quer: -.05 }); B.finde('bruno').bleibt('kelle'); }, 1: () => { B.nah(['august', 'bruno'], { rand: .55, von: 4 }); herr.f.blick(-1.2, .2, .2); }, 2: () => { B.nah(['selma', 'mila', 'rosa', 'kauz'], { rand: .5, von: 8 }); B.finde('selma').bleibt('jubelt'); B.finde('mila').zeigt('klatscht', 4); }, 3: () => { B.nah('august', { rand: .85, von: 6, quer: -.1 }); }, 4: () => { B.nah(['hedi', 'vera'], { rand: .5, von: 4, quer: -.16 }); B.finde('hedi').ruhe = 'lacht'; } });
+  play('fanfare'); m$audio.jubel(1); ['jubelt', 'klatscht', 'huepft', 'winkt', 'klatscht', 'jubelt', 'feuert', 'huepft'].forEach((a, i) => B.leute.filter(q => q !== herr)[i].bleibt(a)); herr.zeigt('verbeugt', 2); B.blick([.1, 1.7, 8.8], [.1, 2.3, -4], 0, 65); B.blick([.1, 1.7, 9.2], [.1, 4.3, -4], 3.0, 65); let fw = 1; const F = ['#ffd27a', '#ff7a5a', '#8fe0ff', '#b7f07a', '#ff9ae0'];
+  const rakete = () => { const x = m$buehne.zuf(-15, 17), y = m$buehne.zuf(12, 19), f = F[Math.floor(m$buehne.zuf(0, 5))]; play('rakete', { x, v: .7 }); const S = [], w = B.schein(f, 15, .9, x, y, -30); B.lauf(.5, k => { w.material.opacity = .9 * (1 - k); }); for (let i = 0; i < 26; i++) S.push([B.schein(i % 4 ? f : '#fff6dc', 1.7, 1, x, y, -30), m$buehne.zuf(0, 6.28), m$buehne.zuf(3, 6.4)]); B.lauf(1.7, (k, t) => { for (const [q, a, r] of S) { const e = 1 - Math.exp(-t * 2.6); q.position.set(x + cos(a) * r * e, y + sin(a) * r * e - t * t * 1.1, -30); q.material.opacity = 1 - k ** 3; if (k >= 1) q.visible = false; } }); }; B.nach(.25, rakete); B.nach(.8, rakete); B.tun(dt => { if (fw > 0 && Math.random() < dt * 2.0) rakete(); }); await B.warte(4.6, 1); fw = 0; void ende;
 };
 
 // ---------- Nachspiel: Alle Lichter an, und am Ende der Bank ist noch Platz ----------
 SZ.post59 = async (B, L, ende) => {
-  B.himmel({ sky: ['#5f86c4', '#f3b98e', '#ffe2ae'], fog: '#edc7a4', near: 30, far: 190, sun: '#ffd09a', sunI: 2.9, hemi: ['#ffe4cc', '#8a7460', 1.25], sonne: [-.26, .07, .04, 1], von: [-10, 9, 9], schatten: 12 }); B.berge(3, 0, 6, -260, 1.15);
+  B.himmel({ sky: ['#5f86c4', '#f3b98e', '#ffe2ae'], fog: '#edc7a4', near: 30, far: 190, sun: '#ffd09a', sunI: 2.9, hemi: ['#ffe4cc', '#8a7460', 1.25], sonne: [-.26, .07, .04, 1], von: [-10, 9, 9], schatten: 12 }); const berge = [B.berge(3, 0, 6, -260, 1.15)];
   // 1: fünf Zahnräder, fünf Klacks
   const ax = -200; B.netz((N, X) => { N.quader(ax - 14, ax + 14, -2, 9, -4, -3, '#2b333b', ''); X.auf('farbe'); }); const Z5 = [[-5.2, 2.2, 1.5], [-2.6, 3.4, 1.2], [.2, 2.4, 1.7], [2.9, 3.5, 1.15], [5.2, 2.3, 1.45]].map(([x, y, r], i) => { const g = new v$vendor_three_min_js.Group(); g.position.set(ax + x, y, -2.4); B.s.add(g); zahnrad(B, r, ['#c08a3c', '#cf9a48', '#a8772f'], g); const l = licht(B, '#ffbf66', ax + x, y, -1.9, r * 3.4); l.an(0); return { g, l, d: (i % 2 ? 1 : -1) * 1.5 / r, w: 0 }; }); B.tun(dt => { for (const z of Z5) { z.g.rotation.z += z.d * z.w * dt; } }); B.lampe('#ffc37a', 60, 26, ax, 4, 3.5);
-  // 3: Der See kommt zurück
-  const sx = 200, wy = B.wasser(sx - 60, sx + 60, -70, 12, -2.2, '#4f96a4', .86, .08); B.boden('stein', sx - 60, sx + 60, -80, 12, { kachel: 5, hoch: (x, z) => -2.4 + (z < -45 ? (-z - 45) * .5 : 0), farbe: '#b08a5c' }); const boote = [['n_rumpf_segler', -5.5, -9, .28], ['n_rumpf_kutter', 1.6, -13, -.24], ['n_rumpf_ruder', 6.4, -8, .3]].map(([n, x, z, r]) => { const b = B.stell([n, 'q_boot'], sx + x, -2.4, z, 1.05, r * 2); b.rotation.z = r; return { b, r }; }); B.stell('steg', sx + 1.8, -.12, 1.1, 1.1); const pit = B.wer('pit', sx + .9, .02, 1.1, VOR + .8, 'sitzt'), angel = new v$vendor_three_min_js.Group(); angel.position.set(sx + 1.0, .02, 1.5); B.s.add(angel); B.netz(N => N.balken(0, .8, -1.7, 2.0, .035, -.015, .015, '#5a4028').balken(-1.7, 2.0, -1.7, .65, .012, -.006, .006, '#e8e8e0'), angel); const stiefel = B.stell(['n_stiefel', 'paket'], -1.7, .2, 0, .9, .4, angel); stiefel.visible = false;
-  // 4: Abwasch. 5: Rosa misst
-  const kx = 400; B.netz(N => { for (let y = -.2; y < 3.4; y += .4) N.quader(kx - 4, kx + 4, y, y + .4, -1.7, -1.6, ['#a8957a', '#9d8a70'][Math.round(y / .4 + 1) % 2], ''); bretter(N, kx - 4, kx + 4, 0, -1.6, 3, .3); N.quader(kx - 1.5, kx + 1.5, 0, .82, -1.0, -.3, '#7d5733', ''); N.rohr([kx - .5, .82, -.62], [kx - .5, .98, -.62], .34, .4, 20, '#cfd6d8', 0); N.rohr([kx - .5, .94, -.62], [kx - .5, .95, -.62], .37, .37, 20, '#f4fbff', 2); for (let i = 0; i < 6; i++) N.rohr([kx + .75, .83 + i * .035, -.6], [kx + .75, .86 + i * .035, -.6], .17, .19, 18, '#f3efe4', 2); }); const ab = B.wer('august', kx - .5, 0, -1.12, VOR, 'klatscht'), tr = B.wer('kauz', kx + .55, 0, -1.12, VOR, 'klatscht'); ab.v = tr.v = .35; ab.f.blick(kx - .5, .9, -.5); tr.f.blick(kx + .5, .9, -.5); B.tun(dt => { if (Math.random() < dt * 5) B.puff(kx - .5 + m$buehne.zuf(-.3, .3), 1.05, -.6, m$buehne.zuf(-.2, .2), m$buehne.zuf(.2, .5), .1, 1.6, .08, '#ffffff', .2, -.1); });
+  // 3: Der See kommt zurück. Pit sitzt auf einer Kiste am Steg und angelt
+  const sx = 200, wy = B.wasser(sx - 70, sx + 70, -70, 14, -2.2, '#4f96a4', .86, .08); berge.push(B.berge(3, sx, 5, -250, 1.1)); berge[1].visible = false; const ferne = n => berge.forEach((b, i) => { b.visible = i === n; }); B.boden(0, sx - 90, sx + 90, -110, 14, { kachel: 6, hoch: (x, z) => -2.5 + (z < -40 ? (-z - 40) * .11 : 0) + .3 * sin(x * .3) * sin(z * .4), f: (x, z) => z < -46 ? '#e6e9ee' : '#b59a72' }); const boote = [['n_rumpf_segler', -7.6, -10, .28], ['n_rumpf_kutter', 3.2, -14, -.24], ['n_rumpf_ruder', 8.4, -8, .3]].map(([n, x, z, r]) => { const b = B.stell([n, 'q_boot'], sx + x, -2.4, z, 1.05, r * 2); b.rotation.z = r; return { b, r }; }); B.stell('steg', sx + 1.8, -.12, 1.1, 1.1); kiste(B, sx + .9, 1.05, .46, .4, -.07); for (const [n, x, z] of [['w_schilf', 5.6, -2.4], ['w_schilf', 6.4, -1.6], ['w_schilf', -7.2, -4]]) B.stell(n, sx + x, -.5, z, 1.2, x);
+  const pit = B.wer('pit', sx + .88, -.07, 1.07, VOR - .9, 'sitzt'), angel = new v$vendor_three_min_js.Group(); angel.position.set(sx + .7, -.02, 1.45); B.s.add(angel); B.netz(N => N.balken(0, .75, -1.9, 2.0, .035, -.015, .015, '#5a4028').balken(-1.9, 2.0, -1.9, .65, .012, -.006, .006, '#e8e8e0'), angel); const stiefel = B.stell(['n_stiefel', 'paket'], -1.9, .2, 0, .9, .4, angel); stiefel.visible = false;
+  // 4: Abwasch an einem richtigen Spültisch. Der Gast spült, Konrad trocknet ab
+  const kx = 400; B.netz((N, X) => { for (let x = -4; x < 4; x += .5) { const f = ['#b8a486', '#ab9779', '#c0ad90'][Math.round(x * 2 + 9) % 3]; if (x === -.5 || x === 0) { N.quader(kx + x, kx + x + .5, 0, 1.25, -2.1, -2.0, f, 'h'); N.quader(kx + x, kx + x + .5, 2.35, 3.4, -2.1, -2.0, f, 'h'); } else N.quader(kx + x, kx + x + .5, 0, 3.4, -2.1, -2.0, f, 'h'); } for (const [a, b, u, o] of [[-.58, .58, 1.19, 1.27], [-.58, .58, 2.33, 2.41], [-.58, -.5, 1.19, 2.41], [.5, .58, 1.19, 2.41], [-.03, .03, 1.25, 2.35], [-.5, .5, 1.77, 1.83]]) N.quader(kx + a, kx + b, u, o, -2.02, -1.94, '#6b4a2e', 'h'); bretter(N, kx - 4, kx + 4, 0, -2, 4, .3); for (const x of [-1.25, 1.25]) for (const z of [-.72, -.18]) N.quader(kx + x - .05, kx + x + .05, 0, .78, z - .05, z + .05, '#5a4028', 'u'); bretter(N, kx - 1.4, kx + 1.4, .84, -.8, -.1, .24, .07, ['#94704a', '#8a6641', '#9c7850']); N.quader(kx - 1.3, kx + 1.3, .66, .77, -.74, -.68, '#6b4a2e', '').quader(kx - 1.3, kx + 1.3, .66, .77, -.22, -.16, '#6b4a2e', ''); N.quader(kx + 1.5, kx + 3.2, 1.7, 1.77, -2, -1.72, '#6b4a2e', ''); for (let i = 0; i < 5; i++) N.rohr([kx + 1.72 + i * .32, 1.77, -1.86], [kx + 1.72 + i * .32, 1.95, -1.86], .08, .09, 12, ['#d8d2c4', '#7b9aa8', '#c9a15a'][i % 3], 2); X.auf('lack'); N.rohr([kx - .5, .84, -.44], [kx - .5, 1.0, -.44], .27, .33, 22, '#cfd6d8', 0); N.rohr([kx - .5, .96, -.44], [kx - .5, .985, -.44], .31, .31, 22, '#f4fbff', 2); for (let i = 0; i < 6; i++) N.rohr([kx + .95, .84 + i * .03, -.42], [kx + .95, .865 + i * .03, -.42], .13, .16, 18, '#f3efe4', 2); X.auf('glut').eck4([kx - .5, 1.25, -2.2], [kx + .5, 1.25, -2.2], [kx + .5, 2.35, -2.2], [kx - .5, 2.35, -2.2], '#ffe0b4', [1, 1, 1.1, 1.1]); }); const ab = B.wer('august', kx - .55, 0, -1.12, VOR, 'ruehrt'), tr = B.wer('kauz', kx + .42, 0, -1.12, VOR - .15, 'traegt'); ab.fest = tr.fest = 1; ab.f.blick(kx - .5, .9, -.4); { const t = B.netz((N, X) => { X.auf('lack'); N.rohr([0, -.01, 0], [0, .015, 0], .12, .16, 20, '#f3efe4', 3); }, tr.f.halte('beide')); t.rotation.x = .5; t.position.set(.02, .02, 0); } B.lampe('#ffd9a8', 14, 12, kx, 2.4, 1.6); B.tun(dt => { if (B.cam.position.x > 300 && Math.random() < dt * 6) B.puff(kx - .5 + m$buehne.zuf(-.25, .25), 1.05, -.42, m$buehne.zuf(-.2, .2), m$buehne.zuf(.2, .5), .1, 1.6, .07, '#ffffff', .2, -.1); });
   // Der Tisch an der Gipfelstation
-  B.boden('stein', -60, 60, -60, 9, { kachel: 6, hoch: (x, z) => z < -5 ? (z + 5) * .55 : 0, farbe: '#f2ece6' }); B.netz(N => { bretter(N, -7.4, 7.4, .02, -3.2, 4, .34); gelaender(N, -7.2, 7.2, .02, -3.05); }); B.stell('w_bergstation', -13, 0, -5.5, .85, .55); B.stell('tisch', 0, .02, 0); { const n = B.netz(N => { for (const x of [-3.6, 0, 3.6, 4.7]) for (const z of [-.12, .12]) N.quader(x - .05, x + .05, 0, .42, z - .05, z + .05, '#5a4028', 'u'); N.quader(-4.3, 4.85, .42, .48, -.19, .19, '#a87a48', ''); }); n.position.set(0, .02, -1.12); }
-  const S = [['selma', -3.75], ['vera', -2.9], ['rosa', -2.05], ['pit', -1.15], ['hedi', 1.1], ['kauz', 1.95], ['bruno', 2.85]], P = {}; for (const [id, x] of S) P[id] = B.wer(id, x, .02, -1.12, VOR, 'sitzt'); B.stell('stuhl', -4.95, .02, 0, 1, 0); B.du(-4.9, .02, 0, 0, 1); const mila = B.wer('mila', -2.3, .02, 2.5, PI / 2 + .3, 'filmt'), er = B.wer('august', 5.3, .02, .55, PI + .3, 'steht'); er.g.visible = false; const helm = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.15, 20, 14), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#15181c', roughness: .22 })); helm.position.set(5.32, 1.0, .28); helm.castShadow = true; B.s.add(helm);
-  B.blick([ax, 2.9, 13.5], [ax, 2.7, -3]); B.kahl(); X_los(B); for (let i = 0; i < 5; i++) { await B.warte(.55, .2); play('klack', { x: (i - 2) * 5 }); Z5[i].w = 1; B.lauf(.5, k => Z5[i].l.an(k)); } await B.warte(.7, .2);
-  { const nz = schwaden(B, 26, () => [m$buehne.zuf(-46, 46), m$buehne.zuf(-2, 14), m$buehne.zuf(-46, -22)], 26, '#8b9096', .8); B.blick([0, 9, 8], [0, 15.5, -40]); play('tubaton'); play('dur', { v: .6 }); B.lauf(3, k => { for (const m of nz) { m.position.x = m.userData.x * (1 + 1.3 * k); m.position.y += k * .1; m.material.opacity = .8 * (1 - k); } }); await B.warte(3, 1); nz.forEach(m => { m.visible = false; }); }
-  B.blick([sx + .4, 1.5, 9.4], [sx, .1, -6]); play('altestor'); play('gluckern'); B.lauf(2.6, k => { wy.position.y = m$buehne.mix(-2.2, -.38, k); boote.forEach(({ b, r }) => { const a = m$buehne.klemm(k * 2.2 - .5); b.position.y = Math.max(-2.4, wy.position.y - .35); b.rotation.z = r * (1 - m$buehne.weich(a)); }); }); await B.warte(2.7, 1); B.blick([sx + .6, 1.5, 6.4], [sx - .1, .7, 0], 1); stiefel.visible = true; play('tropfen'); B.lauf(.7, k => { angel.rotation.z = -.35 * (1 - k); }); pit.zeigt('sitzjubel', 2); await B.warte(1.7, .5);
-  B.blick([kx, 1.6, 3.6], [kx, 1.1, -1]); play('blech', { v: .25 }); await B.warte(2.1, .5); { const zoll = B.blatt(1.5, .06, B.bild(300, 12, (c, w, h) => { c.fillStyle = '#f2cf4a'; c.fillRect(0, 0, w, h); c.fillStyle = '#222'; for (let i = 0; i < 30; i++) c.fillRect(i * 10, 0, 2, i % 5 ? 5 : 10); }), 4.1, .56, -.9, 0); const r = B.wer('rosa', 4.7, .02, -.55, VOR - .3, 'zeigt'); P.rosa.g.visible = false; B.blick([4.2, 1.35, 3.4], [4.1, .75, -1]); play('wrench', { v: .5 }); await B.warte(2.2, .5); zoll.visible = false; r.g.visible = false; B.leute.splice(B.leute.indexOf(r), 1); r.f.dispose(); P.rosa.g.visible = er.g.visible = true; }
+  B.boden('stein', -60, 60, -60, 9, { kachel: 6, hoch: (x, z) => z < -5 ? (z + 5) * .55 : 0, farbe: '#f2ece6' }); B.netz(N => { bretter(N, -7.4, 7.4, .02, -3.2, 4, .34); gelaender(N, -7.2, 7.2, .02, -3.05); }); B.stell('w_bergstation', -13, 0, -5.5, .85, .55); B.stell('tisch', 0, .02, 0); { const n = B.netz(N => { for (const x of [-3.6, 0, 3.6, 4.7]) for (const z of [-.12, .12]) N.quader(x - .05, x + .05, 0, .42, z - .05, z + .05, '#5a4028', 'u'); N.quader(-4.3, 4.85, .42, .48, -.19, .19, '#a87a48', ''); }); n.position.set(0, .02, -1.12); } B.kette([-7.2, 3.5, -3.0], [7.2, 3.5, -3.0], .7, 26); B.netz(N => { for (const x of [-7.2, 7.2]) N.quader(x - .05, x + .05, 0, 3.7, -3.12, -3.02, '#5a4028', 'u'); });
+  const S = [['selma', -3.75], ['vera', -2.9], ['rosa', -2.05], ['pit', -1.15], ['hedi', 1.1], ['kauz', 1.95], ['bruno', 2.85]], P = {}; for (const [id, x] of S) P[id] = B.wer(id, x, .02, -1.12, VOR, 'sitzt'); B.stell('stuhl', -4.95, .02, 0, 1, 0); B.du(-4.9, .02, 0, 0, 1); const mila = B.wer('mila', -2.3, .02, 2.2, PI / 2 + .3, 'filmt'), er = B.wer('august', 5.2, .02, .35, VOR - .35, 'steht'); er.g.visible = mila.g.visible = false; const helm = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.SphereGeometry(.14, 20, 14), new v$vendor_three_min_js.MeshStandardMaterial({ color: '#15181c', roughness: .22 })); helm.position.set(4.62, .64, -1.12); helm.castShadow = true; helm.visible = false; B.s.add(helm); // der Helm liegt neben ihm auf der Bank
+  B.blick([ax, 2.9, 12.5], [ax, 2.7, -3], 0, 48, .08); B.kahl(); X_los(B); for (let i = 0; i < 5; i++) { await B.warte(.42, .2); play('klack', { x: (i - 2) * 5 }); Z5[i].w = 1; B.lauf(.4, k => Z5[i].l.an(k)); } await B.warte(.6, .2);
+  { const nz = schwaden(B, 26, () => [m$buehne.zuf(-46, 46), m$buehne.zuf(-2, 14), m$buehne.zuf(-46, -22)], 26, '#8b9096', .8); B.blick([0, 9, 8], [0, 11.5, -40]); B.blick([0, 9.6, 8], [0, 13, -40], 3); play('tubaton'); play('dur', { v: .6 }); B.lauf(2, k => { for (const m of nz) { m.position.x = m.userData.x * (1 + 1.3 * k); m.position.y += k * .1; m.material.opacity = .8 * (1 - k); } }); await B.warte(2.3, 1); nz.forEach(m => { m.visible = false; }); }
+  ferne(1); B.schattenAuf(sx, 0, 0); B.blick([sx - .6, 1.6, 8.6], [sx - .6, .55, -6], 0, 52, .08); play('altestor'); play('gluckern'); B.lauf(2.0, k => { wy.position.y = m$buehne.mix(-2.2, -.45, k); boote.forEach(({ b, r }) => { const a = m$buehne.klemm(k * 2.2 - .5); b.position.y = Math.max(-2.4, wy.position.y - .35); b.rotation.z = r * (1 - m$buehne.weich(a)); }); }); await B.warte(2.0, 1); B.blick([sx - .1, 1.35, 4.7], [sx - .1, .75, 0], 0, 48, .06); stiefel.visible = true; play('tropfen'); B.lauf(.6, k => { angel.rotation.z = -.35 * (1 - k); }); pit.zeigt('sitzjubel', 2); await B.warte(1.4, .5);
+  ferne(0); B.schattenAuf(kx, 0, 0); B.blick([kx + .2, 1.55, 2.7], [kx, 1.2, -1], 0, 48, .07); play('blech', { v: .25 }); await B.warte(1.7, .5); B.schattenAuf(0, 0, 0); { const zoll = B.blatt(1.15, .12, B.bild(460, 48, (c, w, h) => { c.fillStyle = '#f2cf4a'; c.fillRect(0, 0, w, h); c.fillStyle = '#222'; for (let i = 0; i < 24; i++) c.fillRect(i * 20, 0, 3, i % 5 ? 18 : 34); }), 4.25, .5, -.9, 0), r = B.wer('rosa', 5.15, .02, -.95, VOR - .75, 'zeigt'); r.fest = 1; r.f.blick(4.2, .5, -.9); P.rosa.g.visible = false; B.blick([5.5, 1.45, 2.5], [4.45, .85, -1], 0, 48, .07); play('wrench', { v: .5 }); await B.warte(1.8, .5); zoll.visible = false; r.g.visible = false; B.leute.splice(B.leute.indexOf(r), 1); r.f.dispose(); P.rosa.g.visible = true; }
   // Am Tisch
-  ab.g.visible = tr.g.visible = pit.g.visible = false; for (const q of [ab, tr, pit]) B.leute.splice(B.leute.indexOf(q), 1); B.blick([1.4, 2.0, 8.4], [.9, 1.0, -.6]); B.blick([1.0, 2.0, 7.4], [.8, 1.0, -.6], 4); play('vogelchor'); await B.warte(1.8, .4); await sag(B, L, 0, 2); const brief = B.blatt(.3, .4, B.bild(150, 200, (c, w, h) => { c.fillStyle = '#ead9a4'; c.fillRect(0, 0, w, h); c.fillStyle = '#7a2a18'; c.textAlign = 'center'; c.font = '800 30px BC, sans-serif'; c.fillText('Lichterfest', w / 2, 60); c.fillStyle = '#5c4a34'; for (let i = 0; i < 5; i++) c.fillRect(24, 86 + i * 18, 102 - (i % 2) * 24, 4); c.fillStyle = '#3a2c1c'; c.beginPath(); c.arc(w / 2, 16, 5, 0, 7); c.fill(); }), 4.92, 1.2, .85, -.35); B.blick([3.9, 1.75, 4.9], [3.9, 1.15, -.4], 1.4); play('riss', { v: .12 }); await B.warte(1.4, .4);
-  await sag(B, L, 2, 5); brief.visible = false; helm.position.set(5.9, .17, .5); er.g.position.set(4.05, .02, -1.12); er.g.rotation.y = VOR; er.bleibt('sitzt'); play('knarzt'); B.blick([3.3, 1.7, 4.4], [3.3, 1.1, -1], 1.5); B.leute.forEach(q => { if (q !== er) { q.fest = 1; q.f.blick(4.05, 1.2, -1.1); } }); await B.warte(2.6, .6); await sag(B, L, 5, 6); await B.warte(2, .8); await sag(B, L, 6, 7); m$audio.jubel(.3);
-  B.leute.forEach(q => { q.fest = 0; q.f.blick(null); }); mila.g.position.set(-1.9, .02, 2.2); B.blick([-.2, 1.95, 7.8], [0, 1.0, -.6], 1.8); await sag(B, L, 7, L.length);
+  ab.g.visible = tr.g.visible = pit.g.visible = false; for (const q of [ab, tr, pit]) B.leute.splice(B.leute.indexOf(q), 1); er.g.visible = helm.visible = true; helm.position.set(4.35, .64, -1.12);
+  const brief = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.PlaneGeometry(.26, .35), new v$vendor_three_min_js.MeshLambertMaterial({ map: B.bild(150, 200, (c, w, h) => { c.fillStyle = '#ead9a4'; c.fillRect(0, 0, w, h); c.fillStyle = '#7a2a18'; c.textAlign = 'center'; c.font = '800 30px BC, sans-serif'; c.fillText('Lichterfest', w / 2, 60); c.fillStyle = '#5c4a34'; for (let i = 0; i < 5; i++) c.fillRect(24, 86 + i * 18, 102 - (i % 2) * 24, 4); c.fillStyle = '#3a2c1c'; c.beginPath(); c.arc(w / 2, 16, 5, 0, 7); c.fill(); }), side: v$vendor_three_min_js.DoubleSide })); brief.userData.map = brief.material.map; brief.visible = false;
+  B.blick([.4, 1.85, 6.2], [.4, 1.2, -.6], 0, 62, .07); play('vogelchor'); await B.warte(1.2, .4); await sag(B, L, 0, 2, undefined, { 0: () => { B.nah(['vera', 'rosa', 'pit'], { rand: .35, von: 6 }); }, 1: () => { B.nah(['kauz', 'bruno'], { rand: .5, von: -12 }); } });
+  brief.visible = true; inHand(er, brief, .13); er.bleibt('traegt'); play('riss', { v: .12 });
+  await sag(B, L, 2, 5, undefined, { 0: () => { B.nah('august', { rand: .85, von: 14, tief: .22 }); }, 1: () => { B.nah(['kauz', 'bruno'], { rand: .5, von: 10 }); P.kauz.zeigt('sitzjubel', 1); }, 2: () => { B.nah(['bruno', 'august'], { rand: .5, von: 4 }); } });
+  // Er setzt sich. Die Bank knarzt, Bruno schiebt ihm eine Schüssel hin, alle schauen
+  brief.visible = false; helm.position.set(4.62, .64, -1.12); er.g.position.set(4.0, .02, -1.12); er.g.rotation.y = VOR; er.bleibt('sitzt'); play('knarzt'); B.blick([3.7, 1.55, 2.9], [3.2, 1.1, -1], 0, 50, .07); B.leute.forEach(q => { if (q !== er) { q.fest = 1; q.f.blick(4.0, 1.2, -1.1); } }); er.f.blick(3.9, .85, -.4); await B.warte(1.8, .6);
+  await sag(B, L, 5, 6, undefined, { 0: () => { B.nah('august', { rand: .7, von: -8, quer: -.1 }); } }); B.nah(['hedi', 'kauz', 'bruno'], { rand: .4, von: 8 }); await B.warte(1.2, .6); await sag(B, L, 6, 7, undefined, { 0: () => { B.nah(['bruno', 'august'], { rand: .45, von: -8 }); } }); m$audio.jubel(.3); P.bruno.zeigt('sitzjubel', 2); P.kauz.zeigt('sitzjubel', 2);
+  B.leute.forEach(q => { q.fest = 0; q.f.blick(null); }); mila.g.position.set(-5.9, .02, .5); mila.g.rotation.y = VOR + 1.1; mila.g.visible = true;
+  await sag(B, L, 7, L.length, undefined, { 0: () => { B.nah('mila', { rand: 1.0, von: 8, quer: .25 }); }, 1: () => { B.nah(['bruno', 'august'], { rand: .55, von: 4, quer: .1 }); }, 2: () => { B.nah('mila', { rand: .75, von: 14, quer: .1 }); mila.ruhe = 'lacht'; } });
   // Das Foto
-  mila.g.position.set(-4.1, .02, 1.25); mila.g.rotation.y = VOR - .4; mila.bleibt('winkt'); P.bruno.bleibt('sitzjubel'); P.pit.bleibt('sitzjubel'); kuh(B, 3.35, .02, -2.55, VOR + .1, 1); er.f.blick(3.5, .8, -.2); B.blick([0, 1.95, 8.2], [0, 1.15, -.6], 0, 50); await B.warte(.7, .7); play('tap'); await foto(B, 'Samstag. Alle.', ende);
+  mila.g.position.set(-4.0, .02, 1.2); mila.g.rotation.y = VOR + .2; mila.bleibt('winkt'); P.bruno.bleibt('sitzjubel'); P.pit.bleibt('sitzjubel'); P.selma.bleibt('sitzjubel'); kuh(B, 4.95, .02, -1.75, VOR - .2, 1); helm.visible = false; er.f.blick(3.5, .8, -.2); B.blick([.05, 1.75, 8.6], [.05, 1.6, -.6], 0, 58); await B.warte(.8, .7); play('tap'); await foto(B, 'Samstag. Alle.', ende);
 };
 let X = null; const X_los = B => B.los(.7);
 // Ganzes Bild als Foto mit weißem Rand und Handschrift. Bleibt, bis man tippt
@@ -12422,25 +12735,32 @@ async function foto(B, schrift, ende) {
 
 // ---------- 7 Hinter dem Berg ----------
 SZ.vor7 = async (B, L, ende) => {
-  B.himmel({ sky: ['#1a222b', '#2a343c', '#3a4247'], fog: '#2a3238', near: 14, far: 60, sun: '#cfe0ea', sunI: .9, hemi: ['#9fb0bc', '#4a4038', 1.05], night: true, von: [-4, 10, 11] }); B.boden('stein', -16, 16, -12, 8, { kachel: 4, farbe: '#8a8d8c' });
-  B.netz((N, X) => { const r = (i, j) => ((i * 73 + j * 151) % 17) / 17; for (let j = 0; j < 12; j++) for (let i = -14; i < 14; i++) { const x = i * .9 + (j % 2) * .45, y = j * .5, d = Math.hypot((x + .45 - 2.6) / 1.75, (y + .1 - 1.1) / 1.75); if (d < 1 + .16 * r(i, j)) continue; N.quader(x + .02, x + .88, y + .02, y + .48, -4.3, -4 + .06 * r(j, i), ['#74685c', '#6a5f55', '#7e7266', '#665c53'][(i * 5 + j * 3 + 400) % 4], 'h'); } X.auf('glut').eck4([-1, -.2, -8], [6.4, -.2, -8], [6.4, 4.6, -8], [-1, 4.6, -8], '#ffe7a8', [1.25, 1.25, 1.05, 1.05]); }); for (const [x, z, k] of [[1.1, -3.4, .34], [1.7, -2.9, .26], [4.2, -3.2, .36], [3.7, -2.7, .22]]) B.stell('fels_b', x, k * .3, z, k, x);
-  const V = new v$vendor_three_min_js.Group(); V.position.set(-4.3, 2.5, -3.5); B.s.add(V); for (let i = 0; i < 5; i++) { const h = new v$vendor_three_min_js.Group(); h.rotation.z = i / 5 * PI * 2; V.add(h); const f = B.netz(N => { N.eck4([-.12, .25, .1], [.32, .25, -.14], [.62, 2.1, -.2], [-.34, 2.15, .16], ['#7fa79e', '#77a096'][i % 2], [.8, .9, 1.1, 1]); }, h); void f; } B.netz((N, X) => { X.auf('lack').ring(0, 0, .3, 2.3, 2.62, 48, '#4c5a60', 1, 0, PI * 2, .7); N.ring(0, 0, .34, 0.0, .34, 20, '#c79a48', 1, 0, PI * 2, .4); }, V);
-  licht(B, '#ffe6a2', 2.6, 1.5, -5.6, 7).an(.6); const sp = new v$vendor_three_min_js.SpotLight('#ffedbe', 130, 16, .5, .6, 1.2); sp.position.set(2.8, 2.4, -7.6); sp.target.position.set(1.4, 0, 2.6); B.s.add(sp, sp.target); B.lampe('#ffc68a', 9, 12, -2, 3.2, 2); B.tun(dt => { if (Math.random() < dt * 5) B.puff(2.6 + m$buehne.zuf(-1, 1), m$buehne.zuf(.6, 2.2), -4, m$buehne.zuf(-1, .3), m$buehne.zuf(-.05, .25), m$buehne.zuf(1, 2), 4, .1, ['#ffd3e0', '#fff4f6', '#ffe9a8'][Math.floor(m$buehne.zuf(0, 3))], 0, .05); });
-  B.wer('august', -2.4, 0, -.7, VOR + .3); B.wer('selma', -1.1, 0, -.9, VOR + .1); B.wer('rosa', .95, 0, -1.4, VOR + .1).ruhe = 'steht'; B.wer('bruno', 3.7, 0, -.5, VOR - .6, 'steht');
-  B.blick([-2.6, 2.1, 6.4], [-2.8, 1.7, -2]); B.los(1); play('tropfstein'); await B.warte(1.2); B.blick([-.4, 1.75, 6.9], [.1, 1.3, -1.6], 2.4); await sag(B, L, 0, 3); B.blick([1.2, 1.7, 5.4], [1.9, 1.3, -3], 1.8); play('windstoss', { v: .5 }); await sag(B, L, 3, L.length, ende, { 0: () => { const r = B.finde('rosa'); r.zeigt('zeigt', 4); } });
+  B.himmel({ sky: ['#1a222b', '#2a343c', '#3a4247'], fog: '#2a3238', near: 14, far: 60, sun: '#cfe0ea', sunI: .9, hemi: ['#a9b6bd', '#5a4a3c', 1.25], night: true, von: [-4, 10, 11] }); B.boden('stein', -16, 16, -12, 8, { kachel: 4, f: (x, z) => z < -4.3 ? '#c9d68a' : '#8a8d8c' }); B.lampe('#fff0c4', 40, 7, 2.6, 1.8, -5.6);
+  // Hinter den Steinen liegt dunkler Fels: Licht kommt nur durch das Loch, nicht durch jede Fuge
+  B.netz((N, X) => { const r = (i, j) => ((i * 73 + j * 151) % 17) / 17; for (let j = 0; j < 12; j++) for (let i = -14; i < 14; i++) { const x = i * .9 + (j % 2) * .45, y = j * .5, d = Math.hypot((x + .45 - 2.6) / 1.75, (y + .1 - 1.1) / 1.75); if (d < 1 + .16 * r(i, j)) continue; N.quader(x + .02, x + .88, y + .02, y + .48, -4.3, -4 + .06 * r(j, i), ['#74685c', '#6a5f55', '#7e7266', '#665c53'][(i * 5 + j * 3 + 400) % 4], 'h'); N.quader(x, x + .9, y, y + .5, -4.36, -4.12, '#241f1c', 'h'); } X.auf('glut').eck4([-1, -.2, -8], [6.4, -.2, -8], [6.4, 4.6, -8], [-1, 4.6, -8], '#ffe7a8', [1.25, 1.25, 1.05, 1.05]); }); for (const [x, z, k] of [[1.1, -3.4, .34], [1.75, -3.0, .26], [4.4, -3.3, .36], [3.9, -2.9, .22]]) B.leg('fels_b', x, z, k, x); for (const [n, x, z, k] of [['w_gaensebluemchen', 2.3, -4.3, 1], ['w_gaensebluemchen', 3.1, -4.5, 1.1], ['w_mohn', 2.75, -4.7, 1], ['gras_1', 1.9, -4.7, 1], ['gras_2', 3.5, -4.6, 1]]) B.stell(n, x, 0, z, k, x * 3); for (const [n, x, z, k] of [['kiste', -6.4, -2.6, .7], ['n_tonne', -7.4, -2.2, .8], ['q_holzfass', 6.6, -2.8, .9]]) B.leg(n, x, z, k, x);
+  const V = new v$vendor_three_min_js.Group(); V.position.set(-4.3, 2.5, -3.5); B.s.add(V); for (let i = 0; i < 5; i++) { const h = new v$vendor_three_min_js.Group(); h.rotation.z = i / 5 * PI * 2; V.add(h); B.netz(N => { N.eck4([-.12, .25, .1], [.32, .25, -.14], [.62, 2.1, -.2], [-.34, 2.15, .16], ['#7fa79e', '#77a096'][i % 2], [.8, .9, 1.1, 1]); }, h); } B.netz((N, X) => { X.auf('lack').ring(0, 0, .3, 2.3, 2.62, 48, '#4c5a60', 1, 0, PI * 2, .7); N.ring(0, 0, .34, 0.0, .34, 20, '#c79a48', 1, 0, PI * 2, .4); }, V); { let w = 1.6; B.tun(dt => { V.rotation.z -= w * dt; w = Math.max(0, w - dt * .75); }); } // läuft noch aus
+  licht(B, '#ffe6a2', 2.6, 1.5, -5.6, 7).an(.6); const sp = new v$vendor_three_min_js.SpotLight('#ffedbe', 130, 16, .5, .6, 1.2); sp.position.set(2.8, 2.4, -7.6); sp.target.position.set(1.4, 0, 2.6); B.s.add(sp, sp.target); B.lampe('#ffc68a', 14, 14, -1.5, 3.2, 2.6); B.lampe('#ffd7a0', 7, 10, 3.2, 2.6, 1.8); B.tun(dt => { if (Math.random() < dt * 7) B.puff(2.6 + m$buehne.zuf(-1, 1), m$buehne.zuf(.6, 2.2), -4, m$buehne.zuf(-1, .3), m$buehne.zuf(-.05, .25), m$buehne.zuf(1, 2), 4, .1, ['#ffd3e0', '#fff4f6', '#ffe9a8'][Math.floor(m$buehne.zuf(0, 3))], 0, .05); });
+  const august = B.wer('august', -2.5, 0, -.8, VOR + .4), selma = B.wer('selma', -1.35, 0, -.9, VOR + .1), rosa = B.wer('rosa', .75, 0, -1.7, VOR + .1), bruno = B.wer('bruno', 3.9, 0, -.8, VOR - .7);
+  B.blick([-2.4, 1.7, 6.0], [-2.7, 1.75, -2], 0, 52, .06); B.los(.9); play('tropfstein'); await B.warte(1.0);
+  await sag(B, L, 0, 3, undefined, { 0: () => { B.nah(['august', 'selma'], { rand: .7, von: -8, quer: -.25 }); }, 1: () => { B.nah('selma', { rand: .95, von: 10, quer: .1 }); B.dann(1.2, () => { selma.fest = 1; selma.f.blick(2.6, 1.6, -4); selma.zeigt('schaut', 2); }); }, 2: () => { selma.fest = 0; B.nah(['august', 'selma'], { rand: .6, von: 18 }); } });
+  play('windstoss', { v: .5 }); await sag(B, L, 3, L.length, ende, { 0: () => { B.blick([1.8, 1.5, 4.6], [2.2, 1.4, -3], 0, 54, .08); rosa.fest = 1; rosa.bleibt('zeigt'); rosa.g.rotation.y = VOR + .75; }, 1: () => { B.nah(['bruno', 'rosa'], { rand: .55, von: -6 }); bruno.bleibt('staunt'); B.dann(1.7, () => { for (const q of B.leute) { q.fest = 1; q.bleibt('steht'); } alle(B, ['steht', 'staunt', 'steht', 'steht'], 2.7, -6); B.blick([1.4, 1.75, 5.6], [1.6, 1.25, -3], 0, 56, .16); }); } }); void august;
 };
 // Der Abend auf dem Marktplatz: vierzig Körbe, zwei Tische, eine Kuh auf dem Podest
 SZ.ende7 = async (B, L, ende) => {
-  const M = m$story.SCENES.ende7b, N7 = m$story.SCENES.ende7c; B.himmel({ sky: ['#33407e', '#d9795e', '#ffc27c'], fog: '#c98a6c', near: 30, far: 210, sun: '#ffc48e', sunI: 3.0, hemi: ['#ffd9c0', '#7a5e54', 1.5], stern: .3, sonne: [.42, .04, .035, .8], von: [9, 9, 9], schatten: 12, umwelt: .5 });
+  const M = m$story.SCENES.ende7b, N7 = m$story.SCENES.ende7c; B.himmel({ sky: ['#33407e', '#d9795e', '#ffc27c'], fog: '#c98a6c', near: 30, far: 210, sun: '#ffd9b4', sunI: 2.8, hemi: ['#fdeee6', '#877068', 1.5], stern: .3, sonne: [.42, .04, .035, .8], von: [9, 9, 9], schatten: 12, umwelt: .5 });
   const berg = (x, z) => m$buehne.weich((-z - 42) / 60) * (38 + 7 * sin(x * .045 + 1) + 3 * sin(x * .13)); B.berge(1, 0, 20, -300, 1.2); B.boden(0, -130, 130, -150, -18, { nx: 70, nz: 90, kachel: 9, hoch: berg, f: (x, z) => z < -84 ? '#a39a90' : z > -40 ? '#c9b98a' : sin(z * 1.05 + x * .04) > 0 ? '#8fa05a' : '#c9a878' }); B.boden('stein', -40, 40, -19, 10, { kachel: 3, farbe: '#dcc6a4' });
   for (const [n, x, z, k, r] of [['haus_a', -13, -9.5, 1.05, .35], ['haus_b', -7.2, -13, 1.1, .1], ['w_kirche', 3.5, -24, 1, -.1], ['haus_a', 9, -12, 1.05, -.15], ['haus_b', 15, -8.5, 1.05, -.5]]) B.stell([n, 'kirche'], x, 0, z, k, r); licht(B, '#ffd58a', -9, berg(-9, -80) + 1.5, -78, 6); for (let i = 0; i < 5; i++) licht(B, '#ffb45a', -34 + i * 15, berg(-34 + i * 15, -104) + 2.2, -103, 4.6); B.kette([-9, 4.0, -4.2], [0, 4.3, -4.2], .7, 16); B.kette([0, 4.3, -4.2], [9, 4.0, -4.2], .7, 16); for (const x of [-9, 0, 9]) B.netz(N => N.quader(x - .07, x + .07, 0, 4.4, -4.27, -4.13, '#4a3524', 'u'));
   B.stell('tisch', -2.6, .0, 0, .8); B.stell('tisch', 4.15, .09, 0, .8); B.netz(N => { for (const x of [1.3, 7]) { N.quader(x - .2, x + .16, 0, .045, -.2, .2, '#7a2a2a', ''); N.quader(x - .17, x + .2, .045, .09, -.18, .18, '#2a4a7a', ''); } for (const [a, b] of [[-5.9, .7], [.85, 7.5]]) { N.quader(a, b, .42, .48, -1.12, -.74, '#a87a48', ''); for (const x of [a + .3, (a + b) / 2, b - .3]) N.quader(x - .05, x + .05, 0, .42, -1, -.86, '#5a4028', 'u'); } });
   // Vierzig Körbe
   { const kg = new v$vendor_three_min_js.CylinderGeometry(.27, .2, .3, 12), tg = new v$vendor_three_min_js.IcosahedronGeometry(.075, 1), n = 40, K = new v$vendor_three_min_js.InstancedMesh(kg, new v$vendor_three_min_js.MeshLambertMaterial({ color: '#b98a4c' }), n), G = new v$vendor_three_min_js.InstancedMesh(tg, new v$vendor_three_min_js.MeshStandardMaterial({ color: '#ffffff', roughness: .35 }), n * 12), m = new v$vendor_three_min_js.Matrix4(), f = new v$vendor_three_min_js.Color(); let j = 0; for (let i = 0; i < n; i++) { const e = i < 18 ? 0 : i < 30 ? 1 : i < 37 ? 2 : 3, p = [i, i - 18, i - 30, i - 37][e], b = [6, 4, 7, 3][e], q = [3, 3, 1, 1][e], x = -9.6 + (p % b) * .58 + [0, .55, .3, 1.4][e] - (e === 2 ? .3 : 0), y = .15 + e * .4, z = -1.1 - Math.floor(p / b) * .56 - (q === 1 ? .56 : e === 1 ? .2 : 0); K.setMatrixAt(i, m.makeTranslation(x, y, z)); for (let k = 0; k < 12; k++) { const a = k * 2.4, r = .055 * Math.sqrt(k); G.setMatrixAt(j, m.makeTranslation(x + cos(a) * r, y + .19 + .05 * (1 - k / 12), z + sin(a) * r)); G.setColorAt(j++, f.set(i % 5 === 2 ? '#a8c25a' : ['#6a3a92', '#5a2f80', '#7b47a6'][k % 3])); } } K.castShadow = K.receiveShadow = G.castShadow = true; B.s.add(K, G); }
   B.netz((N, X) => { X.auf('lack'); N.quader(6.9, 8.1, 0, 1.5, -3.9, -2.5, '#f2ead8', 'u').quader(5.8, 6.9, 0, .9, -3.8, -2.6, '#c9242b', 'u').quader(8.1, 9.2, 0, .6, -3.8, -2.6, '#6a3a92', 'u'); }); ['1', '2', '3'].forEach((n, i) => B.blatt(.5, .5, B.bild(96, 96, (c, w) => { c.fillStyle = i ? CREME : ROT; c.textAlign = 'center'; c.font = '800 96px BC, sans-serif'; c.fillText(n, w / 2, 84); }), [7.5, 6.35, 8.65][i], [1.1, .6, .32][i], [-2.48, -2.58, -2.58][i])); kuh(B, 7.45, 1.5, -3.2, PI + .5);
-  const P = {}, sitz = [['kauz', -5.4], ['pit', -4.65], ['mila', -3.9], ['bruno', -3.1], ['hedi', -1.35], ['ottilie', -.55], ['vera', .25], ['august', 1.45], ['selma', 3.1], ['rosa', 3.9], ['valentina', 5.3]]; for (const [id, x] of sitz) P[id] = B.wer(id, x, x > .8 ? .05 : 0, -.95, VOR, 'sitzt'); B.stell('stuhl', -6.75, 0, 0, 1, 0); B.du(-6.7, 0, 0, 0, 1); const regl = B.wer('regl', 2.25, 0, .95, PI / 2 + .8, 'steht'); const zs = B.blatt(.7, .05, B.bild(140, 10, (c, w, h) => { c.fillStyle = '#f2cf4a'; c.fillRect(0, 0, w, h); c.fillStyle = '#222'; for (let i = 0; i < 14; i++) c.fillRect(i * 10, 0, 2, i % 5 ? 4 : 8); }), 2.3, .55, -.62, 0); void zs; B.lampe('#ffc27a', 16, 14, -2, 3.2, 1.4); B.lampe('#ffc27a', 16, 14, 5, 3.2, 1.4);
-  B.blick([-3.4, 2.4, 11.2], [-1.4, 1.7, -4]); B.los(1.4); play('fernglocke'); play('menschen', { v: .4 }); B.blick([1.6, 1.95, 6.6], [1.7, 1.1, -1], 3.4); await B.warte(2.8, .6); regl.g.rotation.y = VOR + .1; regl.g.position.set(2.3, 0, -1.55); zs.visible = false; await sag(B, L, 0, L.length, undefined, { 2: () => B.nach(1, () => { play('stampf', { v: .5 }); B.ruck = .3; }) });
-  B.blick([-.6, 1.65, 4.3], [-.5, 1.1, -1], 1.8); await B.warte(1, .3); play('wrench', { v: .4 }); await sag(B, M, 0, 3); B.blick([.7, 1.7, 4.7], [.7, 1.1, -1], 1.4); await sag(B, M, 3, M.length); play('windstoss', { v: .3 }); B.blick([-1.2, 1.9, 6.0], [-1.0, 1.15, -1], 1.6); await sag(B, N7, 0, 2); B.blick([-1.0, 1.65, 4.2], [-1, 1.1, -1], 1.4); await sag(B, N7, 2, N7.length); for (const k in P) P[k].bleibt(/hedi|bruno|ottilie|valentina|mila/.test(k) ? 'sitzjubel' : 'sitzt'); m$audio.jubel(.6); play('dur', { v: .7 }); B.blick([.2, 3.6, 14.8], [.2, 4.6, -10], 4.5, 56); await B.warte(4.6, 1.5); await foto(B, 'Zwei Täler, ein Tisch.', ende); m$save.save.seen.ende7b = m$save.save.seen.ende7c = 1;
+  const P = {}, sitz = [['kauz', -5.4], ['pit', -4.65], ['mila', -3.9], ['bruno', -3.1], ['hedi', -1.35], ['ottilie', -.55], ['vera', .25], ['august', 1.45], ['selma', 3.1], ['rosa', 3.9], ['valentina', 5.3]]; for (const [id, x] of sitz) P[id] = B.wer(id, x, x > .8 ? .05 : 0, -.95, VOR, 'sitzt'); B.stell('stuhl', -6.75, 0, 0, 1, 0); B.du(-6.7, 0, 0, 0, 1); const regl = B.wer('regl', 2.25, 0, .95, PI / 2 + .8, 'steht'); const zs = B.blatt(.7, .05, B.bild(140, 10, (c, w, h) => { c.fillStyle = '#f2cf4a'; c.fillRect(0, 0, w, h); c.fillStyle = '#222'; for (let i = 0; i < 14; i++) c.fillRect(i * 10, 0, 2, i % 5 ? 4 : 8); }), 2.3, .55, -.62, 0); void zs; B.lampe('#ffd6a4', 9, 14, -2, 3.2, 1.4); B.lampe('#ffd6a4', 9, 14, 5, 3.2, 1.4);
+  B.blick([1.2, 1.9, 7.6], [1.2, 1.5, -1.4], 0, 58); B.blick([1.7, 1.7, 5.4], [1.8, 1.2, -1], 3.0, 52); B.los(1.1); play('fernglocke'); play('menschen', { v: .4 }); await B.warte(2.2, .6); regl.g.rotation.y = VOR + .1; regl.g.position.set(2.3, 0, -1.55); zs.visible = false;
+  await sag(B, L, 0, L.length, undefined, { 0: () => { B.nah(['august', 'regl', 'selma'], { rand: .5, von: 5 }); }, 1: () => { B.nah(['vera', 'august'], { rand: .5, von: 4, quer: -.15 }); }, 2: () => { B.nah(['regl', 'august'], { rand: .5, von: -8 }); B.nach(1, () => { play('stampf', { v: .5 }); B.ruck = .25; }); } }); play('wrench', { v: .4 });
+  await sag(B, M, 0, M.length, undefined, { 0: () => { B.nah(['hedi', 'ottilie'], { rand: .55, von: -8 }); }, 1: () => { B.nah('hedi', { rand: .62, von: 8, quer: -.18, w: 34 }); }, 2: () => { B.nah(['ottilie', 'vera'], { rand: .5, von: 8 }); }, 3: () => { B.nah(['ottilie', 'vera', 'august'], { rand: .4, von: -4 }); }, 4: () => { B.nah('august', { rand: .55, von: 4, quer: -.14, w: 32 }); } }); play('windstoss', { v: .3 });
+  // Vierzig Körbe: Erst hört man es, dann sieht man sie
+  await sag(B, N7, 0, N7.length, undefined, { 0: () => { B.nah(['mila', 'bruno'], { rand: .5, von: 10 }); }, 1: () => { B.nah('regl', { rand: .7, von: -6, quer: -.1 }); B.dann(1.5, () => { B.blick([-6.6, 1.9, 3.6], [-8.2, .95, -1.8], 0, 54, .06); }); }, 2: () => { B.nah(['hedi', 'ottilie'], { rand: .5, von: 10 }); P.hedi.zeigt('sitzjubel', 2); }, 3: () => { B.nah(['ottilie', 'hedi'], { rand: .5, von: -16 }); }, 4: () => { B.nah('hedi', { rand: .6, von: -4, quer: -.18, w: 34 }); P.hedi.f.blick(null); } });
+  for (const k in P) P[k].bleibt(/hedi|bruno|ottilie|valentina|mila/.test(k) ? 'sitzjubel' : 'sitzt'); regl.bleibt('winkt'); m$audio.jubel(.6); play('dur', { v: .7 }); B.blick([.2, 1.9, 9.2], [.2, 2.0, -6], 0, 58); B.blick([.2, 3.2, 13.6], [.2, 4.0, -10], 3.0, 56); await B.warte(3.3, 1.2); await foto(B, 'Zwei Täler, ein Tisch.', ende); m$save.save.seen.ende7b = m$save.save.seen.ende7c = 1;
 };
 
 // ---------- Ablauf ----------
@@ -12484,9 +12804,9 @@ function einfach(key, dann, ende) { if (key !== 'sieg') X.G.menu(); const L = ke
 const karte = (nr, dann) => { X.clear(); m$umschwung.kapitelkarte(X.$ui, dann, { nr }); };
 
 // ---------- Was ist als Nächstes dran? ----------
-const beginn = k => () => { const los = () => gross('kap' + k.nr, () => karte(k.nr, () => X.map(k.seite)), 'Weiter'); if (k.nr < 6) return los(); bereit().then(ok => ok ? los() : (X.map(k.seite - 1), X.G.toast('Dafür braucht das Spiel kurz Internet. Bitte noch einmal versuchen'))); };
+const beginn = k => () => { const los = () => gross('kap' + k.nr, () => karte(k.nr, () => { X.map(k.seite); X.trackCard(k.von); }), 'Weiter'); if (k.nr < 6) return los(); bereit().then(ok => ok ? los() : (X.map(k.seite - 1), X.G.toast('Dafür braucht das Spiel kurz Internet. Bitte noch einmal versuchen'))); };
 const schluss = k => () => gross(`kap${k.nr}ende`, () => { X.map(k.nr < 6 && m$tracks.TRACKS[k.bis + 1] && k.nr !== 4 ? k.seite + 1 : k.seite); if (k.nr === 4) verdunkeln(); }, 'Zur Karte');
-const sonne = () => gross('vor7', () => karte(7, () => { merk('kap7'); X.map(10); }), 'Weiter');
+const sonne = () => gross('vor7', () => karte(7, () => { merk('kap7'); X.map(10); X.trackCard(SONNE); }), 'Weiter');
 const ende7 = () => gross('ende7', () => X.map(11), 'Zur Karte');
 const nachspiel = () => gross('post59', () => { X.map(9); if (m$tracks.TRACKS[SONNE] && spaet) X.scene('danach59', () => X.map(9), null, 'Zur Karte'); }, 'Zur Karte');
 // Gibt eine Funktion zurück, die die nächste fällige Szene zeigt, oder nichts. Was schon überholt ist, weil danach bereits gefahren wurde, wird still abgehakt
@@ -12846,6 +13166,147 @@ function zeigen(alle = false) {
 if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { if (!document.hidden && document.querySelector('.tagp') && !document.querySelector('.shade') && stand !== m$tage.heute()) zeigen(); });
 })();
 
+// ===== js/musik.js
+(() => {
+Object.defineProperties(m$musik, { setLaut: { enumerable: true, get: () => setLaut }, plan: { enumerable: true, get: () => plan }, stufeBei: { enumerable: true, get: () => stufeBei }, strecke: { enumerable: true, get: () => strecke }, kapitelfest: { enumerable: true, get: () => kapitelfest }, festVorbei: { enumerable: true, get: () => festVorbei }, festDa: { enumerable: true, get: () => festDa }, takt: { enumerable: true, get: () => takt }, stand: { enumerable: true, get: () => stand } });
+// Musik: Titelstück im Menü, ein Stück zum Kapitelfest und Sätze für die Kopf-an-Kopf-Rennen. Beim gewöhnlichen Fahren gehört der Ton weiter dem Motor.
+// Ein Rennsatz hat drei Stufen (lauern, treiben, finale), die gleichzeitig laufen und im selben Takt stehen. Welche man hört, steht für jede Strecke fest: Es richtet sich nach
+// dem, was dort kommt, nicht danach, wie jemand fährt. Gewechselt wird immer auf der Eins.
+
+
+
+// Länge in Sekunden und Schläge je Minute. In der Datei stehen vor jeder Schleife RAND Sekunden ihres Endes und dahinter ihres Anfangs, damit sie ohne Lücke läuft
+const RAND = .4, DAUER = { titel: 92.307687, 'titel-gast': 77.142857, dorf: 37.5, kessel: 34.285714, gast: 38.709683, werk: 40, sturm: 35.294127, sonne: 38.095238 }, TEMPO = { dorf: 128, kessel: 140, gast: 124, werk: 120, sturm: 136, sonne: 126 };
+// Gemessen: im Rennen rund 6 dB unter dem Motor, auch auf kleinen Lautsprechern
+const STUFEN = ['1-lauern', '2-treiben', '3-finale'], LAUT = { titel: .85, karte: .42, fest: .9, rennen: .72 };
+// Rennen des Gastes mit Musik: dort, wo es in der Geschichte um etwas geht. Alle anderen Strecken bleiben ohne
+const GAST = [30, 32, 35, 38, 41, 44, 47, 50, 52, 53, 56, 58, 59];
+const satzFuer = (i, duell, kessel) => kessel ? 'kessel' : !duell && !GAST.includes(i) ? '' : i < 30 ? 'dorf' : i < 42 ? 'gast' : i < 48 ? 'werk' : i < 60 ? 'sturm' : 'sonne';
+
+let vols = .8, mitte = null, puffer = {}, holt = {}, menue = null, rennen = null, fest = null, zuletzt = 0;
+function setLaut(v) { vols = v ?? .8; if (mitte) mitte.gain.setTargetAtTime(vols / .8, m$audio.kanal().c.currentTime, .1); if (!vols) { for (const s of [menue, fest]) aus(s, .2); menue = fest = null; if (rennen) { aus(rennen.lauf, .2); rennen.lauf = null; } } }
+function laden(n) {
+  if (puffer[n]) return puffer[n]; if (holt[n]) return null; const k = m$audio.kanal(); if (!k) return null; holt[n] = 1;
+  fetch(`ton/musik/${n}.mp3`).then(a => { if (!a.ok) throw 0; return a.arrayBuffer(); }).then(d => new Promise((ja, nein) => { const p = k.c.decodeAudioData(d, ja, nein); p?.catch?.(nein); })).then(b => { puffer[n] = b; delete holt[n]; }, () => { setTimeout(() => delete holt[n], 20000); }); return null; // ohne Netz bleibt es still, später noch einmal
+}
+const vergessen = f => { for (const n in puffer) if (!f(n)) delete puffer[n]; }; // fertig entpackt ist Musik groß, deshalb liegt immer nur bereit, was gerade gebraucht wird
+function spielen(n, laut, schleife, wann = 0, auf = .9) {
+  const k = m$audio.kanal(), b = puffer[n], c = k.c, t = Math.max(c.currentTime + .03, wann), s = c.createBufferSource(), g = c.createGain(); if (!mitte) { mitte = c.createGain(); mitte.gain.value = vols / .8; mitte.connect(k.ein); }
+  s.buffer = b; if (schleife) { s.loop = true; s.loopStart = RAND / 2; s.loopEnd = RAND / 2 + schleife; } g.gain.setValueAtTime(auf ? 0 : laut, c.currentTime); if (auf) { g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(laut, t + auf); } s.connect(g).connect(mitte); s.start(t, schleife ? RAND : 0); return { n, s: [s], g: [g], t, laut };
+}
+function aus(q, sek = 1) { if (!q) return; const c = m$audio.kanal().c, t = c.currentTime; for (const g of q.g) { g.gain.cancelScheduledValues(t); g.gain.setTargetAtTime(0, t, sek / 3); } for (const s of q.s) try { s.stop(t + sek * 1.7); } catch {} }
+const regeln = (q, laut, sek) => { if (Math.abs(q.laut - laut) < .005) return; q.laut = laut; const t = m$audio.kanal().c.currentTime; for (const g of q.g) { g.gain.cancelScheduledValues(t); g.gain.setTargetAtTime(laut, t, sek / 3); } };
+
+// ---------- Der Plan einer Strecke: [{ x, stufe }] ----------
+// Je Abschnitt zwischen zwei Kontrollpunkten: Wie viel ist dort los? Ruhig beginnen, die wildeste Stelle groß, danach durchatmen, am Schluss alles
+const WUCHT = { einsturz: 4, spreng: 3, kugel: 4, jagd: 4, fassfahrt: 3, klapp: 2, fall: 1.5, crumble: .35, rope: 1, pendel: 1, stampfe: 2, mine: 2, hoch: 3, drehbruecke: 2, seesaw: .8, funken: 1, schub: 2, bumm: 1, floss: 1, zahnrad: 1.5, sperre: 1.5 };
+function plan(track) {
+  const a = track.start.x, F = track.finish.x, E = m$einholen.einholen(track), kanten = [a, ...track.checkpoints.map(c => c.x).filter(x => x > a + 25 && x < F - 22), F], teile = [];
+  for (let i = 0; i < kanten.length - 1; i++) { const x1 = kanten[i], x2 = kanten[i + 1], da = x => x >= x1 && x < x2; let w = 0; for (const d of track.dyn) if (da(d.x ?? d.x1 ?? -1e9)) w += WUCHT[d.t] || 0; for (const l of track.loops) if (da(l.x)) w += 4; for (const j of track.jumps) if (da(j.x)) w += j.h > 1.6 ? 3 : j.h > 1 ? 1.2 : .4; for (const p of track.pits) if (da(p.x1) && p.x2 - p.x1 > 9) w += 1.5; if (E && E.trick > x1 && E.von < x2) w += 8; teile.push({ x: x1, x2, w: w / Math.sqrt(Math.max(20, x2 - x1)) }); }
+  const N = teile.length, mitte = teile.slice(1, -1), hoch = mitte.length > 1 ? Math.max(...mitte.map(q => q.w)) : 1e9; let vor = 1;
+  return teile.map((q, i) => { let s = !i ? 1 : i === N - 1 ? 3 : q.w >= hoch ? 3 : vor === 3 && i < N - 2 ? 1 : 2; vor = s; if (N === 1) s = 2; return { x: q.x, stufe: s }; }).concat(N === 1 ? { x: a + (F - a) * .7, stufe: 3 } : N === 2 ? { x: a + (kanten[1] - a) * .5, stufe: 2 } : []).sort((p, q) => p.x - q.x);
+}
+const stufeBei = (P, x) => { let s = 1; for (const q of P) if (x >= q.x - .5) s = q.stufe; return s; };
+
+// ---------- Anschluss ----------
+// Vor dem Start einer Fahrt (main.js)
+function strecke(i, track, duell, kessel) {
+  const s = satzFuer(i, duell, kessel); if (rennen?.s === s && s && rennen.track === track) { rennen.ende = 0; return; } if (rennen) aus(rennen.lauf, .6); rennen = s ? { s, track, plan: plan(track), lauf: null, stufe: 0, ende: 0 } : null;
+  if (s) { vergessen(n => n.startsWith(s + '-')); if (vols) for (const q of STUFEN) laden(s + '-' + q); }
+}
+function kapitelfest(nr) { const n = nr === 6 || nr === 7 || nr === 8 ? 'geschafft-gross' : nr === 1 ? 'geschafft' : 'geschafft-gast'; if (vols) laden(n); fest = { warte: n, bis: performance.now() + 4000 }; }
+function festVorbei() { if (fest?.g) aus(fest, 2.4); fest = null; vergessen(n => !n.startsWith('geschafft')); }
+const festDa = () => vols > 0 && !!fest;
+// Jedes Bild. x: Ort des Spielers. Reicht zehnmal je Sekunde
+function takt(now, mode, x) {
+  if (now - zuletzt < 90) return; zuletzt = now; const k = m$audio.kanal(); if (!k || k.c.state !== 'running' || !vols) return;
+  if (fest) { if (menue) { aus(menue, .8); menue = null; } if (fest.warte && puffer[fest.warte]) fest = spielen(fest.warte, LAUT.fest, 0, 0, 0); else if (fest.warte && now > fest.bis) fest = null; return; }
+  const faehrt = ['ready', 'run', 'crash', 'pause', 'done'].includes(mode);
+  if (faehrt) { if (menue) { aus(menue, .9); menue = null; } if (rennen) satz(k.c, mode, x); return; }
+  if (rennen) { aus(rennen.lauf, 1.2); rennen = null; vergessen(n => n.startsWith('titel')); }
+  const ui = document.getElementById('ui'), still = mode !== 'menu' && mode !== 'garage' || !!ui?.querySelector('.scene'), n = m$weiter.logo().dunkel ? 'titel-gast' : 'titel', laut = ui?.querySelector('.title') ? LAUT.titel : LAUT.karte;
+  if (menue && menue.n !== n) { aus(menue, 1.5); menue = null; } if (still) { if (menue) regeln(menue, 0, 1.2); return; }
+  if (!menue) { if (laden(n)) { menue = spielen(n, laut, DAUER[n], 0, laut === LAUT.titel ? .5 : 1.8); vergessen(q => q === n); } } else regeln(menue, laut, 1.4);
+}
+function satz(c, mode, x) {
+  const Q = rennen, T = 240 / TEMPO[Q.s]; if (!Q.lauf) { if (mode === 'done' || STUFEN.some(q => !puffer[Q.s + '-' + q])) return; const t = c.currentTime + .08; Q.lauf = { s: [], g: [], t }; for (const q of STUFEN) { const l = spielen(Q.s + '-' + q, 0, DAUER[Q.s], t, 0); Q.lauf.s.push(...l.s); Q.lauf.g.push(...l.g); } Q.stufe = 0; Q.dran = 0; }
+  if (mode === 'done') { if (!Q.ende) { Q.ende = 1; aus(Q.lauf, 1.6); Q.lauf = { s: [], g: [], t: 0, vorbei: 1 }; } return; } if (Q.lauf.vorbei) { Q.lauf = null; return; }
+  // Nach einem Sturz und vor dem Start etwas leiser, der Satz läuft aber weiter
+  const soll = mode === 'ready' ? 1 : stufeBei(Q.plan, x), laut = LAUT.rennen * (mode === 'ready' ? .7 : mode === 'crash' ? .6 : 1); if (soll === Q.stufe && Math.abs(laut - Q.laut) < .01 || c.currentTime < Q.dran) return;
+  const t = c.currentTime, eins = soll === Q.stufe ? t : Q.stufe ? Q.lauf.t + Math.ceil((t - Q.lauf.t + .05) / T) * T : t, d = soll === Q.stufe ? .5 : Q.stufe ? T : 1.2; Q.lauf.g.forEach((g, i) => { const alt = i + 1 === Q.stufe ? Q.laut : 0, neu = i + 1 === soll ? laut : 0; g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(alt, t); g.gain.setValueAtTime(alt, eins); if (alt !== neu) { g.gain.linearRampToValueAtTime(alt && neu ? (alt + neu) / 2 : Math.max(alt, neu) * .72, eins + d / 2); g.gain.linearRampToValueAtTime(neu, eins + d); } });
+  Q.stufe = soll; Q.laut = laut; Q.dran = eins + d + .02;
+}
+const stand = () => ({ menue: menue?.n, laut: menue?.laut, rennen: rennen && { s: rennen.s, stufe: rennen.stufe, laeuft: !!rennen.lauf?.s.length, plan: rennen.plan }, fest: !!fest, da: Object.keys(puffer) });
+})();
+
+// ===== js/kapitelfest.js
+(() => {
+Object.defineProperties(m$kapitelfest, { KAPITEL: { enumerable: true, get: () => KAPITEL }, siegelBild: { enumerable: true, get: () => siegelBild }, siegel: { enumerable: true, get: () => siegel }, siegelMarke: { enumerable: true, get: () => siegelMarke }, siegelNeu: { enumerable: true, get: () => siegelNeu }, faellig: { enumerable: true, get: () => faellig }, fest: { enumerable: true, get: () => fest } });
+// Kapitel geschafft: Das Bild des Kapitels wird bunt, Medaillen und Siegel fallen auf die Tafel, dazu Lohn, Feuerwerk und Jubel. Dauert vier Sekunden, Antippen geht jederzeit weiter.
+// Dazu das Siegel jeder Kartenseite: So gut wie die schwächste ihrer sechs Medaillen. Wer nachbessert, bekommt es neu geprägt.
+    
+
+// Stempel auf Holz: dumpfer Schlag mit etwas Blech
+m$audio.dazu(({ SP, STARK, HALLT, ton, rausch, stab, HOLZ, GLOCKE }) => { SP.stempel = (t, o) => { ton(t, 86, .28, 1, o, { bis: 38 }); stab(t, 170, HOLZ, .2, .9, o); rausch(t, .12, 900, .6, o, { art: 'lowpass', buf: 'braun', an: .002 }); stab(t + .015, 620, GLOCKE, .3, .16, o); }; STARK.stempel = .85; HALLT.stempel = .4; });
+
+// von, bis: Strecken des Kapitels. bild: Kartenbild. da: Das ist geschafft. dann: Dorthin geht es (fehlt, wo es eine Überraschung ist)
+const KAPITEL = [
+  { nr: 1, name: 'Die letzte Seilbahn', von: 0, bis: 29, bild: 'karte-4', wer: ['hedi', 'bruno', 'rosa', 'pit', 'selma'], da: 'Die Seilbahn fährt wieder!', dann: 'Feiert zusammen das Lichterfest.' },
+  { nr: 2, name: 'Der Gast', von: 30, bis: 35, bild: 'karte-5', wer: ['kauz', 'mila', 'hedi'], da: 'Die erste von fünf Lampen brennt!', dann: 'Schau nach, was am See los ist.' },
+  { nr: 3, name: 'Der See ist weg', von: 36, bis: 41, bild: 'karte-see', wer: ['pit', 'bruno', 'kauz'], da: 'Zwei Lampen brennen, und die Spur ist gefunden!', dann: 'Folge dem Gast in den Berg.' },
+  { nr: 4, name: 'Das Werk', von: 42, bis: 47, bild: 'karte-werk', wer: ['selma', 'vera', 'pit'], da: 'Die Maschinen im Berg stehen still!', dann: 'Macht die Lampen wieder an und übt im Sturm.' },
+  { nr: 5, name: 'Gegenwind', von: 48, bis: 53, bild: 'karte-sturm', wer: ['rosa', 'vera', 'kauz'], da: 'Vier Lampen brennen, und du hast den Gast überholt!', dann: 'Hilf im überschwemmten Dorf.' },
+  { nr: 6, name: 'Land unter', von: 54, bis: 59, bild: 'karte-flut', wer: ['bruno', 'hedi', 'mila', 'pit'], da: 'Das Tal bleibt bei uns!', dann: 'Schau, was hinter dem Berg liegt.' },
+  { nr: 7, name: 'Die Sonnenseite', von: 60, bis: 71, bild: 'karten-7', wer: ['hedi', 'rosa', 'selma', 'bruno'], da: 'Hochkessel steht wieder auf der Karte!', dann: 'Hedi wartet noch auf eine Lieferung.' },
+  { nr: 8, name: 'Der Kessel ist da', von: 72, bis: 74, reif: 75, bild: 'karte-6b', wer: ['hedi', 'bruno', 'rosa', 'pit', 'mila'], da: 'Suppe für alle, und das ganze Tal lacht!', dann: 'Fahr, wohin du willst. Das Tal ist offen.' }];
+const STUFE = ['', 'Bronze', 'Silber', 'Gold', 'Edelweiß'], LOHN = [0, 0, 200, 400, 800], done = i => (m$save.save.tracks[i]?.medal || 0) > 0;
+const stufe = i => { const t = m$save.save.tracks[i]; return t?.edel ? 4 : t?.medal || 0; }, L = (a, b) => Array.from({ length: b - a + 1 }, (_, k) => a + k), klein = (von, bis) => Math.min(...L(von, bis).map(stufe));
+
+// ---------- Siegel ----------
+const FARBE = [['#cfc5ae', '#a99d83'], ['#d08a52', '#8e5327'], ['#dfe5ea', '#8d99a3'], ['#ffd34a', '#b98300'], ['#7cc4de', '#2f6f8f']];
+function siegelBild(s) {
+  const [h, d] = FARBE[s], z = Array.from({ length: 48 }, (_, i) => { const a = i / 24 * Math.PI, r = i % 2 ? 43 : 48; return `${(50 + r * Math.sin(a)).toFixed(1)},${(50 - r * Math.cos(a)).toFixed(1)}`; }).join(' ');
+  return `<svg viewBox="0 0 100 100" aria-label="Siegel in ${STUFE[s]}"><polygon points="${z}" fill="${d}"/><circle cx="50" cy="49" r="38" fill="${h}"/><circle cx="50" cy="49" r="32" fill="none" stroke="${d}" stroke-width="2.500"/><path d="M24 63 41 34l9 14 6-9 20 24z" fill="${d}"/><path d="m41 34 5.500 9-5 4-6-3z" fill="#fff" opacity=".85"/><path d="M27 70h46" stroke="${d}" stroke-width="4" stroke-linecap="round"/>${s === 4 ? '<circle cx="50" cy="24" r="5" fill="#f8c52a"/><path d="M50 13v7M50 28v7M39 24h7M54 24h7M42 16l5 5M53 27l5 5M58 16l-5 5M47 27l-5 5" stroke="#fff" stroke-width="3" stroke-linecap="round"/>' : ''}</svg>`;
+}
+const siegel = ri => ri > 11 || !m$tracks.TRACKS[ri * 6 + 5] ? 0 : klein(ri * 6, ri * 6 + 5);
+const siegelMarke = ri => { const s = siegel(ri); return s ? `<i class="siegel">${siegelBild(s)}</i>` : ''; };
+// Seit dem letzten Mal besser geworden? Gibt die Seite mit dem neuen Siegel zurück und schreibt den Lohn gut. Beim ersten Aufruf mit einem alten Spielstand wird nur gemerkt
+function siegelNeu() {
+  const alt = m$save.save.seen.siegel, neu = Array.from({ length: 12 }, (_, ri) => siegel(ri)); if (!Array.isArray(alt)) { m$save.save.seen.siegel = neu; m$save.store(); return null; }
+  const ri = neu.findIndex((s, i) => s > (alt[i] || 0)); if (ri < 0) return null; const von = alt[ri] || 0, taler = LOHN.slice(von + 1, neu[ri] + 1).reduce((a, b) => a + b, 0); alt[ri] = neu[ri]; m$save.save.coins += taler; m$save.store(); return { ri, stufe: neu[ri], name: STUFE[neu[ri]], taler };
+}
+
+// ---------- Das Fest ----------
+// Wer schon weiter ist, bekommt alte Feste nicht nachgereicht
+function faellig() {
+  let f = null; for (const [n, k] of KAPITEL.entries()) { const key = 'fest' + k.nr, zu = k.reif ?? k.bis, folge = KAPITEL[n + 1]; if (m$save.save.seen[key] || !done(zu) || k.nr === 8 && !m$save.save.seen.k8morgen) continue; if (folge && done(folge.von)) { m$save.save.seen[key] = 1; continue; } f = k; }
+  return f && (dann => fest(f, dann));
+}
+function fest(k, dann, { ui = document.getElementById('ui'), medaille, zahl } = fest.mit) {
+  const alle = L(k.von, k.bis), viele = alle.length > 12, S = alle.map(stufe), gold = S.filter(s => s > 2).length, s = klein(k.von, k.bis), alt = Array.isArray(m$save.save.seen.siegel) ? m$save.save.seen.siegel : m$save.save.seen.siegel = Array.from({ length: 12 }, (_, ri) => siegel(ri));
+  let taler = 300 + 40 * Math.min(12, gold); for (const ri of k.nr < 8 ? L(k.von / 6, (k.bis - 5) / 6) : []) { const n = siegel(ri); taler += LOHN.slice((alt[ri] || 0) + 1, n + 1).reduce((a, b) => a + b, 0); alt[ri] = Math.max(alt[ri] || 0, n); }
+  const kr = alle.map(i => m$save.save.tracks[i]?.crystals?.length || 0).reduce((a, b) => a + b, 0), krAlle = alle.map(i => m$tracks.getTrack(i).crystals.length).reduce((a, b) => a + b, 0); m$save.save.coins += taler; m$save.save.seen['fest' + k.nr] = 1; m$save.store();
+  const seiten = viele ? L(k.von / 6, (k.bis - 5) / 6) : [], reihe = viele ? seiten.map(ri => siegelBild(siegel(ri))) : alle.map(i => medaille(m$save.save.tracks[i]));
+  const fehlt = [gold < alle.length && `${alle.length - gold}-mal Gold`, kr < krAlle && `${krAlle - kr} Kristalle`].filter(Boolean).join(' und ');
+  const o = document.createElement('div'); o.className = 'fest'; o.style.setProperty('--b', `url(${new URL(`img/${k.bild}.jpg`, document.baseURI)})`); if (k.nr === 7) o.classList.add('doppelt');
+  o.innerHTML = `<i class="fgrau"></i><i class="fbunt"></i><canvas></canvas><div class="lampen" aria-hidden="true">${KAPITEL.slice(0, k.nr).map((_, i) => `<b class="${i === k.nr - 1 ? 'jetzt' : ''}">${i + 1}</b>`).join('')}${k.nr > 1 && k.nr < 6 ? `<b class="aus">${k.nr + 1}</b>` : ''}</div>
+    <div class="ftafel"><small>Kapitel ${k.nr}: ${k.name}</small><h1>Geschafft!</h1><p class="fda">${k.da}</p><div class="fmed ${viele ? 'gross' : ''}">${reihe.map((b, i) => `<span style="--n:${i}">${b}</span>`).join('')}</div>
+    <div class="fzahl"><span><b class="fgeld">0</b> Taler Belohnung</span><span><b>${kr}</b> von ${krAlle} Kristallen</span></div>${fehlt ? `<p class="foffen">Hier ist noch etwas zu holen: ${fehlt}</p>` : '<p class="foffen">Mehr geht nicht. Hier hast du alles geholt!</p>'}<div class="fsiegel">${siegelBild(s)}</div></div>
+    <div class="fleute">${k.wer.map((w, i) => `<span style="--n:${i}">${m$story.portrait(w)}</span>`).join('')}</div>${k.dann ? `<p class="fdann"><b>Als Nächstes:</b> ${k.dann}</p>` : ''}<button class="sign" data-fest>Weiter</button>`;
+  o.style.setProperty('--m', reihe.length); ui.append(o);
+  const cv = o.querySelector('canvas'), x = cv.getContext('2d'), T = o.querySelector('.fgeld'), d = Math.min(1.5, devicePixelRatio || 1), P = [], F = ['#ffd34a', '#e8453c', '#59b7e0', '#8fd05c', '#fff4d8', '#ff9a3c'], zz = (a, b) => a + (b - a) * Math.random(); let W, H, t0 = 0, vor = 0, raf = 0, aus = false, naechste = 1.0, bunt = 0;
+  const mass = () => { W = o.clientWidth; H = o.clientHeight; cv.width = W * d; cv.height = H * d; x.setTransform(d, 0, 0, d, 0, 0); }; mass(); addEventListener('resize', mass);
+  m$musik.kapitelfest(k.nr); const stempel = 1.35 + reihe.length * .13 + .25, TON = [[.05, () => m$audio.play('lampe')], [.75, () => m$audio.play('stempel', { v: .7 })], [.8, () => { if (!m$musik.festDa()) m$audio.play('fanfare'); m$audio.jubel(.75, false); }], ...reihe.map((_, i) => [1.35 + i * .13, () => m$audio.play('klack', { v: .45 })]), [stempel, () => m$audio.play('stempel')], [stempel + .3, () => m$audio.play('coin')]];
+  const rakete = () => { const px = W * zz(.1, .9), py = H * zz(.08, .4), f = F[Math.floor(zz(0, 6))], n = 46; for (let i = 0; i < n; i++) { const a = i / n * 6.283, v = zz(.55, 1) * H * .34; P.push({ x: px, y: py, u: Math.cos(a) * v, v: Math.sin(a) * v, l: 1.3, r: zz(1.8, 3.4), f, g: .16, z: 2.2 }); } };
+  const papier = () => { for (let i = 0; i < 110; i++) P.push({ x: W * zz(0, 1), y: zz(-H * .7, -10), u: zz(-24, 24), v: zz(120, 260), l: 6, r: zz(5, 10), f: F[i % 6], w: zz(0, 6), q: zz(-5, 5), g: .03, z: .15 }); };
+  const bild = now => { raf = requestAnimationFrame(bild); t0 ||= now; const t = (now - t0) / 1000, dt = Math.min(.05, t - vor); vor = t; while (TON.length && t > TON[0][0]) TON.shift()[1](); if (t > .8 && !bunt) { bunt = 1; papier(); } if (t > naechste && t < 9) { naechste = t + zz(.55, 1.1); rakete(); }
+    const p = Math.min(1, Math.max(0, (t - stempel - .3) / .9)); T.textContent = '+' + zahl(Math.round(taler * (1 - (1 - p) ** 3))); x.clearRect(0, 0, W, H);
+    for (let i = P.length; i--;) { const q = P[i]; q.l -= dt; if (q.l < 0 || q.y > H + 20) { P.splice(i, 1); continue; } const b = Math.exp(-q.z * dt); q.u *= b; if (!q.q) q.v *= b; q.v += q.g * H * dt; q.x += (q.u + (q.q ? Math.sin(t * 2 + q.w) * 30 : 0)) * dt; q.y += q.v * dt; x.globalAlpha = Math.min(1, q.l * 1.6); x.fillStyle = q.f; if (q.q) { x.save(); x.translate(q.x, q.y); x.rotate(q.w + t * q.q); x.scale(1, Math.cos(t * 4 + q.w)); x.fillRect(-q.r, -q.r * .55, q.r * 2, q.r * 1.1); x.restore(); } else { x.beginPath(); x.arc(q.x, q.y, q.r, 0, 7); x.fill(); } } x.globalAlpha = 1; };
+  raf = requestAnimationFrame(bild); const auf = performance.now();
+  o.addEventListener('click', e => { e.stopPropagation(); if (aus || performance.now() - auf < 700) return; if (!e.target.closest('[data-fest]') && !o.classList.contains('fertig')) { o.classList.add('fertig'); return; } aus = true; m$musik.festVorbei(); m$audio.play('tap'); o.classList.add('weg'); setTimeout(() => { cancelAnimationFrame(raf); removeEventListener('resize', mass); o.remove(); dann(); }, 450); });
+}
+})();
+
 // ===== js/ui.js
 (() => {
 Object.defineProperties(m$ui, { pokalStart: { enumerable: true, get: () => pokalStart }, esc: { enumerable: true, get: () => esc }, ICON: { enumerable: true, get: () => ICON }, medal: { enumerable: true, get: () => medal }, edel: { enumerable: true, get: () => edel }, fmt: { enumerable: true, get: () => fmt }, warnBild: { enumerable: true, get: () => warnBild }, doneTrack: { enumerable: true, get: () => doneTrack }, isOpen: { enumerable: true, get: () => isOpen }, totalCrystals: { enumerable: true, get: () => totalCrystals }, questOpen: { enumerable: true, get: () => questOpen }, questState: { enumerable: true, get: () => questState }, grant: { enumerable: true, get: () => grant }, clear: { enumerable: true, get: () => clear }, init: { enumerable: true, get: () => init }, fundBild: { enumerable: true, get: () => fundBild }, frisch: { enumerable: true, get: () => frisch }, title: { enumerable: true, get: () => title }, scene: { enumerable: true, get: () => scene }, map: { enumerable: true, get: () => map }, ueberholt: { enumerable: true, get: () => ueberholt }, zurKarte: { enumerable: true, get: () => zurKarte }, sparziel: { enumerable: true, get: () => sparziel }, shop: { enumerable: true, get: () => shop }, vierter: { enumerable: true, get: () => vierter }, pause: { enumerable: true, get: () => pause }, filmUhr: { enumerable: true, get: () => filmUhr }, resultLeicht: { enumerable: true, get: () => resultLeicht }, result: { enumerable: true, get: () => result }, questList: { enumerable: true, get: () => questList } });
@@ -12870,7 +13331,7 @@ Object.defineProperties(m$ui, { pokalStart: { enumerable: true, get: () => pokal
 
  const pokalStart = m$pokalui.amStart; // Meisterschaften über vier Strecken
  
-
+ 
 
 const $ui = document.getElementById('ui'); let G = null;               // G: Spielsteuerung aus main.js
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -12956,7 +13417,8 @@ function scene(key, then, eigene, ende, bild) {
 }
 
 // Zurück zur Karte: erst das Lichterfest, dann offene Nachszenen, dann kippt das Fest und der zweite Teil beginnt
-function heim(at) { for (const [k, i] of [['neu-schanze', 100], ['neu-tour', 105], ['neu-berg', 110]]) if (m$tracks.streckenName(i) && isOpen(i) && !m$save.save.seen[k]) return scene(k, () => heim(at), null, 'Zur Karte'); if (doneTrack(29) && !m$save.save.seen.post29) return scene('post29', () => heim(at), null, 'Zur Karte'); const id = m$save.save.seen.post29 && Object.keys(m$zusatz.NACHSPIEL).find(k => m$save.save.quests[k] && !m$save.save.seen['nach-' + k]); if (id) return scene('nach-' + id, () => heim(at), m$zusatz.NACHSPIEL[id], 'Zur Karte');
+function heim(at) { const kf = m$kapitelfest.faellig(); if (kf) { m$kapitelfest.fest.mit = { medaille: preis2, zahl: num }; clear(); G.menu(); return kf(() => heim(at)); } // erst feiern, dann erzählen
+  for (const [k, i] of [['neu-schanze', 100], ['neu-tour', 105], ['neu-berg', 110]]) if (m$tracks.streckenName(i) && isOpen(i) && !m$save.save.seen[k]) return scene(k, () => heim(at), null, 'Zur Karte'); if (doneTrack(29) && !m$save.save.seen.post29) return scene('post29', () => heim(at), null, 'Zur Karte'); const id = m$save.save.seen.post29 && Object.keys(m$zusatz.NACHSPIEL).find(k => m$save.save.quests[k] && !m$save.save.seen['nach-' + k]); if (id) return scene('nach-' + id, () => heim(at), m$zusatz.NACHSPIEL[id], 'Zur Karte');
   if (doneTrack(29) && !m$save.save.seen.vorspiel) return scene('foto', () => { const wieder = () => scene('wieder', () => { m$save.save.seen.vorspiel = 1; m$save.store(); m$umschwung.kapitelkarte($ui, () => { m$audio.stille(false); map(5); }); }, m$story.VORSPIEL.wieder); if (m$save.save.seen.umschwung) wieder(); else m$umschwung.umschwung($ui, () => { m$save.save.seen.umschwung = 1; m$save.store(); wieder(); }); }, m$story.VORSPIEL.foto);
   const gross = m$weiter.faellig(); if (gross) return gross(); // Kapitel 3 bis 7: höchstens eine große Szene auf einmal
   if (m$kapitel8.offen(m$save.save) && (!m$save.save.seen.k8 || doneTrack(m$kapitel8.SPRUNG) && !m$save.save.seen.k8morgen)) { G.kapitel8().then(f => f[m$save.save.seen.k8 ? 'morgen' : 'vorspann'](() => heim(m$kapitel8.SEITE)), () => map(at)); return; } // Kapitel 8 beginnt und endet mit einer eigenen Szene
@@ -12974,20 +13436,20 @@ const schilder = ri => ri === m$kapitel8.SEITE ? schilder8() : [...(NEBEN[ri] ||
 const schilder8 = () => `${isOpen(m$kapitel8.BROCKEN) ? `<button class="zus ${m$save.save.leicht[m$kapitel8.BROCKEN] ? '' : 'neu'}" style="left:74%;top:60%;width:max-content" data-a="track:${m$kapitel8.BROCKEN}" aria-label="Spaßfahrt: Brockenfahrt">${ICON.feder}<span><small>Spaßfahrt</small>${m$tracks.streckenName(m$kapitel8.BROCKEN)}</span></button>` : ''}<button class="zus" style="left:80%;top:86%;width:max-content" data-a="k8" aria-label="Wie es anfing: noch einmal ansehen">${ICON.film}<span><small>Noch einmal ansehen</small>Der Abspann</span></button>`;
 const gondel = ri => { if (ri === m$kapitel8.SEITE) return '';  const t = .3 + ri * .11, u = 1 - t; return `<svg class="gon" viewBox="0 0 60 74" style="left:${-2 * u * u + 100 * u * t + 102 * t * t}%;top:${(34 - ri) * u * u + 2 * u * t * (46 - ri) + (24 - ri) * t * t}%"><path d="M18 4h24v5H18zM28 8q6 10 2 20h-4q4-10-1-20z" fill="#22282d"/><rect x="3" y="27" width="54" height="44" rx="8" fill="#c9242b"/><path d="M8 34h13v16H8zM23.500 34h13v16h-13zM39 34h13v16H39z" fill="#cfeaf2"/><path d="M3 54h54v5H3zM1 25h58v5H1z" fill="#fbf4e2"/></svg>`; };
 function map(at) {
-  m$pokalui.weg(); G.menu(); const zwei = !!m$save.save.seen.vorspiel, SEITEN = m$weiter.seiten(zwei), LETZTE = SEITEN.length * 6 - 1, offen = m$tracks.TRACKS.findIndex((_, i) => !doneTrack(i)), cur = offen < 0 ? LETZTE : Math.min(LETZTE, offen), k8 = m$kapitel8.offen(m$save.save) && !!m$save.save.seen.k8; if (k8) SEITEN.push(m$kapitel8.REGION); const reg0 = at === m$kapitel8.SEITE || at === undefined && k8 && offen < 0 ? k8 ? SEITEN.length - 1 : 0 : Math.min(SEITEN.length - 1 - (k8 ? 1 : 0), at ?? Math.floor(cur / 6)); const nq = m$story.QUESTS.filter(questOpen).length + m$zusatz.BRIEFE.filter(b => doneTrack(b.after) && !m$save.save.readLetters[b.id]).length, end = doneTrack(29);
+  const sn = m$kapitelfest.siegelNeu(); if (sn) setTimeout(() => { m$audio.play('stempel'); G.toast(`${m$tracks.REGIONS[sn.ri].name}: Siegel in ${sn.name}!${sn.taler ? ` ${num(sn.taler)} Taler` : ''}`); }, 700); m$pokalui.weg(); G.menu(); const zwei = !!m$save.save.seen.vorspiel, SEITEN = m$weiter.seiten(zwei), LETZTE = SEITEN.length * 6 - 1, offen = m$tracks.TRACKS.findIndex((_, i) => !doneTrack(i)), cur = offen < 0 ? LETZTE : Math.min(LETZTE, offen), k8 = m$kapitel8.offen(m$save.save) && !!m$save.save.seen.k8; if (k8) SEITEN.push(m$kapitel8.REGION); const reg0 = at === m$kapitel8.SEITE || at === undefined && k8 && offen < 0 ? k8 ? SEITEN.length - 1 : 0 : Math.min(SEITEN.length - 1 - (k8 ? 1 : 0), at ?? Math.floor(cur / 6)); const nq = m$story.QUESTS.filter(questOpen).length + m$zusatz.BRIEFE.filter(b => doneTrack(b.after) && !m$save.save.readLetters[b.id]).length, end = doneTrack(29);
   const regs = SEITEN.map((q, nr) => { const r = q.seite ? q : m$weiter.ort(q, nr), ri = r.seite ?? nr, bildNr = r.seite ? doneTrack(m$kapitel8.SPRUNG) && m$save.save.seen.k8morgen ? '6b' : '6' : ri, grau = !r.seite && m$weiter.grau(ri), ab = Math.max(0, cur - ri * 6); // grau: Hier brennt noch kein Licht
     const open = isOpen(ri * 6), S = SPOTS[ri]; const d = r.weg || S.map(([x, y], i) => (i ? `S ${x - 6} ${y} ${x} ${y}` : r.teil ? `M ${x} ${y}` : `M -4 ${y + 4} S ${x - 6} ${y} ${x} ${y}`)).join(' ');
     const cable = `<path d="M-2 ${34 - ri} Q50 ${46 - ri} 102 ${24 - ri}" fill="none" stroke="#22282d" stroke-width="3" vector-effect="non-scaling-stroke"/>`.repeat(r.seite ? 0 : 1);
     return `<section class="reg r${ri} ${grau ? 'grau' : ''}${m$weiter.klasse(ri)}" data-r="${ri}" style="${ri !== 10 && ri !== 11 ? `background-image:url(img/${m$weiter.bild(ri) || 'karte-' + bildNr}.jpg)` : ''}${grau ? ',radial-gradient(circle at 71% 15%,#e6f4ee 0 2.700%,#6d9aa0 3%,#33525f 17%,#233c4a 46%,#4b6f7b)' : ''}">${grau ? `<div class="rauch"><i></i><i></i><i></i></div>${ab < 5 ? `<div class="rlicht" data-weg="${S.slice(ab).map(([x, y]) => x + ',' + y).join(' ')}"></div>` : ''}` : r.seite ? '' : m$weiter.lampe(ri)}<svg class="way" viewBox="0 0 100 100" preserveAspectRatio="none">${cable}<path d="${d}" fill="none" stroke="#0005" stroke-width="17" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="#fbf4e2" stroke-width="11" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="#c9242b" stroke-width="4" stroke-dasharray="12 10" vector-effect="non-scaling-stroke"/></svg>${gondel(ri)}
-      <h2>${r.name}<small>${r.seite ? doneTrack(m$kapitel8.SPRUNG) ? r.gear : r.sub : doneTrack(ri * 6 + 5) ? r.teil ? r.gear : r.gear + ' gefunden' : r.sub}</small></h2>${S.map(([x, y], k) => { const i = ri * 6 + k, o = isOpen(i), t = m$save.save.tracks[i], name = m$tracks.streckenName(i), ex = m$story.QUESTS.some(q => questOpen(q) && q.goal.track === i && o); return `<button class="node ${o ? '' : 'zu'} ${o && !doneTrack(i) ? 'neu' : ''}${m$weiter.punkt(i)}" style="left:${x}%;top:${y}%" data-a="${o ? 'track' : 'zu'}:${i}" aria-label="Strecke ${i + 1}, ${name}${o ? '' : ', noch gesperrt'}">${m$weiter.punktBild(i)}${i + 1}${t?.medal ? `<span class="md">${preis2(t)}</span>` : ''}${ex ? '<span class="ex">!</span>' : ''}${o ? `<em>${name}</em>` : ''}${m$fundui.mutter(i)}</button>`; }).join('')}${schilder(ri)}${m$weiter.schild(ri)}${m$weiter.tafel(ri)}${m$rivalen.schilder(ri, S)}
+      <h2>${r.name}${r.seite ? '' : m$kapitelfest.siegelMarke(ri)}<small>${r.seite ? doneTrack(m$kapitel8.SPRUNG) ? r.gear : r.sub : doneTrack(ri * 6 + 5) ? r.teil ? r.gear : r.gear + ' gefunden' : r.sub}</small></h2>${S.map(([x, y], k) => { const i = ri * 6 + k, o = isOpen(i), t = m$save.save.tracks[i], name = m$tracks.streckenName(i), ex = m$story.QUESTS.some(q => questOpen(q) && q.goal.track === i && o); return `<button class="node ${o ? '' : 'zu'} ${o && !doneTrack(i) ? 'neu' : ''}${m$weiter.punkt(i)}" style="left:${x}%;top:${y}%" data-a="${o ? 'track' : 'zu'}:${i}" aria-label="Strecke ${i + 1}, ${name}${o ? '' : ', noch gesperrt'}">${m$weiter.punktBild(i)}${i + 1}${t?.medal ? `<span class="md">${preis2(t)}</span>` : ''}${ex ? '<span class="ex">!</span>' : ''}${o ? `<em>${name}</em>` : ''}${m$fundui.mutter(i)}</button>`; }).join('')}${schilder(ri)}${m$weiter.schild(ri)}${m$weiter.tafel(ri)}${m$rivalen.schilder(ri, S)}
       ${open ? '' : `<div class="lockmsg">Erst „${m$tracks.TRACKS[ri * 6 - 1].name}“ schaffen</div>`}</section>`;
   }).join('');
-  const tipp = !doneTrack(0) ? '<div class="kt">Tippe auf die gelbe <b>1</b>, dann geht es los</div>' : zwei && offen < 0 && !k8 ? m$weiter.tipp(m$kapitel8.offen(m$save.save)) : m$save.save.seen.shop && offen >= 0 && m$maschine.tipp(offen) ? `<div class="kt">${m$maschine.tipp(offen)}</div>` : !m$save.save.seen.shop ? `<div class="kt"><b>${num(m$save.save.coins)} Taler verdient!</b> Im Shop bekommst du dafür schnellere Teile und Power-Ups</div>` : '';
+  const tipp = !doneTrack(0) ? '<div class="kt">Tippe auf die gelbe <b>1</b>, dann geht es los</div>' : zwei && offen < 0 && !k8 ? m$weiter.tipp(m$kapitel8.offen(m$save.save)) : m$save.save.seen.shop && offen >= 0 && m$maschine.tipp(offen) ? `<div class="kt">${m$maschine.tipp(offen)}</div>` : !m$save.save.seen.shop ? `<div class="kt"><b>${num(m$save.save.coins)} Taler verdient!</b> Im Shop bekommst du dafür schnellere Teile und Power-Ups</div>` : m$story.DARUM[offen] ? `<div class="kt nx${offen > 59 && offen < 66 ? ' re' : ''}"><b>Strecke ${offen + 1}:</b> ${m$story.DARUM[offen]}</div>` : ''; // sonst: warum man die nächste Strecke fährt
   const arrow = d => `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`;
   show(`<div class="map" id="mp">${regs}</div><div class="top"><div class="grp"><button class="pill" data-a="quests">${ICON.letter}Aufträge${nq ? `<span class="n">${nq}</span>` : ''}</button><button class="pill" data-a="shop">${ICON.shop}Shop${doneTrack(0) && sparziel()?.fehlt === 0 ? '<span class="pkt" aria-label="Du kannst dir etwas leisten"></span>' : ''}</button><button class="pill" data-a="beste">${ICON.pokal}Bestenliste</button>${m$tagespost.knopf()}${m$pokalui.knopf()}</div><div class="grp"><span class="pill">${ICON.crys}${totalCrystals()}</span><span class="pill">${ICON.coin}${num(m$save.save.coins)}</span><button class="pill" data-a="set" aria-label="Einstellungen">${ICON.gear}</button></div></div>${tipp}<button class="arr l" data-a="pg:-1" aria-label="Vorige Region">${arrow('M15 4 7 12l8 8')}</button><button class="arr r" data-a="pg:1" aria-label="Nächste Region">${arrow('m9 4 8 8-8 8')}</button>`, {
     tage: () => m$tagespost.zeigen(), duell: m$rivalen.karte, track: i => m$weiter.vorTrack(+i) || (m$kapitel8.spass(+i) ? spassCard(+i) : trackCard(+i)), revanche: m$weiter.revKarte, k8: () => G.kapitel8().then(f => f.vorspann(() => map(m$kapitel8.SEITE)), () => {}), k8los: () => heim(m$kapitel8.SEITE), zu: () => G.toast('Erst die Strecke davor schaffen'), quests: () => quests(), shop: v => { look3 = null; shop(v); }, beste: () => gesamt(), pokale: () => m$pokalui.seite(), set: () => settings(() => map(SEITEN[page()].seite ?? page())), pg: d => { const m = document.getElementById('mp'); m.scrollTo({ left: (page() + +d) * m.clientWidth, behavior: 'smooth' }); },
   });
-  const m = document.getElementById('mp'), page = () => Math.round(m.scrollLeft / (m.clientWidth || 1)); m.scrollLeft = reg0 * m.clientWidth; const upd = () => { if (!m.isConnected) return; const p = page(); document.querySelector('.arr.l').hidden = p <= 0; document.querySelector('.arr.r').hidden = p >= SEITEN.length - 1; const k = document.querySelector('.kt'); if (k && !doneTrack(0)) k.hidden = p > 0; G.region(Math.min(p, SEITEN[p]?.seite ? 0 : p)); m$sonnenbild.sonnenkarten(m, p); }; m.addEventListener('scroll', upd, { passive: true }); upd();
+  const m = document.getElementById('mp'), page = () => Math.round(m.scrollLeft / (m.clientWidth || 1)); m.scrollLeft = reg0 * m.clientWidth; const upd = () => { if (!m.isConnected) return; const p = page(); document.querySelector('.arr.l').hidden = p <= 0; document.querySelector('.arr.r').hidden = p >= SEITEN.length - 1; const k = document.querySelector('.kt'); if (k && (!doneTrack(0) || k.matches('.nx'))) k.hidden = p !== Math.floor(offen / 6); G.region(Math.min(p, SEITEN[p]?.seite ? 0 : p)); m$sonnenbild.sonnenkarten(m, p); }; m.addEventListener('scroll', upd, { passive: true }); upd();
   { const l = m.querySelector('.rlicht'); if (l) { const W = l.dataset.weg.split(' ').map(q => q.split(',')), B = W.map(([x, y]) => ({ left: x + '%', top: `calc(${y}% - 62px)`, opacity: 1 })); B.push({ ...B.at(-1), opacity: 1 }, { ...B.at(-1), opacity: 0 }); B.unshift({ ...B[0], opacity: 0 }); l.animate(B, { duration: 2200 * B.length, iterations: Infinity, easing: 'ease-in-out' }); } }
   frisch(); if (end && !m$save.save.seen.ende) { m$save.save.seen.ende = 1; m$save.store(); } ueberholt();
 }
@@ -13011,7 +13473,7 @@ const zurMaschine = i => { const s = m$maschine.stand(i); look3 = s.rad; if (s.a
 function trackCard(i) { const tk = ++kartenNr, mz = m$maschine.zeile(i);
   const t = m$save.konto(i)[i] || {}, l = G.limits(i), qs = m$story.QUESTS.filter(q => questOpen(q) && q.goal.track === i), m = t.medal || 0;
   const stufen = m >= 3 ? `<div class="mrow"><div>${medal(3)}<span><b>Gold</b>geschafft</span></div><div class="${t.edel ? '' : 'off'}">${edel()}<span><b>Edelweiß</b>${t.edel ? 'geschafft, mehr geht nicht' : `unter ${fmt(l.edel)}, ohne Sturz, ohne Power-Up`}</span></div>${m$kapitel8.ist(i) || m$tage.istTag(i) ? '' : `<button class="fl" data-a="leicht">${ICON.feder}<span><b>Federleicht</b>${m$save.save.leicht[i] ? `Rekord: ${m$save.save.leicht[i]} ${m$save.save.leicht[i] === 1 ? 'Salto' : 'Saltos'}` : 'Spaßfahrt mit wenig Schwerkraft'}</span></button>`}</div>` : '';
-  modal(`${head(m$tracks.streckenName(i))}${m$tage.istTag(i) ? m$tagespost.zeile(i) : i >= 100 ? `<p class="zt2">${m$bergwege.istBerg(i) ? `Bergweg: durch enge Gänge unter dem Fels hindurch.${m$bergwege.mitGast(i) ? ' Der Fremde fährt voraus. Im Dunkeln siehst du nur sein rotes Licht.' : ''}` : istTour(i) ? 'Lange Tour: viel Strecke, viele Kontrollpunkte und mehr Taler je Fahrt.' : 'Rosas Schanze: kurzer Weg, zwei weite Flüge und Zeit für Tricks.'}${m || istTour(i) || m$bergwege.istBerg(i) ? '' : ' Wer ihn schafft, bekommt etwas zum Aufsetzen.'}</p>` : ''}${stufen || `<div class="mrow"><div class="${m >= 1 ? '' : 'off'}">${medal(1)}<span><b>Bronze</b>Ziel erreichen</span></div><div class="${m >= 2 ? '' : 'off'}">${medal(2)}<span><b>Silber</b>unter ${fmt(l.silver)}, höchstens 3 Stürze</span></div><div class="${m >= 3 ? '' : 'off'}">${medal(3)}<span><b>Gold</b>unter ${fmt(l.gold)}, ohne Sturz</span></div></div>`}
+  modal(`${head(m$tracks.streckenName(i))}${m$tage.istTag(i) ? m$tagespost.zeile(i) : i >= 100 ? `<p class="zt2">${m$bergwege.istBerg(i) ? `Bergweg: durch enge Gänge unter dem Fels hindurch.${m$bergwege.mitGast(i) ? ' Der Gast fährt voraus. Im Dunkeln siehst du nur sein rotes Licht.' : ''}` : istTour(i) ? 'Lange Tour: viel Strecke, viele Kontrollpunkte und mehr Taler je Fahrt.' : 'Rosas Schanze: kurzer Weg, zwei weite Flüge und Zeit für Tricks.'}${m || istTour(i) || m$bergwege.istBerg(i) ? '' : ' Wer ihn schafft, bekommt etwas zum Aufsetzen.'}</p>` : ''}${stufen || `<div class="mrow"><div class="${m >= 1 ? '' : 'off'}">${medal(1)}<span><b>Bronze</b>Ziel erreichen</span></div><div class="${m >= 2 ? '' : 'off'}">${medal(2)}<span><b>Silber</b>unter ${fmt(l.silver)}, höchstens 3 Stürze</span></div><div class="${m >= 3 ? '' : 'off'}">${medal(3)}<span><b>Gold</b>unter ${fmt(l.gold)}, ohne Sturz</span></div></div>`}
     <div class="facts">${m$umbau.mitPunkten(i) ? `<span>Trickpunkte <b>${m$save.save.tricks[i] ? num(m$save.save.tricks[i]) : '–'}</b></span>` : ''}<span>Bestzeit <b>${t.time ? fmt(t.time) : '–'}</b></span><span>Veras Zeit <b>${l.vera ? fmt(l.vera) : '–'}</b></span><span>Kristalle <b>${t.crystals?.length || 0} von ${3 + (m$kristalle.SELTEN[i]?.length || 0)}</b></span></div>${m$fundui.zeile(i)}${qs.map(q => `<div class="qi" style="margin-bottom:10px">${m$story.portrait(q.who)}<div><h3>${q.title}</h3><p>${nm(q.text)}</p>${vorgabe(q) ? `<small class="vg">${vorgabe(q)}</small>` : ''}</div></div>`).join('')}
     <div class="act"><button class="sign" data-a="${mz?.knopf ? 'maschine' : 'ride'}">${mz?.knopf || 'Losfahren'}</button><button class="btn" data-a="shop:1">Motorrad: ${m$physics.BIKES[m$save.save.bike].name}</button><button class="btn hell" data-a="wer">Es fährt: ${esc(fahrer())}</button>${m$rivalen.knopf(i)}${m$weiter.knopf(i)}</div>${mz?.text ? `<div class="qi maz">${m$story.portrait('hedi')}<div><h3>${mz.titel}</h3><p>${mz.text}</p></div></div>` : ''}${doneTrack(0) ? `<div class="tas" id="tas">${tasche()}</div>` : ''}<div id="bl">${tafel(m$online.liste(i), 8, '', i)}</div>`, { mu: m$fundui.mu, ...m$fundui.griffe(i, () => { document.querySelector('.shade')?.remove(); scene('pre' + i, () => G.start(i, null, 'probe')); }), pu: k => { if (kaufe(k)) document.getElementById('tas').innerHTML = tasche(); }, maschine: () => zurMaschine(i), ride: () => { document.querySelector('.shade')?.remove(); scene('pre' + i, () => G.start(i)); }, leicht: () => { document.querySelector('.shade')?.remove(); scene('leicht', () => G.start(i, null, 'leicht')); }, wer: () => werFaehrt(() => trackCard(i)), revanche: m$weiter.revKarte, alle: () => { document.getElementById('bl').innerHTML = tafel(m$online.liste(i), 999, '', i); } });
   m$online.holen(i).then(L => { const e = document.getElementById('bl'); if (e && tk === kartenNr) e.innerHTML = tafel(L, 8, '', i); }); m$online.fundeHolen().then(neu => { const e = document.getElementById('bl'); if (neu && e && tk === kartenNr) e.innerHTML = tafel(m$online.liste(i), 8, '', i); });
@@ -13077,8 +13539,8 @@ function shop(v) {
 // ---------- Einstellungen ----------
 function settings(back) {
   m$save.save.set.blasen ??= true; const s = m$save.save.set, seg = (k, opts) => `<div class="seg">${opts.map(([v, l]) => `<button data-a="s:${k}=${v}" class="${String(s[k]) === String(v) ? 'on' : ''}" aria-pressed="${String(s[k]) === String(v)}">${l}</button>`).join('')}</div>`, row = (n, d, c) => `<div class="set"><span><b>${n}</b><small>${d}</small></span>${c}</div>`;
-  modal(`${head('Einstellungen')}${row('Fahrhilfe', 'hält das Motorrad ruhiger, solange du mit Gas und Gewicht mitarbeitest', seg('assist', [[true, 'An'], [false, 'Aus']]))}${row('Größe der Tasten', 'für große oder kleine Daumen', seg('size', [[0.85, 'Klein'], [1, 'Mittel'], [1.2, 'Groß']]))}${row('Seiten tauschen', 'Gas nach links, Gewicht nach rechts', seg('swap', [[false, 'Nein'], [true, 'Ja']]))}${row('Gegner', 'so viele fahren neben dir mit und bringen extra Taler, wenn du sie schlägst', seg('gegner', [[0, 'Keine'], [1, 'Einer'], [2, 'Zwei']]))}${row('Geräusche', 'Vögel, Wind, Wasser, Holz, Explosionen', seg('umwelt', [[0, 'Aus'], [0.4, 'Leise'], [0.8, 'Laut']]))}${row('Stimme des Fahrers', 'er ächzt, ruft und lacht beim Fahren', seg('stimme', [[true, 'An'], [false, 'Aus']]))}${row('Sprechblasen', 'die Leute am Weg rufen dir etwas zu', seg('blasen', [[true, 'An'], [false, 'Aus']]))}${row('Motorgeräusch', 'wie laut dein Motorrad ist', seg('motor', [[0, 'Aus'], [0.3, 'Leise'], [0.6, 'Laut']]))}${row('Grafik', 'bei Ruckeln kleiner stellen', seg('quality', [['auto', 'Auto'], ['hoch', 'Hoch'], ['mittel', 'Mittel'], ['niedrig', 'Niedrig']]))}
-    <div class="act"><button class="btn" data-a="code">Spielstand sichern</button><button class="btn hell" data-a="name">Name ändern</button><button class="btn hell" data-a="tasten">Controller und Tastatur</button>${m$controller.vollbildGeht() ? '<button class="btn hell" data-a="voll">Vollbild</button>' : ''}</div>${m$save.storageOk ? '' : '<p style="margin-top:14px;color:var(--rot)"><b>Dieser Browser speichert gerade nichts.</b> Bitte den privaten Modus ausschalten oder den Spielstand als Code sichern.</p>'}${m$stimmen.aufgenommen() ? '<p style="margin:14px 0 0;font-size:16px;opacity:.7">KI-Stimmen und Jubel: mit OpenAI Sound erzeugt</p>' : ''}`, {
+  modal(`${head('Einstellungen')}${row('Fahrhilfe', 'hält das Motorrad ruhiger, solange du mit Gas und Gewicht mitarbeitest', seg('assist', [[true, 'An'], [false, 'Aus']]))}${row('Größe der Tasten', 'für große oder kleine Daumen', seg('size', [[0.85, 'Klein'], [1, 'Mittel'], [1.2, 'Groß']]))}${row('Seiten tauschen', 'Gas nach links, Gewicht nach rechts', seg('swap', [[false, 'Nein'], [true, 'Ja']]))}${row('Gegner', 'so viele fahren neben dir mit und bringen extra Taler, wenn du sie schlägst', seg('gegner', [[0, 'Keine'], [1, 'Einer'], [2, 'Zwei']]))}${row('Geräusche', 'Vögel, Wind, Wasser, Holz, Explosionen', seg('umwelt', [[0, 'Aus'], [0.4, 'Leise'], [0.8, 'Laut']]))}${row('Stimme des Fahrers', 'er ächzt, ruft und lacht beim Fahren', seg('stimme', [[true, 'An'], [false, 'Aus']]))}${row('Sprechblasen', 'die Leute am Weg rufen dir etwas zu', seg('blasen', [[true, 'An'], [false, 'Aus']]))}${row('Motorgeräusch', 'wie laut dein Motorrad ist', seg('motor', [[0, 'Aus'], [0.3, 'Leise'], [0.6, 'Laut']]))}${row('Musik', 'im Menü, am Kapitelende und bei spannenden Rennen', seg('musik', [[0, 'Aus'], [0.4, 'Leise'], [0.8, 'Laut']]))}${row('Grafik', 'bei Ruckeln kleiner stellen', seg('quality', [['auto', 'Auto'], ['hoch', 'Hoch'], ['mittel', 'Mittel'], ['niedrig', 'Niedrig']]))}
+    <div class="act"><button class="btn" data-a="code">Spielstand sichern</button><button class="btn hell" data-a="name">Name ändern</button><button class="btn hell" data-a="tasten">Controller und Tastatur</button>${m$controller.vollbildGeht() ? '<button class="btn hell" data-a="voll">Vollbild</button>' : ''}</div>${m$save.storageOk ? '' : '<p style="margin-top:14px;color:var(--rot)"><b>Dieser Browser speichert gerade nichts.</b> Bitte den privaten Modus ausschalten oder den Spielstand als Code sichern.</p>'}${m$stimmen.aufgenommen() ? '<p style="margin:14px 0 0;font-size:16px;opacity:.7">KI-Stimmen, Jubel und Musik: mit OpenAI Sound erzeugt</p>' : ''}`, {
     close: back, s: v => { const [k, w] = v.split('='); s[k] = w === 'true' ? true : w === 'false' ? false : isNaN(+w) ? w : +w; m$save.store(); G.applySettings(); settings(back); m$audio.play('tap'); }, name: () => askName(() => { back(); settings(back); }), code: () => backup(back), voll: () => m$controller.vollbild(), tasten: () => tasten(back),
   });
 }
@@ -13254,6 +13716,25 @@ function tor(G, R) {
     if (!e.fort) { lampe.material.color.set(Math.sin(G.t * 14) > 0 ? '#ffb347' : '#5a3a12'); return; } if (eimal(G, 'a')) { A.play('kette', { v: 1, x: x - p.x }); lampe.material.color.set('#ff2616'); }
     if (gitter.position.y > 0) { vy += 16 * dt; gitter.position.y = Math.max(0, gitter.position.y - vy * dt); if (gitter.position.y === 0) { A.play('wumms', { v: 1, x: x - p.x }); A.play('blech', { v: .8, x: x - p.x }); for (let i = 0; i < 8; i++) R.aktion.staub(x, y, 1, 1.4, '#c9c2ae', 1.2); } }
   };
+}
+})();
+
+// ===== js/ausrichtung.js
+(() => {
+Object.defineProperties(m$ausrichtung, { halten: { enumerable: true, get: () => halten }, einpassen: { enumerable: true, get: () => einpassen }, nachsehen: { enumerable: true, get: () => nachsehen }, los: { enumerable: true, get: () => los } });
+// Drehen des Tablets: Querformat festhalten, wo das Gerät es erlaubt, und nach jedem Drehen das Bild wieder genau einpassen.
+// Manche iPads melden die neue Größe, bevor sie gilt, und nach dem Zurückdrehen gar nicht mehr. Deshalb wird kurz nachgemessen und während des Spiels weiter verglichen.
+let fest = false; const gross = () => innerWidth + 'x' + innerHeight + 'x' + document.documentElement.clientWidth + 'x' + document.documentElement.clientHeight; let zuletzt = gross();
+// Geht nur in der App vom Startbildschirm oder im Vollbild und nur nach einer Berührung. Safari auf dem iPad lehnt es ab, dann passiert nichts
+function halten() { if (fest) return; try { screen.orientation?.lock?.('landscape').then(() => { fest = true; }, () => {}); } catch {} }
+function einpassen() { if (window.scrollX || window.scrollY) window.scrollTo(0, 0); zuletzt = gross(); window.dispatchEvent(new CustomEvent('resize', { detail: 'nachgemessen' })); }
+let uhren = []; const drehung = () => { uhren.forEach(clearTimeout); uhren = [60, 250, 600, 1200, 2200].map(ms => setTimeout(einpassen, ms)); };
+// true, wenn die Größe sich geändert hat, ohne dass es jemand gemeldet hat
+function nachsehen() { if (gross() === zuletzt) return false; einpassen(); return true; }
+function los() {
+  addEventListener('orientationchange', drehung); screen.orientation?.addEventListener?.('change', drehung); addEventListener('resize', e => { if (e.detail !== 'nachgemessen') { zuletzt = gross(); drehung(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) drehung(); }); document.addEventListener('fullscreenchange', () => { fest = false; if (document.fullscreenElement) halten(); });
+  addEventListener('pointerup', halten, { passive: true }); setInterval(nachsehen, 700);
 }
 })();
 
@@ -13466,9 +13947,10 @@ async function laden(X) {
   }
   const RISS = [6.2, 7.0, 7.7]; // dreimal knackt es wie ein Ei
   function weltZeigen() {
-    const w = welt = weltBauen(); stillsein(); blenden('#ffe2b0', 1); Z.kam = null; let vz = 1; const wer = new v$vendor_three_min_js.Object3D(); w.g.add(wer); wer.position.set(-.1, 1.15, .5);
+    const w = welt = weltBauen(); stillsein(); blenden('#ffe2b0', 1); Z.kam = null; let vz = 1; const wer = new v$vendor_three_min_js.Object3D(); w.g.add(wer); wer.position.set(1.05, 1.0, .5); // die Blase steht neben dem Pilz, nicht darauf
+   
     spiele([[.3, () => A.play('wumm')], [2.4, () => ruf(wer, .75, m$kapitel8.AM_TISCH.pilz, 3)], ...RISS.map((t, i) => [t, () => A.play('knack', { v: .6 + i * .2 })]), [8.6, () => A.play('waerme')], [10.4, () => A.play('schale')], [13.2, () => A.play('sterne')]], (t, dt) => {
-      const asp = R.cam.aspect, nah = asp < 1 ? 1.75 : 1; w.cam.aspect = asp; w.cam.updateProjectionMatrix(); blenden('#ffe2b0', 1 - weich(t / 1.5)); if (t > 15.6) blenden('#0d1233', weich((t - 15.6) / 1.1));
+      const asp = R.cam.aspect, nah = asp < 1 ? 1.75 : 1; w.cam.aspect = asp; w.cam.updateProjectionMatrix(); blenden('#ffe2b0', 1 - weich(t / 1.5)); if (t > 14.2) blenden('#0d1233', weich((t - 14.2) / 1.1));
       const zu = weich(t / 5), au = klemm(t - 10.4, 0, 9), fern = mix(4.4, 7.6, zu) + weich((t - 10.4) / 3.5) * 2.2; w.cam.position.set(Math.sin(t * .05) * 1.2, mix(1.5, .55, zu), fern * nah); w.cam.lookAt(0, mix(.45, .12, zu), 0); w.kugel.rotation.set(mix(-.62, -.98, weich((t - .4) / 6)), mix(-.10, .16, weich(t / 10)) + .02 * au, 0, 'XYZ'); // Das Dorf rückt nach oben, damit der Pilz im Profil steht
       // Der Pilz wächst rund und gemächlich
       const p = weich((t - .5) / 3.4), h = .34 * p * (1 + .02 * Math.sin(t * 3)); w.pilz.scale.set(Math.max(.001, h * (.75 + .25 * weich((t - 1.6) / 3))), Math.max(.001, h), Math.max(.001, h * (.75 + .25 * weich((t - 1.6) / 3)))); w.hut.rotation.y = t * .16; w.hut.scale.setScalar(1 + .10 * weich((t - 2) / 4)); w.blitz.material.opacity = .75 * weich(t / 1.2) * (1 - weich((t - 2) / 4)); w.blitz.scale.setScalar(.7 + .6 * p);
@@ -13477,7 +13959,7 @@ async function laden(X) {
       for (const q of w.S) { const f = Math.max(0, fort - q.l) * q.v; q.q.position.copy(q.m).addScaledVector(q.r, sp * (1 + q.l) + f + zitter * Math.sin(t * 40 + q.l * 50)); if (au) q.q.quaternion.setFromAxisAngle(q.a, .5 * (1 - Math.exp(-au * .5)) * q.v * 2 + au * .07); }
       w.pilz.visible = au < 3.4; if (au) { w.pilz.position.addScaledVector(w.pilz.position, dt * .32); w.pilz.scale.multiplyScalar(1 + au * .14); } w.kern.scale.setScalar(Math.max(.001, .96 * (1 + .06 * Math.sin(t * 5) * li) * (1 - weich((au - .2) / 2.6)))); w.schein.material.opacity = .85 * li * (1 - weich((au - .6) / 3.6)); w.schein.scale.setScalar(3.4 + li * 1.8 + au * 1.3); w.hell.material.opacity = .9 * weich((t - 9) / 1.5) * (1 - weich((au - .1) / 2.4)); w.hell.scale.setScalar(2 + 2.4 * weich((t - 9) / 1.6) + au); w.dunst.material.opacity = .3 * (1 - li);
       for (const q of w.reste) { q.q.visible = au > .25; const f = .4 + 3 * (1 - Math.exp(-au * .4)) * q.v; q.q.position.copy(q.r).multiplyScalar(f); q.q.quaternion.setFromAxisAngle(q.a, au * 1.1 * q.v); }
-    }, 16.8, () => { welt.weg(); welt = null; blenden('#0d1233', 1); const f = Z.fertig, erst = Z.erst; X.start(m$kapitel8.BROCKEN, null, 'abspann'); Z.fertig = f; Z.erst = erst; Z.abspann = true; Z.auf = 1; }, m$save.save.seen.k8welt ? .8 : 2.2); m$save.save.seen.k8welt = 1; m$save.store();
+    }, 15.4, () => { welt.weg(); welt = null; blenden('#0d1233', 1); const f = Z.fertig, erst = Z.erst; X.start(m$kapitel8.BROCKEN, null, 'abspann'); Z.fertig = f; Z.erst = erst; Z.abspann = true; Z.auf = 1; }, m$save.save.seen.k8welt ? .8 : 2.2); m$save.save.seen.k8welt = 1; m$save.store();
   }
 
   // ---------- Brockenfahrt ----------
@@ -13510,7 +13992,7 @@ async function laden(X) {
     track.schilder.forEach(({ x, i }) => { const y = boden(x), q = stueck('anschlag', x, y, -3.05, 1.55), [a, b] = i === m$kapitel8.SCHILDER.length - 1 ? ['', m$kapitel8.LETZTES_SCHILD] : m$kapitel8.SCHILDER[i], t = bild(1024, 452, (c, w, h) => { c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; const S = (t, x, y, f, b) => { c.strokeStyle = '#3a1d0a'; c.lineWidth = 16; c.strokeText(t, x, y + 3, b); c.fillStyle = f; c.fillText(t, x, y, b); }; if (a) { c.font = '800 178px BC, sans-serif'; S(a, w / 2, h * (b.length > 26 ? .25 : .32), '#fffaf0', w - 50); } const W1 = b.split(' '), Z1 = [], gr = a ? 112 : 138; c.font = `600 ${gr}px BC, sans-serif`; for (const s of W1) if (Z1.length && c.measureText(Z1.at(-1) + ' ' + s).width < w - 60) Z1[Z1.length - 1] += ' ' + s; else Z1.push(s); const zh = a ? 104 : 140, y0 = a ? h * (Z1.length > 1 ? .67 : .74) : h * .5; Z1.forEach((s, k) => S(s, w / 2, y0 + (k - (Z1.length - 1) / 2) * zh, a ? '#ffdf94' : '#fffaf0', w - 50)); }); const s = blatt(2.62, 1.157, t); s.position.set(0, 1.745, .062); q.add(s); g.add(q); });
     // Was sonst noch vorbeitreibt
     const fern = new v$vendor_three_min_js.Group(); g.add(fern); const treibt = (o, x, y, z, s, v = 1) => { o.position.set(x, y, z); o.scale.setScalar(s); o.rotation.set(zuf(-.5, .5), zuf(0, 6), zuf(-.4, .4)); fern.add(o); o.traverse(q => { q.castShadow = false; }); dinge.push({ treibt: o, y, a: zuf(0, 6), v: zuf(.03, .11) * v * (Math.random() < .5 ? -1 : 1) }); };
-    const SW = Object.keys(KIT8).filter(n => n.startsWith('welt_')), KL = ['ballen', 'fass', 'kiste', 'schneemann', 'gondel', 'zaun', 'laterne', 'lore', 'wegpfahl']; for (let x = -20, i = 0; x < F.x + 50; x += 13, i++) { const y = boden(klemm(x, 0, F.x)); treibt(stueck('scholle_' + 'abcd'[i % 4]), x + zuf(-4, 4), y + zuf(-6, 7), zuf(-34, -17), zuf(.8, 1.7)); if (i % 2) treibt(stueck(SW[(i * 5) % SW.length]), x + zuf(-9, 9), y + zuf(-16, 20), zuf(-105, -62), zuf(11, 19), .5); treibt(i % 3 ? K.model(KL[(i * 4) % KL.length]) : stueck(['schraube', 'paket', 'stuhl', 'note'][(i / 3) % 4]), x + 6 + zuf(-3, 3), y + (i % 2 ? zuf(3.6, 6) : zuf(-5.5, -3)), zuf(-13, -8), i % 3 ? zuf(.6, .9) : 1.2, 5); }
+    const SW = Object.keys(KIT8).filter(n => n.startsWith('welt_')), KL = ['ballen', 'fass', 'kiste', 'schneemann', 'gondel', 'zaun', 'laterne', 'lore', 'wegpfahl']; for (let x = -20, i = 0; x < F.x + 50; x += 13, i++) { const y = boden(klemm(x, 0, F.x)), tafel = Math.abs(x + 3 - F.x - 6.2) < 24 /* hinter dem Tisch bleibt der Himmel frei, sonst schwebt ein Brocken über den Köpfen */; treibt(stueck('scholle_' + 'abcd'[i % 4]), x + zuf(-4, 4), y + (tafel ? zuf(-17, -12) : zuf(-6, 7)), tafel ? zuf(-44, -34) : zuf(-34, -17), zuf(.8, 1.7)); if (i % 2) treibt(stueck(SW[(i * 5) % SW.length]), x + zuf(-9, 9), y + (Math.abs(x - F.x - 6.2) < 66 ? zuf(28, 40) : zuf(-16, 20)), zuf(-105, -62), zuf(11, 19), .5); treibt(i % 3 ? K.model(KL[(i * 4) % KL.length]) : stueck(['schraube', 'paket', 'stuhl', 'note'][(i / 3) % 4]), x + 6 + zuf(-3, 3), y + (i % 2 ? zuf(3.6, 6) + (tafel ? 3 : 0) : zuf(-5.5, -3)), tafel ? zuf(-24, -18) : zuf(-13, -8), i % 3 ? zuf(.6, .9) : 1.2, 5); }
     const st = sterne(1100, 200, 420, 1.9), rest = K.glow('#ff9a50', 150, .5), rest2 = K.glow('#ffe0a8', 46, .75), mond = new v$vendor_three_min_js.Mesh(new v$vendor_three_min_js.IcosahedronGeometry(9, 1), new v$vendor_three_min_js.MeshLambertMaterial({ color: '#f3e4c8', flatShading: true, fog: false })); g.add(st, rest, rest2, mond); rest.renderOrder = rest2.renderOrder = -7;
     // Der lange Tisch
     const tx0 = F.x + 6.2, ty = boden(tx0), tz = -5.2; g.add(stueck('tisch', tx0, ty, tz), stueck('stuhl', tx0 + 4.9, ty, tz, 1, Math.PI), stueck('stuhl', tx0 - 4.9, ty, tz, 1, 0)); const kette = new v$vendor_three_min_js.Group(); for (const s of [-1, 1]) { const p = K.model('stuetze'); p.scale.set(.13, 3.6, .13); p.position.set(tx0 + s * 5.9, ty + 3.6, tz - 1.6); kette.add(p); } const L1 = []; for (let i = 0; i <= 26; i++) { const k = i / 26; L1.push([tx0 - 5.9 + k * 11.8, ty + 3.5 - 1.0 * Math.sin(k * Math.PI), tz - 1.6]); } kette.add(schnur(L1, .02, () => '#2a2320')); for (let i = 2; i < 26; i += 2) { const q = K.glow(['#ffd27a', '#ff9a6a', '#9fe0c0', '#ffe9b8'][i / 2 % 4], .8, .9); q.position.set(L1[i][0], L1[i][1] - .1, L1[i][2] + .04); kette.add(q); } g.add(kette); dinge.push({ rauch: [tx0, ty + 1.4, tz], dampf: 1 });
@@ -13523,12 +14005,15 @@ async function laden(X) {
   function amTisch() { X.mode = 'szene'; X.endAttempt(); X.hudOn(false); X.hint(''); A.engine(false); spiele([], t => blenden('#0d1233', weich(t / .7)), .75, tafel, 99); }
   // Die Runde setzt sich, während man auf den letzten Brocken zufliegt: ein Gast nach dem anderen, damit kein Bild stockt
   const SITZ = [['selma', -3.55], ['vera', -2.75], ['rosa', -1.95], ['hedi', -1.15], ['bruno', 1.15], ['mila', 1.95], ['pit', 2.75], ['kauz', 3.55], ['gast', -4.9]];
-  function setzen() { const P = Z.runde ||= [], i = P.length; if (i >= SITZ.length) return false; const q = R.world.welt.tisch, [id, x] = SITZ[i], g = id === 'gast', p = stelle(id, q.x + x, q.y, q.z - (g ? 0 : 1.12), g ? 0 : -Math.PI / 2, 'sitzt'); p.immer = true; p.f.russ(.8 + .1 * (i % 3)); P.push(p); return true; }
+  function setzen() { const P = Z.runde ||= [], i = P.length; if (i >= SITZ.length) return false; const q = R.world.welt.tisch, [id, x] = SITZ[i], g = id === 'gast', p = stelle(id, q.x + x, q.y, q.z - (g ? 0 : 1.12), g ? 0 : -Math.PI / 2, 'sitzt'); p.immer = true; p.f.russ(.42 + .08 * (i % 3)); P.push(p); return true; }
   function tafel() {
     while (setzen()); const W = R.world, q = W.welt.tisch, ab = Z.abspann, P = Z.runde, gast = P.at(-1); if (R.kiste.fahrer) R.kiste.fahrer.group.visible = false;
     const du = figurDu(); du.g.position.set(q.x + 4.9, q.y, q.z); du.g.rotation.y = Math.PI; R.kiste.scene.add(du.g); const W2 = Object.fromEntries(P.map(p => [p.id, p])), T_ = [], f = X.track.finish; const tafeln = () => { A.play('tafeln'); A.jubel?.(.9); if (!A.jubel) { A.play('jubel'); A.play('juhu'); } P.forEach((p, i) => { const n = stueck('note', 0, 0, 0, .95), s = blatt(.56, .44, bild(192, 150, (c, w, h) => { c.fillStyle = p.id === 'gast' ? '#1b1f26' : '#c9242b'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 128px BC, sans-serif'; c.fillText(m$kapitel8.NOTEN[p.id], w / 2, h / 2 + 8, w - 16); })); s.position.set(0, .55, .024); n.add(s); const b = p.g.position; n.position.set(b.x + (p.id === 'gast' ? .3 : 0), b.y + 1.4, b.z + .22); R.kiste.scene.add(n); T_.push({ n, y: b.y + 1.42, t: -i * .1 }); p.art = p.id === 'gast' ? 'sitzt' : 'sitzt'; }); };
-    const S = ab ? [[1.4, () => ruf(W2.bruno.g, 1.75, m$kapitel8.AM_TISCH.da, 3.4)], [5.4, () => ruf(W2.mila.g, 1.5, m$kapitel8.AM_TISCH.noten, 2)], [6.9, tafeln], [9, () => ruf(gast.g, 1.75, m$kapitel8.AM_TISCH.vier, 3.2)]] : [[.9, () => ruf(W2.bruno.g, 1.75, m$kapitel8.AM_TISCH.da, 2.6)], [3.2, tafeln]];
-    const nah = R.cam.aspect < 1.2 ? 1.5 : 1; spiele(S, (t, dt) => { blenden('#0d1233', 1 - weich(t / .9)); const k = weich(t / (ab ? 11 : 6)); Z.kam = { k: 1, x: q.x + mix(-1.6, .3, k), y: q.y + 2.3, z: q.z + mix(13.4, 11.5, k) * nah, zx: q.x, zy: q.y + 1.85, zz: q.z }; du.pose(Z.t, T_.length ? weich(T_[0].t / .6) : 0); for (const n of T_) { n.t += dt; const h = feder(n.t / .7); n.n.scale.setScalar(Math.max(.001, .95 * h)); n.n.position.y = n.y + .25 * h; } if (T_.length && Math.random() < dt * 24) R.kiste.emit(q.x + zuf(-5, 5), q.y + 4.4, q.z + zuf(-.8, 1.4), zuf(-.4, .4), -.7, 0, 3.4, .07, ['#f4b400', '#d3222a', '#1f6fd0', '#4fc36a', '#ffffff'][Math.floor(zuf(0, 5))], .12); }, ab ? 13 : 6.4, () => { const F = Z.fertig, erst = Z.erst, seg = ab ? { nr: m$kapitel8.SPRUNG, flips: F?.flips ?? X.tot.flips, luft: F?.luft ?? X.tot.air, extra: erst ? [['Kapitel geschafft', 300]] : [], hut: erst ? 'kessel' : '' } : {}; stillsein(); X.finishLeicht(seg); }, ab ? 3 : 1);
+    const S = ab ? [[1.4, () => ruf(W2.bruno.g, 1.75, m$kapitel8.AM_TISCH.da, 3.4)], [5.4, () => ruf(W2.mila.g, 1.5, m$kapitel8.AM_TISCH.noten, 2)], [6.9, tafeln], [9, () => ruf(gast.g, 2.75, m$kapitel8.AM_TISCH.vier, 3.0)]] : [[.9, () => ruf(W2.bruno.g, 1.75, m$kapitel8.AM_TISCH.da, 2.6)], [3.2, tafeln]];
+    // Kamera: [ab Sekunde, von, bis, Dauer], je Ort und Blickpunkt vom Tisch aus. Erst alle, dann wer spricht, dann die Noten für alle
+    const ALLE = [[-1.2, 1.9, 10.6, 0, 1.55, 0], [.2, 1.8, 9.4, 0, 1.6, 0]], WIRT = [[2.0, 1.55, 3.1, 1.45, 1.4, -1.1], [1.8, 1.5, 2.8, 1.45, 1.4, -1.1]], NOTEN = [[0, 1.8, 9.6, 0, 1.85, 0], [.2, 1.9, 10.6, 0, 2.0, 0]];
+    const BLICKE = ab ? [[0, ...ALLE, 1.6], [1.4, ...WIRT, 4], [5.0, [1.6, 1.5, 2.6, 2.05, 1.32, -1.1], [1.7, 1.45, 2.3, 2.05, 1.32, -1.1], 2], [6.8, ...NOTEN, 5], [9, [-2.9, 1.5, 4.0, -4.3, 1.6, -.2], [-3.1, 1.5, 3.7, -4.3, 1.6, -.2], 3], [11.2, NOTEN[1], [0, 2.4, 12, 0, 2.4, 0], 3]] : [[0, ...ALLE, 1.4], [.9, ...WIRT, 3], [3.1, ...NOTEN, 4]];
+    const nah = R.cam.aspect < 1.2 ? 1.5 : 1; spiele(S, (t, dt) => { blenden('#0d1233', 1 - weich(t / .9)); const [t0, a, b, n] = BLICKE.findLast(e => t >= e[0]), k = weich((t - t0) / n), z = m => mix(a[m], b[m], k); Z.kam = { k: 1, x: q.x + z(0), y: q.y + z(1), z: q.z + z(2) * nah, zx: q.x + z(3), zy: q.y + z(4), zz: q.z + z(5) }; du.pose(Z.t, T_.length ? weich(T_[0].t / .6) : 0); for (const n of T_) { n.t += dt; const h = feder(n.t / .7); n.n.scale.setScalar(Math.max(.001, .95 * h)); n.n.position.y = n.y + .25 * h; } if (T_.length && Math.random() < dt * 24) R.kiste.emit(q.x + zuf(-5, 5), q.y + 4.4, q.z + zuf(-.8, 1.4), zuf(-.4, .4), -.7, 0, 3.4, .07, ['#f4b400', '#d3222a', '#1f6fd0', '#4fc36a', '#ffffff'][Math.floor(zuf(0, 5))], .12); }, ab ? 12.6 : 5.8, () => { const F = Z.fertig, erst = Z.erst, seg = ab ? { nr: m$kapitel8.SPRUNG, flips: F?.flips ?? X.tot.flips, luft: F?.luft ?? X.tot.air, extra: erst ? [['Kapitel geschafft', 300]] : [], hut: erst ? 'kessel' : '' } : {}; stillsein(); X.finishLeicht(seg); }, ab ? 3 : 1);
   }
   // Der Fahrer sitzt mit am Tisch, in seinen eigenen Farben
   function figurDu() {
@@ -13592,12 +14077,12 @@ async function laden(X) {
     const nachher = () => { zu(); setTimeout(() => { delete m$save.save.seen.k8b; U.scene('k8b', () => titelkarte(ende), m$kapitel8.ENTHUELLT); }, 1700); }, ende = () => { m$save.save.seen.k8 = 1; m$save.store(); lauf = null; stillsein(); R.regie = null; Z?.leute.forEach(q => q.f.dispose()); Z = null; fertig(); };
     o.addEventListener('click', e => { e.stopPropagation(); if (e.target.closest('.skip')) { zu(); document.querySelectorAll('#ui .scene').forEach(q => q.remove()); titelkarte(ende); return; } if (phase === 'lauf' && t0 && performance.now() - t0 > 2600) hupt(); });
     setTimeout(() => sp.classList.add('weg'), 2300); setTimeout(() => sp.remove(), 3500);
-    const lauf1 = now => { if (aus) return; raf = requestAnimationFrame(lauf1); if (!t0) t0 = now; const t = (now - t0) / 1000 - 2.6; let y = t < 2.2 ? 0 : (t - 2.2) * 88; if (phase === 'lauf' && t > 9.4) hupt(); if (halt) { G ??= y; const q = (now - halt) / 1000; y = G - 26 * Math.exp(-q * 5) * Math.sin(q * 17); } if (phase === 'zug') { const p = (now - zug) / 2700; Z.schub = falten(p); if (p >= 1) { Z.schub = null; nachher(); } return; } malen(y); c.drawImage(tuch, 0, 0); }; raf = requestAnimationFrame(lauf1);
+    const lauf1 = now => { if (aus) return; raf = requestAnimationFrame(lauf1); if (!t0) t0 = now; const t = (now - t0) / 1000 - 2.6; let y = t < 1.6 ? 0 : (t - 1.6) * 100; if (phase === 'lauf' && t > 7.9) hupt(); if (halt) { G ??= y; const q = (now - halt) / 1000; y = G - 26 * Math.exp(-q * 5) * Math.sin(q * 17); } if (phase === 'zug') { const p = (now - zug) / 2700; Z.schub = falten(p); if (p >= 1) { Z.schub = null; nachher(); } return; } malen(y); c.drawImage(tuch, 0, 0); }; raf = requestAnimationFrame(lauf1);
   }
   // Bühne hinter dem Vorhang: Dorfplatz im Abendlicht, der Kessel mit einer großen Schleife aus Leuten drumherum
   function buehne() {
     X.ti = m$kapitel8.AB; const t = X.track = X.holeStrecke(m$kapitel8.AB); X.sim = null; R.load(t, null); start(m$kapitel8.AB); Z.wegleute = []; Z.leute.forEach(q => { q.g.removeFromParent(); q.f.dispose(); }); Z.leute = []; A.umwelt(0, t); X.mode = 'szene'; if (R.kiste.fahrer) R.kiste.fahrer.group.visible = false;
-    const x = 4.6, y = t.groundAt(x), k = Z.kessel = kesselBauen(); k.g.position.set(x, y, -1.2); k.g.rotation.y = .06; R.kiste.scene.add(k.g); dorfBauen(x, y); const G = [['vera', -4.6, .5, -.35, 'winkt'], ['gast', -3.1, -2.2, -.7, 'steht'], ['bruno', 3.4, .4, Math.PI + .5, 'staunt'], ['selma', 4.6, -1.4, Math.PI + .5, 'zeigt'], ['rosa', 5.8, .5, Math.PI + .35, 'staunt'], ['mila', -6, -.9, -.4, 'filmt']]; for (const [id, dx, z, r, a] of G) stelle(id, x + dx, y, z, r, a).immer = true; Z.hedi = stelle('hedi', x - 9, y, 2.2, 0, 'zeigt'); Z.hedi.immer = true;
+    const x = 4.6, y = t.groundAt(x), k = Z.kessel = kesselBauen(); k.g.position.set(x, y, -1.2); k.g.rotation.y = .06; R.kiste.scene.add(k.g); dorfBauen(x, y); const G = [['vera', -4.6, .5, -.35, 'winkt'], ['gast', 7.1, -1.2, Math.PI + .4, 'steht'], ['bruno', 3.4, .4, Math.PI + .5, 'staunt'], ['selma', 4.6, -1.4, Math.PI + .5, 'zeigt'], ['rosa', 5.8, .5, Math.PI + .35, 'staunt'], ['mila', -6, -.9, -.4, 'filmt']]; for (const [id, dx, z, r, a] of G) stelle(id, x + dx, y, z, r, a).immer = true; Z.hedi = stelle('hedi', x - 9, y, 2.2, 0, 'zeigt'); Z.hedi.immer = true;
     Z.kam = { k: 1, x: x - .4, y: y + 3.0, z: 17.5, zx: x, zy: y + 2.35, zz: 0 }; lauf = null; const alt = Z; Z.vor = () => { if (Z !== alt) return; const p = Z.hedi.g.position; if (typeof Z.schub === 'number') { v3.set(Z.schub / lage.clientWidth * 2 - 1, 0, .5).unproject(R.cam); const c = R.cam.position, f = (2.2 - c.z) / (v3.z - c.z); p.x = c.x + (v3.x - c.x) * f - .75; p.y = y + Math.abs(Math.sin(Z.t * 8)) * .06; } else if (Z.schub === null && p.x > x + 2.3) { p.x -= .05; Z.hedi.g.rotation.y = Math.PI; } };
   }
   function titelkarte(fertig) {
@@ -13624,7 +14109,7 @@ async function laden(X) {
 (() => {
 // Spielablauf: Eingabe, Zeitschritt, Kontrollpunkte, Wertung
 
-
+ 
 
 
  
@@ -13647,7 +14132,7 @@ Object.assign(m$ghosts.GHOSTS, m$schanzen_geister.SCHANZEN_GEISTER); // Vorgabez
 
 
  
-
+   
   
 
 Object.assign(m$ghosts.GHOSTS, m$kapitel8_geister.K8_GEISTER);
@@ -13738,20 +14223,20 @@ function start(i, geist = null, art = '') {
   probe = art === 'probe' && m$fund.fundeAuf(i).find(f => f.probe && !m$fund.hat(m$save.save, f.id))?.probe || ''; hornBis = 0;
   film = null; m$ui.clear(); toastWeg(); ti = i; track = m$tracks.getTrack(i); renn = 0; lupe = wahlLupe = 0; tempo = 1; boni = []; engel = 0; magnet = false; frage = 0; platz = 0; tot = { crystals: new Set(), flips: 0, wheelie: 0, air: 0 }; base = 0; faults = 0; cpFails = 0; skipped = false; rec = []; recN = 0; demo = null;
   regung.neu();
-  R.setLook(look()); skipped = kessel?.ab >= 0; sim = m$physics.createSim(track, opts(kessel?.ab ?? -1)); R.load(track, sim); prev = null; const v = m$ghosts.GHOSTS[i], mit = probe === 'serviert' ? m$gegner.wer(i).slice(0, 2) : geist || art && art !== 'probe' || i >= 100 && !m$bergwege.mitGast(i) || m$kapitel8.ist(i) || !v ? [] : m$gegner.wer(i).slice(0, i >= 30 && i < 60 || i >= 110 ? 1 : m$save.save.set.gegner), md = m$save.save.tracks[i]?.medal || 0; ghost = geist; gBei = geist && m$spur.zeitBei(geist.rec); R.setGhost(geist && { rad: geist.rad, name: geist.eigen ? 'Deine Fahrt' : geist.name });
-  gegner = mit.map((id, nr) => m$gegner.createGegner(track, id, m$gegner.fahrplan((nr ? m$mitfahrer.MITFAHRER[i] : v?.rec) || v.rec), Math.floor(Math.random() * 1e6), nr, probe ? Math.min(1, md) : md === 3 ? 2 : md ? 1 : 0, null, kessel)); prevG = []; if (kampf) gegner = kampf.gegner; R.setGegner(gegner); m$rivalen.anfang(kampf, R, m$beute.laternenBauen); m$gegnerbild.anfang(track, gegner, R); if (!kampf) m$online.vorladen(i);
+  R.setLook(look()); skipped = kessel?.ab >= 0; sim = m$physics.createSim(track, opts(kessel?.ab ?? -1)); R.load(track, sim); prev = null; const v = m$ghosts.GHOSTS[i], mit = probe === 'serviert' ? m$gegner.wer(i).slice(0, 2) : geist || art && art !== 'probe' || i >= 100 && !m$bergwege.mitGast(i) || m$kapitel8.ist(i) || !v ? [] : m$gegner.wer(i).slice(0, i >= 30 && i < 60 || i >= 110 ? 1 : m$save.save.set.gegner), md = m$save.save.tracks[i]?.medal || 0; if (geist) geist = { ...geist, rec: m$zieleinfahrt.passend(geist.rec, track) }; ghost = geist; gBei = geist && m$spur.zeitBei(geist.rec); R.setGhost(geist && { rad: geist.rad, name: geist.eigen ? 'Deine Fahrt' : geist.name });
+  gegner = mit.map((id, nr) => m$gegner.createGegner(track, id, m$gegner.fahrplan(m$zieleinfahrt.passend((nr ? m$mitfahrer.MITFAHRER[i] : v?.rec) || v.rec, track)), Math.floor(Math.random() * 1e6), nr, probe ? Math.min(1, md) : md === 3 ? 2 : md ? 1 : 0, null, kessel)); prevG = []; if (kampf) gegner = kampf.gegner; R.setGegner(gegner); m$rivalen.anfang(kampf, R, m$beute.laternenBauen); m$gegnerbild.anfang(track, gegner, R); if (!kampf) m$online.vorladen(i);
   naechst = [...track.loops.map(l => ({ x: l.x - l.r - 12, bis: l.x - l.r * .4, a: 'loop' })), ...track.dyn.map(d => ({ x: d.t === 'spreng' ? d.trig - 3 : d.t === 'schub' ? d.x - 15 : d.t === 'einsturz' ? d.x1 - 19 : d.t === 'funken' ? d.x - 9 : d.t === 'rope' ? d.x1 - 9 : d.t === 'pendel' ? d.x - d.w / 2 - 9 : d.t === 'lift' ? d.x - d.w / 2 - 11 : (d.trig ?? 0) - 3, a: m$action.artVon(d) })).filter(q => q.a).map(q => ({ bis: q.x + 14, ...q })), ...m$teile_tipps.tippsFuer(track)].sort((a, b) => a.x - b.x);
-  pad.classList.toggle('mit', !!track.tricks); trickPunkte = 0; trickMale = {}; m$trickshow.trickZeigen.weg();
+  m$musik.strecke(i, track, !!kampf, !!kessel); pad.classList.toggle('mit', !!track.tricks); trickPunkte = 0; trickMale = {}; m$trickshow.trickZeigen.weg();
   mode = 'ready'; licht = null; acc = 0; hudOn(true); $('h-crys').hidden = $('h-time').hidden = leicht || !!kampf; m$audio.umwelt(track.region, track); hudInfo(true); boniZeigen(); vorstellen(i); f8Weg(); F8?.start(i, art); zuletzt = i; requestAnimationFrame(() => requestAnimationFrame(() => vorhang('')));
   R.auftritte.los({ frei: !geist && (!art || probe) && !m$kapitel8.ist(i), modus: () => mode, uhr: () => base + sim.time, best: (g => g && m$spur.zeitBei(g.rec))(m$save.getGhost(i)), ton: (n, p) => m$audio.play(n, p), kiste: () => R.kiste }); // wer am Wegrand steht. Im Duell und bei Spaßfahrten niemand
 }
 // Was ist neu auf dieser Strecke? Steht vor dem Start im Bild, höchstens zwei Dinge auf einmal
 function vorstellen(i) {
-  const neu = [...new Set(naechst.map(q => q.a))].filter(a => m$boni.TIPPS[a] && !m$save.save.seen['tipp-' + a]).slice(0, 2), kopf = `<span class="sn">${m$ui.esc(track.name)}</span>${m$ui.pokalStart(i)}${ghost ? `<span class="neu">${ghost.eigen ? 'Gegen deine beste Fahrt' : 'Gegen ' + m$ui.esc(ghost.name)}: ${ghost.punkte !== undefined ? ghost.punkte.toLocaleString('de-DE') + ' Punkte, ' : ''}${m$ui.fmt(ghost.zeit)}</span>` : ''}${probe ? `<span class="neu">Herausforderung „${m$fund.PROBEN[probe].titel}“</span><span>${m$fund.PROBEN[probe].los}</span>` : ''}${fundHier() ? `<span class="fundh">${m$ui.fundBild(fundHier().id)}${m$ui.esc(fundHier().name)} ${fundHier().viele ? 'helfen' : 'hilft'}</span>` : ''}`; $('boni').classList.remove('zeig'); vorstellen.helfer = false; if (kampf) { hint(m$rivalen.vorDemStart(kampf)); return; } if (kessel) { hint(kopf + m$weiter.vorDemStart(kessel)); return; } if (m$kapitel8.EINWEISUNG[i]) { hint(kopf + m$kapitel8.EINWEISUNG[i](m$save.save)); return; } if (leicht) { const r = m$save.save.leicht[i] || 0; hint(kopf + `<span class="neu">Federleicht</span><span>Hier wiegt alles fast nichts. Wie viele Saltos schaffst du${r ? `? Dein Rekord: <b>${r}</b>` : ' bis ins Ziel?'}</span><small>Bei einem Sturz zählen nur die Saltos bis zum letzten Kontrollpunkt. Gas geben, dann geht es los.</small>`); return; } if (i === 0 && !m$ui.doneTrack(0)) { hint(kopf + (m$controller.wort('gas') ? `<b>${m$controller.wort('gas')}</b> ist Gas. Drücken und los.` : 'Rechts unten auf <b>Gas</b> drücken und los.')); return; }
+  const neu = [...new Set(naechst.map(q => q.a))].filter(a => m$boni.TIPPS[a] && !m$save.save.seen['tipp-' + a]).slice(0, 2), kopf = `<span class="sn">${m$ui.esc(track.name)}</span>${m$story.DARUM[i] && !ghost && !probe && !leicht && !m$ui.doneTrack(i) ? `<span class="anlass">${m$story.DARUM[i]}</span>` : ''}${m$ui.pokalStart(i)}${ghost ? `<span class="neu">${ghost.eigen ? 'Gegen deine beste Fahrt' : 'Gegen ' + m$ui.esc(ghost.name)}: ${ghost.punkte !== undefined ? ghost.punkte.toLocaleString('de-DE') + ' Punkte, ' : ''}${m$ui.fmt(ghost.zeit)}</span>` : ''}${probe ? `<span class="neu">Herausforderung „${m$fund.PROBEN[probe].titel}“</span><span>${m$fund.PROBEN[probe].los}</span>` : ''}${fundHier() ? `<span class="fundh">${m$ui.fundBild(fundHier().id)}${m$ui.esc(fundHier().name)} ${fundHier().viele ? 'helfen' : 'hilft'}</span>` : ''}`; $('boni').classList.remove('zeig'); vorstellen.helfer = false; if (kampf) { hint(m$rivalen.vorDemStart(kampf)); return; } if (kessel) { hint(kopf + m$weiter.vorDemStart(kessel)); return; } if (m$kapitel8.EINWEISUNG[i]) { hint(kopf + m$kapitel8.EINWEISUNG[i](m$save.save)); return; } if (leicht) { const r = m$save.save.leicht[i] || 0; hint(kopf + `<span class="neu">Federleicht</span><span>Hier wiegt alles fast nichts. Wie viele Saltos schaffst du${r ? `? Dein Rekord: <b>${r}</b>` : ' bis ins Ziel?'}</span><small>Bei einem Sturz zählen nur die Saltos bis zum letzten Kontrollpunkt. Gas geben, dann geht es los.</small>`); return; } if (i === 0 && !m$ui.doneTrack(0)) { hint(kopf + (m$controller.wort('gas') ? `<b>${m$controller.wort('gas')}</b> ist Gas. Drücken und los.` : 'Rechts unten auf <b>Gas</b> drücken und los.')); return; }
   if (track.tricks && stickNeu()) { // Tricks in Bildern erklären, bis der erste mit dem Stick gelungen ist
     hint(kopf + `<span class="neu">Neu: Tricks im Flug</span><span>${m$controller.wort('trickstick') || '<b>Trickstick</b> schieben: jede Richtung ein Trick'}</span>${m$trickstick.stickHilfe()}<small>Dabei kannst du weiter Saltos drehen. Loslassen, dann hält er sich wieder fest. ${m$save.save.set.assist ? 'Vor der Landung macht er das von selbst.' : 'Das muss vor der Landung sein.'}</small>`); return; }
   if (!m$save.save.seen.helfer && (neu.length < 2 || i > 1)) { vorstellen.helfer = true; $('boni').hidden = false; $('boni').classList.add('zeig'); hint(kopf + '<span class="neu">Neu: deine Power-Ups, links oben</span><span class="h4">' + Object.values(m$boni.BONI).map(b => `<span>${b.bild}<b>${b.name}</b>${b.kurz}</span>`).join('') + `</span><small>Jedes wirkt einmal. Neue gibt es für deine Taler im Shop.<br>Höchstens ${m$boni.MAX_BONI} je Fahrt, sonst ist der Highscore gesperrt. Gas geben, dann geht es los.</small>`); return; }
-  hint(kopf + (gegner[0]?.id === 'gast' && !m$save.save.seen.gast ? '<span class="neu">Der Fremde fährt voraus</span><span>Bleib an seinem roten Licht dran. Überholen lässt er sich nicht, aber sein Licht siehst du immer wieder.</span>' : '') + (!neu.length && !m$save.save.seen.selten && track.crystals.some(c => c.selten) ? '<span class="neu">Seltener Kristall</span><span>Der rosafarbene hängt kniffliger als die anderen. Nimm dir ruhig ein paar Anläufe.</span>' : '') + (neu.length ? '<span class="neu">Neu auf dieser Strecke</span>' + neu.map(a => `<span class="tipp">${m$ui.warnBild(a)}<span><b>${m$boni.TIPPS[a].name}</b>${m$boni.TIPPS[a].text}</span></span>`).join('') + '<small>Gas geben, dann geht es los</small>' : 'Gas geben, dann läuft die Zeit'));
+  hint(kopf + (gegner[0]?.id === 'gast' && !m$save.save.seen.gast ? '<span class="neu">Der Gast fährt voraus</span><span>Bleib an seinem roten Licht dran. Überholen lässt er sich nicht, aber sein Licht siehst du immer wieder.</span>' : '') + (!neu.length && !m$save.save.seen.selten && track.crystals.some(c => c.selten) ? '<span class="neu">Seltener Kristall</span><span>Der rosafarbene hängt kniffliger als die anderen. Nimm dir ruhig ein paar Anläufe.</span>' : '') + (neu.length ? '<span class="neu">Neu auf dieser Strecke</span>' + neu.map(a => `<span class="tipp">${m$ui.warnBild(a)}<span><b>${m$boni.TIPPS[a].name}</b>${m$boni.TIPPS[a].text}</span></span>`).join('') + '<small>Gas geben, dann geht es los</small>' : 'Gas geben, dann läuft die Zeit'));
 }
 // ---------- Power-Ups ----------
 function boniZeigen() { const e = $('boni'); e.innerHTML = Object.entries(m$boni.BONI).map(([k, b]) => `<button data-b="${k}" class="${m$save.save.items[k] ? '' : 'leer'} ${(k === 'engel' && engel) || (k === 'magnet' && magnet) || (k === 'boost' && sim?.boost > 0) || (k === 'lupe' && wahlLupe > 0) ? 'aktiv' : ''}" aria-label="${b.name}, ${m$save.save.items[k] || 0} vorrätig">${b.bild}<i>${m$save.save.items[k] || 0}</i><kbd data-p="${{ boost: 'LB', lupe: 'RB', engel: '▲', magnet: '▼' }[k]}" data-t="${1 + Object.keys(m$boni.BONI).indexOf(k)}"></kbd></button>`).join('') + (fundHier() ? `<span class="fz ${tot?.hupf || sim?.hupf ? 'weg' : ''}" title="${m$ui.esc(fundHier().name)}">${m$ui.fundBild(fundHier().id)}</span>` : '') + `<span class="bz ${boni.length > m$boni.MAX_BONI ? 'raus' : ''}">${boni.length > m$boni.MAX_BONI ? 'Highscore für diese Fahrt gesperrt' : boni.length ? `${boni.length} von ${m$boni.MAX_BONI} Power-Ups benutzt` : ''}</span>`; }
@@ -13840,7 +14325,7 @@ const HUT = ['stroh', 'filz', 'lampe', 'kapitaen', 'sterne']; function i100(i, e
 function ansehen(i, g, ende) {
   if (m$kapitel8.ist(i) && !F8) { f8().then(() => ansehen(i, g, ende), ende); return; }
   { const h = holen(i); if (h) { h.then(() => ansehen(i, g, ende), ende); return; } }
-  ghost = kampf = null; gegner = []; prevG = []; leicht = false; ti = i; track = m$tracks.getTrack(i); tot = null; film = { g, t: 0, ende, schnell: 1, aus: 0, v: 0, gas: .3, stoss: -1, z: null, fund: g.t ? m$fund.fundVon(i + g.t) : null }; const fremd = g.eigen ? m$save.save.look : { paint: 'gelb', suit: 'gruen', helmet: 'weiss', hut: '' };
+  ghost = kampf = null; gegner = []; prevG = []; leicht = false; ti = i; track = m$tracks.getTrack(i); g = { ...g, rec: m$zieleinfahrt.passend(g.rec, track) }; tot = null; film = { g, t: 0, ende, schnell: 1, aus: 0, v: 0, gas: .3, stoss: -1, z: null, fund: g.t ? m$fund.fundVon(i + g.t) : null }; const fremd = g.eigen ? m$save.save.look : { paint: 'gelb', suit: 'gruen', helmet: 'weiss', hut: '' };
   R.setLook({ bike: g.rad, ...fremd, teil: film.fund?.id }); R.setGhost(null); filmSim(-1); R.load(track, sim); R.setGegner([]); m$audio.umwelt(track.region, track); acc = 0; mode = 'film';
 }
 function filmSim(cp) { sim = m$physics.createSim(track, { bike: film.g.rad, assist: 1, cp, liegt: cp >= 0 ? sim?.quer?.lage() : null, ...(film.fund ? { teil: film.fund.wirkung } : {}) }); sim.heil = true; prev = null; film.z = null; }
@@ -13907,7 +14392,7 @@ function untergrund(S) { if (S.loop) return 'holz'; const r = S.rear.getPosition
 // ---------- Schleife ----------
 let fluegel = false, fest = 0, festX = 0, festY = 0, last = 0, slow = 0, fr = 0, autoQ = 'hoch';
 function loop(now) {
-  requestAnimationFrame(loop); let dt = Math.min(1 / 12, (now - last) / 1000 || 0.016); last = now; m$controller.takt(now);
+  requestAnimationFrame(loop); let dt = Math.min(1 / 12, (now - last) / 1000 || 0.016); last = now; m$controller.takt(now); m$musik.takt(now, mode, sim && mode !== 'menu' ? sim.chassis.getPosition().x : 0);
   // Automatische Grafikstufe
   if (m$save.save.set.quality === 'auto' && mode === 'run') { fr++; if (dt > 0.024) slow++; if (fr > 180) { if (slow > 90 && autoQ !== 'niedrig') { autoQ = autoQ === 'hoch' ? 'mittel' : 'niedrig'; R.setQuality(autoQ); } fr = slow = 0; } }
   if (mode === 'garage') { demoT += dt; const s = snap(); R.frame(dt, s, null, { x: s.c.x + (innerWidth > innerHeight ? 1.5 : 0), y: s.c.y - (innerWidth > innerHeight ? 0.6 : 2.9), d: innerWidth > innerHeight ? 6.4 : 8.5 }); return; }
@@ -13947,14 +14432,14 @@ function loop(now) {
 // ---------- Schnittstelle für die Menüs ----------
 const game = {
   toast, limits, fassungBereit, umschalten, start: mitVorhang(start), nochmal: () => start(ti, ghost, kampf ? 'duell:' + kampf.id : leicht ? 'leicht' : probe ? 'probe' : ''), ansehen, filmEnde, filmTempo() { return film ? (film.schnell = film.schnell === 1 ? 2 : 1) : 1; }, letzteFahrt: () => ({ name: m$save.save.fahrer || m$save.save.name, eigen: true, zeit: base, rad: m$save.save.bike, rec: rec.slice(), ...(fundHier() ? { t: m$save.save.look.teil.at(-1) } : {}) }), get leicht() { return leicht; },
-  demo() { zuletzt = -1; hudOn(false); mode = 'menu'; kampf = null; let i = titelstrecke(); if (fehlend(i)) i = 33; if (demo?.nr !== i) { track = m$tracks.getTrack(i); demo = { nr: i, ruhig: m$spur.ruhig(m$mitfahrer.MITFAHRER[i] || m$ghosts.GHOSTS[i].rec) }; demoT = 2; R.setLook(look()); sim = m$physics.createSim(track, { ...opts(-1), teil: undefined }); R.load(track, sim); } ghost = null; R.setGhost(null); gegner = []; m$audio.umwelt(track.region); },
+  demo() { zuletzt = -1; hudOn(false); mode = 'menu'; kampf = null; let i = titelstrecke(); if (fehlend(i)) i = 33; if (demo?.nr !== i) { track = m$tracks.getTrack(i); demo = { nr: i, ruhig: m$spur.ruhig(m$zieleinfahrt.passend(m$mitfahrer.MITFAHRER[i] || m$ghosts.GHOSTS[i].rec, track)) }; demoT = 2; R.setLook(look()); sim = m$physics.createSim(track, { ...opts(-1), teil: undefined }); R.load(track, sim); } ghost = null; R.setGhost(null); gegner = []; m$audio.umwelt(track.region); },
   menu() { hudOn(false); mode = 'menu'; ghost = kampf = null; gegner = []; }, region(r) { m$audio.umwelt(r); },
   garage(b) { hudOn(false); demo = ghost = kampf = null; gegner = []; if (mode !== 'garage') { track = m$tracks.getTrack(0); R.setLook(look(b)); sim = m$physics.createSim(track, {}); R.load(track, sim); R.camS.d = 6; mode = 'garage'; } else R.setLook(look(b)); },
   kapitel8: () => f8(), look: () => look(), get R() { return R; }, buehne(b) { buehne = b; zuletzt = -1; if (b) { hudOn(false); demo = null; mode = 'szene'; } else mode = 'menu'; }, schrittLeer() { sim.step({}); },
-  applySettings() { const s = m$save.save.set; document.documentElement.style.setProperty('--ks', s.size); pad.classList.toggle('swap', s.swap); R.setQuality(s.quality === 'auto' ? autoQ : s.quality); m$audio.setVolumes(s); },
+  applySettings() { const s = m$save.save.set; document.documentElement.style.setProperty('--ks', s.size); pad.classList.toggle('swap', s.swap); R.setQuality(s.quality === 'auto' ? autoQ : s.quality); m$audio.setVolumes(s); m$musik.setLaut(s.musik); },
 };
 for (const b of btns) down[b.dataset.k] = false;
-m$controller.start({ faehrt: () => !pad.hidden || mode === 'done', menue: () => mode !== 'done' && pad.hidden, pause: doPause, zurueck: reset, bonus, toast, ton: () => m$audio.unlock(), stumm: () => m$audio.stumm(), gewechselt: () => { if (mode === 'ready') vorstellen(ti); } });
+m$ausrichtung.los(); m$controller.start({ faehrt: () => !pad.hidden || mode === 'done', menue: () => mode !== 'done' && pad.hidden, pause: doPause, zurueck: reset, bonus, toast, ton: () => m$audio.unlock(), stumm: () => m$audio.stumm(), gewechselt: () => { if (mode === 'ready') vorstellen(ti); } });
 m$ui.init(game); game.applySettings(); window.__G = { get mode() { return mode; }, get sim() { return sim; }, get gegner() { return gegner; }, bonus, inp, game, save: m$save.save, U: m$ui };
 document.fonts?.ready.finally?.(() => {}); R.ready.then(() => Promise.all([m$weiter.bereit(), Promise.race([fehlend(titelstrecke()), new Promise(ok => setTimeout(ok, 9000))])?.catch(() => 0)])).then(() => { m$ui.title(); requestAnimationFrame(loop); }).catch(e => { console.error(e); $('load-t').textContent = 'Die Spieldateien konnten nicht geladen werden. Bitte die Seite neu laden.'; });
 })();
