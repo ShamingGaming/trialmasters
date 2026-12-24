@@ -5,6 +5,18 @@
 <title>Trialmasters</title>
 <meta name="claude:search" content="Trialmasters: Die letzte Seilbahn. Ein Motorrad-Geschicklichkeitsspiel auf Deutsch mit 36 Bergstrecken, Geschichte, Aufträgen, Werkstatt und Medaillen. Man gibt Gas, bremst und verlagert das Gewicht, um in seitlicher 3D-Sicht über Wippen, Schluchten und Gondeln zu fahren. Physikspiel, Trial-Motorrad, Touch-Steuerung für Tablets.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<script>
+// Handys: Die Seite ist fürs iPad gestaltet. Auf Schirmen, deren kurze Seite unter 600 Punkten liegt, bekommt sie mehr Platz und wird gleichmäßig verkleinert,
+// sodass alles so liegt wie auf dem iPad. Tablets und Rechner haben mindestens 600 Punkte: Dort passiert hier nichts. F: So viel kleiner wird alles.
+(function () {
+  var kurz = Math.min(screen.width, screen.height), F = kurz > 0 && kurz < 600 ? Math.min(1.6, Math.max(1, 580 / kurz)) : 1, h = document.documentElement; window.TM_F = F; if (F === 1) return;
+  var rand = function () { var d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)'; h.appendChild(d); var s = getComputedStyle(d), m = Math.max(parseFloat(s.paddingTop), parseFloat(s.paddingRight), parseFloat(s.paddingBottom), parseFloat(s.paddingLeft)); d.remove(); return m || 0; };
+  var vorher = rand(), quer = innerWidth > innerHeight, s = (1 / F).toFixed(4); h.classList.add('handy');
+  document.querySelector('meta[name=viewport]').content = 'width=device-width,initial-scale=' + s + ',minimum-scale=' + s + ',maximum-scale=' + s + ',user-scalable=no,viewport-fit=cover';
+  // Der Rand für Kameraloch und runde Ecken muss mitwachsen. Manche Browser rechnen ihn selbst um, manche nicht
+  addEventListener('load', function () { setTimeout(function () { var n = rand(); if (vorher > 4 && n > 4 && quer === innerWidth > innerHeight && n < vorher * (1 + F) / 2) h.style.setProperty('--rf', F); }, 300); });
+})();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/app-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/app-192.png">
@@ -22,13 +34,14 @@
   <div class="hr"><div id="h-duell" hidden></div><span id="h-platz" hidden></span><span id="h-crys"></span><span id="h-fault"></span></div>
 </div>
 <div id="spruch" hidden></div>
+<div id="gmeld" hidden></div>
 <div id="toast" aria-live="polite"></div>
 <div id="sieg" aria-live="polite" hidden></div>
 <div id="hint"></div>
 <div id="boni" hidden></div>
 <div id="pad" hidden>
   <div class="side l"><button data-k="back" aria-label="Gewicht nach hinten"><svg viewBox="0 0 64 64"><path d="M40 10 16 32l24 22z"/></svg><span>zurück</span></button><button data-k="fwd" aria-label="Gewicht nach vorn"><svg viewBox="0 0 64 64"><path d="m24 10 24 22-24 22z"/></svg><span>vor</span></button></div>
-  <div class="side r"><button data-k="trick" class="trick" aria-label="Trick"><svg viewBox="0 0 64 64"><path d="m32 5 7.600 17.400 18.900 1.800-14.200 12.600 4.100 18.500L32 45.700l-16.400 9.600 4.100-18.500L5.500 24.200l18.900-1.800z"/></svg><span>Trick</span></button><button data-k="brake" aria-label="Bremse"><svg viewBox="0 0 64 64"><path d="M32 9a23 23 0 1 0 0 46 23 23 0 0 0 0-46zm0 9a14 14 0 1 1 0 28 14 14 0 0 1 0-28z"/><path d="M29 24h6v16h-6z"/></svg><span>Bremse</span></button><button data-k="gas" class="gas" aria-label="Gas"><svg viewBox="0 0 64 64"><path d="M36 6 14 36h14l-4 22 26-32H35z"/></svg><span>Gas</span></button></div>
+  <div class="side r"><div class="trick" id="stick" role="img" aria-label="Trickstick: jede Richtung ein Trick"></div><button data-k="brake" aria-label="Bremse"><svg viewBox="0 0 64 64"><path d="M32 9a23 23 0 1 0 0 46 23 23 0 0 0 0-46zm0 9a14 14 0 1 1 0 28 14 14 0 0 1 0-28z"/><path d="M29 24h6v16h-6z"/></svg><span>Bremse</span></button><button data-k="gas" class="gas" aria-label="Gas"><svg viewBox="0 0 64 64"><path d="M36 6 14 36h14l-4 22 26-32H35z"/></svg><span>Gas</span></button></div>
 </div>
 <div id="vorhang" hidden><div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="#10241f" stroke-width="9" stroke-dasharray="7.6 2.2"/><circle cx="32" cy="32" r="20" fill="none" stroke="#f3ead2" stroke-width="3"/><path d="M32 13v38M13 32h38M18.600 18.600l26.800 26.800M45.400 18.600 18.600 45.400" stroke="#f3ead2" stroke-width="1.600"/><circle cx="32" cy="32" r="4.500" fill="#f5b81c"/></svg><b></b></div></div>
 <main id="ui"><div class="load"><h1>Trialmasters</h1><p id="load-t">Motor läuft warm …</p><div class="lb"><i id="load-b"></i></div></div></main>
