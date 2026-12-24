@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '23-aaa8bef3';
+const VERSION = '24-f2a89cb5';
 const DATEIEN = [
   'css/style.css',
   'icons/app-180.png',
