@@ -10262,7 +10262,8 @@ addEventListener('keydown', e => {
   const r = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.code]; if (r) { e.preventDefault(); feld?.blur(); lauf(...r); } else if ((e.code === 'Enter' || e.code === 'Space') && !e.repeat) { e.preventDefault(); ja(); } else if (e.code === 'Escape' && !e.repeat) zurueck(); else if (e.code === 'PageUp') seite(-1); else if (e.code === 'PageDown') seite(1);
 }, true);
 addEventListener('pointerdown', e => setze(e.pointerType === 'mouse' ? 'maus' : 'touch'), true);
-const vollbildGeht = () => !!document.documentElement.requestFullscreen && matchMedia('(hover:hover) and (pointer:fine)').matches;
+// Knopf am PC und auf Android. Vom Startbildschirm geöffnet füllt das Spiel dort schon alles (display_override im Manifest), das iPad kennt den Eintrag nicht und bleibt, wie es ist
+const vollbildGeht = () => !!document.documentElement.requestFullscreen && (matchMedia('(hover:hover) and (pointer:fine)').matches || /Android/.test(navigator.userAgent) && (!!document.fullscreenElement || !matchMedia('(display-mode:fullscreen)').matches));
 function vollbild() { if (!vollbildGeht()) return; if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
 
 // ---------- Controller ----------
