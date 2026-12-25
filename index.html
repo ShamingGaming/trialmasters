@@ -5,18 +5,6 @@
 <title>Trialmasters</title>
 <meta name="claude:search" content="Trialmasters: Die letzte Seilbahn. Ein Motorrad-Geschicklichkeitsspiel auf Deutsch mit 36 Bergstrecken, Geschichte, Aufträgen, Werkstatt und Medaillen. Man gibt Gas, bremst und verlagert das Gewicht, um in seitlicher 3D-Sicht über Wippen, Schluchten und Gondeln zu fahren. Physikspiel, Trial-Motorrad, Touch-Steuerung für Tablets.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<script>
-// Handys: Die Seite ist fürs iPad gestaltet. Auf Schirmen, deren kurze Seite unter 600 Punkten liegt, bekommt sie mehr Platz und wird gleichmäßig verkleinert,
-// sodass alles so liegt wie auf dem iPad. Tablets und Rechner haben mindestens 600 Punkte: Dort passiert hier nichts. F: So viel kleiner wird alles.
-(function () {
-  var kurz = Math.min(screen.width, screen.height), F = kurz > 0 && kurz < 600 ? Math.min(1.6, Math.max(1, 580 / kurz)) : 1, h = document.documentElement; window.TM_F = F; if (F === 1) return;
-  var rand = function () { var d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)'; h.appendChild(d); var s = getComputedStyle(d), m = Math.max(parseFloat(s.paddingTop), parseFloat(s.paddingRight), parseFloat(s.paddingBottom), parseFloat(s.paddingLeft)); d.remove(); return m || 0; };
-  var vorher = rand(), quer = innerWidth > innerHeight, s = (1 / F).toFixed(4); h.classList.add('handy');
-  document.querySelector('meta[name=viewport]').content = 'width=device-width,initial-scale=' + s + ',minimum-scale=' + s + ',maximum-scale=' + s + ',user-scalable=no,viewport-fit=cover';
-  // Der Rand für Kameraloch und runde Ecken muss mitwachsen. Manche Browser rechnen ihn selbst um, manche nicht
-  addEventListener('load', function () { setTimeout(function () { var n = rand(); if (vorher > 4 && n > 4 && quer === innerWidth > innerHeight && n < vorher * (1 + F) / 2) h.style.setProperty('--rf', F); }, 300); });
-})();
-</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/app-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/app-192.png">
@@ -24,6 +12,29 @@
 <meta name="apple-mobile-web-app-title" content="Trialmasters">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="theme-color" content="#17352f">
+<script>
+// Handys: Die Seite ist fürs iPad gestaltet. Auf Schirmen, deren kurze Seite unter 600 Punkten liegt, bekommt sie mehr Platz und wird gleichmäßig verkleinert,
+// sodass alles so liegt wie auf dem iPad. Tablets und Rechner haben mindestens 600 Punkte: Dort passiert hier nichts. F: So viel kleiner wird alles.
+// Android hebt diese Verkleinerung im Vollbild auf, dann würde alles viel zu groß und übereinanderliegen. Dort läuft das Spiel deshalb in einem Rahmen, den wir selbst verkleinern.
+// Diese Seite ist dann nur der Rahmen, plaintext lässt den Rest weg. Die Ränder für Kameraloch und runde Ecken reicht sie hinein.
+(function () {
+  var h = document.documentElement, oben = null; try { if (window.frameElement && window.frameElement.id === 'tm-rahmen') oben = window.parent; } catch (e) {}
+  if (oben) { window.TM_F = oben.TM_F; window.TM_OBEN = oben.document; h.classList.add('handy'); oben.TM_RAND(h); return; }
+  var kurz = Math.min(screen.width, screen.height), F = kurz > 0 && kurz < 600 ? Math.min(1.6, Math.max(1, 580 / kurz)) : 1; window.TM_F = F; if (F === 1) return;
+  if (/Android/.test(navigator.userAgent) && h.requestFullscreen) {
+    window.TM_RAND = function (ziel) { var d = document.createElement('div'), s, k; d.style.cssText = 'position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)'; h.appendChild(d); s = getComputedStyle(d); k = { '--st': s.paddingTop, '--sr': s.paddingRight, '--sb': s.paddingBottom, '--sl': s.paddingLeft }; for (var n in k) ziel.style.setProperty(n, ((parseFloat(k[n]) || 0) * F).toFixed(1) + 'px'); d.remove(); };
+    var neu = function () { [0, 80, 400, 1200].forEach(function (ms) { setTimeout(function () { try { window.TM_RAND(document.getElementById('tm-rahmen').contentDocument.documentElement); } catch (e) {} }, ms); }); };
+    addEventListener('resize', neu); addEventListener('orientationchange', neu); document.addEventListener('fullscreenchange', neu); addEventListener('load', function () { neu(); document.getElementById('tm-rahmen').focus(); });
+    document.write('<style>html,body{margin:0;height:100%;overflow:hidden;background:#17352f}#tm-rahmen{position:fixed;left:0;top:0;border:0;width:' + F * 100 + '%;height:' + F * 100 + '%;transform-origin:0 0;transform:scale(' + 1 / F + ')}</style><iframe id="tm-rahmen" title="Trialmasters" allow="autoplay; fullscreen; gamepad" src="' + (location.search ? location.search.replace(/"/g, '') + '&' : '?') + 'rahmen"></iframe><plaintext style="display:none">');
+    return;
+  }
+  var rand = function () { var d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)'; h.appendChild(d); var s = getComputedStyle(d), m = Math.max(parseFloat(s.paddingTop), parseFloat(s.paddingRight), parseFloat(s.paddingBottom), parseFloat(s.paddingLeft)); d.remove(); return m || 0; };
+  var vorher = rand(), quer = innerWidth > innerHeight, s = (1 / F).toFixed(4); h.classList.add('handy');
+  document.querySelector('meta[name=viewport]').content = 'width=device-width,initial-scale=' + s + ',minimum-scale=' + s + ',maximum-scale=' + s + ',user-scalable=no,viewport-fit=cover';
+  // Der Rand für Kameraloch und runde Ecken muss mitwachsen. Manche Browser rechnen ihn selbst um, manche nicht
+  addEventListener('load', function () { setTimeout(function () { var n = rand(); if (vorher > 4 && n > 4 && quer === innerWidth > innerHeight && n < vorher * (1 + F) / 2) h.style.setProperty('--rf', F); }, 300); });
+})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/gewinn.css">
 </head>
