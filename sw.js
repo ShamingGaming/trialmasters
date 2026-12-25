@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '30-07eb4772';
+const VERSION = '31-c8088531';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -20,6 +20,12 @@ const DATEIEN = [
   'img/berge-5.webp',
   'img/fahrer-banane.glb',
   'img/fahrer-frau.glb',
+  'img/fahrer-hahn.glb',
+  'img/fahrer-hund.glb',
+  'img/fahrer-kaninchen.glb',
+  'img/fahrer-katze.glb',
+  'img/fahrer-krabbe.glb',
+  'img/fahrer-kugelfisch.glb',
   'img/fahrer-shrimp.glb',
   'img/fahrer.glb',
   'img/finale.glb',
@@ -62,6 +68,12 @@ const DATEIEN = [
   'img/portrait-bruno.webp',
   'img/portrait-fahrer-banane.webp',
   'img/portrait-fahrer-frau.webp',
+  'img/portrait-fahrer-hahn.webp',
+  'img/portrait-fahrer-hund.webp',
+  'img/portrait-fahrer-kaninchen.webp',
+  'img/portrait-fahrer-katze.webp',
+  'img/portrait-fahrer-krabbe.webp',
+  'img/portrait-fahrer-kugelfisch.webp',
   'img/portrait-fahrer-mann.webp',
   'img/portrait-fahrer-shrimp.webp',
   'img/portrait-gast.webp',
