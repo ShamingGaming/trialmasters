@@ -1,7 +1,7 @@
 // Trialmasters, alle Module in einer Datei. Erzeugt von werkzeug/buendeln.mjs, bitte nicht von Hand ändern.
 import * as v$vendor_planck_min_js from '../vendor/planck.min.js';
 import * as v$vendor_three_min_js from '../vendor/three.min.js';
-const m$tricks = {}, m$haltung = {}, m$quer = {}, m$gondel = {}, m$zonen = {}, m$grundtakt = {}, m$teile_bau = {}, m$physics = {}, m$stellen = {}, m$schanzen = {}, m$bergwege = {}, m$kapitel8 = {}, m$zieleinfahrt = {}, m$spruenge = {}, m$kristalle = {}, m$tage_liste = {}, m$tage = {}, m$strecken_3 = {}, m$strecken_5 = {}, m$strecken_7 = {}, m$tracks = {}, m$story2 = {}, m$story7 = {}, m$story = {}, m$blickwinkel = {}, m$schatten = {}, m$zielbild = {}, m$teile_woge = {}, m$teile_tipps = {}, m$modellpflege = {}, m$bauten_saege = {}, m$bauten = {}, m$szenenbild = {}, m$motorrad = {}, m$tiere = {}, m$gegend2 = {}, m$landschaft = {}, m$teile_form = {}, m$grasnarbe = {}, m$teile_kleid = {}, m$teile_bild_a = {}, m$teile_bild_b = {}, m$felstor = {}, m$teile_bild_d = {}, m$umgebung = {}, m$action = {}, m$stuecke = {}, m$sichtloch = {}, m$boden = {}, m$weite = {}, m$spur = {}, m$umbau = {}, m$boni = {}, m$save = {}, m$stimmen = {}, m$bogen = {}, m$sonnenton = {}, m$audio = {}, m$einholen = {}, m$titel = {}, m$umschwung = {}, m$mitfahrer = {}, m$ghosts = {}, m$gegner_teile = {}, m$gegner = {}, m$tore = {}, m$zusatz = {}, m$story3 = {}, m$leute = {}, m$hangstoff = {}, m$sonnenbild = {}, m$stimmung = {}, m$querbild = {}, m$buehne = {}, m$nachspiel = {}, m$weiter = {}, m$musik = {}, m$kapitelfest = {}, m$kapitelteile = {}, m$beute = {}, m$fundbild = {}, m$huete = {}, m$fahrerarten = {}, m$fahrer = {}, m$trickshow = {}, m$gleichlauf = {}, m$zuschauer = {}, m$leben_szenen = {}, m$momente_formen = {}, m$momente_szenen = {}, m$momente_still = {}, m$warnung = {}, m$momente = {}, m$tierwelt = {}, m$leben = {}, m$auftritte = {}, m$geisterteile = {}, m$teile_bild_c = {}, m$teile_bild_f = {}, m$teile_bild_s = {}, m$teile_bild = {}, m$reise = {}, m$kesselreise = {}, m$render = {}, m$schanzen_geister = {}, m$zeiten = {}, m$controller = {}, m$warnbild = {}, m$bestenliste_adresse = {}, m$fund = {}, m$online = {}, m$maschine = {}, m$sicherung = {}, m$rivalen2 = {}, m$rivalen = {}, m$gewinnbild = {}, m$radwahl = {}, m$gewinn = {}, m$fundui = {}, m$kartenpass = {}, m$freischalten = {}, m$fahrerwahl = {}, m$pokaltexte = {}, m$pokale = {}, m$pokalui = {}, m$tagespost = {}, m$lohn = {}, m$einfuehrung = {}, m$ui = {}, m$trickstick = {}, m$finger = {}, m$zurufe = {}, m$gegnerbild = {}, m$ausrichtung = {}, m$kapitel8_geister = {}, m$finale = {}, m$main = {};
+const m$tricks = {}, m$haltung = {}, m$quer = {}, m$gondel = {}, m$zonen = {}, m$grundtakt = {}, m$teile_bau = {}, m$physics = {}, m$stellen = {}, m$schanzen = {}, m$bergwege = {}, m$kapitel8 = {}, m$zieleinfahrt = {}, m$spruenge = {}, m$kristalle = {}, m$tage_liste = {}, m$tage = {}, m$strecken_3 = {}, m$strecken_5 = {}, m$strecken_7 = {}, m$tracks = {}, m$story2 = {}, m$story7 = {}, m$story = {}, m$blickwinkel = {}, m$schatten = {}, m$zielbild = {}, m$teile_woge = {}, m$teile_tipps = {}, m$modellpflege = {}, m$bauten_saege = {}, m$bauten = {}, m$szenenbild = {}, m$motorrad = {}, m$tiere = {}, m$gegend2 = {}, m$sparlicht = {}, m$landschaft = {}, m$teile_form = {}, m$grasnarbe = {}, m$teile_kleid = {}, m$teile_bild_a = {}, m$teile_bild_b = {}, m$felstor = {}, m$teile_bild_d = {}, m$umgebung = {}, m$action = {}, m$stuecke = {}, m$sichtloch = {}, m$boden = {}, m$weite = {}, m$spur = {}, m$umbau = {}, m$boni = {}, m$save = {}, m$stimmen = {}, m$bogen = {}, m$sonnenton = {}, m$audio = {}, m$einholen = {}, m$titel = {}, m$umschwung = {}, m$mitfahrer = {}, m$ghosts = {}, m$gegner_teile = {}, m$gegner = {}, m$tore = {}, m$zusatz = {}, m$story3 = {}, m$leute = {}, m$hangstoff = {}, m$sonnenbild = {}, m$stimmung = {}, m$querbild = {}, m$buehne = {}, m$nachspiel = {}, m$weiter = {}, m$musik = {}, m$kapitelfest = {}, m$kapitelteile = {}, m$beute = {}, m$fundbild = {}, m$huete = {}, m$fahrerarten = {}, m$fahrer = {}, m$trickshow = {}, m$gleichlauf = {}, m$zuschauer = {}, m$leben_szenen = {}, m$momente_formen = {}, m$momente_szenen = {}, m$momente_still = {}, m$warnung = {}, m$momente = {}, m$tierwelt = {}, m$leben = {}, m$auftritte = {}, m$geisterteile = {}, m$teile_bild_c = {}, m$teile_bild_f = {}, m$teile_bild_s = {}, m$teile_bild = {}, m$reise = {}, m$kesselreise = {}, m$render = {}, m$schanzen_geister = {}, m$zeiten = {}, m$controller = {}, m$warnbild = {}, m$gewinnbild = {}, m$bestenliste_adresse = {}, m$fund = {}, m$online = {}, m$maschine = {}, m$sicherung = {}, m$rivalen2 = {}, m$rivalen = {}, m$radwahl = {}, m$gewinn = {}, m$fundui = {}, m$kartenpass = {}, m$freischalten = {}, m$fahrerwahl = {}, m$pokaltexte = {}, m$pokale = {}, m$pokalui = {}, m$tagespost = {}, m$lohn = {}, m$einfuehrung = {}, m$ui = {}, m$trickstick = {}, m$finger = {}, m$zurufe = {}, m$gegnerbild = {}, m$ausrichtung = {}, m$kapitel8_geister = {}, m$finale = {}, m$main = {};
 
 // ===== js/tricks.js
 (() => {
@@ -5249,12 +5249,44 @@ function spanten(l, B, M, zb) {
 }
 })();
 
+// ===== js/sparlicht.js
+(() => {
+Object.defineProperties(m$sparlicht, { DREI: { enumerable: true, get: () => DREI } });
+// Weniger Rechnen je Bildpunkt, ohne dass sich am Bild etwas ändert. Auf Tabletts und Handys entscheidet das darüber, ob es flüssig läuft:
+// Bei voller Schärfe sind es über drei Millionen Bildpunkte, und jeder wird 60- bis 120-mal in der Sekunde gerechnet.
+
+
+const C = v$vendor_three_min_js.ShaderChunk, tausch = (n, alt, neu) => { if (!C[n].includes(alt)) { console.warn('sparlicht: ' + n + ' sieht anders aus'); return; } C[n] = C[n].replace(alt, neu); };
+
+// ---------- Lampen ----------
+// Lampen für Explosionen, Feuerwerk und Laternen sind immer in der Szene, auch wenn sie aus sind: Sie erst bei Bedarf dazuzunehmen, hieße alle Werkstoffe neu bauen, und das Bild hinge.
+// Eine Lampe, die aus ist oder hier nicht hinreicht, wird jetzt übersprungen
+tausch('lights_fragment_begin', 'pointLight = pointLights[ i ];\n\t\tgetPointLightInfo( pointLight, geometryPosition, directLight );', 'pointLight = pointLights[ i ];\n\t\tif ( pointLight.color.r + pointLight.color.g + pointLight.color.b > 0.0 ) {\n\t\tgetPointLightInfo( pointLight, geometryPosition, directLight );\n\t\tif ( directLight.visible ) {');
+tausch('lights_fragment_begin', 'spotLight = spotLights[ i ];\n\t\tgetSpotLightInfo( spotLight, geometryPosition, directLight );', 'spotLight = spotLights[ i ];\n\t\tif ( spotLight.color.r + spotLight.color.g + spotLight.color.b > 0.0 ) {\n\t\tgetSpotLightInfo( spotLight, geometryPosition, directLight );\n\t\tif ( directLight.visible ) {');
+{ // die beiden Klammern je Lampe wieder schließen: nach der ersten RE_Direct (Punktlampen) und nach der zweiten (Scheinwerfer)
+  const ruf = 'RE_Direct( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight );'; let k = 0; C.lights_fragment_begin = C.lights_fragment_begin.replaceAll(ruf, m => k++ < 2 ? m + ' } }' : m);
+}
+// ---------- Schatten ----------
+// Wo die Sonne eine Fläche gar nicht trifft, ist es gleich, ob dort Schatten liegt
+tausch('lights_fragment_begin', 'directLight.color *= ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap[ i ]', 'directLight.color *= ( directLight.visible && receiveShadow && dot( geometryNormal, directLight.direction ) > 0.0 ) ? getShadow( directionalShadowMap[ i ]');
+// Der weiche Rand entsteht aus fünf Punkten auf einer gedrehten Scheibe. three.js rechnet dafür zehnmal Sinus und Kosinus, zweimal genügt: Die Punkte stehen fest, gedreht wird das Ganze
+{
+  const P = [0, 1, 2, 3, 4].map(i => { const r = Math.sqrt((i + .5) / 5), a = i * 2.399963229728653; return [Math.cos(a) * r, Math.sin(a) * r].map(v => v.toFixed(7)).join(', '); });
+  tausch('shadowmap_pars_fragment', 'float phi = interleavedGradientNoise( gl_FragCoord.xy ) * PI2;', 'float phi = interleavedGradientNoise( gl_FragCoord.xy ) * PI2; vec2 dreh = vec2( cos( phi ), sin( phi ) ) * radius; mat2 scheibe = mat2( dreh.x, dreh.y, - dreh.y, dreh.x );');
+  P.forEach((p, i) => tausch('shadowmap_pars_fragment', `vogelDiskSample( ${i}, 5, phi ) * radius`, `scheibe * vec2( ${p} )`));
+}
+
+// ---------- Gemalte Bilder von drei Seiten ----------
+// Fels, Laub und Gelände bekommen ihr Bild von oben, von vorn und von der Seite, gemischt nach der Neigung der Fläche. Auf den meisten Flächen zählt davon nur eins: Die anderen werden nicht mehr gelesen
+const DREI = `vec3 dreiBild( sampler2D b, vec2 x, vec2 y, vec2 z, vec3 g ) { vec3 k = vec3( 0. ); if ( g.x > .003 ) k += texture2D( b, x ).rgb * g.x; if ( g.y > .003 ) k += texture2D( b, y ).rgb * g.y; if ( g.z > .003 ) k += texture2D( b, z ).rgb * g.z; return k; }\n`;
+})();
+
 // ===== js/landschaft.js
 (() => {
 Object.defineProperties(m$landschaft, { LAND: { enumerable: true, get: () => LAND }, malRegion: { enumerable: true, get: () => malRegion }, malBilder: { enumerable: true, get: () => malBilder }, malMat: { enumerable: true, get: () => malMat }, verschmelzen: { enumerable: true, get: () => verschmelzen }, vorderkante: { enumerable: true, get: () => vorderkante }, ueberhang: { enumerable: true, get: () => ueberhang }, kulissen: { enumerable: true, get: () => kulissen }, buesche: { enumerable: true, get: () => buesche } });
 // Landschaft: gemalter Stein, Vorderkante aus Platten, überhängender Bewuchs und große Kulissen in der Tiefe.
 // Modelle: werkzeug/landschaft.py und werkzeug/felsen.py, Steinbild: werkzeug/steinbild.py
-
+ 
 
 
 // Je Region: Farbe der Vorderkante, Farbe der Felsen dahinter, Auflage (Gras, Moos, Sonne, Schnee), Pflanzen am Rand und Kulissen
@@ -5279,11 +5311,11 @@ const U = { auflage: { value: new v$vendor_three_min_js.Color('#86ad45') }, dick
 function malRegion(R, stein, laub, holz) { BILD.block.value = stein; BILD.laubwerk.value = laub; BILD.balken.value = holz; U.auflage.value.set(LAND[R].auflage); U.dicke.value = LAND[R].dicke; }
 const MALER = {
   // Stein: Bild von drei Seiten, oben die Auflage der Region
-  block: `vec3 q = sP * .15 + floor(sP.z * .2) * .37; vec3 k = texture2D(stein, q.zy).rgb * g.x + texture2D(stein, q.xz).rgb * g.y + texture2D(stein, q.xy).rgb * g.z;
+  block: `vec3 q = sP * .15 + floor(sP.z * .2) * .37; vec3 k = dreiBild(stein, q.zy, q.xz, q.xy, g);
         float l = dot(diffuseColor.rgb, vec3(.4)); diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72;
         float a = smoothstep(.62 - dicke * .16, .84 - dicke * .16, n.y + (k.g - .72) * 1.1) * dicke; diffuseColor.rgb = mix(diffuseColor.rgb, auflage * (.42 + .72 * k.g) * (.55 + .45 * min(1., l * 2.)), min(1., a));`,
   // Laub: Blätterbild, zwischen den Blättern dunkel
-  laubwerk: `vec3 q = sP * .42; float k = texture2D(stein, q.zy).g * g.x + texture2D(stein, q.xz).g * g.y + texture2D(stein, q.xy).g * g.z; diffuseColor.rgb *= .34 + 1.75 * k * k + .35 * k;`,
+  laubwerk: `vec3 q = sP * .42; float k = dreiBild(stein, q.zy, q.xz, q.xy, g).g; diffuseColor.rgb *= .34 + 1.75 * k * k + .35 * k;`,
   // Holz: Maserung läuft an der längeren Seite der Fläche entlang
   balken: `vec2 q = g.y > .5 ? sP.xz : g.x > g.z ? sP.zy : sP.xy; float k = texture2D(stein, q * vec2(.45, .9)).g; diffuseColor.rgb *= .30 + 1.62 * k * k + .12 * k;`,
   // Rinde: gleiche Maserung, läuft den Stamm hinauf
@@ -5291,7 +5323,7 @@ const MALER = {
   // Bretter und Pfosten: Maserung hängt am Teil selbst und folgt seiner längsten Seite
   holz: `vec2 q = g.y > .5 ? (sC.z > sC.x ? sP.zx : sP.xz) : g.x > g.z ? (sC.z > sC.y ? sP.zy : sP.yz) : (sC.y > sC.x ? sP.yx : sP.xy); float k = texture2D(stein, q * vec2(.42, .85) + sV).g; diffuseColor.rgb *= .30 + 1.62 * k * k + .12 * k;`,
 };
-MALER.brocken = `vec3 q = sP * .34 + sV.xyx; vec3 k = texture2D(stein, q.zy).rgb * g.x + texture2D(stein, q.xz).rgb * g.y + texture2D(stein, q.xy).rgb * g.z; diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72;`; // rollender Fels
+MALER.brocken = `vec3 q = sP * .34 + sV.xyx; vec3 k = dreiBild(stein, q.zy, q.xz, q.xy, g); diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72;`; // rollender Fels
 const malBilder = BILD; // auch für querbild.js
 const EIGEN = { holz: 1, brocken: 1 }; // Oberfläche bewegt sich mit dem Teil
 function malMat(art) {
@@ -5302,8 +5334,8 @@ function malMat(art) {
         w = modelMatrix * instanceMatrix;
       #endif
       ${EIGEN[art] ? 'sC = vec3(length(w[0].xyz), length(w[1].xyz), length(w[2].xyz)); sP = transformed * sC; sN = normalize(objectNormal / sC); sV = fract(vec2(w[0].x + sC.x, sC.y) * 7.3 + floor(sC.zx * 9.) * .13);' : 'sC = vec3(1.); sV = vec2(0.); sP = (w * vec4(transformed, 1.)).xyz; sN = normalize(mat3(w) * objectNormal);'} }`);
-    s.fragmentShader = 'varying vec3 sP; varying vec3 sN; varying vec3 sC; varying vec2 sV; uniform sampler2D stein; uniform vec3 auflage; uniform float dicke;\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
-      { vec3 n = normalize(sN), g = pow(abs(n), vec3(5.)); g /= g.x + g.y + g.z; ${MALER[art]} }`); };
+    s.fragmentShader = 'varying vec3 sP; varying vec3 sN; varying vec3 sC; varying vec2 sV; uniform sampler2D stein; uniform vec3 auflage; uniform float dicke;\n' + m$sparlicht.DREI + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      { vec3 n = normalize(sN), g = abs(n); g *= g * g * g * g; g /= g.x + g.y + g.z; ${MALER[art]} }`); };
   m.customProgramCacheKey = () => 'mal-' + art; m.userData.keep = true; return m;
 }
 
@@ -5376,7 +5408,7 @@ function buesche(track, R, r, H, B, M, ok, sh, x0, x1, noise2) {
 Object.defineProperties(m$teile_form, { werkstoff: { enumerable: true, get: () => werkstoff }, glutstoff: { enumerable: true, get: () => glutstoff }, zuf: { enumerable: true, get: () => zuf }, zahnUmriss: { enumerable: true, get: () => zahnUmriss }, kreis: { enumerable: true, get: () => kreis }, Form: { enumerable: true, get: () => Form } });
 // Baukasten für die Bilder der Bauteile ab Kapitel 3: Formen mit gebrochenen Kanten, runde Teile, Zahnräder, Seile, Flächen. Alles, was zusammengehört, landet in einem einzigen Netz.
 // Ein Werkstoff für alles: Was es ist (Holz, Eisen, Lack, Stein …), steht im vierten Farbwert. So kostet jedes Teil nur einen Zeichenaufruf, und die Maserung bewegt sich mit.
-
+ 
 
 const ART = { eis: 0, eisen: 1, lack: 2, stein: 3, blank: 4, holz_z: 5, holz_y: 6, holz_x: 7, farbe: 8 }, SCHRITT = 31;
 let werk = null, glut = null; const halt = o => { o.userData.keep = true; return o; };
@@ -5385,13 +5417,13 @@ function werkstoff() {
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, { holzB: m$landschaft.malBilder.balken, steinB: m$landschaft.malBilder.block });
     s.vertexShader = 'varying vec3 tP; varying vec3 tN;\n' + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n tP = transformed; tN = objectNormal;');
-    s.fragmentShader = 'varying vec3 tP; varying vec3 tN; uniform sampler2D holzB; uniform sampler2D steinB; float tR, tM, tE;\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
-      { float a = floor(vColor.a * 255. / ${SCHRITT}. + .5); vec3 g = pow(abs(normalize(tN)), vec3(5.)); g /= g.x + g.y + g.z; tR = .88; tM = tE = 0.;
+    s.fragmentShader = 'varying vec3 tP; varying vec3 tN; uniform sampler2D holzB; uniform sampler2D steinB; float tR, tM, tE;\n' + m$sparlicht.DREI + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      { float a = floor(vColor.a * 255. / ${SCHRITT}. + .5); vec3 g = abs(normalize(tN)); g *= g * g * g * g; g /= g.x + g.y + g.z; tR = .88; tM = tE = 0.;
         if (a > 4.5 && a < 7.5) { vec2 q = a > 6.5 ? (g.x > .6 ? tP.zy : g.y > g.z ? tP.xz : tP.xy) : a > 5.5 ? (g.y > .6 ? tP.xz : g.x > g.z ? tP.yz : tP.yx) : (g.z > .6 ? tP.xy : g.x > g.y ? tP.zy : tP.zx);
           float k = texture2D(holzB, q * vec2(.42, .85) + floor(dot(tP, vec3(a < 5.5 ? 3.1 : 0., 0., a > 6.5 ? 3.1 : 0.))) * .37).g; diffuseColor.rgb *= .34 + 1.55 * k * k + .12 * k; }
-        else if (a < .5) { vec3 q = tP * .23 + .31; float k = texture2D(steinB, q.zy).g * g.x + texture2D(steinB, q.xz).g * g.y + texture2D(steinB, q.xy).g * g.z; // Eis: helle Risse, scheint von innen
+        else if (a < .5) { vec3 q = tP * .23 + .31; float k = dreiBild(steinB, q.zy, q.xz, q.xy, g).g; // Eis: helle Risse, scheint von innen
           diffuseColor.rgb = mix(diffuseColor.rgb * (.62 + .5 * k), vec3(.93, .98, 1.), smoothstep(.42, .16, k) * .75 + .18 * g.y); tR = .2 + .3 * g.y; tE = .13; }
-        else { vec3 q = tP * (a > 2.5 && a < 3.5 ? .34 : .55); vec3 k = texture2D(steinB, q.zy).rgb * g.x + texture2D(steinB, q.xz).rgb * g.y + texture2D(steinB, q.xy).rgb * g.z;
+        else { vec3 q = tP * (a > 2.5 && a < 3.5 ? .34 : .55); vec3 k = dreiBild(steinB, q.zy, q.xz, q.xy, g);
           if (a < 1.5) { diffuseColor.rgb *= .55 + .8 * k.g; tR = .72 - .25 * k.g; tM = .55; } else if (a < 2.5) { diffuseColor.rgb *= .86 + .22 * k.g; tR = .42; }
           else if (a < 3.5) diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72; else if (a < 4.5) { diffuseColor.rgb *= .75 + .4 * k.g; tR = .42 - .16 * k.g; tM = .85; } else diffuseColor.rgb *= .84 + .26 * k.g; } }`)
       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor = tR;').replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\n metalnessFactor = tM;').replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += diffuseColor.rgb * tE;');
@@ -6953,7 +6985,7 @@ let menge, haende; // bauen aus dem, was im Vorrat liegt, die Leute im Hintergru
   menge = (Q, ziel) => { const w = wurf(), N = SR * 3.2, L1 = new Float32Array(N), R1 = new Float32Array(N); for (let i = 0; i < 64; i++) AUFTRAG.push(function* () {
     const spaet = i > 44, k = spaet && w() < .55 ? 'lach' : Q[w() * Q.length | 0], x = LAGER[k][w() * LAGER[k].length | 0][0], r = misch(.88, 1.2, w()), a = (spaet ? .7 + w() * 1.1 : w() ** .8 * .5) * SR | 0, g = misch(.1, .24, w()) * (spaet ? .7 : 1), o = w(), gl = g * Math.cos(o * 1.57), gr = g * Math.sin(o * 1.57), d = misch(.3, .75, w()), h = 500 + w() * 1300 | 0, m = Math.min(N - a - h, (x.length - 2) / r | 0); let s1 = 0; yield;
     for (let z = 0; z < m; z++) { const p = z * r, e = p | 0; s1 += (x[e] + (x[e + 1] - x[e]) * (p - e) - s1) * d; L1[a + z] += s1 * gl; R1[a + z] += s1 * gr; L1[a + h + z] += s1 * gr * .3; R1[a + h + z] += s1 * gl * .3; if (z % 1024 === 0) yield; }
-    if (i === 63) { let p = 1e-9; for (const q of [L1, R1]) for (const v of q) { const c = Math.abs(v); if (c > p) p = c; } yield; for (const q of [L1, R1]) { for (let z = 0; z < N; z++) q[z] = Math.tanh(q[z] / p * 2.2) * .8; yield; } (ziel ? ziel.push([L1, R1]) : legen('schwall', L1, R1)); } }); };
+    if (i === 63) { let p = 1e-9; for (const q of [L1, R1]) for (let z = 0; z < N; z++) { const c = Math.abs(q[z]); if (c > p) p = c; if (z % 16384 === 16383) yield; } yield; for (const q of [L1, R1]) for (let z = 0; z < N; z++) { q[z] = Math.tanh(q[z] / p * 2.2) * .8; if (z % 4096 === 4095) yield; } (ziel ? ziel.push([L1, R1]) : legen('schwall', L1, R1)); } }); };
   for (let b = 0; b < 3; b++) menge(['ja', 'juhu', 'jaja', 'wuhu', 'juhu', 'jippi', 'ja', 'lachruf', 'heyhey', 'juchzer']);
   // Eine Gruppe aus einzelnen echten Händen: zehn Leute, jeder mit eigenem Tempo, Klang und Platz, dreieinhalb Sekunden lang
   haende = ziel => { const w = wurf(), N = SR * 3.4, l = new Float32Array(N), q = new Float32Array(N); for (let p = 0; p < 10; p++) AUFTRAG.push(function* () {
@@ -7093,24 +7125,24 @@ const effekte = ({ ton, rausch, zw }) => ({
 
 // ===== js/audio.js
 (() => {
-Object.defineProperties(m$audio, { sausen: { enumerable: true, get: () => sausen }, raum: { enumerable: true, get: () => raum }, unlock: { enumerable: true, get: () => unlock }, setVolumes: { enumerable: true, get: () => setVolumes }, stille: { enumerable: true, get: () => stille }, kanal: { enumerable: true, get: () => kanal }, stumm: { enumerable: true, get: () => stumm }, suspend: { enumerable: true, get: () => suspend }, engine: { enumerable: true, get: () => engine }, fahrt: { enumerable: true, get: () => fahrt }, grollen: { enumerable: true, get: () => grollen }, summen: { enumerable: true, get: () => summen }, surren: { enumerable: true, get: () => surren }, umwelt: { enumerable: true, get: () => umwelt }, play: { enumerable: true, get: () => play }, probe: { enumerable: true, get: () => probe }, KLAENGE: { enumerable: true, get: () => KLAENGE }, bereit: { enumerable: true, get: () => bereit }, dazu: { enumerable: true, get: () => dazu }, stimme: { enumerable: true, get: () => stimme }, stimmlage: { enumerable: true, get: () => stimmlage }, jubel: { enumerable: true, get: () => jubel } });
+Object.defineProperties(m$audio, { sausen: { enumerable: true, get: () => sausen }, raum: { enumerable: true, get: () => raum }, unlock: { enumerable: true, get: () => unlock }, setVolumes: { enumerable: true, get: () => setVolumes }, stille: { enumerable: true, get: () => stille }, kanal: { enumerable: true, get: () => kanal }, stumm: { enumerable: true, get: () => stumm }, suspend: { enumerable: true, get: () => suspend }, engine: { enumerable: true, get: () => engine }, fahrt: { enumerable: true, get: () => fahrt }, grollen: { enumerable: true, get: () => grollen }, summen: { enumerable: true, get: () => summen }, surren: { enumerable: true, get: () => surren }, umwelt: { enumerable: true, get: () => umwelt }, play: { enumerable: true, get: () => play }, vorratStand: { enumerable: true, get: () => vorratStand }, probe: { enumerable: true, get: () => probe }, KLAENGE: { enumerable: true, get: () => KLAENGE }, bereit: { enumerable: true, get: () => bereit }, dazu: { enumerable: true, get: () => dazu }, stimme: { enumerable: true, get: () => stimme }, stimmlage: { enumerable: true, get: () => stimmlage }, jubel: { enumerable: true, get: () => jubel }, jubelStueck: { enumerable: true, get: () => jubelStueck }, jubelBereit: { enumerable: true, get: () => jubelBereit }, vorbereiten: { enumerable: true, get: () => vorbereiten } });
 // Alle Klänge entstehen im Gerät: Motor, Umgebung, Untergrund, Effekte live, Stimmen und Jubel vorab gerechnet (stimmen.js). Die Musik steht in musik.js.
   
 // Grundverhältnis der drei Gruppen: Umgebung, Geräusche beim Fahren und Ereignisse, Motor (gemessen mit probe 'mix')
 const UMW = 1.15, FX = .95, MOT = 1.85, ROLL = .27, FAHRTWIND = .15, STIM = 1.7, JUB = 1, LOHN = 2;
-let ac = null, K = null, timer = 0, region = 0, strecke = null, aktiv = false, vols = { umwelt: 1, motor: .7, stimme: true }, N = null;
+let jubelV = 1; let ac = null, K = null, timer = 0, region = 0, strecke = null, aktiv = false, vols = { umwelt: 1, motor: .7, stimme: true }, N = null;
 const R = Math.random, zw = (a, b) => a + R() * (b - a), klemm = (v, a, b) => v < a ? a : v > b ? b : v;
 
 // ---------- Grundgerüst ----------
 function rauschen(c, sek, art) { const n = Math.floor(c.sampleRate * sek), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0); let l = 0, b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < n; i++) { const w = R() * 2 - 1; if (art === 'braun') { l = (l + .02 * w) / 1.02; d[i] = l * 3.4; } else if (art === 'rosa') { b0 = .99765 * b0 + w * .099046; b1 = .963 * b1 + w * .2965164; b2 = .57 * b2 + w * 1.0526913; d[i] = (b0 + b1 + b2 + w * .1848) * .16; } else d[i] = w; } const f = Math.floor(c.sampleRate * .05); for (let i = 0; i < f; i++) { const k = i / f; d[i] = d[i] * k + d[n - f + i] * (1 - k); } return b; }
-function kette(c) { // Regler, Hall und Verdichter für einen Tonausgang
-  const k = { c }, G = v => { const g = c.createGain(); g.gain.value = v; return g; }; k.aus = c.createDynamicsCompressor(); k.aus.threshold.value = -13; k.aus.ratio.value = 5; k.aus.attack.value = .004; k.aus.release.value = .22; const end = c.createWaveShaper(), F = new Float32Array(1025); for (let i = 0; i < 1025; i++) { const x = i / 512 - 1, a = Math.abs(x); F[i] = Math.sign(x) * (a < .6 ? a : .6 + .36 * Math.tanh((a - .6) / .36)); } end.curve = F; k.aus.connect(end).connect(c.destination); k.end = end; // weiche Grenze: nie lauter als 0,96
+function kette(c, roh) { // Regler, Hall und Verdichter für einen Tonausgang. roh: ohne die weiche Grenze am Ende, für Vorgemischtes, das später noch durch sie hindurchgeht
+  const k = { c }, G = v => { const g = c.createGain(); g.gain.value = v; return g; }; k.aus = c.createDynamicsCompressor(); k.aus.threshold.value = -13; k.aus.ratio.value = 5; k.aus.attack.value = .004; k.aus.release.value = .22; const end = c.createWaveShaper(), F = new Float32Array(1025); for (let i = 0; i < 1025; i++) { const x = i / 512 - 1, a = Math.abs(x); F[i] = Math.sign(x) * (a < .6 ? a : .6 + .36 * Math.tanh((a - .6) / .36)); } if (!roh) end.curve = F; k.aus.connect(end).connect(c.destination); k.end = end; // weiche Grenze: nie lauter als 0,96
   // leise und roll: Umgebung und Fahrgeräusche treten im Ziel zurück
   k.umw = G(0); k.fx = G(0); k.mot = G(0); k.duck = G(1); k.mot.connect(k.duck); k.leise = G(1); k.roll = G(1); k.umw.connect(k.leise); k.roll.connect(k.fx); for (const g of [k.leise, k.fx, k.duck]) g.connect(k.aus); k.hall = c.createConvolver(); k.hall.normalize = true; k.hallein = G(1); k.hallaus = G(.5); k.hallein.connect(k.hall).connect(k.hallaus).connect(k.fx); const mh = G(.09); k.motH = mh; k.duck.connect(mh).connect(k.hall);
   // Stimme und Jubel gehen am Verdichter der Fahrgeräusche vorbei, sonst drückt der Motor sie weg. Der Jubel: Tiefen weg, Mitten betont (kleine Lautsprecher), ein träger, sanfter Verdichter, der nicht pumpt, und eine runde Grenze für die Spitzen
   k.stim = G(0); const nah = c.createBiquadFilter(); nah.type = 'highshelf'; nah.frequency.value = 1700; nah.gain.value = 4; k.stim.connect(nah).connect(end); k.jub = G(0); const B = (art, f, q, g) => { const b = c.createBiquadFilter(); b.type = art; b.frequency.value = f; b.Q.value = q; b.gain.value = g; return b; }, v = c.createDynamicsCompressor(), rund = c.createWaveShaper(), W = new Float32Array(2049); v.threshold.value = -16; v.ratio.value = 1.6; v.knee.value = 16; v.attack.value = .04; v.release.value = .6; for (let i = 0; i < 2049; i++) W[i] = .86 * Math.tanh((i / 1024 - 1) * 2.4); rund.curve = W; k.jubN = G(1); k.jub.connect(B('highpass', 170, .7, 0)).connect(B('peaking', 2300, .5, 4.5)).connect(v).connect(k.jubN).connect(rund).connect(k.jubD = G(1)).connect(end);
   // Belohnungen: eigener Weg am Verdichter vorbei. Musik (neben) und Jubel (jubD) machen so lange Platz, siehe platz()
-  k.lohn = G(0); k.lohn.connect(end); k.neben = G(1); k.neben.connect(end); return k;
+  k.lohn = G(0); k.lohn.connect(end); k.neben = G(1); k.neben.connect(end); k.jubF = G(1); k.jubF.connect(k.jubD); return k; // jubF: der fertig gemischte Jubel
 }
 // Wind, Wasserfall, Aufwind, Rinne: k = Stärke 0 bis 1, f = Tonhöhe des Rauschens
 function sausen(k, f = 500) { if (!K) return; const c = K.c, t = c.currentTime; if (!boden.saus) { if (!k) return; const s = c.createBufferSource(), l = c.createBiquadFilter(), g = c.createGain(); s.buffer = N.rosa; s.loop = true; l.type = 'bandpass'; l.Q.value = .6; l.frequency.value = f; g.gain.value = 0; s.connect(l).connect(g).connect(K.fx); s.start(); boden.saus = { s, g, f: l }; } boden.saus.g.gain.setTargetAtTime(k * .38 * (1 + .18 * Math.sin(t * 1.7)), t, .18); boden.saus.f.frequency.setTargetAtTime(f * (1 + .12 * Math.sin(t * .9)), t, .2); }
@@ -7125,11 +7157,11 @@ function hallraum(r) { // Echo je Region: offene Wiese, Wald, Felswände, See, G
   for (let ch = 0; ch < 2; ch++) { const d = b.getChannelData(ch); let l = 0; for (let i = 0; i < n; i++) { const t = i / n; let e = Math.pow(1 - t, 3.2) * .35 * dichte; for (const q of echos) { const x = t * len - q - ch * .013; if (x > 0 && x < .22) e += Math.exp(-x * 26) * (1 - q / len) * .9; } l += ((R() * 2 - 1) * e - l) * (1 - dumpf * .8); d[i] = l; } } K.hall.buffer = b; K.hallaus.gain.value = laut;
 }
 function unlock() {
-  if (!ac) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return; try { ac = new C({ latencyHint: 'interactive' }); } catch { ac = new C(); } start(ac); }
+  if (!ac) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return; try { ac = new C({ latencyHint: 'interactive' }); } catch { ac = new C(); } start(ac); ac.addEventListener?.('statechange', () => { if (ac.state === 'running') vorbereiten(1500); }); }
   if (ac.state !== 'running') ac.resume().catch(() => {}); if (aktiv && !timer) laufen();
 }
 function start(c) { K = kette(c); N = { weiss: rauschen(c, 2, 'weiss'), rosa: rauschen(c, 3, 'rosa'), braun: rauschen(c, 3, 'braun') }; setVolumes(vols); hallraum(region); boden = {}; bett = null; mot = null; MB = {}; ['gras', 'holz', 'kies', 'laub', 'schnee', 'eis'].forEach((a, i) => setTimeout(() => { if (K) bodenVon(a); }, 500 + i * 220)); }
-function setVolumes(v) { vols = { ...vols, ...v }; if (K) { const t = K.c.currentTime; K.umw.gain.setTargetAtTime(vols.umwelt * UMW, t, .05); K.fx.gain.setTargetAtTime(vols.umwelt * FX, t, .05); K.mot.gain.setTargetAtTime(vols.motor * MOT, t, .05); K.stim.gain.setTargetAtTime(vols.umwelt * STIM, t, .05); K.jub.gain.setTargetAtTime(vols.umwelt * JUB, t, .05); K.lohn.gain.setTargetAtTime(vols.umwelt * LOHN, t, .05); } }
+function setVolumes(v) { vols = { ...vols, ...v }; if (K) { const t = K.c.currentTime; K.umw.gain.setTargetAtTime(vols.umwelt * UMW, t, .05); K.fx.gain.setTargetAtTime(vols.umwelt * FX, t, .05); K.mot.gain.setTargetAtTime(vols.motor * MOT, t, .05); K.stim.gain.setTargetAtTime(vols.umwelt * STIM, t, .05); K.jub.gain.setTargetAtTime(vols.umwelt * JUB, t, .05); K.jubF.gain.setTargetAtTime(vols.umwelt / jubelV, t, .05); K.lohn.gain.setTargetAtTime(vols.umwelt * LOHN, t, .05); } }
 // Umgebungsgeräusche verstummen lassen
 function stille(an) { if (K) K.umw.gain.setTargetAtTime(an ? 0 : vols.umwelt * UMW, K.c.currentTime, an ? .12 : .6); }
 const kanal = () => K && { c: K.c, ein: K.neben }; // Anschluss für die Musik, am Verdichter der Fahrgeräusche vorbei, sonst pumpt sie mit dem Motor
@@ -7138,8 +7170,9 @@ function suspend(on) { if (ac) (on ? ac.suspend() : ac.resume()).catch(() => {})
 
 // Bausteine: Ton, Rauschen, Schwinger. o: Ziel, p: links/rechts, h: Anteil Hall
 function ziel(v, p = 0, h = 0, bus) { const c = K.c, g = c.createGain(); g.gain.value = v; let e = g; if (p && c.createStereoPanner) { const q = c.createStereoPanner(); q.pan.value = klemm(p, -1, 1); g.connect(q); e = q; } e.connect(bus || K.fx); if (h) { const s = c.createGain(); s.gain.value = h; e.connect(s).connect(K.hallein); } return g; }
-function ton(t, f, d, v, o, { art = 'sine', bis = 0, an = .004, aus = 1, vib = 0, vibf = 6 } = {}) { const c = K.c, s = c.createOscillator(), g = c.createGain(); s.type = art; s.frequency.setValueAtTime(f, t); if (bis) s.frequency.exponentialRampToValueAtTime(Math.max(12, bis), t + d * aus); if (vib) { const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = vibf; lg.gain.value = vib; l.connect(lg).connect(s.frequency); l.start(t); l.stop(t + d); } g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + an); g.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(g).connect(o); s.start(t); s.stop(t + d + .02); }
-function rausch(t, d, f, v, o, { art = 'bandpass', q = .8, bis = 0, an = .002, buf = 'weiss', rate = 1 } = {}) { const c = K.c, s = c.createBufferSource(), l = c.createBiquadFilter(), g = c.createGain(); s.buffer = N[buf]; s.loop = true; s.playbackRate.value = rate; l.type = art; l.frequency.setValueAtTime(f, t); if (bis) l.frequency.exponentialRampToValueAtTime(bis, t + d); l.Q.value = q; g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + an); g.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(l).connect(g).connect(o); s.start(t, R() * 1.5); s.stop(t + d + .03); }
+let sammel = null; // Liste: Einzelklänge werden nur vorgemerkt und später in kleinen Stücken gebaut, siehe „Aufwendige Geräusche liegen fertig bereit“
+function ton(t, f, d, v, o, { art = 'sine', bis = 0, an = .004, aus = 1, vib = 0, vibf = 6 } = {}) { if (sammel) return void sammel.push([ton, arguments]); const c = K.c, s = c.createOscillator(), g = c.createGain(); s.type = art; s.frequency.setValueAtTime(f, t); if (bis) s.frequency.exponentialRampToValueAtTime(Math.max(12, bis), t + d * aus); if (vib) { const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = vibf; lg.gain.value = vib; l.connect(lg).connect(s.frequency); l.start(t); l.stop(t + d); } g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + an); g.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(g).connect(o); s.start(t); s.stop(t + d + .02); }
+function rausch(t, d, f, v, o, { art = 'bandpass', q = .8, bis = 0, an = .002, buf = 'weiss', rate = 1 } = {}) { if (sammel) return void sammel.push([rausch, arguments]); const c = K.c, s = c.createBufferSource(), l = c.createBiquadFilter(), g = c.createGain(); s.buffer = N[buf]; s.loop = true; s.playbackRate.value = rate; l.type = art; l.frequency.setValueAtTime(f, t); if (bis) l.frequency.exponentialRampToValueAtTime(bis, t + d); l.Q.value = q; g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + an); g.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(l).connect(g).connect(o); s.start(t, R() * 1.5); s.stop(t + d + .03); }
 const stab = (t, f, teile, d, v, o) => teile.forEach(([k, a, e]) => ton(t, f * k, d * e, v * a, o)); // angeschlagenes Metall, Holz, Glas
 const GLOCKE = [[1, .5, 1], [1.52, .7, .8], [2.44, .55, .55], [3.6, .3, .4], [5.1, .2, .25]], HOLZ = [[1, 1, 1], [2.57, .45, .5], [4.9, .2, .3]], GLAS = [[1, .7, 1], [2.32, .4, .7], [4.25, .22, .45], [6.6, .1, .3]], KIRCHE = [[.5, .5, 1.3], [1, .6, 1], [1.19, .45, .8], [1.5, .3, .7], [2, .5, .6], [2.66, .2, .4], [4.1, .12, .25]];
 
@@ -7269,7 +7302,7 @@ function takt() {
   if (!aktiv) return; for (const [n, a, e, v, h] of W.L) { const k = region + n; if (uhr[k] === undefined) uhr[k] = t + zw(.4, e * .7); if (t > uhr[k]) { uhr[k] = t + zw(a, e); LAUT[n](t + .02, ziel(v * zw(.6, 1.1), zw(-.85, .85), h, K.umw)); } }
 }
 function laufen() { timer = setInterval(takt, 90); }
-function umwelt(r, tr = null) { if (r > 5) r = tr?.land ?? [3, 2, 1, 0, 0, 0][r - 6] ?? 5; if (r !== region) { region = r; if (K) hallraum(r); for (const k in uhr) delete uhr[k]; } strecke = tr; jubelAus(tr ? .12 : .9); if (!tr) fahrt.x = undefined; aktiv = true; if (K && !timer) laufen(); if (!tr) { fahrt(0, null, 0, undefined); grollen(0); } }
+function umwelt(r, tr = null) { if (r > 5) r = tr?.land ?? [3, 2, 1, 0, 0, 0][r - 6] ?? 5; if (r !== region) { region = r; if (K) hallraum(r); for (const k in uhr) delete uhr[k]; } strecke = tr; jubelAus(tr ? .12 : .9); vorbereiten(tr ? 300 : 900); if (!tr) fahrt.x = undefined; aktiv = true; if (K && !timer) laufen(); if (!tr) { fahrt(0, null, 0, undefined); grollen(0); } }
 
 // ---------- Einzelne Ereignisse ----------
 const krach = (t, o, n, f0, f1, v, d = .5) => { for (let i = 0; i < n; i++) rausch(t + R() ** 1.6 * d, zw(.015, .06), zw(f0, f1), v * zw(.3, 1), o, { q: zw(1, 5) }); };
@@ -7392,7 +7425,37 @@ Object.assign(STARK, { sausen: 1.0, vorbei: 1.35, klatsch: 1.2, dong: .9, summ: 
 // Was in langen Reihen kommt, erklingt höchstens alle so viel Sekunden, sonst klingelt es wie ein Spielautomat
 const PAUSEN = { lampe: 3.5, tropfen: 3, klack: 1.2, 'teil-schwimmstegsinkt': .7, 'teil-kiesel': .8, 'gefahr-1': 5, 'gefahr-2': 5, 'gefahr-3': 5 }, letzt = {};
 const LOHNT = {}; // Belohnungsklänge (gewinn.js): Name → Länge in Sekunden
-function play(n, p = {}) { if (!K || K.c.state !== 'running' || !SP[n]) return; if (p.v !== undefined && p.v < .03) return; const t = K.c.currentTime; if (PAUSEN[n]) { if (t - (letzt[n] ?? -99) < PAUSEN[n]) return; letzt[n] = t; } SP[n](t + .006, ziel(STARK[n] || .7, p.x ? klemm(p.x / 14, -.8, .8) : 0, HALLT[n] || 0, LOHNT[n] && K.lohn), p); if (LOHNT[n]) platz(LOHNT[n]); }
+function play(n, p = {}) { if (!K || K.c.state !== 'running' || !SP[n]) return; if (p.v !== undefined && p.v < .03) return; const t = K.c.currentTime; if (PAUSEN[n]) { if (t - (letzt[n] ?? -99) < PAUSEN[n]) return; letzt[n] = t; } if (ausVorrat(n, p, t)) return; SP[n](t + .006, ziel(STARK[n] || .7, p.x ? klemm(p.x / 14, -.8, .8) : 0, HALLT[n] || 0, LOHNT[n] && K.lohn), p); if (LOHNT[n]) platz(LOHNT[n]); }
+// ---------- Aufwendige Geräusche liegen fertig bereit ----------
+// Eine kippende Wand oder eine Explosion besteht aus fünfzig bis hundertfünfzig Einzelklängen. Sie alle in dem Augenblick zu bauen, in dem es passiert, kostet mitten in der Fahrt spürbar Zeit.
+// Deshalb werden sie vor dem Start in zwei Fassungen gerechnet und unterwegs nur noch abgespielt. Name: [Länge in Sekunden, woran es sich unterscheidet, Grundsorten]. Was fehlt, klingt wie bisher
+// Dahinter: Bauteile oder Hindernisse, bei denen es vorkommt. Ohne Angabe kann es überall vorkommen
+const SCHWER = { rakete: [1.4], steigt: [1.5], crash: [1.5], hit: [.6, 'boden', ['gras', 'holz', 'schnee']], boom: [3, , , ['spreng', 'bumm', 'mine', 'jagd', 'schub', 'einsturz']], riss: [1.4, , , ['rope']], crumble: [.8, , , ['crumble']], 'warn-klapp': [1.7, , , ['klapp']], 'warn-einsturz': [1, , , ['einsturz']], 'warn-kugel': [1.9, , , ['kugel']], bruch: [1.2, 'kind', []],
+  'quer-knarz': [1.7, 'stoff', []], 'quer-los': [1.3, 'stoff', []], 'quer-bruch': [1.4, 'stoff', []], 'gondel-an': [1.3, , , ['lift']], 'gondel-da': [1.1, , , ['lift']], 'teil-rollt': [1.4, , , ['rollt', 'fassfahrt']], 'teil-gleis': [1.2, , , ['gleis']], 'teil-floss': [1, , , ['floss']], 'teil-muehlrad': [1.3, , , ['muehlrad']] }, OFT = { crash: 2, hit: 2, rakete: 3 }; // so viele Fassungen
+// Mehrere Sorten klingen gleich und teilen sich ein Stück
+const GLEICH = { hit: { holz: 'holz', schnee: 'schnee', '*': 'gras' }, bruch: { eis: 'eis', ballen: 'ballen', schnee: 'ballen', kiste: 'stamm', stamm: 'stamm', '*': '' }}, gleich = (n, q) => GLEICH[n] ? GLEICH[n][q] ?? GLEICH[n]['*'] : q || '';
+const STUECK = {}, GEHOERT = new Set(), sorteVon = (n, p) => { const S = SCHWER[n]; return n + '|' + (S[1] ? gleich(n, p[S[1]]) : '') + (n === 'hit' ? (p.v ?? .6) > .45 ? '|1' : '|.4' : ''); };
+const staerkeVon = (n, p) => n === 'hit' ? (p.v ?? .6) / ((p.v ?? .6) > .45 ? 1 : .4) : n === 'boom' ? Math.min(1.5, p.v || 1) : p.v ?? 1, OHNE_V = /^(warn-|crumble|crash|rakete|steigt|teil-)/; // diese klingen immer gleich laut
+function ausVorrat(n, p, t) {
+  if (!SCHWER[n]) return false; const k = sorteVon(n, p), L = STUECK[k]; if (!L) { GEHOERT.add(k); return false; }
+  const s = K.c.createBufferSource(), g = K.c.createGain(); s.buffer = L[R() * L.length | 0]; s.playbackRate.value = zw(.95, 1.05); g.gain.value = OHNE_V.test(n) ? 1 : staerkeVon(n, p); s.connect(g).connect(ziel(STARK[n] || .7, p.x ? klemm(p.x / 14, -.8, .8) : 0, HALLT[n] || 0)); s.start(t + .006); return true;
+}
+// Was auf dieser Strecke vorkommt, zuerst; dazu alles, was in einer früheren Fahrt schon gefehlt hat
+function brauchtBald(tr) {
+  const L = new Set(), dyn = tr?.dyn || [], kind = [...new Set([...dyn.flatMap(d => [d.kind, d.t === 'einsturz' && 'bruecke']).filter(Boolean), ''])], stoff = new Set(tr?.stoffe || []);
+  for (const n in SCHWER) { const [, w, fest, wo] = SCHWER[n]; if (n === 'hit') for (const b of fest) L.add(`hit|${b}|1`).add(`hit|${b}|.4`); else if (!w) { if (!wo || dyn.some(d => wo.includes(d.t))) L.add(n + '|'); } else for (const q of w === 'kind' ? kind : stoff) L.add(n + '|' + gleich(n, q)); } for (const k of GEHOERT) L.add(k);
+  if (tr && Object.keys(STUECK).length > 44) for (const k in STUECK) if (!L.has(k)) delete STUECK[k]; return [...L].filter(k => !STUECK[k]); // mehr als nötig bleibt nicht im Speicher
+}
+const pause = ms => new Promise(r => setTimeout(r, ms)), fertigRechnen = c => new Promise((ja, nein) => { c.oncomplete = e => ja(e.renderedBuffer); c.startRendering()?.then?.(ja, nein); });
+const mitKette = (k, f) => { const a = [K, feier]; K = k; feier = null; try { return f(); } finally { [K, feier] = a; } };
+// Führt eine Liste in kleinen Stücken aus: unterwegs winzige, damit kein Bild zu spät kommt, im Menü größere
+async function stueckweise(L, tun, k, unterwegs, ruhe) { for (let i = 0; i < L.length;) { const n = strecke ? unterwegs : ruhe; mitKette(k, () => { for (let j = 0; j < n && i < L.length; j++) tun(L[i++]); }); await pause(strecke ? 33 : 24); } }
+async function einStueck(k) {
+  const O = window.OfflineAudioContext || window.webkitOfflineAudioContext, [n, art, st] = k.split('|'), S = SCHWER[n], L = [], sr = K.c.sampleRate; for (let i = 0; i < (OFT[n] || 1); i++) {
+    const c = new O(1, Math.floor(sr * S[0]), sr), kk = { c, fx: c.destination, hallein: c.createGain() }, E = []; sammel = E; try { mitKette(kk, () => SP[n](.002, c.destination, { v: +st || 1, ...(S[1] ? { [S[1]]: art || undefined } : {}) })); } finally { sammel = null; }
+    await stueckweise(E, ([f, a]) => f(...a), kk, 3, 16); L.push(await fertigRechnen(c)); } STUECK[k] = L;
+}
+const vorratStand = () => ({ da: Object.keys(STUECK), fehlte: [...GEHOERT].filter(k => !STUECK[k]) }); // für Prüfungen
 // Musik und Jubel werden kurz leiser, damit eine Belohnung durchkommt
 function platz(d) { const t = K.c.currentTime; for (const g of [K.neben.gain, K.jubD.gain]) { const v = g.value; g.cancelScheduledValues(t); g.setValueAtTime(v, t); g.linearRampToValueAtTime(.28, t + .06); g.setValueAtTime(.28, t + Math.max(.2, d * .75)); g.linearRampToValueAtTime(1, t + d * .75 + .9); } }
 
@@ -7412,7 +7475,7 @@ const KLAENGE = { laut: Object.keys(LAUT), ereignis: Object.keys(SP) };
 
 // ---------- Stimmen und Jubel ----------
 // Nach dem Laden in kleinen Stücken rechnen, damit nichts ruckelt. Danach liegt jeder Laut fertig als Tonpuffer bereit
-let ruht = true; const weiter = () => { if (ruht) { ruht = false; schritt(); } }; function schritt() { if (!m$stimmen.rechnen(3)) { const x = Object.values(m$stimmen.LAGER).flat().find(x => !x.b); if (!x) { ruht = true; return; } try { puffer(x); } catch { ruht = true; return; } } setTimeout(schritt, 24); } setTimeout(weiter, 500);
+let ruht = true; const weiter = () => { if (ruht) { ruht = false; schritt(); } }; function schritt() { if (!m$stimmen.rechnen(strecke ? 1.5 : 4)) { const x = Object.values(m$stimmen.LAGER).flat().find(x => !x.b); if (!x) { ruht = true; return; } try { puffer(x); } catch { ruht = true; return; } } setTimeout(schritt, 24); } setTimeout(weiter, 500);
 // Die aufgenommenen Stimmen im Hintergrund holen und zerlegen. Klappt es nicht (kein Netz, Datei fehlt), bleiben die gerechneten, zwei weitere Versuche später
 const bereit = new Promise(gut => { let n = 0; const holen = async () => { try {
   const a = await fetch('ton/stimmen.mp3'); if (!a.ok) throw 0; const d = await a.arrayBuffer(), O = window.OfflineAudioContext || window.webkitOfflineAudioContext; let c; try { c = new O(1, 1, m$stimmen.SR); } catch { c = new O(1, 1, 44100); } // alte Safaris können nur 44100
@@ -7441,15 +7504,36 @@ let lage = () => 1; function stimmlage(f) { lage = f; } // Tonhöhe je nach gew�
 function rede(n, i, t, v) { const o = ziel(1, 0, n === 'f-juhu' ? .3 : .12, K.stim), q = spiele(n, t, (.65 + .35 * klemm(v, 0, 1)) * (STUFE[n.slice(2)] || 1), o, { i, r: zw(.96, 1.05) * lage() }); q.bis = t + q.d; const D = K.duck.gain; if (!feier) { D.setTargetAtTime(.58, t, .03); D.setTargetAtTime(1, q.bis - .06, .14); } return q; } // der Motor macht ein wenig Platz
 // Der ganze Jubel im Ziel, jedes Mal anders gemischt. k: 0 bis 1. klein: nur ein, zwei erleichterte Leute (Vorgabe: im dunklen Teil)
 function jubel(k = .6, klein = region === 5) {
-  if (!K || K.c.state !== 'running') return; jubelAus(.2); feiern(klemm(k, 0, 1), klein, K.c.currentTime + .012);
+  if (!K || K.c.state !== 'running') return; jubelAus(.2); const f = [FERTIG[sorte(k, klein)], !klein && FERTIG.normal, !klein && FERTIG.gross].find(q => q?.b); if (f?.b) spielFertig(f, klein, K.c.currentTime + .012); else feiern(klemm(k, 0, 1), klein, K.c.currentTime + .012);
+}
+// Im Ziel klingen rund siebzig Rufe, Klatscher und Pfiffe zugleich, jeder mit eigenem Regler und Ort. Live gemischt braucht der Ton dafür drei- bis viermal so viel Rechenzeit wie während der Fahrt,
+// und auf Tablets und Handys hakt er dann. Deshalb wird der Jubel schon unterwegs in Ruhe fertig gemischt, auf einem anderen Rechenkern: Im Ziel läuft nur noch ein einziges Stück. Jedes wird nur einmal gespielt
+const FERTIG = {}, JLANG = 8.3, sorte = (k, klein) => klein ? 'klein' : k > .7 ? 'gross' : 'normal'; let jubelFuer = ''; // v: Lautstärke „Umgebung“ beim Mischen
+function spielFertig(f, klein, t) { const s = K.c.createBufferSource(), G = K.c.createGain(); s.buffer = f.b; jubelV = f.v; K.jubF.gain.cancelScheduledValues(t); K.jubF.gain.setValueAtTime(vols.umwelt / f.v, t); s.connect(G).connect(K.jubF); s.start(t); f.b = null; leiser(klein, t); const F = feier = { G, Q: [s] }; setTimeout(() => { if (feier === F) jubelAus(.3); }, 8000); }
+const jubelStueck = n => FERTIG[n], jubelBereit = () => Object.keys(FERTIG).filter(n => FERTIG[n].b);
+// Ein einziger Arbeiter bereitet alles nacheinander vor: im Menü das, was überall vorkommt, unterwegs zuerst den Jubel, dann was es auf dieser Strecke gibt
+let werkt = false; const jubelArt = () => region + '|' + vols.stimme + '|' + lage();
+async function werkeln() {
+  if (werkt) return; werkt = true; let warte = 0, pech = 0; try { while (K && K.c.state === 'running' && warte < 60 && pech < 3) {
+    if (m$stimmen.offen()) { warte++; await pause(700); continue; } const jetzt = jubelArt(); if (jubelFuer !== jetzt) { for (const n in FERTIG) delete FERTIG[n]; jubelFuer = jetzt; }
+    const f = (region === 5 ? [['klein', .85]] : [['normal', .5], ['gross', 1]]).find(([n]) => !FERTIG[n]?.b), b = f ? '' : brauchtBald(strecke)[0]; if (!f && !b) return;
+    try { if (f) { const v = Math.max(.15, vols.umwelt), q = await mischen(f[1], f[0] === 'klein', v); if (jubelArt() === jetzt) FERTIG[f[0]] = { b: q, v }; } else await einStueck(b); } catch { pech++; await pause(1000); }
+  } } finally { werkt = false; }
+}
+const vorbereiten = (ms = 300) => { setTimeout(werkeln, ms); };
+async function mischen(k, klein, v) {
+  const O = window.OfflineAudioContext || window.webkitOfflineAudioContext, sr = K.c.sampleRate, c = new O(2, Math.floor(sr * JLANG), sr), live = K, M = kette(c, true); M.fx.gain.value = FX; M.jub.gain.value = v * JUB; M.hall.buffer = live.hall.buffer; M.hallaus.gain.value = raumJ ? .5 : live.hallaus.gain.value;
+  const [E, tun] = mitKette(M, () => feiern(k, klein, 0, true)); await stueckweise(E, tun, M, 1, 6); return fertigRechnen(c);
 }
 // Motor, Umgebung und Rollen machen gut drei Sekunden Platz
-function feiern(k, klein, t) {
+function leiser(klein, t) { for (const [p, tief, da] of [[K.duck, klein ? .5 : .28, .6], [K.leise, klein ? .5 : .25, 1], [K.roll, klein ? .5 : .3, 1]]) { const D = p.gain; D.cancelScheduledValues(t); D.setTargetAtTime(tief, t, .07); D.setTargetAtTime(da, t + 3, .6); } }
+// Der Jubel, live gemischt: nur noch, wenn der fertige nicht da ist. liste: nichts anmelden, sondern Liste und Werkzeug zurückgeben
+function feiern(k, klein, t, liste) {
   const c = K.c, G = c.createGain(), weg = (f, h, v) => { const l = c.createBiquadFilter(), g = c.createGain(), s = c.createGain(); l.type = 'lowpass'; l.frequency.value = f; l.Q.value = .4; g.gain.value = v; s.gain.value = h; g.connect(l).connect(G); l.connect(s).connect(K.hallein); return g; }, E = m$stimmen.zieljubel(k, klein), B = [weg(14000, .1, 1), weg(6500, .2, .8), weg(3000, .3, .8)], Q = []; K.jubN.gain.setValueAtTime(klein ? .56 : .39 + .04 * k, t); G.connect(K.jub);
   if (vols.stimme) E.push(klein ? { n: R() < .5 ? 'f-lach' : 'f-puste', t: .7, v: .8, e: 0, p: 0, r: 1 } : { n: 'f-juhu', t: .22, v: .9, e: 0, p: 0, r: zw(.97, 1.04) }); // der Fahrer freut sich mit
   const tun = q => { if (q.n === 'tuba') tusch(t + q.t, ziel(.5, q.p, .25, B[1])); else if (q.n === 'fanfare') SP.fanfare(t + q.t, ziel(.26, q.p, .3, B[1])); else if (q.n === 'kirche') { const o = ziel(.3, q.p, .5, B[2]); for (let i = 0; i < 4; i++) stab(t + q.t + i * .74, 392, KIRCHE, 2.6, .5, o); } else { const s = spiele(q.n, t + q.t, q.v, B[q.e], q); if (s) Q.push(s.s); } };
-  for (const [p, tief, da] of [[K.duck, klein ? .5 : .28, .6], [K.leise, klein ? .5 : .25, 1], [K.roll, klein ? .5 : .3, 1]]) { const D = p.gain; D.cancelScheduledValues(t); D.setTargetAtTime(tief, t, .07); D.setTargetAtTime(da, t + 3, .6); }  const F = feier = { G, Q }; E.sort((a, b) => a.t - b.t); if (c instanceof (window.OfflineAudioContext || window.webkitOfflineAudioContext)) return E.forEach(tun);
-  let i = 0; setTimeout(function teil() { if (feier !== F) return; const b = performance.now(); while (i < E.length && (performance.now() - b < 2 || E[i].t < c.currentTime - t + .1)) tun(E[i++]); if (i < E.length) setTimeout(teil, 30); }, 18); // in kleinen Stücken anmelden, das Bild darf nicht stocken
+  E.sort((a, b) => a.t - b.t); if (liste) return [E, tun]; leiser(klein, t); const F = feier = { G, Q }; if (c instanceof (window.OfflineAudioContext || window.webkitOfflineAudioContext)) return E.forEach(tun);
+  let i = 0; setTimeout(function teil() { if (feier !== F) return; const b = performance.now(); while (i < E.length && (performance.now() - b < 2 || E[i].t < c.currentTime - t + .25)) tun(E[i++]); if (i < E.length) setTimeout(teil, 30); }, 18); // in kleinen Stücken anmelden, das Bild darf nicht stocken
   setTimeout(() => { if (feier === F) jubelAus(.3); }, 8000);
 }
 function jubelAus(s = .3) { if (!feier || !K) return; const F = feier, t = K.c.currentTime; feier = null; F.G.gain.setTargetAtTime(0, t, s); for (const q of F.Q) try { q.stop(t + s * 5); } catch {} setTimeout(() => F.G.disconnect(), s * 5000 + 200); for (const p of [K.duck, K.leise, K.roll]) { p.gain.cancelScheduledValues(t); p.gain.setTargetAtTime(1, t, .2); } }
@@ -8667,16 +8751,16 @@ function laufen(S, Z, t, v) { // Schritt mit Flugphase; S.schritt: Kreisfrequenz
 Object.defineProperties(m$hangstoff, { hangBild: { enumerable: true, get: () => hangBild } });
 // Gelände an steilen Stellen: Das Bodenbild liegt von oben auf. An einer Wand zöge es sich zu langen Streifen, darum kommt es dort von der Seite.
 // Ab etwa 55 Grad schaut Fels heraus, in Flecken und nicht mit einer geraden Grenze. Aufgerufen aus bodenMat in stimmung.js.
-
+ 
 
 function hangBild(s, fels, farbe) {
   s.uniforms.felsB = { value: fels }; s.uniforms.felsF = { value: new v$vendor_three_min_js.Color(farbe).multiplyScalar(1.25) };
   s.vertexShader = 'varying vec3 vOrt, vNor;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvOrt = position; vNor = normal;');
-  s.fragmentShader = 'varying vec3 vOrt, vNor; uniform sampler2D felsB; uniform vec3 felsF;\n' + s.fragmentShader.replace('#include <map_fragment>', `
-    vec3 wn = abs(normalize(vNor)); float steil = 1. - wn.y; wn.y *= 1.35; wn = pow(wn, vec3(5.)); wn /= wn.x + wn.y + wn.z;
-    vec4 sampledDiffuseColor = texture2D(map, vMapUv) * wn.y + texture2D(map, vOrt.zy / 4.4) * wn.x + texture2D(map, vOrt.xy / 4.4) * wn.z; vec3 grundton = diffuse; diffuseColor.rgb *= sampledDiffuseColor.rgb;`)
+  s.fragmentShader = 'varying vec3 vOrt, vNor; uniform sampler2D felsB; uniform vec3 felsF;\n' + m$sparlicht.DREI + s.fragmentShader.replace('#include <map_fragment>', `
+    vec3 wn = abs(normalize(vNor)); float steil = 1. - wn.y; wn.y *= 1.35; wn *= wn * wn * wn * wn; wn /= wn.x + wn.y + wn.z;
+    vec4 sampledDiffuseColor = vec4(dreiBild(map, vOrt.zy / 4.4, vMapUv, vOrt.xy / 4.4, wn), 1.); vec3 grundton = diffuse; diffuseColor.rgb *= sampledDiffuseColor.rgb;`)
     .replace('#include <color_fragment>', `
-    if (steil > .24) { vec3 f = texture2D(felsB, vOrt.zy / 5.).rgb * wn.x + texture2D(felsB, vOrt.xz / 5.).rgb * wn.y + texture2D(felsB, vOrt.xy / 5.).rgb * wn.z; float w = smoothstep(.36, .5, steil + (f.g - .6) * .35); diffuseColor.rgb = mix(diffuseColor.rgb, f * felsF, w); }
+    if (steil > .24) { vec3 f = dreiBild(felsB, vOrt.zy / 5., vOrt.xz / 5., vOrt.xy / 5., wn); float w = smoothstep(.36, .5, steil + (f.g - .6) * .35); diffuseColor.rgb = mix(diffuseColor.rgb, f * felsF, w); }
     #include <color_fragment>`);
 }
 })();
@@ -9213,7 +9297,7 @@ function createStimmung({ M, model, matFor, KIT, MATS, Batch, glow, emit }) {
 Object.defineProperties(m$querbild, { QK: { enumerable: true, get: () => QK }, behalten: { enumerable: true, get: () => behalten }, querLaden: { enumerable: true, get: () => querLaden }, querDing: { enumerable: true, get: () => querDing }, createQuerBild: { enumerable: true, get: () => createQuerBild } });
 // Bilder zu den umstürzenden Hindernissen (quer.js): Modelle aus img/quer.glb, Fallen, Federn, Staub, Splitter, Seile, Fahnen, Kamera.
 // Was hier fliegt, wackelt und kullert, ist nur Bild und ändert die Fahrt nicht.
-
+ 
 
 
 
@@ -9235,9 +9319,9 @@ function werkstoff() {
         w = modelMatrix * instanceMatrix;
       #endif
       vec3 s = vec3(length(w[0].xyz), length(w[1].xyz), length(w[2].xyz)); qP = transformed * s; qN = objectNormal / s; qV = fract(s.x * 7.3 + s.y * 3.1); }`);
-    s.fragmentShader = 'varying vec3 qP; varying vec3 qN; varying float qV; uniform sampler2D holzB; uniform sampler2D steinB;\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
-      { vec3 g = pow(abs(normalize(qN)), vec3(5.)); g /= g.x + g.y + g.z; float a = floor(vColor.a * 255. / 31. + .5); vec3 p = qP + qV;
-        if (a < 3.5) { vec3 q = p * .34; vec3 k = texture2D(steinB, q.zy).rgb * g.x + texture2D(steinB, q.xz).rgb * g.y + texture2D(steinB, q.xy).rgb * g.z; diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72; }
+    s.fragmentShader = 'varying vec3 qP; varying vec3 qN; varying float qV; uniform sampler2D holzB; uniform sampler2D steinB;\n' + m$sparlicht.DREI + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      { vec3 g = abs(normalize(qN)); g *= g * g * g * g; g /= g.x + g.y + g.z; float a = floor(vColor.a * 255. / 31. + .5); vec3 p = qP + qV;
+        if (a < 3.5) { vec3 q = p * .34; vec3 k = dreiBild(steinB, q.zy, q.xz, q.xy, g); diffuseColor.rgb = pow(diffuseColor.rgb, vec3(.82)) * pow(k, vec3(1.45)) * 1.72; }
         else if (a < 7.5) { vec2 q = a > 6.5 ? (g.x > .6 ? p.zy : g.y > g.z ? p.xz : p.xy) : a > 5.5 || a < 4.5 ? (g.y > .6 ? p.xz : g.x > g.z ? p.yz : p.yx) : (g.z > .6 ? p.xy : g.x > g.y ? p.zy : p.zx);
           float k = texture2D(holzB, q * (a < 4.5 ? vec2(.28, .62) : vec2(.42, .85))).g; diffuseColor.rgb *= a < 4.5 ? .16 + 2.1 * k * k : .30 + 1.62 * k * k + .12 * k; } }`);
   };
@@ -11264,22 +11348,35 @@ function viele(m, farbig) {
   let q = VIELE.get(m); if (!q) VIELE.set(m, q = {}); const k = farbig ? 'f' : 'o'; if (!q[k]) { const n = q[k] = Object.create(m), id = new v$vendor_three_min_js.Material(); Object.defineProperty(n, 'id', { value: id.id }); Object.defineProperty(n, 'uuid', { value: id.uuid, writable: true }); } return q[k];
 }
 
-// ---------- Ruhiger Takt ----------
-// Auf Bildschirmen mit 120 Bildern in der Sekunde schafft auch ein schnelles Gerät nicht jedes Bild rechtzeitig. Dann wechseln sich kurze und lange Bilder ab, und das sieht man als feines Ruckeln.
-// Deshalb: Kommen zu viele Bilder zu spät, malt das Spiel jedes zweite, dafür ganz regelmäßig (60 in der Sekunde). Bildschirme mit 60 Bildern betrifft das nie
-const FEIN = 9.5; // Millisekunden: darunter ist es ein schneller Bildschirm
-function taktgeber() {
-  let vor = 0, zuletzt = 0, halb = false, n = 0, spaet = 0, ruhig = 0, rest = 0;
+// ---------- Ruhiger Takt und passende Auflösung ----------
+// Kommen während der Fahrt Bilder zu spät, malt das Spiel in feinen Schritten von rund einem Zehntel etwas weniger Bildpunkte, so lange, bis alle rechtzeitig fertig sind. Auf den feinen Schirmen
+// von Tablets und Handys sieht man einen solchen Schritt nicht. Läuft es eine Weile glatt, geht es wieder hinauf. Hilft es nicht, weil gar nicht das Malen bremst, bleibt die volle Auflösung.
+// Erst wenn ein schneller Bildschirm (120 Bilder in der Sekunde) auch damit dauernd nicht mitkommt, malt es dort jedes zweite Bild, dafür ganz regelmäßig. Nach ein paar Strecken versucht es wieder alle
+const FEIN = 9.5, FENSTER = 1500, STUFE = .89; // Millisekunden: darunter ist es ein schneller Bildschirm. Dann: wie lange gezählt wird, und wie groß ein Schritt ist
+function taktgeber({ auto = () => true, f: anfang = 1 } = {}) {
+  let vor = 0, zuletzt = 0, halb = false, rest = 0, f = Math.min(1, Math.max(.5, anfang || 1)), frisch = false, L = [], summe = 0, aussetzen = 0, gut = 0, warte = 9000, hoch = 0, zu = 0, versuch = null, zaeh = 0, seit = 0, nach = 3, mager = false, M = [], flink = false; // flink: Im Menü kommen 120 Bilder. Sind es in der Fahrt gleichmäßig nur 60, lohnt ein Versuch mit etwas weniger Bildpunkten
+  const leer = () => { L = []; summe = 0; }, setze = q => { if (q === f) return; f = q; frisch = true; aussetzen = 4; };
+  function auswerten() {
+    const p0 = L.slice().sort((a, b) => a - b)[L.length * .2 | 0], zieh = flink && !halb && p0 > 12, p = zieh ? 8.4 : Math.min(16.9, p0), spaet = L.filter(d => d > p * 1.35).length / L.length, m = summe / L.length, schnell = p0 < FEIN, dauer = summe; leer();
+    if (spaet <= .08) { versuch = null; zaeh = 0; if (hoch) hoch--; gut = spaet < .02 ? gut + dauer : 0; if (f < 1 && gut >= warte && auto()) { gut = 0; hoch = 3; setze(f / STUFE > .97 ? 1 : f / STUFE); } return; }
+    gut = 0; if (hoch) { hoch = 0; warte = Math.min(120000, warte * 2); } if (spaet > .35) zaeh++; else zaeh = 0;
+    if (auto() && !zu) {
+      if (!versuch || m < versuch.m * .93) versuch = { f, m, n: 0 }; else if (++versuch.n >= 3) { if (zieh) flink = null; zu = 3; setze(versuch.f); versuch = null; return; } // drei Schritte ohne Gewinn: Es liegt nicht am Malen
+      const tief = zieh ? .8 : schnell ? .75 : spaet > .25 ? .5 : .7, q = Math.max(tief, f * (spaet > .4 ? STUFE * STUFE : STUFE)); if (q < f) { setze(q); return; } if (zieh) { flink = null; setze(1); return; } if (f <= .5 && spaet > .4) mager = true;
+    }
+    if (schnell && !halb && zaeh >= 3) { halb = true; seit = zaeh = 0; versuch = null; zu = 0; if (auto()) setze(1); }
+  }
   return {
     // Soll dieses Bild ausfallen? faehrt: nur während der Fahrt wird gezählt
     aus(jetzt, faehrt) {
-      const d = jetzt - vor; vor = jetzt; if (halb) { if (d < FEIN && jetzt - zuletzt < 12.5) return true; zuletzt = jetzt; return false; } zuletzt = jetzt;
-      if (!faehrt || d > 200) { n = spaet = ruhig = 0; return false; } n++; if (d < FEIN) ruhig++; else if (d < 60) spaet++;
-      if (n >= 240) { if (ruhig > n * .3 && spaet > n * .06) halb = true; n = spaet = ruhig = 0; } return false;
+      let d = jetzt - vor; vor = jetzt; if (halb && d < FEIN && jetzt - zuletzt < 12.5) return true; d = jetzt - zuletzt; zuletzt = jetzt;
+      if (!faehrt && flink === false && d < 60 && M.push(d) > 90) { flink = M.sort((a, b) => a - b)[18] < FEIN; M = []; } if (!faehrt || d > 200) { leer(); return false; } if (aussetzen) { aussetzen--; return false; } if (d < 120) { L.push(d); summe += d; if (summe > FENSTER) auswerten(); } return false;
     },
-    // Zeit seit dem letzten Bild ohne das feine Zittern der Uhr: gleich lange Bilder zählen auch gleich lang, der Rest wird nachgetragen
-    glatt(ms) { const s = [1000 / 120, 1000 / 90, 1000 / 60, 1000 / 30].find(q => Math.abs(ms - q) < 1.3); if (!s) return ms; rest += ms - s; if (Math.abs(rest) > 3) { const r = rest; rest = 0; return s + r; } return s; },
-    get halb() { return halb; }, neu() { halb = false; n = spaet = ruhig = 0; },
+    // Zeit seit dem letzten Bild ohne das feine Zittern der Uhr: gleich lange Bilder zählen auch gleich lang, der Rest wird sanft nachgetragen
+    glatt(ms) { let s = 0; for (const q of [1000 / 144, 1000 / 120, 1000 / 90, 1000 / 60, 1000 / 30]) if (Math.abs(ms - q) < 1.3 && (!s || Math.abs(ms - q) < Math.abs(ms - s))) s = q; if (!s) return ms; rest += ms - s; const r = rest * .06; rest -= r; return s + r; },
+    frisch() { const q = frisch; frisch = false; return q; }, // true: Die Auflösung f hat sich geändert
+    fahrt() { leer(); if (zu) zu--; if (halb && ++seit >= nach) { halb = false; seit = 0; nach *= 2; } }, // eine neue Strecke beginnt
+    get halb() { return halb; }, get f() { return auto() ? f : 1; }, get mager() { return mager && auto(); }, neu() { halb = false; seit = zaeh = zu = 0; versuch = null; leer(); },
   };
 }
 })();
@@ -13476,7 +13573,7 @@ m$fahrer.fahrerEinrichten({ model, std, PAINTS, DUNKEL, KIT });
 function createRenderer(canvas) {
   const gl = new v$vendor_three_min_js.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); gl.shadowMap.enabled = true; gl.shadowMap.type = v$vendor_three_min_js.PCFShadowMap;
   gl.toneMapping = v$vendor_three_min_js.CustomToneMapping; gl.toneMappingExposure = 1.0;
-  const F = window.TM_F || 1; /* auf Handys ist die Seite größer als der Schirm (index.html), gemalt wird trotzdem nur, was er zeigt */ let ratio = Math.min(window.devicePixelRatio || 1, 2) / F; gl.setPixelRatio(ratio);
+  const F = window.TM_F || 1; /* auf Handys ist die Seite größer als der Schirm (index.html), gemalt wird trotzdem nur, was er zeigt */ let voll = Math.min(window.devicePixelRatio || 1, 2) / F, ratio = voll; gl.setPixelRatio(ratio);
   const cam = new v$vendor_three_min_js.PerspectiveCamera(34, 1.4, 0.5, 900); let scene = null, W = null, bike = null, ghost = null, look = null; const camS = { x: 0, y: 2, d: 13, shake: 0, flug: 0, tief: 0, ruhe: 0 }, BW = m$blickwinkel.blickwinkel();
   // Lange Stücke ganz ohne Schanze und Looping, nur mit Hindernissen: Dort schaut die Kamera weiter voraus und geht nur ganz wenig zurück, damit Fahrer und Hindernisse groß bleiben
   const weitsicht = t => { const L = t.weitsicht ||= (() => { const k = [t.start.x - 4, ...t.jumps.map(j => j.x + 6), ...t.loops.map(l => l.x + l.r), t.finish.x].sort((a, b) => a - b), Z = []; for (let i = 1; i < k.length; i++) { const bis = t.jumps.some(j => j.x + 6 === k[i]) ? k[i] - 18 : k[i] - 9; if (bis - k[i - 1] > 75) Z.push([k[i - 1], bis]); } return Z; })(); return x => { for (const [a, b] of L) if (x > a && x < b) return Math.min(1, (x - a) / 12, (b - x) / 10); return 0; }; };
@@ -13612,15 +13709,16 @@ function createRenderer(canvas) {
   const ST = {}, bar = v => { const b = document.getElementById('load-b'); if (b) b.style.width = Math.max(5, v * 100) + '%'; };
   const ready = (async () => { const kit = loadKit(bar); await Promise.all([kit, m$fahrer.fahrerLaden(), LB.holen(kit)]); await m$querbild.querLaden(matFor); let n = 0; const names = [['stein', 'jpg'], ['laub', 'jpg'], ['holz', 'jpg']].concat([0, 1, 2, 3, 4].flatMap(i => [[`oben-${i}`, 'jpg'], [`wand-${i}`, 'jpg'], [`berge-${i}`, 'webp'], [`wolken-${i}`, 'webp']])); await Promise.all(names.map(async ([k, e]) => { const t = ST[k] = await tex(k + '.' + e); if (e === 'jpg') { t.wrapS = t.wrapT = v$vendor_three_min_js.RepeatWrapping; t.anisotropy = 4; } bar(.8 + .2 * ++n / names.length); })); SM.laden(); })();
   const api = {
-    ready,
+    ready, schatten: true,
     gl, cam, camS, resize, setLook(l) { look = { ...l }; if (W && !W.menu) this.attach(); },
-    setQuality(q) { ratio = Math.min(window.devicePixelRatio || 1, q === 'hoch' ? 2 : q === 'mittel' ? 1.5 : 1) / F; gl.setPixelRatio(ratio); if (W?.sun) W.sun.castShadow = q !== 'niedrig'; api.quality = q; resize(); },
+    setQuality(q, f = 1, schatten = q !== 'niedrig') { voll = Math.min(window.devicePixelRatio || 1, q === 'hoch' ? 2 : q === 'mittel' ? 1.5 : 1) / F; ratio = voll * f; gl.setPixelRatio(ratio); if (W?.sun) W.sun.castShadow = schatten; api.quality = q; api.schatten = schatten; resize(); },
+    aufloesung(f) { ratio = voll * f; gl.setPixelRatio(ratio); }, // mitten in der Fahrt, siehe gleichlauf.js. Kamera und Schatten bleiben, wie sie sind
     holen(land) { return m$sonnenbild.hier(land) && !m$sonnenbild.da() ? m$sonnenbild.laden(KIT, MATS) : null; }, // Bilder und Modelle der Sonnenseite: null, wenn nichts zu holen ist
     load(track, sim) {
       m$sonnenbild.bilder(track.land, ST);
       this.unload(); const th = SM.thema(track, track.th ? { ...THEMES.land(track.land), ...track.th } : THEMES[track.region]), R = track.land, r = rng(track.id * 97 + 5), tx = { top: ST[`oben-${R}`], wall: th.see && ST.schlamm || ST[`wand-${R}`], pan: ST[`berge-${R}`], wolken: ST[`wolken-${th.wolkenbild ?? R}`], stein: ST.stein, vorn: ST[`vorn-${R}`] }; for (let i = 0; i < 6; i++) if (i !== R) for (const n of ['oben', 'wand', 'berge', 'wolken']) ST[n + '-' + i]?.dispose(); // nur die Bilder der aktuellen Region im Grafikspeicher halten
       m$landschaft.malRegion(R, ST.stein, ST.laub, ST.holz); scene = new v$vendor_three_min_js.Scene(); scene.fog = new v$vendor_three_min_js.Fog(th.fog, th.near, th.far); scene.environment = makeEnv(th); scene.environmentIntensity = th.night ? .8 : .62; const sky = m$stimmung.himmelBauen(th); sky.renderOrder = -10; scene.add(sky); waters.length = 0;
-      const sun = new v$vendor_three_min_js.DirectionalLight(th.sun, th.sunI); sun.castShadow = api.quality !== 'niedrig'; sun.shadow.mapSize.set(1536, 1536); Object.assign(sun.shadow.camera, { left: -15, right: 15, top: 13, bottom: -13, near: 1, far: 90 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .025; scene.add(sun, sun.target, new v$vendor_three_min_js.HemisphereLight(...th.hemi));
+      const sun = new v$vendor_three_min_js.DirectionalLight(th.sun, th.sunI); sun.castShadow = api.schatten; sun.shadow.mapSize.set(1536, 1536); Object.assign(sun.shadow.camera, { left: -15, right: 15, top: 13, bottom: -13, near: 1, far: 90 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .025; scene.add(sun, sun.target, new v$vendor_three_min_js.HemisphereLight(...th.hemi));
       if (m$gegend2.zwei(track)) m$gegend2.etappen(track);
       LB.planen(track); AU.planen(track);
       const eigen = track.welt === 'kessel' ? m$kesselreise.kesselreise(kiste(), track, th, r, tx) : m$gegend2.zwei(track) && track.reise ? m$reise.reise(kiste(), track, th, r, tx, { tor: () => model('n_hallenwand'), mass: { halb: 14.4, top: 4.7, zh: -3.9, zv: 3.3, innen: '#5a4a40', stein: '#8a7466', rau: .05, stirn: 7, platten: '#857a72', kante: 1, bogen: ab => [-10.4, 10.4].map(x => ({ x: ab + x, r: 1.55, y0: .35, ys: 1.4 })) } }) : track.welt && api.welten?.[track.welt](kiste(), track, th, r, tx); // Strecken mit eigener Welt (Kapitel 8)
@@ -13974,6 +14072,63 @@ function dinge(sim, andere) { nF = 0; if (!RR || !sim) return; const x = sim.cha
 function hindernis(Z, t, sim) { const e = Z.e, o = M.O[e.nr]?.[0]; let a = e.x1, b = e.x2, y = e.y, h = e.h; if (e.lauf) { const q = o?.t === 'jagd' ? o.an ? o.pos : null : o?.da ? o.body.getPosition().x : null; if (q === null || q === undefined) return; a = q - 2.2; b = q + 1.6; y = t.rideAt(q); h = 3; } else if (e.ort) { a = Z.an + .4; b = a + 1.6; y = t.rideAt(a); } const [l, u] = px(a - .2, y - .1), [r, d] = px(Math.min(b, a + 9) + .2, y + h); flaeche(l, d, r, u, 18); }
 // Für Prüfungen: was ist gerade zu sehen?
 const stand = () => (messen(), dinge(M?.S, mit), { zeichen: [P[0]].filter(p => p.Z && getComputedStyle(feld).visibility !== 'hidden').map(p => ({ art: p.Z.e?.art || 'schreck', nr: p.Z.e?.nr, frei: !!p.Z.frei, k: +(p.Z.k || 0).toFixed(2), op: +p.op.toFixed(2), x: Math.round(p.x), y: Math.round(p.y), s: +p.gr.toFixed(2), w: Math.round(p.w), wort: p.u.textContent, farbe: p.war })), schilder: stehen, flaechen: flaechen.map(q => q.map(Math.round)), dinge: F.slice(0, nF).map(q => q.map(Math.round)), gast: F.slice(0, nF).filter(q => q[4] === 41).map(q => q.map(Math.round)) });
+})();
+
+// ===== js/gewinnbild.js
+(() => {
+Object.defineProperties(m$gewinnbild, { schau: { enumerable: true, get: () => schau }, standbild: { enumerable: true, get: () => standbild }, vorwaermen: { enumerable: true, get: () => vorwaermen } });
+// Dreht einen Gewinn auf einer Leinwand: Hut, Teil vom Kapitelfest, Taler, Lackdose, Bauteil, Motorrad oder der ganze Fahrer damit. Zeichnet mit dem kleinen Zeichner aus fundbild.js.
+//   const s = schau(canvas, { art: 'hut', was: 'stroh' });   s.dunkel = 1 (nur der Umriss) bis 0   s.ende()
+//   await standbild({ art: 'teil', was: 3 }, 240, 180)   Adresse eines Bildes für <img>
+
+   
+   
+
+const LAGE = { c: { x: 0, y: .625, a: .057 }, r: { x: -.645, y: .349, a: -.83 }, f: { x: .684, y: .349, a: -.194 }, rd: { x: -.143, y: 1.114, a: .172 } }, TAU = Math.PI * 2;
+let GOLD; const gold = () => GOLD ||= new v$vendor_three_min_js.MeshStandardMaterial({ vertexColors: true, roughness: .22, metalness: .7, side: v$vendor_three_min_js.DoubleSide }), werk = n => n === 'gold' ? gold() : m$bauten.eigen(n);
+const netz = f => { const N = new m$bauten.Netz(), g = new v$vendor_three_min_js.Group(); f(N); N.fertig(g, werk); return g; }, weg = g => g.traverse(o => { if (o.geometry && !o.geometry.userData.keep) o.geometry.dispose(); });
+
+// Jede Art gibt { o: Gegenstand, m: Mitte, r: Halbmesser im Bild, blick: [Drehung, von oben], hin: wie weit er schwenkt, takt, weg } zurück
+const ART = {
+  hut(was) { const o = m$huete.hutBauen(was); return { o, m: [0, .19, 0], r: was === 'filz' ? .34 : .32, blick: [-.5, .26], rund: 1 }; },
+  teil(was) { const q = m$kapitelteile.teilVon(was), g = new v$vendor_three_min_js.Group(), rahmen = new v$vendor_three_min_js.Group(), [dx, dy] = m$kapitelteile.SITZ.murmel[q.platz], [x, y, z, r] = q.schau; g.add(rahmen); const t = m$kapitelteile.teileAn({ rahmen, g, licht: m$beute.licht }, { teile: ['k' + was], bike: 'murmel' }); return { o: g, m: [x + dx, y + dy, z], r, blick: [q.platz === 'seite' ? -.35 : -.45, .10], takt: dt => t.takt(dt, { schau: 6, gas: .5 }), weg: t.dispose }; },
+  taler() {
+    const o = netz(N => { N.auf('gold'); const n = 40, R = .30, d = .035, k = q => [Math.cos(q / n * TAU), Math.sin(q / n * TAU)], v = ([x, y], r, z) => [x * r, y * r, z]; for (let i = 0; i < n; i++) { const a = k(i), b = k(i + 1); N.eck4(v(a, R, d), v(a, R, -d), v(b, R, -d), v(b, R, d), i % 2 ? '#d99a12' : '#ffd24a', 1); for (const s of [1, -1]) N.eck4(v(a, R * .86, s * d * 1.15), v(a, R, s * d), v(b, R, s * d), v(b, R * .86, s * d * 1.15), '#ffd75c', 1.1).eck4(v(a, R * .80, s * d * .7), v(a, R * .86, s * d * 1.15), v(b, R * .86, s * d * 1.15), v(b, R * .80, s * d * .7), '#c98a0c', 1).eck3([0, 0, s * d * .7], v(a, R * .80, s * d * .7), v(b, R * .80, s * d * .7), '#f6bd16', 1); }
+      for (const s of [1, -1]) { const z = s * d * 1.1, P = [[-.19, -.11], [-.055, .115], [.015, -.005], [.065, .055], [.19, -.11]]; for (let i = 1; i < P.length; i++) { const a = P[i - 1], b = P[i]; N.eck4([a[0], -.11, z], [a[0], a[1], z], [b[0], b[1], z], [b[0], -.11, z], '#8a5a00', 1); N.eck4([a[0], a[1], z], [a[0], a[1], s * d * .7], [b[0], b[1], s * d * .7], [b[0], b[1], z], '#ffe48a', 1); } N.quader(-.17, .17, -.165, -.135, Math.min(z, s * d * .7), Math.max(z, s * d * .7), '#8a5a00', ''); } });
+    return { o, m: [0, 0, 0], r: .33, blick: [0, .08], rund: 1.6, weg: () => weg(o) };
+  },
+  dose(was) {
+    const f = m$render.PAINTS[was] || '#d3222a', o = netz(N => { N.auf('gold').rohr([0, -.20, 0], [0, .15, 0], .20, .20, 28, '#cfd6da', 1).rohr([0, .15, 0], [0, .175, 0], .212, .212, 28, '#eef2f4').rohr([0, .175, 0], [0, .17, 0], .212, .18, 28, '#dfe5e8').rohr([0, -.21, 0], [0, -.19, 0], .212, .212, 28, '#eef2f4', 1); N.auf('lack').rohr([0, -.15, 0], [0, .10, 0], .204, .204, 28, f, 0, 1.05).rohr([0, .155, 0], [0, .160, 0], .18, .18, 28, f, 2, 1.15); // Farbe im offenen Eimer, eine Nase läuft herunter
+        for (const [a, l, b] of [[1.1, .13, .034], [1.45, .22, .042], [1.8, .10, .030]]) { const x = Math.cos(a) * .216, z = Math.sin(a) * .216; N.rohr([x, .182, z], [x, .182 - l, z], b * .8, b, 10, f, 1, 1.1).rohr([x, .182 - l, z], [x, .165 - l, z], b, b * .45, 10, f, 2, 1.1); } N.auf('gold'); for (let i = 0; i < 14; i++) { const p = q => { const w = q / 14 * Math.PI; return [Math.cos(w) * .225, .09 + Math.sin(w) * .24, 0]; }; N.rohr(p(i), p(i + 1), .008, .008, 6, '#aeb7bd'); } });
+    return { o, m: [0, .03, 0], r: .36, blick: [-.2, .42], weg: () => weg(o) };
+  },
+  bauteil() { const o = netz(N => { N.auf('gold'); m$kapitelteile.zahnrad(N, .24, 14, -.04, .04, '#d5dce0', '#98a4ab'); }), k = netz(N => { N.auf('gold'); m$kapitelteile.zahnrad(N, .13, 8, -.035, .035, '#ffd05a', '#b77d1c'); }); k.position.set(.335, .165, 0); const g = new v$vendor_three_min_js.Group(); g.add(o, k); let w = 0; return { o: g, m: [.10, .05, 0], r: .42, blick: [-.4, .16], takt: dt => { w += dt; o.rotation.z = w; k.rotation.z = -w * 14 / 8 + .35; }, weg: () => { weg(o); weg(k); } }; },
+  // Nur die Maschine, ohne Fahrer
+  maschine(look) { const m = m$motorrad.motorradBauen(look, { lack: m$render.PAINTS[look.paint] || m$render.PAINTS.rot }), g = new v$vendor_three_min_js.Group(); g.add(m.gruppe); m.update({ ...LAGE.c, y: 0, a: 0 }, { ...LAGE.r, y: -.27 }, { ...LAGE.f, y: -.27 }); return { o: g, m: [0, .02, 0], r: .98, blick: [-.55, .14], weg: () => m.dispose() }; },
+  // Der eigene Fahrer mit allem, was dran ist. nah: Heck, Front, Seite oder Kopf, von dort fährt der Blick zurück auf das Ganze
+  fahrer(look, nah) {
+    const r = m$fahrer.makeRider(look), g = new v$vendor_three_min_js.Group(), M = { kopf: [.02, 1.60, 0, .56], heck: [-.62, 1.0, 0, .72], front: [.50, 1.05, 0, .66], seite: [.18, .72, 0, .50] }[nah], ganz = look.hut ? [0, 1.06, 0, 1.38] : [0, .97, 0, 1.24]; g.add(r.group); let t = 0; const q = { o: g, m: ganz.slice(0, 3), r: ganz[3], blick: [-.32, .10], takt(dt) { t += dt; r.takt(dt, { ruhig: true }); r.update(LAGE.c, LAGE.r, LAGE.f, LAGE.rd); r.beute?.takt(dt, { schau: 5, gas: .4 }); r.fund?.takt(dt, { zuhause: true, fluegel: 1 }); if (M) { const k = Math.min(1, Math.max(0, (t - .9) / 1.3)), s = k * k * (3 - 2 * k); for (let i = 0; i < 3; i++) q.m[i] = M[i] + (ganz[i] - M[i]) * s; q.r = M[3] + (ganz[3] - M[3]) * s; } }, weg: () => r.dispose() }; return q;
+  },
+};
+
+function szene(w) {
+  const { umgebung } = m$fundbild.klein(), S = new v$vendor_three_min_js.Scene(), cam = new v$vendor_three_min_js.PerspectiveCamera(24, 1.4, .1, 30), q = ART[w.art](w.was, w.nah), halt = new v$vendor_three_min_js.Group(), dreh = new v$vendor_three_min_js.Group(); S.environment = umgebung; S.environmentIntensity = .8; S.add(new v$vendor_three_min_js.HemisphereLight('#fff3dc', '#5a4a3a', .9)); const sonne = new v$vendor_three_min_js.DirectionalLight('#fff1d6', 2.4), gegen = new v$vendor_three_min_js.DirectionalLight('#9fc4ff', .9); sonne.position.set(-2.5, 4, 4.5); gegen.position.set(4, 1, -3); S.add(sonne, gegen); halt.add(q.o); dreh.add(halt); S.add(dreh);
+  return { S, cam, q, stell(dt, a, b, h) { q.takt?.(dt); halt.position.set(-q.m[0], -q.m[1], -q.m[2]); dreh.rotation.y = a; cam.aspect = b / h; const d = q.r / Math.tan(cam.fov / 2 * Math.PI / 180) / Math.min(1, b / h) * 1.05; cam.position.set(0, Math.sin(q.blick[1]) * d, Math.cos(q.blick[1]) * d); cam.lookAt(0, 0, 0); cam.updateProjectionMatrix(); }, weg() { q.weg?.(); S.remove(dreh); sonne.dispose(); gegen.dispose(); } };
+}
+function zeichnen(X, b, h) { const { gl } = m$fundbild.klein(); gl.setSize(b, h, false); gl.setClearColor(0, 0); gl.render(X.S, X.cam); return gl.domElement; }
+// ruhig: dreht sich nur ein wenig (wer Bewegung am Gerät abgestellt hat)
+function schau(c, w, ruhig) {
+  const x = c.getContext('2d'), s = { dunkel: 0, da: false, ende }; let an = true, X = null, alt = 0, t = 0; m$fundbild.fundLaden().catch(() => 0).then(() => { if (!an) return; try { X = szene(w); } catch (e) { console.warn('Gewinnbild', e); return; } s.da = true; lauf(performance.now()); });
+  function lauf(jetzt) {
+    if (!an) return; if (!c.isConnected) return ende(); requestAnimationFrame(lauf); const dt = alt ? Math.min(.05, (jetzt - alt) / 1000) : .016, q = X.q; alt = jetzt; t += dt; const a = q.rund && !ruhig ? q.blick[0] + t * 1.15 * q.rund : q.blick[0] + Math.sin(t * .85) * (ruhig ? .15 : .55); X.stell(dt, a, c.width, c.height);
+    const b = zeichnen(X, c.width, c.height); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, c.width, c.height); x.drawImage(b, 0, 0); if (s.dunkel > 0) { x.globalCompositeOperation = 'source-atop'; x.fillStyle = `rgba(10,24,21,${s.dunkel})`; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = 'source-over'; }
+  }
+  function ende() { if (!an) return; an = false; X?.weg(); } return s;
+}
+const BILD = new Map(); let reihe = Promise.resolve();
+function standbild(w, b, h) { const k = JSON.stringify([w, b, h]); if (!BILD.has(k)) BILD.set(k, reihe = reihe.then(async () => { await m$fundbild.fundLaden().catch(() => 0); const X = szene(w); for (let i = 0; i < 20; i++) X.stell(.03, X.q.blick[0], b, h); const u = zeichnen(X, b, h).toDataURL('image/webp', .92); X.weg(); await new Promise(r => setTimeout(r, 20)); return u; }).catch(() => { BILD.delete(k); return ''; })); return BILD.get(k); }
+// Der erste Gewinn braucht einen eigenen Zeichner und dessen Programme, das dauert spürbar. Deshalb einmal klein im Voraus malen, hinter dem Vorhang vor der ersten Fahrt
+setTimeout(m$fundbild.fundLaden, 3000); let warm = false; function vorwaermen() { if (warm || !m$fundbild.fundBereit()) return; warm = true; try { for (const w of [{ art: 'taler' }, { art: 'dose', was: 'rot' }, { art: 'hut', was: 'stroh' }]) { const X = szene(w); X.stell(.02, 0, 64, 48); zeichnen(X, 64, 48); X.weg(); } } catch (e) { console.warn('Gewinnbild', e); } }
 })();
 
 // ===== js/bestenliste-adresse.js
@@ -14791,10 +14946,10 @@ let letzt = '', bild = '', laternenBau = null;
 function anfang(D, R, bauen) { letzt = bild = ''; laternenBau?.weg(); laternenBau = null; if (D?.laternen.length) { laternenBau = bauen(D.track, D.laternen.map(l => l.x), D.d.fahnen); R.dazu(laternenBau.group); } }
 // Je Bild: Stand oben rechts, Sprechblase am Kopf, Laternen, Gesten. zeigt: das Spiel läuft gerade
 function anzeigen(D, S, R, dt, zeigt) {
-  const h = document.getElementById('h-duell'), b = document.getElementById('spruch'); if (!D || !zeigt) { b.hidden = true; if (!D) h.hidden = true; return; } const e = faehrt(D);
+  const h = document.getElementById('h-duell'), b = document.getElementById('spruch'); if (!D || !zeigt) { if (!b.hidden) b.hidden = true; if (!D && !h.hidden) h.hidden = true; return; } const e = faehrt(D);
   if (((D.nb = (D.nb || 0) + 1) & 7) === 1) { const [a, c, vor] = (S.finished && D.ende || (D.ende = stand(D, S))); if (bild !== e.wer) { bild = e.wer; h.innerHTML = bildVon(e.wer) + '<span></span>'; letzt = ''; } const t = `<b>${a}</b>${c ? `<small>${c}</small>` : ''}`; if (t !== letzt) { letzt = t; h.lastElementChild.innerHTML = t; } h.className = vor ? 'erst' : ''; h.hidden = false; if (D.blase) { D.unten = h.getBoundingClientRect().bottom + 14; const q = document.getElementById('hint').firstElementChild; D.tafel = q ? q.getBoundingClientRect() : null; } }
   if (laternenBau) { D.laternen.forEach((l, i) => { if (l.wer && !l.gezeigt) { l.gezeigt = 1; laternenBau.stelle(i, l.wer === 'du' ? 'an' : 'aus'); } }); laternenBau.takt(dt); } while (D.gesten.length) { const g = D.gesten.shift(); R.geste?.(...g); }
-  if (!D.blase) { b.hidden = true; return; } blaseZeigen(D.blase, R, D.unten, D.tafel, D.sieg !== null);
+  if (!D.blase) { if (!b.hidden) b.hidden = true; return; } blaseZeigen(D.blase, R, D.unten, D.tafel, D.sieg !== null);
 }
 // Sprechblase am Kopf eines Fahrers. s: { t: Text, nr, e: Gegner }, oben, tafel: was dort schon im Weg ist
 function blaseZeigen(s, R, oben = 96, q = null, vorbei = false) {
@@ -14847,61 +15002,6 @@ const schrauben = neu => ({ duell: karte, teil: k => { m$save.save.teile[k] = m$
 function aussehen(D) { const s = D?.spieler?.look, T = [...teile(), ...(s?.teile || [])]; return { teile: [...new Set(T)], kleid: kleid(), ...s, ...(s?.teile ? { teile: D.regel === 'tausch' ? s.teile : [...new Set(T)] } : {}) }; }
 })();
 
-// ===== js/gewinnbild.js
-(() => {
-Object.defineProperties(m$gewinnbild, { schau: { enumerable: true, get: () => schau }, standbild: { enumerable: true, get: () => standbild } });
-// Dreht einen Gewinn auf einer Leinwand: Hut, Teil vom Kapitelfest, Taler, Lackdose, Bauteil, Motorrad oder der ganze Fahrer damit. Zeichnet mit dem kleinen Zeichner aus fundbild.js.
-//   const s = schau(canvas, { art: 'hut', was: 'stroh' });   s.dunkel = 1 (nur der Umriss) bis 0   s.ende()
-//   await standbild({ art: 'teil', was: 3 }, 240, 180)   Adresse eines Bildes für <img>
-
-   
-   
-
-const LAGE = { c: { x: 0, y: .625, a: .057 }, r: { x: -.645, y: .349, a: -.83 }, f: { x: .684, y: .349, a: -.194 }, rd: { x: -.143, y: 1.114, a: .172 } }, TAU = Math.PI * 2;
-let GOLD; const gold = () => GOLD ||= new v$vendor_three_min_js.MeshStandardMaterial({ vertexColors: true, roughness: .22, metalness: .7, side: v$vendor_three_min_js.DoubleSide }), werk = n => n === 'gold' ? gold() : m$bauten.eigen(n);
-const netz = f => { const N = new m$bauten.Netz(), g = new v$vendor_three_min_js.Group(); f(N); N.fertig(g, werk); return g; }, weg = g => g.traverse(o => { if (o.geometry && !o.geometry.userData.keep) o.geometry.dispose(); });
-
-// Jede Art gibt { o: Gegenstand, m: Mitte, r: Halbmesser im Bild, blick: [Drehung, von oben], hin: wie weit er schwenkt, takt, weg } zurück
-const ART = {
-  hut(was) { const o = m$huete.hutBauen(was); return { o, m: [0, .19, 0], r: was === 'filz' ? .34 : .32, blick: [-.5, .26], rund: 1 }; },
-  teil(was) { const q = m$kapitelteile.teilVon(was), g = new v$vendor_three_min_js.Group(), rahmen = new v$vendor_three_min_js.Group(), [dx, dy] = m$kapitelteile.SITZ.murmel[q.platz], [x, y, z, r] = q.schau; g.add(rahmen); const t = m$kapitelteile.teileAn({ rahmen, g, licht: m$beute.licht }, { teile: ['k' + was], bike: 'murmel' }); return { o: g, m: [x + dx, y + dy, z], r, blick: [q.platz === 'seite' ? -.35 : -.45, .10], takt: dt => t.takt(dt, { schau: 6, gas: .5 }), weg: t.dispose }; },
-  taler() {
-    const o = netz(N => { N.auf('gold'); const n = 40, R = .30, d = .035, k = q => [Math.cos(q / n * TAU), Math.sin(q / n * TAU)], v = ([x, y], r, z) => [x * r, y * r, z]; for (let i = 0; i < n; i++) { const a = k(i), b = k(i + 1); N.eck4(v(a, R, d), v(a, R, -d), v(b, R, -d), v(b, R, d), i % 2 ? '#d99a12' : '#ffd24a', 1); for (const s of [1, -1]) N.eck4(v(a, R * .86, s * d * 1.15), v(a, R, s * d), v(b, R, s * d), v(b, R * .86, s * d * 1.15), '#ffd75c', 1.1).eck4(v(a, R * .80, s * d * .7), v(a, R * .86, s * d * 1.15), v(b, R * .86, s * d * 1.15), v(b, R * .80, s * d * .7), '#c98a0c', 1).eck3([0, 0, s * d * .7], v(a, R * .80, s * d * .7), v(b, R * .80, s * d * .7), '#f6bd16', 1); }
-      for (const s of [1, -1]) { const z = s * d * 1.1, P = [[-.19, -.11], [-.055, .115], [.015, -.005], [.065, .055], [.19, -.11]]; for (let i = 1; i < P.length; i++) { const a = P[i - 1], b = P[i]; N.eck4([a[0], -.11, z], [a[0], a[1], z], [b[0], b[1], z], [b[0], -.11, z], '#8a5a00', 1); N.eck4([a[0], a[1], z], [a[0], a[1], s * d * .7], [b[0], b[1], s * d * .7], [b[0], b[1], z], '#ffe48a', 1); } N.quader(-.17, .17, -.165, -.135, Math.min(z, s * d * .7), Math.max(z, s * d * .7), '#8a5a00', ''); } });
-    return { o, m: [0, 0, 0], r: .33, blick: [0, .08], rund: 1.6, weg: () => weg(o) };
-  },
-  dose(was) {
-    const f = m$render.PAINTS[was] || '#d3222a', o = netz(N => { N.auf('gold').rohr([0, -.20, 0], [0, .15, 0], .20, .20, 28, '#cfd6da', 1).rohr([0, .15, 0], [0, .175, 0], .212, .212, 28, '#eef2f4').rohr([0, .175, 0], [0, .17, 0], .212, .18, 28, '#dfe5e8').rohr([0, -.21, 0], [0, -.19, 0], .212, .212, 28, '#eef2f4', 1); N.auf('lack').rohr([0, -.15, 0], [0, .10, 0], .204, .204, 28, f, 0, 1.05).rohr([0, .155, 0], [0, .160, 0], .18, .18, 28, f, 2, 1.15); // Farbe im offenen Eimer, eine Nase läuft herunter
-        for (const [a, l, b] of [[1.1, .13, .034], [1.45, .22, .042], [1.8, .10, .030]]) { const x = Math.cos(a) * .216, z = Math.sin(a) * .216; N.rohr([x, .182, z], [x, .182 - l, z], b * .8, b, 10, f, 1, 1.1).rohr([x, .182 - l, z], [x, .165 - l, z], b, b * .45, 10, f, 2, 1.1); } N.auf('gold'); for (let i = 0; i < 14; i++) { const p = q => { const w = q / 14 * Math.PI; return [Math.cos(w) * .225, .09 + Math.sin(w) * .24, 0]; }; N.rohr(p(i), p(i + 1), .008, .008, 6, '#aeb7bd'); } });
-    return { o, m: [0, .03, 0], r: .36, blick: [-.2, .42], weg: () => weg(o) };
-  },
-  bauteil() { const o = netz(N => { N.auf('gold'); m$kapitelteile.zahnrad(N, .24, 14, -.04, .04, '#d5dce0', '#98a4ab'); }), k = netz(N => { N.auf('gold'); m$kapitelteile.zahnrad(N, .13, 8, -.035, .035, '#ffd05a', '#b77d1c'); }); k.position.set(.335, .165, 0); const g = new v$vendor_three_min_js.Group(); g.add(o, k); let w = 0; return { o: g, m: [.10, .05, 0], r: .42, blick: [-.4, .16], takt: dt => { w += dt; o.rotation.z = w; k.rotation.z = -w * 14 / 8 + .35; }, weg: () => { weg(o); weg(k); } }; },
-  // Nur die Maschine, ohne Fahrer
-  maschine(look) { const m = m$motorrad.motorradBauen(look, { lack: m$render.PAINTS[look.paint] || m$render.PAINTS.rot }), g = new v$vendor_three_min_js.Group(); g.add(m.gruppe); m.update({ ...LAGE.c, y: 0, a: 0 }, { ...LAGE.r, y: -.27 }, { ...LAGE.f, y: -.27 }); return { o: g, m: [0, .02, 0], r: .98, blick: [-.55, .14], weg: () => m.dispose() }; },
-  // Der eigene Fahrer mit allem, was dran ist. nah: Heck, Front, Seite oder Kopf, von dort fährt der Blick zurück auf das Ganze
-  fahrer(look, nah) {
-    const r = m$fahrer.makeRider(look), g = new v$vendor_three_min_js.Group(), M = { kopf: [.02, 1.60, 0, .56], heck: [-.62, 1.0, 0, .72], front: [.50, 1.05, 0, .66], seite: [.18, .72, 0, .50] }[nah], ganz = look.hut ? [0, 1.06, 0, 1.38] : [0, .97, 0, 1.24]; g.add(r.group); let t = 0; const q = { o: g, m: ganz.slice(0, 3), r: ganz[3], blick: [-.32, .10], takt(dt) { t += dt; r.takt(dt, { ruhig: true }); r.update(LAGE.c, LAGE.r, LAGE.f, LAGE.rd); r.beute?.takt(dt, { schau: 5, gas: .4 }); r.fund?.takt(dt, { zuhause: true, fluegel: 1 }); if (M) { const k = Math.min(1, Math.max(0, (t - .9) / 1.3)), s = k * k * (3 - 2 * k); for (let i = 0; i < 3; i++) q.m[i] = M[i] + (ganz[i] - M[i]) * s; q.r = M[3] + (ganz[3] - M[3]) * s; } }, weg: () => r.dispose() }; return q;
-  },
-};
-
-function szene(w) {
-  const { umgebung } = m$fundbild.klein(), S = new v$vendor_three_min_js.Scene(), cam = new v$vendor_three_min_js.PerspectiveCamera(24, 1.4, .1, 30), q = ART[w.art](w.was, w.nah), halt = new v$vendor_three_min_js.Group(), dreh = new v$vendor_three_min_js.Group(); S.environment = umgebung; S.environmentIntensity = .8; S.add(new v$vendor_three_min_js.HemisphereLight('#fff3dc', '#5a4a3a', .9)); const sonne = new v$vendor_three_min_js.DirectionalLight('#fff1d6', 2.4), gegen = new v$vendor_three_min_js.DirectionalLight('#9fc4ff', .9); sonne.position.set(-2.5, 4, 4.5); gegen.position.set(4, 1, -3); S.add(sonne, gegen); halt.add(q.o); dreh.add(halt); S.add(dreh);
-  return { S, cam, q, stell(dt, a, b, h) { q.takt?.(dt); halt.position.set(-q.m[0], -q.m[1], -q.m[2]); dreh.rotation.y = a; cam.aspect = b / h; const d = q.r / Math.tan(cam.fov / 2 * Math.PI / 180) / Math.min(1, b / h) * 1.05; cam.position.set(0, Math.sin(q.blick[1]) * d, Math.cos(q.blick[1]) * d); cam.lookAt(0, 0, 0); cam.updateProjectionMatrix(); }, weg() { q.weg?.(); S.remove(dreh); sonne.dispose(); gegen.dispose(); } };
-}
-function zeichnen(X, b, h) { const { gl } = m$fundbild.klein(); gl.setSize(b, h, false); gl.setClearColor(0, 0); gl.render(X.S, X.cam); return gl.domElement; }
-// ruhig: dreht sich nur ein wenig (wer Bewegung am Gerät abgestellt hat)
-function schau(c, w, ruhig) {
-  const x = c.getContext('2d'), s = { dunkel: 0, da: false, ende }; let an = true, X = null, alt = 0, t = 0; m$fundbild.fundLaden().catch(() => 0).then(() => { if (!an) return; try { X = szene(w); } catch (e) { console.warn('Gewinnbild', e); return; } s.da = true; lauf(performance.now()); });
-  function lauf(jetzt) {
-    if (!an) return; if (!c.isConnected) return ende(); requestAnimationFrame(lauf); const dt = alt ? Math.min(.05, (jetzt - alt) / 1000) : .016, q = X.q; alt = jetzt; t += dt; const a = q.rund && !ruhig ? q.blick[0] + t * 1.15 * q.rund : q.blick[0] + Math.sin(t * .85) * (ruhig ? .15 : .55); X.stell(dt, a, c.width, c.height);
-    const b = zeichnen(X, c.width, c.height); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, c.width, c.height); x.drawImage(b, 0, 0); if (s.dunkel > 0) { x.globalCompositeOperation = 'source-atop'; x.fillStyle = `rgba(10,24,21,${s.dunkel})`; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = 'source-over'; }
-  }
-  function ende() { if (!an) return; an = false; X?.weg(); } return s;
-}
-const BILD = new Map(); let reihe = Promise.resolve();
-function standbild(w, b, h) { const k = JSON.stringify([w, b, h]); if (!BILD.has(k)) BILD.set(k, reihe = reihe.then(async () => { await m$fundbild.fundLaden().catch(() => 0); const X = szene(w); for (let i = 0; i < 20; i++) X.stell(.03, X.q.blick[0], b, h); const u = zeichnen(X, b, h).toDataURL('image/webp', .92); X.weg(); await new Promise(r => setTimeout(r, 20)); return u; }).catch(() => { BILD.delete(k); return ''; })); return BILD.get(k); }
-})();
-
 // ===== js/radwahl.js
 (() => {
 Object.defineProperties(m$radwahl, { name: { enumerable: true, get: () => name }, radwahl: { enumerable: true, get: () => radwahl } });
@@ -14941,7 +15041,9 @@ setTimeout(laden, 1500); const tonDa = () => Object.keys(TON).length;
 // ---------- Strahlen und Funken ----------
 const bildVon = (g, f) => { const c = document.createElement('canvas'); c.width = c.height = g; f(c.getContext('2d'), g); return c; };
 let STRAHL = '', FUNKE = null, STERN = null;
-const strahlen = () => STRAHL ||= bildVon(640, (x, g) => { const m = g / 2; x.translate(m, m); for (let i = 0; i < 14; i++) { const b = i % 2 ? .05 : .085, l = m * (i % 2 ? .8 : 1), v = x.createRadialGradient(0, 0, 0, 0, 0, l); v.addColorStop(0, '#fff0b0'); v.addColorStop(.22, '#ffd873'); v.addColorStop(.6, '#f7b53a88'); v.addColorStop(1, '#f0a52a00'); x.save(); x.rotate(i / 14 * 6.2832); x.fillStyle = v; for (const [k, a] of [[1.9, .14], [1.5, .16], [1.1, .2], [.7, .24], [.35, .24]]) { x.globalAlpha = a; x.beginPath(); x.moveTo(0, 0); x.lineTo(l, -l * b * k); x.lineTo(l, l * b * k); x.fill(); } x.restore(); } }).toDataURL('image/png');
+const strahlBild = () => bildVon(640, (x, g) => { const m = g / 2; x.translate(m, m); for (let i = 0; i < 14; i++) { const b = i % 2 ? .05 : .085, l = m * (i % 2 ? .8 : 1), v = x.createRadialGradient(0, 0, 0, 0, 0, l); v.addColorStop(0, '#fff0b0'); v.addColorStop(.22, '#ffd873'); v.addColorStop(.6, '#f7b53a88'); v.addColorStop(1, '#f0a52a00'); x.save(); x.rotate(i / 14 * 6.2832); x.fillStyle = v; for (const [k, a] of [[1.9, .14], [1.5, .16], [1.1, .2], [.7, .24], [.35, .24]]) { x.globalAlpha = a; x.beginPath(); x.moveTo(0, 0); x.lineTo(l, -l * b * k); x.lineTo(l, l * b * k); x.fill(); } x.restore(); } }), strahlen = () => STRAHL ||= strahlBild().toDataURL('image/png');
+// Gemalt wird vorab in Ruhe: Im Ziel, wenn die Leute jubeln, stünde das Bild sonst kurz still
+setTimeout(() => { try { strahlBild().toBlob(b => { if (!b || STRAHL) return; const u = URL.createObjectURL(b), i = new Image(); i.onload = () => { STRAHL ||= u; }; i.src = u; }); } catch { /* dann eben beim ersten Gewinn */ } }, 3500);
 const funke = () => FUNKE ||= bildVon(48, (x, g) => { const m = g / 2, v = x.createRadialGradient(m, m, 0, m, m, m); v.addColorStop(0, '#fffdf0'); v.addColorStop(.18, '#ffeaa0'); v.addColorStop(.45, '#ffc53a66'); v.addColorStop(1, '#ffb01e00'); x.fillStyle = v; x.fillRect(0, 0, g, g); });
 const stern = () => STERN ||= bildVon(64, (x, g) => { const m = g / 2; x.translate(m, m); x.fillStyle = '#fff6cf'; x.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? m * .16 : m * .95, a = i / 8 * 6.2832; x.lineTo(Math.cos(a) * r, Math.sin(a) * r); } x.fill(); });
 const zz = (a, b) => a + (b - a) * Math.random(), BUNT = ['#ffd34a', '#e8453c', '#59b7e0', '#8fd05c', '#fff4d8', '#ff9a3c'], ruhig = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -15531,7 +15633,7 @@ function zeigen(L, alle) {
 
 // ===== js/ui.js
 (() => {
-Object.defineProperties(m$ui, { pokalStart: { enumerable: true, get: () => pokalStart }, esc: { enumerable: true, get: () => esc }, ICON: { enumerable: true, get: () => ICON }, medal: { enumerable: true, get: () => medal }, edel: { enumerable: true, get: () => edel }, fmt: { enumerable: true, get: () => fmt }, warnBild: { enumerable: true, get: () => warnBild }, doneTrack: { enumerable: true, get: () => doneTrack }, isOpen: { enumerable: true, get: () => isOpen }, totalCrystals: { enumerable: true, get: () => totalCrystals }, questOpen: { enumerable: true, get: () => questOpen }, questState: { enumerable: true, get: () => questState }, grant: { enumerable: true, get: () => grant }, clear: { enumerable: true, get: () => clear }, init: { enumerable: true, get: () => init }, fundBild: { enumerable: true, get: () => fundBild }, frisch: { enumerable: true, get: () => frisch }, title: { enumerable: true, get: () => title }, scene: { enumerable: true, get: () => scene }, map: { enumerable: true, get: () => map }, ueberholt: { enumerable: true, get: () => ueberholt }, zurKarte: { enumerable: true, get: () => zurKarte }, sparziel: { enumerable: true, get: () => sparziel }, shop: { enumerable: true, get: () => shop }, vierter: { enumerable: true, get: () => vierter }, pause: { enumerable: true, get: () => pause }, hilfeZeigen: { enumerable: true, get: () => hilfeZeigen }, filmUhr: { enumerable: true, get: () => filmUhr }, resultLeicht: { enumerable: true, get: () => resultLeicht }, result: { enumerable: true, get: () => result }, questList: { enumerable: true, get: () => questList } });
+Object.defineProperties(m$ui, { pokalStart: { enumerable: true, get: () => pokalStart }, esc: { enumerable: true, get: () => esc }, ICON: { enumerable: true, get: () => ICON }, medal: { enumerable: true, get: () => medal }, edel: { enumerable: true, get: () => edel }, fmt: { enumerable: true, get: () => fmt }, warnBild: { enumerable: true, get: () => warnBild }, doneTrack: { enumerable: true, get: () => doneTrack }, isOpen: { enumerable: true, get: () => isOpen }, totalCrystals: { enumerable: true, get: () => totalCrystals }, questOpen: { enumerable: true, get: () => questOpen }, questState: { enumerable: true, get: () => questState }, grant: { enumerable: true, get: () => grant }, clear: { enumerable: true, get: () => clear }, schriftprobe: { enumerable: true, get: () => schriftprobe }, init: { enumerable: true, get: () => init }, fundBild: { enumerable: true, get: () => fundBild }, frisch: { enumerable: true, get: () => frisch }, title: { enumerable: true, get: () => title }, scene: { enumerable: true, get: () => scene }, map: { enumerable: true, get: () => map }, ueberholt: { enumerable: true, get: () => ueberholt }, zurKarte: { enumerable: true, get: () => zurKarte }, sparziel: { enumerable: true, get: () => sparziel }, shop: { enumerable: true, get: () => shop }, vierter: { enumerable: true, get: () => vierter }, pause: { enumerable: true, get: () => pause }, hilfeZeigen: { enumerable: true, get: () => hilfeZeigen }, filmUhr: { enumerable: true, get: () => filmUhr }, resultLeicht: { enumerable: true, get: () => resultLeicht }, result: { enumerable: true, get: () => result }, questList: { enumerable: true, get: () => questList } });
 // Menüs: Titel, Karte, Aufträge, Shop, Einstellungen, Dialoge, Ergebnis
 
 
@@ -15584,7 +15686,7 @@ const preis2 = t => t?.edel ? edel() : medal(t?.medal || 0);
 // Zusatzstrecken: 100 bis 104 Rosas Schanzen, 105 bis 109 die langen Touren, je eine für die ersten fünf Regionen
 const seite = i => m$kapitel8.ist(i) ? m$kapitel8.SEITE : m$bergwege.istBerg(i) ? m$bergwege.BERGWEGE[i - m$bergwege.BERG_AB].region : i >= 100 ? (i - 100) % 5 : Math.floor(i / 6), istTour = i => i >= 105 && i < 110;
 const fmt = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ':' + (s < 10 ? '0' : '') + s.toFixed(1).replace('.', ','); };
-const num = n => n.toLocaleString('de-DE');
+const NF = new Intl.NumberFormat('de-DE'), num = n => NF.format(n); NF.format(1234); // einmal angelegt, sonst kostet jede erste Zahl auf der Ergebniskarte Zeit
 const nm = s => esc(s).replaceAll('{n}', esc(m$save.save.name || 'Alex')), s1 = t => t.toFixed(1).replace('.', ',');
 const warnBild = a => `<img class="wb" src="${m$action.schildBild(a)}" alt="">`;
 
@@ -15616,6 +15718,9 @@ const reward = r => `<span class="rw"><span>${num(r.coins)} Taler</span>${r.part
 let handlers = {};
 function show(html, h = {}) { $ui.innerHTML = html + '<div class="quer">Quer gehalten spielt es sich am besten</div>'; handlers = h; }
 function clear() { $ui.innerHTML = ''; handlers = {}; }
+// Schriften richtet der Browser beim ersten Gebrauch ein. Damit das nicht auf der Ergebniskarte geschieht, mitten im Jubel, steht vor der ersten Fahrt hinter dem Vorhang kurz eine unsichtbare Probe
+let geuebt = false; function schriftprobe() { if (geuebt) return; geuebt = true; const t = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ abcdefghijklmnopqrstuvwxyzäöüß 0123456789 +:,.!?„“–’&', d = document.createElement('div'); d.style.cssText = 'position:fixed;inset:0;visibility:hidden;pointer-events:none';
+  d.innerHTML = `<div class="shade"><div class="card"><div class="res">${ICON.feder}<div><b class="jub">${t}</b><h2>${t}</h2><div class="big">${t}<small class="pkte">${t}</small></div><div class="ren">${t}<b>${t}</b></div><div class="geg">${t}</div></div></div><div class="facts"><span>${t}<b>${t}</b></span></div><div class="lohn"><b>${ICON.coin}${t}</b><span>${t}<i>${t}</i></span></div><p class="noch"><b>${t}</b>${t}</p><div class="qi"><div><h3>${t}</h3><p>${t}</p></div></div><div class="act"><button class="sign">${t}</button><button class="btn">${t}</button></div><p class="platz">${t}<b>${t}</b></p></div></div>`; $ui.append(d); d.getBoundingClientRect(); d.remove(); }
 $ui.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const [a, v] = b.dataset.a.split(':'); if (handlers[a]) { m$audio.play('tap'); handlers[a](v, b); } });
 $ui.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input')) { e.preventDefault(); e.target.closest('.card')?.querySelector('.sign')?.click(); } }); // „Fertig“ auf der Bildschirmtastatur
 function init(game) { G = game; m$einfuehrung.verbinden({ $ui, map, doneTrack, isOpen, questOpen, totalCrystals }); m$lohn.verbinden({ G, modal, ICON, num, PN, FB: m$fundui, O: m$online, KISTE, KISTE_AUF }); m$rivalen.verbinden({ G, waehleRad, radName: m$radwahl.name, trophaee: m$lohn.trophaee, show, clear, modal, head, scene, map, heim, chest, ICON, num, streckenName: m$tracks.streckenName, play: m$audio.play }); m$weiter.verbinden({ $ui, G, show, clear, modal, head, scene, map, trackCard, fmt, num, play: m$audio.play }); m$fundui.verbinden({ G, modal, streckenName: m$tracks.streckenName, play: m$audio.play, esc, ICON, isOpen }); m$pokalui.verbinden({ G, show, clear, modal, head, scene, heim, esc, ICON, fmt, num, play: m$audio.play, fahrer }); m$tagespost.verbinden({ G, show, heim, trackCard, shop: v => { look3 = null; shop(v); }, preis: preis2, ICON, fmt, num, esc }); }
@@ -16504,7 +16609,7 @@ Object.assign(m$ghosts.GHOSTS, m$schanzen_geister.SCHANZEN_GEISTER); // Vorgabez
  Object.assign(m$ghosts.GHOSTS, m$tage.TAGE_ZEITEN); // Tagespost
  
 
-   
+     
 
 
 
@@ -16609,11 +16714,11 @@ function start(i, geist = null, art = '') {
   probe = art === 'probe' && m$fund.fundeAuf(i).find(f => f.probe && !m$fund.hat(m$save.save, f.id))?.probe || ''; hornBis = 0;
   film = null; m$ui.clear(); toastWeg(); ti = i; track = m$tracks.getTrack(i); renn = 0; lupe = wahlLupe = 0; tempo = 1; boni = []; engel = 0; magnet = false; frage = 0; platz = 0; tot = { crystals: new Set(), flips: 0, wheelie: 0, air: 0 }; base = 0; faults = 0; cpFails = 0; skipped = false; rec = []; recN = 0; demo = null;
   regung.neu();
-  R.setLook(look()); skipped = kessel?.ab >= 0; sim = m$physics.createSim(track, opts(kessel?.ab ?? -1)); R.load(track, sim); m$warnbild.strecke(track, R); prev = null; const v = m$ghosts.GHOSTS[i], mit = probe === 'serviert' ? m$gegner.wer(i).slice(0, 2) : geist || art && art !== 'probe' || i >= 100 && !m$bergwege.mitGast(i) || m$kapitel8.ist(i) || !v ? [] : m$gegner.wer(i).slice(0, i >= 30 && i < 60 || i >= 110 ? 1 : m$save.save.set.gegner), md = m$save.save.tracks[i]?.medal || 0; if (geist) geist = { ...geist, rec: m$zieleinfahrt.passend(geist.rec, track) }; ghost = geist; gBei = geist && m$spur.zeitBei(geist.rec); R.setGhost(geist && { rad: geist.rad, name: geist.eigen ? 'Deine Fahrt' : geist.name });
+  GL.fahrt(); if (GL.mager && R.schatten) guete(); m$gewinnbild.vorwaermen(); m$ui.schriftprobe(); R.setLook(look()); skipped = kessel?.ab >= 0; sim = m$physics.createSim(track, opts(kessel?.ab ?? -1)); R.load(track, sim); m$warnbild.strecke(track, R); prev = null; const v = m$ghosts.GHOSTS[i], mit = probe === 'serviert' ? m$gegner.wer(i).slice(0, 2) : geist || art && art !== 'probe' || i >= 100 && !m$bergwege.mitGast(i) || m$kapitel8.ist(i) || !v ? [] : m$gegner.wer(i).slice(0, i >= 30 && i < 60 || i >= 110 ? 1 : m$save.save.set.gegner), md = m$save.save.tracks[i]?.medal || 0; if (geist) geist = { ...geist, rec: m$zieleinfahrt.passend(geist.rec, track) }; ghost = geist; gBei = geist && m$spur.zeitBei(geist.rec); R.setGhost(geist && { rad: geist.rad, name: geist.eigen ? 'Deine Fahrt' : geist.name });
   gegner = mit.map((id, nr) => m$gegner.createGegner(track, id, m$gegner.fahrplan(m$zieleinfahrt.passend((nr ? m$mitfahrer.MITFAHRER[i] : v?.rec) || v.rec, track)), Math.floor(Math.random() * 1e6), nr, probe ? Math.min(1, m$gegner.staerke(i, m$save.save.tracks)) : m$gegner.staerke(i, m$save.save.tracks, m$save.save.form), null, kessel)); prevG = []; if (kampf) gegner = kampf.gegner; R.setGegner(gegner); m$rivalen.anfang(kampf, R, m$beute.laternenBauen); m$gegnerbild.anfang(track, gegner, R); if (!kampf) m$online.vorladen(i);
   naechst = [...track.loops.map(l => ({ x: l.x - l.r - 12, bis: l.x - l.r * .4, a: 'loop' })), ...track.dyn.map(d => ({ x: d.t === 'spreng' ? d.trig - 3 : d.t === 'schub' ? d.x - 15 : d.t === 'einsturz' ? d.x1 - 19 : d.t === 'funken' ? d.x - 9 : d.t === 'rope' ? d.x1 - 9 : d.t === 'pendel' ? d.x - d.w / 2 - 9 : d.t === 'lift' ? d.x - d.w / 2 - 11 : (d.trig ?? 0) - 3, a: m$action.artVon(d) })).filter(q => q.a).map(q => ({ bis: q.x + 14, ...q })), ...m$teile_tipps.tippsFuer(track)].sort((a, b) => a.x - b.x); for (const q of naechst) if (m$boni.TIPPS[q.a] && (m$save.save.seen['tipp-' + q.a] || 0) < 2) m$ui.warnBild(q.a); /* Bilder der Hinweise jetzt malen, nicht unterwegs */
   m$musik.strecke(i, track, !!kampf, !!kessel); pad.classList.toggle('mit', !!track.tricks); trickPunkte = 0; trickMale = {}; m$trickshow.trickZeigen.weg();
-  mode = 'ready'; licht = null; acc = 0; hudOn(true); $('h-crys').hidden = $('h-time').hidden = leicht || !!kampf; m$audio.umwelt(track.region, track); hudInfo(true); boniZeigen(); vorstellen(i); f8Weg(); F8?.start(i, art); zuletzt = i; hilfeLernen(); requestAnimationFrame(() => requestAnimationFrame(() => vorhang('')));
+  mode = 'ready'; licht = null; acc = 0; hudOn(true); $('h-crys').hidden = $('h-time').hidden = leicht || !!kampf; track.stoffe ||= (track.quer || []).map(q => m$quer.DINGE[q.ding]?.stoff || 'holz'); m$audio.umwelt(track.region, track); hudInfo(true); boniZeigen(); vorstellen(i); f8Weg(); F8?.start(i, art); zuletzt = i; hilfeLernen(); requestAnimationFrame(() => requestAnimationFrame(() => vorhang('')));
   R.auftritte.los({ frei: !geist && (!art || probe) && !m$kapitel8.ist(i), modus: () => mode, uhr: () => base + sim.time, best: (g => g && m$spur.zeitBei(g.rec))(m$save.getGhost(i)), ton: (n, p) => m$audio.play(n, p), kiste: () => R.kiste }); // wer am Wegrand steht. Im Duell und bei Spaßfahrten niemand
 }
 // Was ist neu auf dieser Strecke? Steht vor dem Start im Bild, höchstens zwei Dinge auf einmal
@@ -16733,11 +16838,13 @@ function doPause() { anhalten(weiter => m$ui.pause(ti, weiter)); }
 $('b-pause').onclick = doPause; $('b-back').onclick = reset;
 document.addEventListener('visibilitychange', () => { if (document.hidden) { doPause(); m$audio.suspend(true); } else m$audio.suspend(false); });
 
+// Die Anzeige läuft in jedem Bild mit. Geschrieben wird nur, was sich sichtbar ändert: Jeder Schreibzugriff lässt den Browser die Seite neu ordnen und malen
+const versteckt = (id, v) => { const e = $(id); if (e.hidden !== v) e.hidden = v; }, text = (id, t) => { const e = $(id); if (e.textContent !== t) e.textContent = t; }, stelle = (id, was, p) => { const e = $(id), t = +(Math.min(1, Math.max(0, p)) * 100).toFixed(1) + '%'; if (e.style[was] !== t) e.style[was] = t; };
 let hc = ''; function hudInfo(force) {
-  const t = base + (mode === 'run' ? sim.time : 0), p = Math.min(1, Math.max(0, (sim.chassis.getPosition().x - track.start.x) / track.length)); $('h-time').textContent = m$ui.fmt(t); $('h-fill').style.width = p * 100 + '%';
-  const g = ghostAt(ghost, t, true); $('h-ghost').hidden = !g; if (g) $('h-ghost').style.left = Math.min(1, Math.max(0, (g.x - track.start.x) / track.length)) * 100 + '%'; const k = sim.crystals.size + '|' + faults; if (force || k !== hc) { hc = k; $('h-crys').innerHTML = m$ui.ICON.crys + sim.crystals.size; $('h-fault').innerHTML = m$ui.ICON.fall + faults; }
-  if (fremder()) { const d = Math.min(gegner[0].x, track.finish.x) - sim.chassis.getPosition().x, e = $('h-platz'); if (mode !== 'done' && (force || !(hudInfo.f = (hudInfo.f || 0) + 1 & 15))) { e.innerHTML = gegner[0].fort ? '<b>Abgebogen</b>' : d > -.5 ? `<b>${Math.max(0, Math.round(d))} m</b><small>hinter ihm</small>` : '<b>Vorn!</b>'; e.className = d > -.5 || gegner[0].fort ? '' : 'erst'; } const m = $('h-g0'); m.hidden = !!gegner[0].fort; m.classList.add('rot'); m.style.left = Math.min(1, Math.max(0, (gegner[0].x - track.start.x) / track.length)) * 100 + '%'; }
-  else if (gegner.length) { $('h-g0').classList.remove('rot'); const x = sim.chassis.getPosition().x, pl = 1 + gegner.filter(e => e.fertig || e.x > x + .2).length, e = $('h-platz'); if (mode !== 'done' && (pl !== hudInfo.pl || force)) { hudInfo.pl = pl; e.innerHTML = `<small>Platz</small><b>${pl}</b><small>von ${gegner.length + 1}</small>`; e.className = pl === 1 ? 'erst' : ''; } gegner.forEach((q, i) => { const m = $('h-g' + i); if (!m) return; m.hidden = false; m.style.left = Math.min(1, Math.max(0, (q.x - track.start.x) / track.length)) * 100 + '%'; }); } if (ghost && mode === 'run' && (force || !(hudInfo.n = (hudInfo.n || 0) + 1 & 15))) { const d = gBei(sim.chassis.getPosition().x) - t, e = $('h-platz'); e.innerHTML = `<b>${Math.abs(d).toFixed(1).replace('.', ',')}</b><small>${d >= 0 ? 'Sekunden vorn' : 'Sekunden zurück'}</small>`; e.className = d >= 0 ? 'erst' : ''; } if (leicht && (force || !(hudInfo.n = (hudInfo.n || 0) + 1 & 7))) { const n = tot.flips + (mode === 'run' ? sim.flipsB + sim.flipsF : 0), e = $('h-platz'); e.innerHTML = `<b>${n}</b><small>${n === 1 ? 'Salto' : 'Saltos'}</small>`; e.className = n > (m$save.save.leicht[ti] || 0) ? 'erst' : ''; } $('h-platz').hidden = !!kampf || !leicht && !gegner.length && !(ghost && mode !== 'ready'); for (let i = gegner.length; i < 2; i++) $('h-g' + i).hidden = true;
+  const t = base + (mode === 'run' ? sim.time : 0), p = Math.min(1, Math.max(0, (sim.chassis.getPosition().x - track.start.x) / track.length)); text('h-time', m$ui.fmt(t)); stelle('h-fill', 'width', p);
+  const g = ghostAt(ghost, t, true); versteckt('h-ghost', !g); if (g) stelle('h-ghost', 'left', (g.x - track.start.x) / track.length); const k = sim.crystals.size + '|' + faults; if (force || k !== hc) { hc = k; $('h-crys').innerHTML = m$ui.ICON.crys + sim.crystals.size; $('h-fault').innerHTML = m$ui.ICON.fall + faults; }
+  if (fremder()) { const d = Math.min(gegner[0].x, track.finish.x) - sim.chassis.getPosition().x, e = $('h-platz'); if (mode !== 'done' && (force || !(hudInfo.f = (hudInfo.f || 0) + 1 & 15))) { e.innerHTML = gegner[0].fort ? '<b>Abgebogen</b>' : d > -.5 ? `<b>${Math.max(0, Math.round(d))} m</b><small>hinter ihm</small>` : '<b>Vorn!</b>'; e.className = d > -.5 || gegner[0].fort ? '' : 'erst'; } versteckt('h-g0', !!gegner[0].fort); if (!$('h-g0').classList.contains('rot')) $('h-g0').classList.add('rot'); stelle('h-g0', 'left', (gegner[0].x - track.start.x) / track.length); }
+  else if (gegner.length) { if ($('h-g0').classList.contains('rot')) $('h-g0').classList.remove('rot'); const x = sim.chassis.getPosition().x, pl = 1 + gegner.filter(e => e.fertig || e.x > x + .2).length, e = $('h-platz'); if (mode !== 'done' && (pl !== hudInfo.pl || force)) { hudInfo.pl = pl; e.innerHTML = `<small>Platz</small><b>${pl}</b><small>von ${gegner.length + 1}</small>`; e.className = pl === 1 ? 'erst' : ''; } gegner.forEach((q, i) => { if (!$('h-g' + i)) return; versteckt('h-g' + i, false); stelle('h-g' + i, 'left', (q.x - track.start.x) / track.length); }); } if (ghost && mode === 'run' && (force || !(hudInfo.n = (hudInfo.n || 0) + 1 & 15))) { const d = gBei(sim.chassis.getPosition().x) - t, e = $('h-platz'); e.innerHTML = `<b>${Math.abs(d).toFixed(1).replace('.', ',')}</b><small>${d >= 0 ? 'Sekunden vorn' : 'Sekunden zurück'}</small>`; e.className = d >= 0 ? 'erst' : ''; } if (leicht && (force || !(hudInfo.n = (hudInfo.n || 0) + 1 & 7))) { const n = tot.flips + (mode === 'run' ? sim.flipsB + sim.flipsF : 0), e = $('h-platz'); e.innerHTML = `<b>${n}</b><small>${n === 1 ? 'Salto' : 'Saltos'}</small>`; e.className = n > (m$save.save.leicht[ti] || 0) ? 'erst' : ''; } versteckt('h-platz', !!kampf || !leicht && !gegner.length && !(ghost && mode !== 'ready')); for (let i = gegner.length; i < 2; i++) versteckt('h-g' + i, true);
 }
 const TIPS = [[0, () => `Vorderrad steigt? ${m$controller.wort('vor') || 'Links auf <b>vor</b>'} drücken.`, s => s.rearOn && !s.frontOn && s.speed > 1.5], [0, () => `In der Luft ${m$controller.wort('luft') || 'mit <b>zurück</b> und <b>vor</b>'} gerade halten.`, s => s.airTime > 0.25], [1, () => `Zu schnell? ${m$controller.wort('brems') || '<b>Bremse</b>'}. Im Stand rollst du damit rückwärts und holst Anlauf.`, s => s.time > 3]]; const tipped = {};
 function snap(s = sim) { const f = b => { const p = b.getPosition(); return { x: p.x, y: p.y, a: b.getAngle() }; }; return { c: f(s.chassis), r: f(s.rear), f: f(s.front), rd: s.rider ? Object.assign(f(s.rider), { h: s.hocke }) : { x: 0, y: 0, a: 0 } }; }
@@ -16778,11 +16885,13 @@ const teilKlang = (n, x, v = 1, k = 0) => { const d = x - sim.chassis.getPositio
 // Worauf rollt das Hinterrad gerade? Bestimmt das Rollgeräusch
 function untergrund(S) { if (S.loop) return 'holz'; const r = S.rear.getPosition(); for (let c = S.rear.getContactList(); c; c = c.next) if (c.contact.isTouching()) { const o = c.other; if (o.getType() !== 'static') return 'holz'; } const tg = m$teile_tipps.grundBei(track, r.x); if (tg) return tg; const p = track.pits.find(q => r.x > q.x1 - .4 && r.x < q.x2 + .4); if (p) return 'holz'; for (const s of track.solids) if (Math.abs(s.x - r.x) < s.w / 2 && r.y > s.y && r.y - s.y < s.h / 2 + .6 + Math.abs(Math.sin(s.a || 0)) * s.w) return 'holz'; const g = track.ground.find(q => r.x >= q.pts[0].x && r.x <= q.pts[q.pts.length - 1].x); return g?.ice ? 'eis' : ['gras', 'laub', 'kies', 'schnee', 'schnee'][track.land] || 'kies'; }
 // ---------- Schleife ----------
-const GL = m$gleichlauf.taktgeber(); let fluegel = false, fest = 0, festX = 0, festY = 0, last = 0, slow = 0, fr = 0, autoQ = 'hoch';
+// Automatische Grafikstufe: Die Auflösung passt sich in feinen Schritten an, gemerkt wird sie nur auf diesem Gerät
+const BILD = 'trialmasters-bild', GL = m$gleichlauf.taktgeber({ auto: () => m$save.save.set.quality === 'auto', f: (() => { try { return +localStorage.getItem(BILD) || 1; } catch { return 1; } })() });
+const guete = () => { const q = m$save.save.set.quality; if (q === 'auto') R.setQuality('hoch', GL.f, !GL.mager); else R.setQuality(q); };
+let fluegel = false, fest = 0, festX = 0, festY = 0, last = 0;
 function loop(now) {
   requestAnimationFrame(loop); if (GL.aus(now, mode === 'run')) return; let dt = Math.min(1 / 12, GL.glatt(now - last) / 1000 || 0.016); last = now; m$controller.takt(now); m$musik.takt(now, mode, sim && mode !== 'menu' ? sim.chassis.getPosition().x : 0);
-  // Automatische Grafikstufe
-  if (m$save.save.set.quality === 'auto' && mode === 'run') { fr++; if (dt > 0.024) slow++; if (fr > 180) { if (slow > 90 && autoQ !== 'niedrig') { autoQ = autoQ === 'hoch' ? 'mittel' : 'niedrig'; R.setQuality(autoQ); } fr = slow = 0; } }
+  if (GL.frisch()) { R.aufloesung(GL.f); try { localStorage.setItem(BILD, GL.f.toFixed(3)); } catch {} }
   if (mode === 'garage') { demoT += dt; const s = snap(); R.frame(dt, s, null, { x: s.c.x + (innerWidth > innerHeight ? 1.5 : 0), y: s.c.y - (innerWidth > innerHeight ? 0.6 : 2.9), d: innerWidth > innerHeight ? 6.4 : 8.5 }); return; }
   // Während der Fahrt läuft alles in echter Geschwindigkeit. Langsamer nur mit dem Power-Up Zeitlupe, nach einem Sturz und kurz beim Weiterfahren nach einer Pause
   if (lupe > 0) lupe -= dt; if (wahlLupe > 0 && mode === 'run') wahlLupe -= dt; { const z = lupe > 0 ? lupeStark : wahlLupe > 0 ? .5 : 1; tempo += (z - tempo) * (1 - Math.exp(-dt * (z < tempo ? 16 : 5))); } const echt = dt; if (mode === 'run' || mode === 'crash' || mode === 'done') dt *= tempo;
@@ -16826,7 +16935,7 @@ const game = {
   menu() { hudOn(false); mode = 'menu'; ghost = kampf = null; leih = tausch = ''; gegner = []; }, region(r) { m$audio.umwelt(r); },
   garage(b) { hudOn(false); demo = ghost = kampf = null; gegner = []; if (mode !== 'garage') { track = m$tracks.getTrack(0); R.setLook(look(b)); sim = m$physics.createSim(track, {}); R.load(track, sim); R.camS.d = 6; mode = 'garage'; } else R.setLook(look(b)); },
   kapitel8: () => f8(), look: b => look(b), get R() { return R; }, buehne(b) { buehne = b; zuletzt = -1; if (b) { hudOn(false); demo = null; mode = 'szene'; } else mode = 'menu'; }, schrittLeer() { sim.step({}); },
-  applySettings() { const s = m$save.save.set; if (!film && mode !== 'menu') sim?.hilfeSetzen?.(s.assist ? 1 : 0); document.documentElement.style.setProperty('--ks', s.size); pad.classList.toggle('swap', s.swap); GL.neu(); R.setQuality(s.quality === 'auto' ? autoQ : s.quality); m$audio.setVolumes(s); m$musik.setLaut(s.musik); },
+  applySettings() { const s = m$save.save.set; if (!film && mode !== 'menu') sim?.hilfeSetzen?.(s.assist ? 1 : 0); document.documentElement.style.setProperty('--ks', s.size); pad.classList.toggle('swap', s.swap); GL.neu(); guete(); m$audio.setVolumes(s); m$musik.setLaut(s.musik); },
 };
 for (const b of btns) down[b.dataset.k] = false;
 m$ausrichtung.los(); m$controller.start({ faehrt: () => !pad.hidden || mode === 'done', menue: () => mode !== 'done' && pad.hidden, pause: doPause, zurueck: reset, bonus, toast, ton: () => m$audio.unlock(), stumm: () => m$audio.stumm(), gewechselt: () => { if (mode === 'ready') vorstellen(ti); } });
