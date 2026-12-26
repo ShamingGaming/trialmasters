@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '34-1a45f3f5';
+const VERSION = '35-68296757';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -56,6 +56,7 @@ const DATEIEN = [
   'img/logo-6.webp',
   'img/logo-7.webp',
   'img/logo-8.webp',
+  'img/logo-9.webp',
   'img/logo-finale.webp',
   'img/meister.webp',
   'img/modelle.glb',
@@ -67,6 +68,7 @@ const DATEIEN = [
   'img/oben-4.jpg',
   'img/pokale.webp',
   'img/portrait-bruno.webp',
+  'img/portrait-eben.webp',
   'img/portrait-fahrer-banane.webp',
   'img/portrait-fahrer-frau.webp',
   'img/portrait-fahrer-hahn.webp',
@@ -79,6 +81,7 @@ const DATEIEN = [
   'img/portrait-fahrer-shrimp.webp',
   'img/portrait-gast.webp',
   'img/portrait-hedi.webp',
+  'img/portrait-kati.webp',
   'img/portrait-kauz.webp',
   'img/portrait-mila.webp',
   'img/portrait-pit.webp',
@@ -97,6 +100,7 @@ const DATEIEN = [
   'img/teil2.glb',
   'img/tiere.glb',
   'img/titelhuhn.webp',
+  'img/vorschau-9.webp',
   'img/wahrzeichen.glb',
   'img/wand-0.jpg',
   'img/wand-1.jpg',
@@ -152,6 +156,9 @@ const DATEIEN = [
   'vendor/planck.min.js',
   'vendor/three.min.js',
 ];
+const PAKETE = {
+  9: { marke: '871b5e8b', mb: 4.9, dateien: ['kap/9/fahrer-kati.glb', 'kap/9/karte-1.webp', 'kap/9/karte-2.webp', 'kap/9/leute.glb', 'kap/9/schief-1-lauern.mp3', 'kap/9/schief-2-treiben.mp3', 'kap/9/schief-3-finale.mp3', 'kap/9/tiere.glb', 'kap/9/welt.glb'] },
+};
 // </LISTE>
 
 // Der Ordnername gehört zum Speichernamen: Bei manchen Anbietern teilen sich
@@ -162,6 +169,11 @@ const SPEICHER = PRAEFIX + VERSION;
 const STARTSEITE = new URL('./', self.location).href;
 const BEKANNT = new Set(DATEIEN.map(d => new URL(d, self.location).href));
 
+// Kapitelpakete (kap/<Nummer>/): Sie werden nicht beim Start mitgeladen, sondern erst, wenn das Spiel danach fragt.
+// Jedes hat seinen eigenen Speicher. Der bleibt bei einer neuen Fassung liegen, solange sich am Paket nichts geändert hat.
+const PAKET = new Map(Object.entries(PAKETE).map(([nr, p]) => [nr, { nr, marke: p.marke, name: PRAEFIX + 'kapitel-' + nr + '-' + p.marke, dateien: p.dateien.map(d => new URL(d, self.location).href) }]));
+const PAKETDATEI = new Map([...PAKET.values()].flatMap(p => p.dateien.map(d => [d, p])));
+
 // Adresse ohne ?… und #…; index.html und der Ordner selbst sind dasselbe.
 function schluessel(adresse) {
   const u = new URL(adresse, self.location);
@@ -171,8 +183,8 @@ function schluessel(adresse) {
 }
 
 // Holt eine Datei frisch vom Server, an allen Zwischenspeichern vorbei.
-async function holen(adresse) {
-  const antwort = await fetch(adresse + '?v=' + VERSION, { cache: 'reload', credentials: 'same-origin' });
+async function holen(adresse, marke = VERSION) {
+  const antwort = await fetch(adresse + '?v=' + marke, { cache: 'reload', credentials: 'same-origin' });
   if (!antwort.ok) throw new Error(antwort.status + ' bei ' + adresse);
   if (!antwort.redirected) return antwort;
   // Umgeleitete Antworten lehnt der Browser beim Seitenstart ab, deshalb neu verpacken.
@@ -189,18 +201,43 @@ self.addEventListener('install', ereignis => {
       await caches.delete(SPEICHER);
       throw fehler;
     }
+    // Hat sich ein Paket geändert, das hier schon liegt, gleich das neue dazuholen. Klappt es nicht, kommt es später
+    const namen = await caches.keys();
+    for (const p of PAKET.values()) if (!namen.includes(p.name) && namen.some(n => n.startsWith(PRAEFIX + 'kapitel-' + p.nr + '-'))) await paketHolen(p).catch(() => {});
   })());
 });
 
 // Das Spiel schaltet erst um, wenn auf „Neue Fassung laden“ getippt wird, und lädt sich dann sofort neu.
-self.addEventListener('message', ereignis => { if (ereignis.data === 'umschalten') self.skipWaiting(); });
+// Dazu fragt das Spiel nach Kapitelpaketen: 'paket' (liegt es bereit?) und 'paketHolen' (bitte laden, mit Fortschritt von 0 bis 1).
+self.addEventListener('message', ereignis => {
+  const frage = ereignis.data, tor = ereignis.ports?.[0];
+  if (frage === 'umschalten') { self.skipWaiting(); return; }
+  const p = PAKET.get(String(frage?.nr));
+  if (!tor || !frage?.was) return;
+  if (!p) { tor.postMessage({ fertig: 1, da: true }); return; }
+  if (frage.was === 'paket') ereignis.waitUntil(fehltIm(p).then(f => tor.postMessage({ fertig: 1, da: !f.length }), () => tor.postMessage({ fertig: 1, da: false })));
+  if (frage.was === 'paketHolen') ereignis.waitUntil(paketHolen(p, teil => tor.postMessage({ teil })).then(() => tor.postMessage({ fertig: 1, da: true }), e => tor.postMessage({ fehler: String(e?.message || e) })));
+});
+
+async function fehltIm(p) {
+  if (!await caches.has(p.name)) return [...p.dateien]; // eine Kopie, denn wer lädt, hakt darin ab
+  const da = new Set((await (await caches.open(p.name)).keys()).map(a => a.url));
+  return p.dateien.filter(a => !da.has(a));
+}
+// Lädt, was vom Paket noch fehlt, höchstens vier Dateien auf einmal. Was schon da ist, bleibt auch bei einem Abbruch da.
+async function paketHolen(p, melde) {
+  const offen = await fehltIm(p), speicher = await caches.open(p.name), alle = p.dateien.length;
+  let fertig = alle - offen.length;
+  melde?.(fertig / alle);
+  await Promise.all([0, 1, 2, 3].map(async () => { for (let a; a = offen.shift();) { await speicher.put(a, await holen(a, p.marke)); melde?.(++fertig / alle); } }));
+}
 
 // Läuft erst, wenn das Spiel mit der alten Version geschlossen ist oder umgeschaltet wurde.
 // So mischen sich nie alte und neue Dateien.
 self.addEventListener('activate', ereignis => {
   ereignis.waitUntil((async () => {
     const namen = await caches.keys();
-    await Promise.all(namen.filter(n => n.startsWith(PRAEFIX) && n !== SPEICHER).map(n => caches.delete(n)));
+    await Promise.all(namen.filter(n => n.startsWith(PRAEFIX) && n !== SPEICHER && ![...PAKET.values()].some(p => p.name === n)).map(n => caches.delete(n)));
     await self.clients.claim();
   })());
 });
@@ -216,17 +253,19 @@ self.addEventListener('fetch', ereignis => {
   }
   if (anfrage.method !== 'GET') return;
   const adresse = schluessel(anfrage.url);
+  const paket = PAKETDATEI.get(adresse);
+  if (paket) { ereignis.respondWith(antworten(adresse, paket.name, paket.marke)); return; }
   if (!BEKANNT.has(adresse)) return;
   ereignis.respondWith(antworten(adresse));
   if (anfrage.mode === 'navigate') ereignis.waitUntil(auffuellen());
 });
 
-async function antworten(adresse) {
-  const speicher = await caches.open(SPEICHER);
+async function antworten(adresse, name = SPEICHER, marke) {
+  const speicher = await caches.open(name);
   const treffer = await speicher.match(adresse);
   if (treffer) return treffer;
   // Hat das iPad die Datei weggeräumt, wird sie nachgeladen und wieder abgelegt.
-  const antwort = await holen(adresse);
+  const antwort = await holen(adresse, marke);
   await speicher.put(adresse, antwort.clone()).catch(() => {});
   return antwort;
 }
@@ -238,4 +277,6 @@ async function auffuellen() {
   const vorhanden = new Set((await speicher.keys()).map(a => a.url));
   const fehlend = [...BEKANNT].filter(a => !vorhanden.has(a));
   await Promise.allSettled(fehlend.map(async a => speicher.put(a, await holen(a))));
+  // Angefangene Kapitelpakete fertig laden
+  for (const p of PAKET.values()) if (await caches.has(p.name)) await paketHolen(p).catch(() => {});
 }
