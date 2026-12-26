@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '33-d0d0bdb9';
+const VERSION = '34-1a45f3f5';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -57,6 +57,7 @@ const DATEIEN = [
   'img/logo-7.webp',
   'img/logo-8.webp',
   'img/logo-finale.webp',
+  'img/meister.webp',
   'img/modelle.glb',
   'img/motorrad.glb',
   'img/oben-0.jpg',
