@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '35-68296757';
+const VERSION = '38-fc053b93';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -49,6 +49,8 @@ const DATEIEN = [
   'img/leute-sonne.glb',
   'img/leute.glb',
   'img/logo-1.webp',
+  'img/logo-10.webp',
+  'img/logo-11.webp',
   'img/logo-2.webp',
   'img/logo-3.webp',
   'img/logo-4.webp',
@@ -79,6 +81,7 @@ const DATEIEN = [
   'img/portrait-fahrer-kugelfisch.webp',
   'img/portrait-fahrer-mann.webp',
   'img/portrait-fahrer-shrimp.webp',
+  'img/portrait-fiete.webp',
   'img/portrait-gast.webp',
   'img/portrait-hedi.webp',
   'img/portrait-kati.webp',
@@ -86,12 +89,15 @@ const DATEIEN = [
   'img/portrait-mila.webp',
   'img/portrait-pit.webp',
   'img/portrait-rosa.webp',
+  'img/portrait-samira.webp',
   'img/portrait-selma.webp',
   'img/portrait-vera.webp',
+  'img/portrait-walter.webp',
   'img/portraits-rivalen.webp',
   'img/portraits-sonne.webp',
   'img/quer-sonne.glb',
   'img/quer.glb',
+  'img/rasen-c.jpg',
   'img/schlamm.jpg',
   'img/sonne-boden.jpg',
   'img/sonne-himmel.webp',
@@ -100,6 +106,8 @@ const DATEIEN = [
   'img/teil2.glb',
   'img/tiere.glb',
   'img/titelhuhn.webp',
+  'img/vorschau-10.webp',
+  'img/vorschau-11.webp',
   'img/vorschau-9.webp',
   'img/wahrzeichen.glb',
   'img/wand-0.jpg',
@@ -157,7 +165,9 @@ const DATEIEN = [
   'vendor/three.min.js',
 ];
 const PAKETE = {
-  9: { marke: '871b5e8b', mb: 4.9, dateien: ['kap/9/fahrer-kati.glb', 'kap/9/karte-1.webp', 'kap/9/karte-2.webp', 'kap/9/leute.glb', 'kap/9/schief-1-lauern.mp3', 'kap/9/schief-2-treiben.mp3', 'kap/9/schief-3-finale.mp3', 'kap/9/tiere.glb', 'kap/9/welt.glb'] },
+  9: { marke: '325012ce', mb: 6.5, dateien: ['kap/9/fahrer-kati.glb', 'kap/9/karte-1.webp', 'kap/9/karte-2.webp', 'kap/9/leute.glb', 'kap/9/schief-1-lauern.mp3', 'kap/9/schief-2-treiben.mp3', 'kap/9/schief-3-finale.mp3', 'kap/9/schnurgerade.webp', 'kap/9/tiere.glb', 'kap/9/welt.glb'] },
+  10: { marke: '1d2009dc', mb: 3.9, dateien: ['kap/10/boden-kai.webp', 'kap/10/boden-sand.webp', 'kap/10/boden-wal.webp', 'kap/10/boden-watt.webp', 'kap/10/karte-1.webp', 'kap/10/karte-2.webp', 'kap/10/leute.glb', 'kap/10/meer-1-lauern.mp3', 'kap/10/meer-2-treiben.mp3', 'kap/10/meer-3-finale.mp3', 'kap/10/spur-kai.webp', 'kap/10/spur-sand.webp', 'kap/10/spur-watt.webp', 'kap/10/tiere.glb', 'kap/10/wand-kai.webp', 'kap/10/wand-sand.webp', 'kap/10/wand-wal.webp', 'kap/10/welt.glb'] },
+  11: { marke: 'bc561cbc', mb: 3.8, dateien: ['kap/11/boden-brunnen.webp', 'kap/11/boden-duene.webp', 'kap/11/boden-ebene.webp', 'kap/11/boden-markt.webp', 'kap/11/boden-salz.webp', 'kap/11/karte-1.webp', 'kap/11/karte-2.webp', 'kap/11/leute.glb', 'kap/11/sand-1-lauern.mp3', 'kap/11/sand-2-treiben.mp3', 'kap/11/sand-3-finale.mp3', 'kap/11/spur-brunnen.webp', 'kap/11/spur-duene.webp', 'kap/11/spur-ebene.webp', 'kap/11/spur-markt.webp', 'kap/11/spur-salz.webp', 'kap/11/wand-brunnen.webp', 'kap/11/wand-duene.webp', 'kap/11/wand-ebene.webp', 'kap/11/wand-markt.webp', 'kap/11/wand-salz.webp', 'kap/11/welt.glbz'] },
 };
 // </LISTE>
 
