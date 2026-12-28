@@ -722,7 +722,7 @@ function lesCode(t) { try { t = t.replace(/\s+/g, ''); if (!t.startsWith('TM1-')
 function schluesselDazu(P) { for (const [w, q] of Object.entries(P || {})) if (/^[a-z0-9]{24}$/.test(q?.k) && !save.profil[w]?.ok) save.profil[w] = { k: q.k, ...(q.ok ? { ok: 1 } : {}) }; }
 function importCode(t) { try { const s = lesCode(t); if (!s) return false; const P = save.profil; save = anpassen(mix(fresh(), { frei: -1, tor: -1, ...s })); // Kopierte Fahrten bleiben sichtbar. Nur die Zuwächse dieser Kopie melden.
 versand = { id: neueKennung(), ab: JSON.parse(JSON.stringify(save.jeFahrer)) };
-save.profil = {}; schluesselDazu(s.profil); schluesselDazu(P); if (s.tage) tage = eintraege(s.tage); store(); if (s.pokale) localStorage.setItem(POKALE, JSON.stringify(s.pokale)); geisterZurueck(); return true; } catch { return false; } }
+save.profil = {}; schluesselDazu(P); schluesselDazu(s.profil); if (s.tage) tage = eintraege(s.tage); store(); if (s.pokale) localStorage.setItem(POKALE, JSON.stringify(s.pokale)); geisterZurueck(); return true; } catch { return false; } }
 
 // Schlüssel 2 × Streckennummer + Fahrhilfe. Zeiten in Hundertsteln, Abschnitt 0 vor dem ersten Kontrollpunkt.
 // [Starts, Ziele, Stürze, Abbrüche, Power-Ups, Zielzeitsumme, Stürze je Abschnitt, letzte Zielzeiten]
@@ -4409,6 +4409,12 @@ const STRECKEN = [
       .flat(4).loop(3.35).flat(3).slope(8, -1.3).flat(4).cp();
     b.flat(3).jagd('laibe', 64, { n: 3 }).slope(13, -2.75).hill(10, .72)
       .slope(12, -2.55).hill(9, .83).slope(13, -2.82).flat(7);
+    if (new URLSearchParams(globalThis.location?.search).get('flug9') === '1') {
+      b.kick(7, 2.5);
+      b.t.flug9 = b.x;
+      // Auch bei wenig Schwung führt die Weide lückenlos zum Landehang.
+      b.curve(2, t => -.64 * t * t).curve(43, t => -27.52 * t).land(18, 5.76).flat(8);
+    }
   } },
   // 9.7 Die neue Straße: glatt, dann drängeln die Hügel, dann die Rolle
   { name: 'Schnurgerade', welt: 'schief', ziel: 'eben', build: m$schnurgerade.schnurgerade, regel: m$schnurgerade.plattenfahrt },
@@ -10761,13 +10767,22 @@ const ARTEN_A = {
         const ziel = c.track.finish.x;
         if (!o.an) o.auslauf = o.x-5.8;
         else if (!o.vorbei && o.pos < o.bis-.1 && c.x < ziel) o.auslauf = o.pos;
-        else o.auslauf = Math.min(ziel+11, (o.auslauf ?? o.pos)+dt*12);
+        else o.auslauf = Math.min(ziel+11, (o.auslauf ?? o.pos)+dt*(c.track.flug9 ? 19 : 12));
         for (const q of o.fluegel) {
           const x=q.position.x, k=m$zonen.weich((o.auslauf-x+.02)/1.12);
           q.rotation.z=k*(Math.atan2(c.track.rideAt(x+1.4)-q.position.y,1.4)-Math.PI/2+.08);
         }
         o.teile.forEach((q,i)=>{
           const u=o.auslauf-.86-i*1.93, x=Math.min(u,ziel+7.35-i*1.72);
+          // Erst nach der Jagd hüpfen die Laibe hinter der Spur ins Tal.
+          if (c.track.flug9 && x > o.bis) {
+            const d = x - o.bis, sprung = Math.max(0, d - 7);
+            const t = (sprung / 12) % 1;
+            const hub = 4 * t * (1 - t) * Math.max(0, 4.8 - .1 * sprung);
+            q.position.set(x, c.track.rideAt(x) + .86 / Math.cos(c.track.slopeAt(x)) + hub, -.65 - m$zonen.weich(d / 7) * (4 + i));
+            q.rotation.z = -x / .86;
+            return;
+          }
           const z=-2.42+1.77*m$zonen.weich((x-o.x+5.8)/6)-2.8*m$zonen.weich((x-ziel+2)/6);
           const steigung=c.track.slopeAt(x);
           q.position.set(x,c.track.rideAt(x)+.86/Math.cos(steigung),z);
@@ -13850,9 +13865,9 @@ const fertig = w => { m$save.save.profil[w].ok = 1; delete Z.warte[w]; m$save.st
 // Den Namen für dieses Gerät sichern. Ergebnis: meins, fremd oder zu
 const laeuft = {};
 function anmelden(n) { const w = platz(n); if (!w) return Promise.resolve('zu'); if (m$save.save.profil[w]?.ok) return Promise.resolve('meins'); return laeuft[w] ||= (async () => { try {
-  const da = await lesen(n), P = m$save.save.profil[w]; if (da === undefined) return 'zu';
-  if (da) return P?.k && (await schreiben(w, {})).ok ? fertig(w) : 'fremd'; // Der Schlüssel passt: Beim letzten Mal kam nur die Antwort nicht an
-  if (!P?.k) { m$save.save.profil[w] = { k: wuerfeln() }; m$save.store(); } if ((await anlegen(w, n)).ok) { Z.alle[w] = { n, ...mit.felder(n), a: Date.now(), d: Date.now() }; return fertig(w); } return await lesen(n) ? 'fremd' : 'zu';
+  const stand = m$save.save, da = await lesen(n), P = m$save.save.profil[w]; if (stand !== m$save.save || da === undefined) return 'zu';
+  if (da) return P?.k && (await schreiben(w, {})).ok && stand === m$save.save && P === m$save.save.profil[w] ? fertig(w) : 'fremd'; // Der Schlüssel passt: Beim letzten Mal kam nur die Antwort nicht an
+  if (!P?.k) { m$save.save.profil[w] = { k: wuerfeln() }; m$save.store(); } const angelegt = await anlegen(w, n); if (stand !== m$save.save) return 'zu'; if (angelegt.ok) { Z.alle[w] = { n, ...mit.felder(n), a: Date.now(), d: Date.now() }; return fertig(w); } return await lesen(n) ? 'fremd' : 'zu';
 } finally { delete laeuft[w]; } })(); }
 // Abgelehnt, obwohl der Name hier angemeldet ist: Stimmt der Schlüssel noch? Wurde der Name in der Datenbank freigegeben, meldet er sich mit demselben Schlüssel neu an
 async function gueltig(w, n) { if ((await schreiben(w, {})).ok || (await anlegen(w, n)).ok) return true; m$save.save.profil[w].ok = 0; m$save.store(); return false; }
@@ -23949,6 +23964,8 @@ m$fahrer.fahrerEinrichten({ model, std, PAINTS, DUNKEL, KIT });
 
 // ---------- Szene ----------
 function createRenderer(canvas, sparsam = false) {
+  const stufeTurm = new URLSearchParams(globalThis.location?.search).get('turmnah');
+  const turmNah = stufeTurm === '1' ? .12 : stufeTurm === '2' ? .20 : 0;
   const gl = new v$vendor_three_min_js.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); gl.shadowMap.enabled = true; gl.shadowMap.type = v$vendor_three_min_js.PCFShadowMap;
   gl.toneMapping = v$vendor_three_min_js.CustomToneMapping; gl.toneMappingExposure = 1.0;
   const schattenbild = sparsam ? 1024 : 1536, stufe = sparsam ? .89 : 1;
@@ -24583,23 +24600,52 @@ function createRenderer(canvas, sparsam = false) {
       if (W.track.id === 324 && f && !focus) {
         const turm = W.track.dyn.find(o => o.t === 'turm'), x = f.x;
         const weich = u => u <= 0 ? 0 : u >= 1 ? 1 : u * u * (3 - 2 * u);
-        const blick = weich((W.track.finish.x - x) / 22);
-        wd += Math.max(0, 16 / Math.tan(seit) - wd, 19 - wd) * blick;
-        wx += Math.max(0, x + 7.5 - wx) * blick;
-        if (W.track.turmsprung) {
-          const weg = x - W.track.turmsprung;
-          const flug = weich((weg + 12) / 23) * weich((81 - weg) / 26);
-          wd += 10 * flug;
-          wy -= 1.1 * flug;
+        if (W.kameranah ??= new URLSearchParams(globalThis.location?.search).get('kameranah') === '1') {
+          // Meter, Abstand, Vorlauf, Höhe über dem Fahrer, nötige halbe Bildbreite.
+          // An den Stützpunkten laufen alle drei Bewegungen mit Steigung null aus.
+          const bahn = W.kamerabahn ||= [
+            [301, 13.9, 3.8, .65, 6.6],
+            [329, 125, 19, 24.5, 37],
+            [337, 125, 21, 24, 38],
+            [343, 110, 26, 17, 40],
+            [351, 74, 30, 2, 42],
+            [356, 65, 29, -4, 41],
+            [378, 13.9, 3.8, .65, 6.6],
+            [405, 13.9, 3.8, .65, 6.6],
+            [438, 41, 12, -3, 41],
+            [446, 41, 12, -3, 41],
+            [474, 24, 9, -1.6, 13],
+            [493, 13.9, 3.8, .65, 6.6]
+          ];
+          let i = 1;
+          while (i < bahn.length - 1 && x > bahn[i][0]) i++;
+          const a = bahn[i - 1], b = bahn[i], u = weich((x - a[0]) / (b[0] - a[0]));
+          const seite = Math.tan(seit), oben = seite / cam.aspect;
+          const da = Math.max(a[1], a[4] / seite), db = Math.max(b[1], b[4] / seite);
+          wd = da + (db - da) * u;
+          // Den Ausschnitt am Fahrer verankern, auch beim Sturz und abseits der Ideallinie.
+          const vorlauf = a[2] + (b[2] - a[2]) * u, hoehe = a[3] + (b[3] - a[3]) * u;
+          wx = x + Math.min(vorlauf, .76 * wd * seite - 1);
+          wy = f.y + Math.max(1.6 - .79 * wd * oben, Math.min(hoehe, .79 * wd * oben - 1.1));
+        } else {
+          const blick = weich((W.track.finish.x - x) / 22);
+          wd += Math.max(0, 16 / Math.tan(seit) - wd, 19 - wd) * blick;
+          wx += Math.max(0, x + 7.5 - wx) * blick;
+          if (W.track.turmsprung) {
+            const weg = x - W.track.turmsprung;
+            const flug = weich((weg + 12) / 23) * weich((81 - weg) / 26);
+            wd += 10 * flug;
+            wy -= 1.1 * flug;
+          }
+          // Vom letzten Treppenabsatz bis zur Landung bleibt die Spitze mit im Bild.
+          const u = x - turm.x1, weit = weich((u + 55) / 22) * weich((25 - u) / 27);
+          const kippt = weich((u + turm.vor) / (turm.vor - 2.5));
+          const winkel = turm.steht + (turm.ende - turm.steht) * kippt;
+          const dx = turm.w * Math.cos(winkel), dy = turm.w * Math.sin(winkel);
+          wd += Math.max(0, (Math.abs(dy) * .55 + 9) / Math.tan(cam.fov * Math.PI / 360) - wd, ((dx - u) * .61 + 5) / Math.tan(seit) - wd) * weit;
+          wx += (turm.x1 + (u + dx) * .5 - wx) * weit;
+          wy += (turm.y + dy * .48 + 1 - wy) * weit;
         }
-        // Vom letzten Treppenabsatz bis zur Landung bleibt die Spitze mit im Bild.
-        const u = x - turm.x1, weit = weich((u + 55) / 22) * weich((25 - u) / 27);
-        const kippt = weich((u + turm.vor) / (turm.vor - 2.5));
-        const winkel = turm.steht + (turm.ende - turm.steht) * kippt;
-        const dx = turm.w * Math.cos(winkel), dy = turm.w * Math.sin(winkel);
-        wd += Math.max(0, (Math.abs(dy) * .55 + 9) / Math.tan(cam.fov * Math.PI / 360) - wd, ((dx - u) * .61 + 5) / Math.tan(seit) - wd) * weit;
-        wx += (turm.x1 + (u + dx) * .5 - wx) * weit;
-        wy += (turm.y + dy * .48 + 1 - wy) * weit;
       }
       // Auf dem Steg auch die nächste Kuppe und den Anfang der Netze zeigen.
       if (W.track.id === 322 && f && !focus) {
@@ -24664,6 +24710,45 @@ function createRenderer(canvas, sparsam = false) {
         wx += (f.x - wx) * ziel;
         wd += Math.max(0, 18 / Math.tan(seit) - wd) * ziel;
       }
+      if (turmNah && W.track.id === 347 && f && !focus && f.x > 215.9 && f.x < 314.75) {
+        // Auf den Tangenten weich heranfahren und vor dem Absprung wieder öffnen.
+        const u = Math.min(1, (f.x - 215.9) / 8.1, (314.75 - f.x) / 9.75);
+        const nahAmTurm = turmNah * u * u * (3 - 2 * u);
+        wd *= 1 - nahAmTurm;
+        wy += (f.y - wy) * nahAmTurm;
+        // Nahe Verfolger brauchen links Platz neben den Tasten.
+        const platz = x => Math.max(0, Math.min(1, (f.x - x) / 4, (11 - f.x + x) / 5));
+        let hinten = ghostPose ? platz(ghostPose.x) : 0;
+        if (posen) for (const p of posen) if (p?.c) hinten = Math.max(hinten, platz(p.c.x));
+        wx += (f.x - wx) * nahAmTurm * ((cam.aspect < 1 ? 1 : .55) + 1.15 * hinten * hinten * (3 - 2 * hinten));
+      }
+      if (W.track.flug9 && f && !focus) {
+        const d = f.x - W.track.flug9;
+        const weich = u => u <= 0 ? 0 : u >= 1 ? 1 : u * u * (3 - 2 * u);
+        // Erst die Verfolger mitnehmen, dann den Blick auf die Abfahrt lenken.
+        const nah = weich((d + 29) / 22) * weich((76 - d) / 5);
+        const schmal = weich((2.6 - cam.aspect) / 1.2);
+        const voraus = weich((d - 2) / 20);
+        const luft = Math.max(0, f.y - W.track.rideAt(f.x) - .8);
+        const weit = weich((d + 2) / 15) * weich(luft / 7);
+        const rueckblick = (1 - voraus) * weich((d + 16) / 14);
+        const vorlauf = 4 + (3 + 3 * (1 - schmal)) * weit * voraus;
+        const hoehe = 6.1 + 4.65 * weit + 1.35 * rueckblick;
+        const abstand = hoehe / Math.tan(cam.fov * Math.PI / 360);
+        const ziel = W.weide ||= { x: f.x, d: abstand, y: f.y };
+        const k = Math.abs(ziel.x - f.x) > 5 ? 1 : 1 - Math.exp(-dt * 10);
+        ziel.x = f.x;
+        ziel.d += (abstand - ziel.d) * k;
+        // Beim Sinken die Verzögerung der weichen Kamerafahrt ausgleichen.
+        const sinken = Math.min(0, s?.chassis.getLinearVelocity().y || 0);
+        const tiefe = (.48 * luft + 3.9 * weit) * voraus;
+        ziel.y += (f.y + .4 - tiefe + .095 * sinken - ziel.y) * k;
+        wd += (ziel.d - wd) * nah;
+        wx += (f.x + vorlauf - (5 + 6.4 * schmal) * rueckblick - wx) * nah;
+        wy += (ziel.y - wy) * nah;
+      }
+      // Am Abhang nur den Augpunkt anheben. Der Blick bleibt auf der Landung.
+      const kante = f && !focus ? W.track.groundAt(f.x) + .15 : -Infinity;
       if (W.track.fassberg && f && !focus) {
         // Der Weg bis zum nächsten Fass soll auch bei einer steilen Kuppe ins Bild passen.
         const h = W.track.groundAt, x = f.x, z = Math.max(15.6, 28.7 / cam.aspect) / (2 * Math.tan(cam.fov * Math.PI / 360));
@@ -24675,10 +24760,10 @@ function createRenderer(canvas, sparsam = false) {
           cam.position.set(hof.x + 5.25, hof.y + 5.1, 10);
           cam.lookAt(hof.x + 2.45, hof.y + 3.08, -4.95);
         } else {
-          cam.position.set(a - .335 * z, b + .215 * z, z * .917);
+          cam.position.set(a - .335 * z, Math.max(kante, b + .215 * z), z * .917);
           cam.lookAt(a, b, 0);
         }
-      } else { cam.position.set(wx - Math.sin(BW.b) * Math.cos(BW.a) * wd, wy + Math.sin(BW.a) * wd, Math.cos(BW.b) * Math.cos(BW.a) * wd); cam.lookAt(wx, wy, 0); }
+      } else { cam.position.set(wx - Math.sin(BW.b) * Math.cos(BW.a) * wd, Math.max(kante, wy + Math.sin(BW.a) * wd), Math.cos(BW.b) * Math.cos(BW.a) * wd); cam.lookAt(wx, wy, 0); }
       if (W.track.id === 328) {
         // Beim Ausrollen zur Flanke sinken. Links bleibt Platz für den Fotoabzug.
         W.walzeit = s?.finished ? Math.min(1, (W.walzeit || 0) + dt / 1.25) : 0;
@@ -25437,10 +25522,11 @@ function nachtragen() {
 
 // ===== js/sicherung.js
 (() => {
-Object.defineProperties(m$sicherung, { lage: { enumerable: true, get: () => lage }, lies: { enumerable: true, get: () => lies }, schoen: { enumerable: true, get: () => schoen }, code: { enumerable: true, get: () => code }, zuletzt: { enumerable: true, get: () => zuletzt }, neu: { enumerable: true, get: () => neu }, gesehen: { enumerable: true, get: () => gesehen }, sichern: { enumerable: true, get: () => sichern }, suchen: { enumerable: true, get: () => suchen }, uebernehmen: { enumerable: true, get: () => uebernehmen }, neuAnfang: { enumerable: true, get: () => neuAnfang }, nurName: { enumerable: true, get: () => nurName } });
+Object.defineProperties(m$sicherung, { lage: { enumerable: true, get: () => lage }, lies: { enumerable: true, get: () => lies }, schoen: { enumerable: true, get: () => schoen }, code: { enumerable: true, get: () => code }, zuletzt: { enumerable: true, get: () => zuletzt }, neu: { enumerable: true, get: () => neu }, gesehen: { enumerable: true, get: () => gesehen }, sichern: { enumerable: true, get: () => sichern }, suchen: { enumerable: true, get: () => suchen }, namenNachholen: { enumerable: true, get: () => namenNachholen }, uebernehmen: { enumerable: true, get: () => uebernehmen }, neuAnfang: { enumerable: true, get: () => neuAnfang }, nurName: { enumerable: true, get: () => nurName } });
 // Spielstand online sichern: von selbst nach jeder Fahrt und beim Verlassen des Spiels. Zurück holt man ihn mit einem kurzen Code, z. B. K7P-4XM-9QD.
 // Ablage: v1/staende/<Code>/<Gerät>-<Wochentag>. So bleiben die Stände der letzten sieben Spieltage liegen, und zwei Geräte mit demselben Code überschreiben sich nicht.
 // Ohne den Code kommt niemand an einen Stand, eine Übersicht gibt die Datenbank nicht heraus (bestenliste-regeln.json). Fehlt dort die neue Regel, läuft alles wie vorher.
+
 
  
 const KEY = 'trialmasters-sicher', ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // ohne I, L, O, 0 und 1, die verwechselt man
@@ -25452,7 +25538,9 @@ function ich() { if (S) return S; try { S = JSON.parse(localStorage.getItem(KEY)
 const lies = t => { const c = String(t || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); return /^[A-HJKMNP-Z2-9]{9}$/.test(c) ? c : ''; };
 const schoen = c => c.match(/.{3}/g).join('-'), code = () => schoen(ich().c), zuletzt = () => ich().um, neu = () => !ich().da && !!aktuell(), gesehen = () => { ich().da = 1; merken(); };
 const geschafft = () => Object.values(m$save.save.tracks).filter(t => t?.medal > 0).length, pruefzahl = s => { let a = 5381; for (let i = 0; i < s.length; i++) a = Math.imul(a, 33) ^ s.charCodeAt(i); return (a >>> 0).toString(36) + s.length; };
-let timer, schliessen = false, ersteKarte = false, nachholen = false;
+let timer, ersteKarte = false, nachholen = false;
+// Wie online.js die lokale Testadresse beim Laden festhalten. Versand nur bei eingerichtet().
+const adresse = String((typeof window !== 'undefined' && window.__LISTE) || m$bestenliste_adresse.ADRESSE || '').trim().replace(/\/+$/, '');
 // Nur der tatsächlich exportierte Stand zählt, auch bei gekürzten Fahrtdaten.
 const unterwegs = () => typeof document !== 'undefined' && document.getElementById?.('hud')?.hidden === false;
 function aktuell() {
@@ -25463,43 +25551,67 @@ function offen(q, wert) {
   if (!!q.offen !== wert) { q.offen = wert; merken(); }
 }
 // Wartende Fahrten teilen sich einen Termin. Beim Weglegen zählt nur noch der aktuelle Stand.
-function sichern(eilig, schluss, wechsel = false) {
+function sichern(eilig, schluss, wechsel = false, beobachter = false) {
   const t = geschafft();
   if (!m$online.eingerichtet() || !t) return Promise.resolve(false);
-  if (schluss) schliessen = true;
-  if (laeuft) { if (eilig) nachholen = true; return laeuft; }
+  if (laeuft && !schluss) { if (eilig) nachholen = true; return laeuft.fertig; }
   clearTimeout(timer);
   if (!schluss && !wechsel && unterwegs()) {
     offen(ich(), true);
     return Promise.resolve(false);
   }
   const jetzt = Date.now(), alles = m$save.exportCode(), h = pruefzahl(alles), q = ich();
-  if (h === q.h) { ersteKarte = false; offen(q, false); schliessen = false; return Promise.resolve(true); }
+  const alt = laeuft && laeuft.q === q && laeuft.geraet === q.g ? laeuft : null;
+  if (alt) {
+    // visibilitychange und pagehide können unmittelbar aufeinander folgen.
+    // Ohne keepalive bringt ein Neustart desselben großen PUT keinen Vorteil.
+    if (alt.h === h && (alt.schluss || alt.gross)) return alt.fertig;
+    clearTimeout(alt.frist);
+    alt.abbruch.abort();
+  }
+  if (!alt && h === q.h) { ersteKarte = false; offen(q, false); return Promise.resolve(true); }
   offen(q, true);
   const rest = Math.min(versucht + (lage === 'zu' ? 6e5 : 45e3) - jetzt, 6e5); // zurückgestellte Uhr: sonst liefe setTimeout über und feuerte sofort
   // Die erste Codekarte darf nicht den vor der ersten Karte gesicherten Startstand bestätigen.
-  if (!eilig && !ersteKarte && versucht && rest > 0) {
+  if (!schluss && !eilig && (beobachter || !ersteKarte) && versucht && rest > 0) {
     timer = setTimeout(() => sichern(), rest);
     return Promise.resolve(false);
   }
   ersteKarte = false;
   versucht = jetzt;
   if (t < q.t) q.g = neuesGeraet(); // von vorn begonnen oder älteren Stand geladen: Die bisherigen Sicherungen bleiben unberührt
-  const geraet = q.g, weglegen = schliessen; schliessen = nachholen = false;
+  const geraet = q.g;
+  nachholen = false;
   const text = JSON.stringify({ n: m$online.sauber(m$save.save.fahrer || m$save.save.name) || 'Alex', t, c: Math.max(0, Math.round(m$save.save.coins) || 0), s: alles.slice(4).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), d: { '.sv': 'timestamp' } });
-  return laeuft = (async () => { try {
-    const r = await m$online.ruf(`/${q.c}/${geraet}-${Math.floor(jetzt / 864e5) % 7}.json?print=silent`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: text, ...(weglegen && text.length < 6e4 ? { keepalive: true } : {}) }, 15000, 'staende');
-    if (q !== S || geraet !== q.g) { schliessen = false; return false; }
+  // ruf setzt sein eigenes Signal. Zum synchronen Abbrechen braucht der PUT ein eigenes.
+  const abbruch = new AbortController();
+  const lauf = laeuft = { q, geraet, h, schluss, gross: text.length >= 6e4, abbruch, frist: setTimeout(() => abbruch.abort(), 15000) };
+  const pfad = `${adresse}/v1/staende/${q.c}/${geraet}-${Math.floor(jetzt / 864e5) % 7}.json?print=silent`;
+  lauf.fertig = (async () => { try {
+    const r = await fetch(pfad, {
+      method: 'PUT', headers: { 'content-type': 'application/json' }, body: text,
+      signal: abbruch.signal, cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer',
+      ...(schluss && !lauf.gross ? { keepalive: true } : {})
+    });
+    if (lauf !== laeuft) return lauf.ersatz ?? false;
+    if (q !== S || geraet !== q.g) return false;
     if (r.status === 401 || r.status === 403) { lage = 'zu'; return false; }
     if (!r.ok) throw 0;
     q.um = Date.now(); q.h = h; q.t = t; lage = 'ok';
     q.offen = h !== pruefzahl(m$save.exportCode()); merken();
-  } catch { lage = 'offline'; } finally { laeuft = null; if (lage === 'zu') schliessen = false; }
-  if (lage === 'offline' && (!nachholen || q !== S || geraet !== q.g)) { schliessen = false; return false; }
-  if (q.offen) return sichern(true, schliessen);
-  schliessen = false;
+  } catch {
+    if (lauf !== laeuft) return lauf.ersatz ?? false;
+    lage = 'offline';
+  } finally {
+    clearTimeout(lauf.frist);
+    if (lauf === laeuft) laeuft = null;
+  }
+  if (lage === 'offline' && (!nachholen || q !== S || geraet !== q.g)) return false;
+  if (q.offen) return sichern(true);
   return true;
   })();
+  if (alt) alt.ersatz = lauf.fertig;
+  return lauf.fertig;
 }
 // Alle Stände zu einem Code, der neueste zuerst. Wirft 'zu' oder 'offline'
 async function suchen(c) {
@@ -25507,23 +25619,74 @@ async function suchen(c) {
   const da = new Set(); return Object.values(a || {}).filter(e => e && typeof e.s === 'string' && Number.isFinite(e.d)).sort((x, y) => y.d - x.d).filter(e => !da.has(e.s) && da.add(e.s)).map(e => ({ n: m$online.sauber(e.n) || 'Alex', t: +e.t || 0, c: +e.c || 0, d: e.d, s: e.s }));
 }
 const lang = e => { const s = e.s.replace(/-/g, '+').replace(/_/g, '/'); return 'TM1-' + s + '='.repeat((4 - s.length % 4) % 4); };
-function uebernehmen(c, e) { if (!m$save.importCode(lang(e))) return false; clearTimeout(timer); S = { c, g: neuesGeraet(), um: e.d, h: '', t: 0, da: 1 }; merken(); return true; }
+// Von den anderen Plätzen nur die Schlüssel der mitgebrachten Namen übernehmen.
+function ergaenzen(liste, gewaehlt) {
+  const namen = [...new Set([m$save.save.name, m$save.save.fahrer, ...m$save.save.namen].map(m$online.sauber).filter(Boolean))];
+  for (const e of liste) {
+    if (namen.every(m$profil.meins)) break;
+    if (e === gewaehlt) continue;
+    const P = m$save.lesCode(lang(e))?.profil;
+    for (const n of namen) {
+      const w = m$profil.platz(n), q = P?.[w];
+      if (q && (q.ok || !m$save.save.profil[w])) m$save.schluesselDazu({ [w]: q });
+    }
+  }
+  m$save.store();
+  return namen;
+}
+let nachgesehen, gepruefterStand;
+function namenNachholen() {
+  const stand = m$save.save, c = ich().c;
+  if (stand === gepruefterStand && nachgesehen) return nachgesehen;
+  gepruefterStand = stand;
+  const aktuell = () => stand === m$save.save && c === ich().c;
+  const lauf = (async () => {
+    const liste = await suchen(c);
+    if (!aktuell()) return;
+    let fehler = false;
+    for (const n of ergaenzen(liste)) {
+      if (!aktuell()) return;
+      if (m$profil.fremd(n) && m$save.save.profil[m$profil.platz(n)]?.k) {
+        try { await m$profil.anmelden(n); } catch { fehler = true; }
+      }
+    }
+    return !fehler;
+  })().catch(() => false).then(ok => {
+    if (!ok && nachgesehen === lauf) nachgesehen = null;
+  });
+  return nachgesehen = lauf;
+}
+function uebernehmen(c, e, liste) {
+  if (!m$save.importCode(lang(e))) return false;
+  gepruefterStand = m$save.save;
+  nachgesehen = liste && ergaenzen(liste, e).every(m$profil.meins) ? Promise.resolve() : null;
+  clearTimeout(timer);
+  S = { c, g: neuesGeraet(), um: e.d, h: '', t: 0, da: 1 };
+  merken();
+  return true;
+}
 // Von vorn begonnen: ab jetzt ein eigener Platz, damit die bisherigen Sicherungen sicher liegen bleiben
 const neuAnfang = () => { const q = ich(); q.g = neuesGeraet(); q.h = ''; q.t = 0; q.offen = false; clearTimeout(timer); merken(); };
 // Nur den Namen und sein Profil auf dieses Gerät holen, der Spielstand hier bleibt. Kennt der Stand noch keinen Schlüssel (vor Fassung 33 gesichert), meldet sich der Name hier an
 async function nurName(e) { const s = m$save.lesCode(lang(e)); if (!s) return false; m$save.schluesselDazu(s.profil); m$save.store(); try { return m$profil.meins(e.n) || await m$profil.anmelden(e.n) === 'meins'; } catch { return false; } }
 m$profil.mit.neu = () => { sichern(true); }; // Der Schlüssel zu einem neuen Profil gehört gleich in die Sicherung
-if (typeof document !== 'undefined') { if (ich().offen) setTimeout(() => sichern(true), 0); else setTimeout(async () => { if (!versucht && await sichern()) ersteKarte = !ich().da; }, 9000); addEventListener('online', () => sichern(true)); addEventListener('pagehide', () => sichern(true, true)); document.addEventListener('visibilitychange', () => { if (document.hidden) sichern(true, true); }); }
+const automatisch = typeof document !== 'undefined' && !(typeof location !== 'undefined' && new URLSearchParams(location.search).get('rutschwand') === '1');
+if (automatisch) { if (ich().offen) setTimeout(() => sichern(true), 0); else setTimeout(async () => { if (!versucht && await sichern()) ersteKarte = !ich().da; }, 9000); addEventListener('online', () => sichern(true)); addEventListener('pagehide', () => sichern(true, true)); document.addEventListener('visibilitychange', () => { if (document.hidden) sichern(true, true); }); }
 
 // hudOn blendet die Zielanzeige beim Start, Streckenwechsel und im Menü aus.
 // Erst nach der Zielabrechnung sichern. Ein Sturz wechselt die Strecke nicht.
-if (typeof document !== 'undefined' && document.getElementById?.('sieg')) {
-  let strecke;
+if (automatisch && document.getElementById?.('sieg')) {
+  let strecke, fuhr = unterwegs();
   new MutationObserver(() => {
     const jetzt = globalThis.__G?.sim?.track;
     const wechsel = !!strecke && jetzt !== strecke;
-    strecke = unterwegs() ? jetzt : null;
-    if (ich().offen && (wechsel || !unterwegs())) sichern(false, false, wechsel);
+    const faehrt = unterwegs(), ende = fuhr && !faehrt;
+    fuhr = faehrt;
+    strecke = faehrt ? jetzt : null;
+    if (ende || (ich().offen && (wechsel || !faehrt))) {
+      // Die Szene nach dem Ziel kann den Stand vor der ersten Codekarte noch ändern.
+      sichern(false, false, wechsel, true).then(ok => { if (ende && ok && !ich().da) ersteKarte = true; });
+    }
   }).observe(document.getElementById('sieg'), { attributes: true, attributeFilter: ['hidden'] });
 }
 })();
@@ -27646,12 +27809,20 @@ function map(at) {
 }
 // Gehört der Name schon jemandem? Dann kurz sagen, was zu tun ist, sonst weiter. Ohne Internet geht es gleich weiter
 let prueft = false; async function nameFrei(n, b, code, ja) {
-  if (prueft) return; const m = document.getElementById('nw'), alt = b.textContent, t = setTimeout(() => { b.textContent = 'Einen Moment …'; }, 300); prueft = true; m.innerHTML = ''; const l = await m$online.namePruefen(n); clearTimeout(t); prueft = false; if (!b.isConnected) return; b.textContent = alt; if (l === 'frei') return ja();
+  if (prueft) return; const m = document.getElementById('nw'), alt = b.textContent, t = setTimeout(() => { b.textContent = 'Einen Moment …'; }, 300); prueft = true; m.innerHTML = '';
+  if (m$profil.fremd(n)) await Promise.race([m$sicherung.namenNachholen(), new Promise(r => setTimeout(r, 5000))]); // nie länger als fünf Sekunden auf die Suche warten
+  const l = await m$online.namePruefen(n); clearTimeout(t); prueft = false; if (!b.isConnected) return; b.textContent = alt; if (l === 'frei') return ja();
   m.innerHTML = `<p><b>„${esc(n)}“ gibt es hier schon.</b> ${code ? 'Bist du das? Dann gib den Code von deinem anderen Gerät ein. Sonst nimm bitte einen anderen Namen.' : 'Nimm bitte einen anderen Namen. Bist du das selbst, dann geh in die Einstellungen auf „Mein Profil“ und hol ihn dir mit deinem Code.'}</p>${code ? '<button class="btn" data-a="code">Ja, Code eingeben</button>' : ''}`;
 }
 // Der Name, unter dem hier gefahren wird, gehört zu einem Profil auf einem anderen Gerät. Einmal je Öffnen, nur auf der Karte
-let fremdGesagt = ''; function nameFremd() {
-  const n = m$online.sauber(fahrer()); if (!m$profil.fremd(n) || fremdGesagt === n || !$ui.querySelector('.map') || $ui.querySelector('.shade,.scene,.gew,.einf')) return; fremdGesagt = n;
+let fremdGesagt = '', letzteKarte, namensSuche; async function nameFremd() {
+  const n = m$online.sauber(fahrer());
+  if (!m$profil.fremd(n) || fremdGesagt === n) return;
+  const karte = $ui.querySelector('.map');
+  if (!karte) return;
+  if (karte !== letzteKarte) { letzteKarte = karte; namensSuche = m$sicherung.namenNachholen(); }
+  await namensSuche;
+  if (!karte.isConnected || n !== m$online.sauber(fahrer()) || !m$profil.fremd(n) || fremdGesagt === n || !$ui.querySelector('.map') || $ui.querySelector('.shade,.scene,.gew,.einf')) return; fremdGesagt = n;
   modal(`${head('Wem gehört der Name?')}<p>„<b>${esc(n)}</b>“ ist schon auf einem anderen Gerät angemeldet, damit niemand sonst darunter fahren kann.</p><p style="margin-top:10px"><b>Bist du das?</b> Dann gib hier einmal den Code von dort ein. Er steht unter Einstellungen, „Spielstand sichern“.</p><p style="margin-top:10px">Sonst such dir einen anderen Namen aus. Alles, was du hier gefahren bist, nimmst du mit.</p><div class="act"><button class="sign" data-a="code">Ja, Code eingeben</button><button class="btn" data-a="neu">Anderer Name</button><button class="btn hell" data-a="close">Später</button></div>`, { code: () => holen(() => map()), neu: () => askName(() => map(), n) }, 'eng');
 }
 // ---------- Überholt ----------
@@ -27818,7 +27989,7 @@ function holen(back) {
     if (sucht) return; c = m$sicherung.lies(document.getElementById('sc').value); const liste = document.getElementById('sl'); liste.innerHTML = ''; if (!c) return m('Der Code hat neun Zeichen, zum Beispiel ABC-DEF-GHJ. Null, Eins, I, L und O kommen nie vor.'); sucht = true; m('Ich suche …'); document.activeElement?.blur();
     try { L = await m$sicherung.suchen(c); m(L.length ? L.length > 1 ? 'Gefunden! Der neueste steht oben.' : 'Gefunden!' : 'Zu diesem Code gibt es keinen Spielstand. Bitte noch einmal vergleichen.'); if (liste.isConnected) liste.innerHTML = L.slice(0, 7).map(zeile).join(''); } catch (f) { m(f === 'zu' ? 'Die Online-Sicherung ist noch nicht freigeschaltet.' : 'Das geht gerade nicht. Dafür braucht das Gerät Internet.'); } sucht = false; },
     nur: async (k, b) => { const e = L[+k]; if (sucht) return; sucht = true; b.disabled = true; m('Einen Moment …'); const ja = await m$sicherung.nurName(e); sucht = false; if (!b.isConnected) return; if (!ja) { b.disabled = false; return m(`Das hat nicht geklappt. Öffne das Spiel bitte erst einmal auf dem Gerät, auf dem „${e.n}“ sonst fährt, und versuch es dann noch einmal.`); } m$save.save.name = e.n; m$online.merkeName(e.n); m$save.store(); m$online.profile(); map(); G.toast(`Du fährst jetzt als ${e.n}`); },
-    nimm: (k, b) => { const e = k === 'v' ? alt : L[+k]; if (Object.values(m$save.save.tracks).some(t => t.medal) && !b.dataset.s) { document.querySelectorAll('#sl .gw').forEach(x => delete x.dataset.s); b.dataset.s = 1; document.getElementById('nurn')?.remove(); if (m$online.eingerichtet() && k !== 'v') b.insertAdjacentHTML('afterend', `<button class="btn hell" id="nurn" data-a="nur:${k}">Nur den Namen „${esc(e.n)}“ holen, mein Spielstand bleibt</button>`); return m('Dein jetziger Spielstand wird dadurch ersetzt. Zum Bestätigen noch einmal tippen.'); } if (k === 'v' ? m$save.importCode(e.s) : m$sicherung.uebernehmen(c, e)) { if (k === 'v') m$sicherung.neuAnfang(); ortWeg(); document.activeElement?.blur(); m$maschine.nachtragen(); m$tore.nachtragen(); G.applySettings(); m$online.profile(); map(); G.toast('Spielstand geladen'); } else m('Dieser Spielstand lässt sich nicht lesen. Bitte einen anderen nehmen.'); } }, 'eng');
+    nimm: (k, b) => { const e = k === 'v' ? alt : L[+k]; if (Object.values(m$save.save.tracks).some(t => t.medal) && !b.dataset.s) { document.querySelectorAll('#sl .gw').forEach(x => delete x.dataset.s); b.dataset.s = 1; document.getElementById('nurn')?.remove(); if (m$online.eingerichtet() && k !== 'v') b.insertAdjacentHTML('afterend', `<button class="btn hell" id="nurn" data-a="nur:${k}">Nur den Namen „${esc(e.n)}“ holen, mein Spielstand bleibt</button>`); return m('Dein jetziger Spielstand wird dadurch ersetzt. Zum Bestätigen noch einmal tippen.'); } if (k === 'v' ? m$save.importCode(e.s) : m$sicherung.uebernehmen(c, e, L)) { if (k === 'v') m$sicherung.neuAnfang(); ortWeg(); document.activeElement?.blur(); m$maschine.nachtragen(); m$tore.nachtragen(); G.applySettings(); m$online.profile(); map(); G.toast('Spielstand geladen'); } else m('Dieser Spielstand lässt sich nicht lesen. Bitte einen anderen nehmen.'); } }, 'eng');
 }
 // Einmal, wenn der erste Stand online liegt: Hier ist dein Code
 function sicherKarte() { m$sicherung.sichern().then(() => { if (!m$sicherung.neu() || !$ui.querySelector('.map') || $ui.querySelector('.shade,.scene,.gew,.einf')) return; m$sicherung.gesehen(); modal(`${head('Dein Spielstand ist sicher')}<p>Ab jetzt wird alles von selbst online gesichert. Mit diesem Code holst du es auf ein neues Gerät:</p><div class="sico">${m$sicherung.code()}</div><p>Am besten machst du ein Foto davon. Du findest den Code auch in den Einstellungen unter „Spielstand sichern“.</p><div class="act"><button class="sign" data-a="close">Alles klar</button></div>`, {}, 'eng'); }); }
@@ -28753,8 +28924,143 @@ async function laden(X) {
     const gl = R.gl, nebel = R.kiste.scene.fog, W = R.world; cam2.aspect = b / H; cam2.position.set(f.x1 - 6.8, f.boden + 5.2, 21); cam2.lookAt(f.x1 - 4.6, f.boden + 1.9, 0); cam2.updateProjectionMatrix(); const sh = gl.shadowMap.autoUpdate; gl.shadowMap.autoUpdate = false; gl.autoClear = false; W.pan.visible = false; const vg = Z.wolke.g.visible; Z.wolke.g.visible = false; const sp = W.sky.position.clone(); W.sky.position.copy(cam2.position); gl.setScissorTest(true); gl.setScissor(x, h - y - H, b, H); gl.setViewport(x, h - y - H, b, H); gl.clearDepth(); const G = Z.gras ||= (() => { const L = []; R.kiste.scene.traverseVisible(o => { if (o.isInstancedMesh && !o.castShadow) L.push(o); }); return L; })(); for (const o of G) o.visible = false; gl.render(R.kiste.scene, cam2); for (const o of G) o.visible = true; /* Gräser sieht man in dem kleinen Bild nicht */ gl.setScissorTest(false); gl.setViewport(0, 0, w, h); gl.autoClear = true; gl.shadowMap.autoUpdate = sh; W.pan.visible = true; W.sky.position.copy(sp); Z.wolke.g.visible = vg; }
 
   // Hängt in render.js am Ende jedes Bildes, kurz vor dem Zeichnen
+  // Frei Haus: Hedis Nachlieferung. Pro starrem Teil nur ein Zeichenaufruf.
+  function nachlieferung() {
+    // Alle vier Spatzen teilen K?rper und Fl?gel. Der Szenenabbau gibt die Netze frei,
+    // der Lack geh?rt wie bei den ?brigen Figuren zum gemeinsamen Vorrat.
+    const g = new v$vendor_three_min_js.Group(), stoff = mat('lack'), rund = new v$vendor_three_min_js.SphereGeometry(1, 10, 7);
+    g.name = 'Nachlieferung';
+    R.kiste.scene.add(g);
+    const brett = new v$vendor_three_min_js.BoxGeometry(), mutter = new v$vendor_three_min_js.CylinderGeometry(1, 1, 1, 6);
+    function teil(bau) {
+      const p = [], n = [], c = [], index = [], v = new v$vendor_three_min_js.Vector3(), farbe = new v$vendor_three_min_js.Color();
+      function form(geo, ton, x, y, z, a, b, d, winkel = 0) {
+        const { position, normal } = geo.attributes, ab = p.length / 3;
+        const cs = Math.cos(winkel), sn = Math.sin(winkel);
+        farbe.set(ton);
+        for (let i = 0; i < position.count; i++) {
+          v.fromBufferAttribute(position, i);
+          p.push(x + cs*a*v.x - sn*b*v.y, y + sn*a*v.x + cs*b*v.y, z + d*v.z);
+          v.fromBufferAttribute(normal, i);
+          v.set(v.x/a, v.y/b, v.z/d).normalize();
+          n.push(cs*v.x - sn*v.y, sn*v.x + cs*v.y, v.z);
+          c.push(farbe.r, farbe.g, farbe.b);
+        }
+        for (const i of geo.index.array) index.push(i + ab);
+      }
+      bau(form.bind(null, rund), form.bind(null, brett), form.bind(null, mutter), form);
+      const geo = new v$vendor_three_min_js.BufferGeometry();
+      for (const [name, daten] of [['position', p], ['normal', n]]) geo.setAttribute(name, new v$vendor_three_min_js.Float32BufferAttribute(daten, 3));
+      geo.setAttribute('color', new v$vendor_three_min_js.Uint8BufferAttribute(c.map(w => Math.round(w * 255)), 3, true));
+      geo.setIndex(index);
+      const netz = new v$vendor_three_min_js.Mesh(geo, stoff);
+      netz.userData.schwebt = true;
+      return netz;
+    }
+    const rot = '#ce4226', gold = '#ffb935', rahm = '#fff1be', holz = '#773927', dunkel = '#342334';
+    const schiff = teil((ei, stab, sechseck, form) => {
+      // Genähte Bahnen laufen an den beiden Kappen zusammen.
+      for (let i = 0; i < 12; i++) {
+        const bahn = new v$vendor_three_min_js.SphereGeometry(1, 3, 18, i*Math.PI/6, Math.PI/6);
+        form(bahn, [rot, '#ee6733', rahm, gold][i%4], 0, 0, 0, 1.53, 3.65, 1.53, Math.PI/2);
+      }
+      for (const s of [-1, 1]) {
+        ei(holz, s*3.54, 0, 0, .23, .42, .42);
+        ei(gold, s*3.7, 0, 0, .13, .23, .23);
+        stab(holz, s*1.1, -1.65, 0, .055, 1.52, .055, -s*.35);
+        stab(rot, -3.1, s*.86, 0, 1.14, .72, .14, -s*.48);
+        stab(rahm, -3.23, s*.94, 0, .18, .74, .16, -s*.48);
+        stab(holz, s*.86, -2.57, 0, .14, .82, .91);
+        for (const y of [-2.35, -2.8]) ei(gold, s*.86, y, .46, .06, .06, .04);
+      }
+      for (let i = 0; i < 3; i++) {
+        stab(['#d57c36','#ac5224','#e59846'][i], 0, -2.32-i*.25, 0, 1.9, .24, .81);
+        const x = (i-1)*.52, y = -1.95 + .12*(i%2);
+        sechseck('#647581', x, y-.15, 0, .12, .65, .12);
+        sechseck('#bfd1d4', x, y+.13, 0, .24, .22, .24);
+      }
+      stab(holz, -1.17, -2.57, 0, .55, .13, .13);
+    });
+    const rad = teil(ei => {
+      ei(gold, 0, 0, 0, .16, .16, .16);
+      for (const s of [-1, 1]) ei(rot, 0, s*.39, 0, .09, .4, .14);
+    });
+    rad.position.set(-1.39, -2.57, 0);
+    schiff.add(rad);
+    g.add(schiff);
+    const spatz = teil((ei, stab) => {
+      ei('#965437', 0, 0, 0, .34, .34, .56);
+      ei('#ffd99b', 0, -.085, .1, .32, .29, .46);
+      ei(holz, 0, .22, .34, .32, .31, .31);
+      ei(dunkel, 0, .1, .54, .17, .18, .1);
+      ei(gold, 0, .19, .65, .13, .075, .16);
+      for (const s of [-1, 1]) {
+        ei(rahm, .2*s, .22, .49, .128, .15, .12);
+        ei(dunkel, .23*s, .26, .55, .078, .088, .078);
+        ei('#ffffff', .24*s, .29, .61, .025, .025, .025);
+        stab(holz, .09*s, .055, -.59, .15, .055, .59);
+        ei('#e29a42', .11*s, -.28, -.12, .04, .045, .12);
+      }
+    });
+    const fluegel = teil(ei => {
+      for (let i = 0; i < 4; i++) ei(i%2 ? holz : '#542d26', .5-i*.055, 0, .16-i*.14, .48-i*.035, .054, .115);
+      ei('#bd7141', .25, .03, 0, .36, .095, .32);
+      ei(rahm, .49, .076, 0, .055, .035, .24);
+    });
+    const voegel = [];
+    for (let i = 0; i < 4; i++) {
+      const vogel = spatz.clone();
+      for (const s of [-1, 1]) {
+        const f = fluegel.clone();
+        f.position.set(.19*s, .08, 0);
+        f.scale.x = s;
+        vogel.add(f);
+      }
+      vogel.scale.setScalar(i ? .53 : .92);
+      g.add(vogel);
+      voegel.push(vogel);
+    }
+    // Hinter dem letzten Baumsaum. Die Oberkante bleibt auch beim Heranzoomen
+    // unter der Uhr. Der Abstand ergibt sich aus der aktuellen Kameraneigung.
+    const rand = new v$vendor_three_min_js.Vector3();
+    let schreck = -1;
+    return (x, t, dt) => {
+      const p = schiff.position, kamera = R.cam;
+      p.set(23 + x*.85 + .55*Math.sin(t*.8), 5.2 - .031*x + .32*Math.sin(t*1.6), -49);
+      rand.copy(p).applyMatrix4(kamera.matrixWorldInverse);
+      const oben = -.68 * rand.z / kamera.projectionMatrix.elements[5];
+      p.y -= Math.max(0, rand.y + 1.8 - oben) / kamera.matrixWorldInverse.elements[5];
+      schiff.rotation.z = .045*Math.sin(t*1.9);
+      rad.rotation.x = t*12;
+      if (x < 155) schreck = -1;
+      else if (x >= 161 && schreck < 0) schreck = 0;
+      if (schreck >= 0) schreck += dt;
+      voegel.forEach((vogel, i) => {
+        const a = i ? schreck-i*.085 : (x-105)/10;
+        // Ein- und Ausflug im freien Streifen vor der Kulisse, auch im Breitbild.
+        vogel.visible = i ? a < 4 : Math.abs(a) < 6;
+        if (!vogel.visible) return;
+        if (i && x < 110) { vogel.visible = false; return; }
+        if (i) {
+          const k = Math.max(0, a), b = t*2.4+i*2;
+          vogel.position.set(164+i*1.15 + Math.sin(b) - 1.6*k*k, .15 + .38*i + .32*Math.cos(b) + 4*k, -2.6-i*.35-.3*k);
+          vogel.rotation.y = -1.4 + .6*Math.sin(b) - weich(k)*.7;
+          vogel.rotation.x = -.52*weich(k*4);
+        } else {
+          vogel.position.set(110 + 2*a, 1.2 + .3*Math.sin(t*3) + .7*a*a, -1.3-3.6*a*a/(1+a*a));
+          vogel.rotation.y = Math.atan2(2, -7.2*a/((1+a*a)**2));
+          vogel.rotation.z = -.36*Math.exp(-a*a);
+        }
+        const schlag = .19 + .92*Math.sin(t*(i ? 23 : 17)+i);
+        vogel.children[0].rotation.z = -schlag;
+        vogel.children[1].rotation.z = schlag;
+      });
+    };
+  }
+
   function regie(dt, pose, s, W) {
     if (!Z) return; if (Z.t > 0 && !Z.warm) { Z.warm = true; R.gl.compile(R.kiste.scene, R.cam); } // alle Farbstoffe vor dem Losfahren fertig machen, damit unterwegs nichts stockt
+    Z.lieferung?.(pose?.c.x ?? R.camS.x, Z.t, dt);
     Z.t += dt; leuteBewegen(dt); const cx = pose ? pose.c.x : R.camS.x; if (X.mode === 'run' || X.mode === 'done') for (const q of Z.wegleute || []) if (!q.gesagt && q.g.position.x - cx < 13 && q.g.position.x > cx - 3) { q.gesagt = 1; ruf(q.g, 2.7, q.text, 3.6); }
     if (Z.i === undefined && X.ti === m$kapitel8.AB) kesselRollt(dt, s, W); if (Z.docht) dochtBild(dt, s); let k = Z.kam; if (Z.i75 !== undefined) { flugBild(dt, pose, s, W); k ||= flugKamera(dt, pose, s); } if (X.ti === m$kapitel8.BROCKEN) { brockenBild(dt, pose, s); }
     if (k) { const c = R.cam, S = R.camS, w = k.k, lx = S.x, ly = S.y + (c.aspect < 1 ? .4 : .95); c.position.set(mix(c.position.x, k.x, w), mix(c.position.y, k.y, w), mix(c.position.z, k.z, w)); c.lookAt(mix(lx, k.zx, w), mix(ly, k.zy, w), mix(0, k.zz || 0, w)); W.sky.position.copy(c.position); W.pan.position.x += (c.position.x - (S.x - 1.7)) * .8; W.pan.position.y = c.position.y + W.th.panY;
@@ -28766,6 +29072,7 @@ async function laden(X) {
   function start(i, art) {
     if (lauf) lauf = null; if (welt) { welt.weg(); welt = null; } stillsein(); A.stille(false); Z?.leute.forEach(q => q.f.dispose()); Z = null; if (!m$kapitel8.ist(i)) { R.regie = null; return; } Z = { t: 0, leute: [], rauch: [] }; R.regie = regie; const t = X.track;
     Z.wegleute = (t.steht || []).map(q => { const loch = t.pits.find(p => q.x > p.x1 - 1.6 && q.x < p.x2 + 1.6), qx = loch ? loch.x1 - 1.7 : q.x; /* niemand steht über einer Grube in der Luft */ const p = stelle(q.wer, qx, t.rideAt(qx), -3.0, -Math.PI / 2 - .25, q.art); p.text = q.text; if (q.art === 'tuba') p.tuba = tuba(p); return p; });
+    if (i === 72 && new URLSearchParams(location.search).get('leben8') === '1') Z.lieferung = nachlieferung();
     if (i === m$kapitel8.AB + 1) dochtBauen(); if (i === m$kapitel8.SPRUNG) { Z.i75 = 1; sprungBauen(); } if (i === m$kapitel8.BROCKEN) anSchilder();
   }
   function ereignis(e) {
@@ -30767,6 +31074,156 @@ Object.defineProperties(m$weltrahmen, { klemm: { enumerable: true, get: () => kl
   
 const klemm = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
 
+// Muster für den Wassergang. Die obere Reihe sitzt im Pflaster, die letzte reicht bis unter die Kamera.
+const MIT_FUNDAMENT = true;
+function brunnenKante(A, rand, breite, wand) {
+  const p = rand.geometry.attributes.position, P = [], U = [], I = [];
+  // Nur den äußersten Pflasterstreifen kürzen, damit die Kante auch im Querformat sichtbar ist.
+  const uv = rand.geometry.attributes.uv;
+  for (let i = breite - 1; i < p.count; i += breite) {
+    p.setZ(i, p.getZ(i) - 1.45);
+    uv.setY(i, uv.getY(i) - 1.45 / 4.4);
+  }
+  // Normalen wie bei der Wegwand platzsparend ablegen.
+  const normal = rand.geometry.attributes.normal;
+  rand.geometry.setAttribute('normal', new v$vendor_three_min_js.BufferAttribute(Int16Array.from(normal.array, v => Math.round(v * 32767)), 3, true));
+  const bild = document.createElement('canvas');
+  bild.width = 256; bild.height = 96;
+  const c = bild.getContext('2d');
+  let keim = 341;
+  const zufall = () => (keim = keim * 16807 % 2147483647) / 2147483647;
+  function verlauf(y, h, farben) {
+    const f = c.createLinearGradient(0, y, 0, y + h);
+    farben.forEach((ton, i) => f.addColorStop(i / (farben.length - 1), ton));
+    return f;
+  }
+  function feld(x, y, b, h, ton) {
+    c.fillStyle = ton; c.fillRect(x, y, b, h);
+  }
+  function form(ecken, ton, dx = 0, dy = 0) {
+    c.fillStyle = ton; c.beginPath();
+    for (const [x, y] of ecken) c.lineTo(x + dx, y + dy);
+    c.closePath(); c.fill();
+  }
+  feld(0, 0, 256, 96, '#162031');
+  if (MIT_FUNDAMENT) {
+    feld(0, 28, 256, 68, verlauf(28, 68, ['#362d35', '#57433e', '#41323a', '#221e2b']));
+    // Bruchstein mit schrägen Spaltflächen, dazwischen kleine Einschlüsse im Erdreich.
+    for (let j = 0; j < 4; j++) {
+      let x = -j % 2 * 15;
+      while (x < 256) {
+        const b = 13 + zufall() * 29, y = 30 + j * 17 + zufall() * 5, h = 10 + zufall() * 7;
+        const e = [[x+2,y+4],[x+b*.28,y],[x+b*.78,y+1],[x+b-1,y+h*.45],[x+b-4,y+h-1],[x+b*.4,y+h],[x+1,y+h*.75]];
+        const ton = ['#63626a','#75645a','#51596a','#78665d','#545463'][Math.floor(zufall()*5)];
+        for (const d of [-256, 0, 256]) {
+          form(e, '#211e2a', d, 2);
+          form(e, verlauf(y, h, [ton, '#32303e']), d);
+          form([e[0], e[1], e[2], [x+b*.65,y+3]], '#ddd1b954', d);
+          form([e[3], e[4], e[5], [x+b*.73,y+h*.64]], '#191b2e68', d);
+        }
+        x += b;
+      }
+    }
+  } else {
+    const mauer = wand.material.map.image;
+    for (let x = 0; x < 256; x += 128) c.drawImage(mauer, x, 28, 128, 78);
+    feld(0, 28, 256, 68, '#07132583');
+  }
+  // Deckfläche, abgeriebene Fase und Sichtseite in einer Zeichnung.
+  for (const [x, b] of [[0,41],[41,34],[75,46],[121,39],[160,32],[192,38],[230,26]]) {
+    const k = 1 + zufall() * 2, h = 26 + zufall() * 2;
+    form([[x+1,1],[x+b-1,1],[x+b-1,24],[x+b-k,h],[x+3,h],[x+1,h-2]],
+      verlauf(10, 18, ['#9ca5b0','#737d90','#586379','#424b62']));
+    form([[x+2,1],[x+b-2,1],[x+b-1,9],[x+b-3,12],[x+k,12],[x+1,10]],
+      verlauf(1, 11, ['#59677c','#b2b9bc','#d5d4c2']));
+    feld(x+3, 11, b-6, 1.5, '#f3e7c9');
+    feld(x+1, 13, 1, 11, '#b8bfd199');
+    feld(x+1, 2, b-2, 24, zufall() < .5 ? '#e6b77818' : '#20335a17');
+    for (let j = 0; j < 6; j++) {
+      const a = x+3+zufall()*(b-8), y = 14+zufall()*10;
+      form([[a,y],[a+zufall()*6,y-1],[a+2,y+1]], '#202f4738');
+    }
+    const a = x+b*.6;
+    form([[a,11],[a+4,11],[a+1,14]], '#657185');
+  }
+  for (let i = 0; i < 2600; i++) {
+    const y = zufall()*96;
+    feld(zufall()*256, y, .4+zufall()*2, .4+zufall(), zufall()<.5 ? '#ecce9d24' : '#0a112732');
+  }
+  feld(0, 27, 256, 12, verlauf(27, 12, ['#09101cef','#0a102000']));
+  feld(0, 87, 256, 9, verlauf(87, 9, ['#14192900','#141929']));
+  const map = new v$vendor_three_min_js.CanvasTexture(bild);
+  map.colorSpace = v$vendor_three_min_js.SRGBColorSpace; map.wrapS = v$vendor_three_min_js.RepeatWrapping;
+  const profil = [[-.85,.01,1],[0,.055,12],[0,-.52,28],[0,-5.1,94],[0,-48,95]];
+  for (let i = breite - 1; i < p.count; i += breite) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+    for (const [j, [dz, dy, v]] of profil.entries()) {
+      const n = P.length / 3, a = n - profil.length;
+      P.push(x, y + dy, z + dz); U.push(x / 8, 1 - v / 96);
+      if (j && a > 0) I.push(a-1, a, n-1, n-1, a, n);
+    }
+  }
+  const g = new v$vendor_three_min_js.BufferGeometry();
+  g.setAttribute('position', new v$vendor_three_min_js.Float32BufferAttribute(P, 3));
+  g.setAttribute('uv', new v$vendor_three_min_js.Float32BufferAttribute(U, 2));
+  g.setIndex(I);
+  const front = new v$vendor_three_min_js.Mesh(g, new v$vendor_three_min_js.MeshBasicMaterial({ map }));
+  front.userData.boden = true; front.userData.map = map;
+  A.g.add(front);
+}
+
+// Das Vorland ist ein Raster aus Querreihen vom Fahrweg zur Kamera.
+// Den letzten Punkt jeder Reihe übernehmen, auch am abgesenkten Schleusentor.
+function vorlandSchliessen(A) {
+  if (!A.vorn) return;
+  const rand = A.g.children.find(o => {
+    const p = o.geometry?.attributes.position;
+    return o.userData.boden && p && Math.abs(p.getZ(0) - 2.3) < .001 && p.getX(0) === p.getX(1) && p.getZ(1) > p.getZ(0);
+  });
+  if (!rand) return;
+  const p = rand.geometry.attributes.position;
+  let breite = 1;
+  while (breite < p.count && p.getZ(breite) > p.getZ(breite - 1)) breite++;
+  if (breite < 3 || p.count % breite) return;
+  let wand;
+  A.K.scene.traverse(o => {
+    if (o.userData.belag !== 'wand') return;
+    wand ||= o;
+    // Nur hier Platz für die zusätzliche Front schaffen. Für die
+    // Einheitsvektoren der Wegwand reichen 16 Bit je Komponente.
+    const g = o.geometry, n = g.attributes.normal;
+    if (A.track.id === 341) {
+      // Graustufen der Wegwand liegen zwischen 0 und 1.
+      const farbe = g.attributes.color;
+      g.setAttribute('color', new v$vendor_three_min_js.BufferAttribute(Uint8Array.from(farbe.array, v => Math.round(v * 255)), 3, true));
+    }
+    if (n?.array instanceof Float32Array) {
+      const werte = Int16Array.from(n.array, v => Math.round(v * 32767));
+      g.setAttribute('normal', new v$vendor_three_min_js.BufferAttribute(werte, 3, true));
+    }
+  });
+  if (!wand) return;
+  if (A.track.id === 341) return brunnenKante(A, rand, breite, wand);
+  const P = [], C = [], U = [], I = [];
+  for (let i = breite - 1; i < p.count; i += breite) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i), n = P.length / 3;
+    P.push(x, y, z, x, y - 48, z);
+    U.push(x / 4.4, y / 4.4, x / 4.4, (y - 48) / 4.4);
+    C.push(.42, .42, .42, .12, .12, .12);
+    if (n) I.push(n - 2, n - 1, n, n, n - 1, n + 1);
+  }
+  const g = new v$vendor_three_min_js.BufferGeometry();
+  g.setAttribute('position', new v$vendor_three_min_js.Float32BufferAttribute(P, 3));
+  g.setAttribute('uv', new v$vendor_three_min_js.Float32BufferAttribute(U, 2));
+  g.setAttribute('color', new v$vendor_three_min_js.Float32BufferAttribute(C, 3));
+  g.setIndex(I);
+  g.computeVertexNormals();
+  const front = new v$vendor_three_min_js.Mesh(g, wand.material);
+  front.userData.boden = true;
+  front.receiveShadow = true;
+  A.g.add(front);
+}
+
 const kiste = { K: null }; // für die Zielfotos: der Baukasten aus render.js, mit den Modellen des zuletzt geladenen Kapitels
 function rahmen({ nr, gepackt = false, licht, ORTE, EXTRA = {}, relief = () => null, vorab = null, danach = null, holen = [], paket = `kap/${nr}/`, ersatz = {} }) {
   let K = null, S = null, X = null; const p1 = new v$vendor_three_min_js.Vector3(); // K: Baukasten aus render.js · S: die laufende Strecke · X: was main.js mitgibt
@@ -30837,7 +31294,7 @@ function rahmen({ nr, gepackt = false, licht, ORTE, EXTRA = {}, relief = () => n
     track.w2fest = alle; return alle.map(([n, x, z, o]) => { const g = o.s ?? 1, k = Array.isArray(g) ? g : [g, g, g]; return [n, K.M(x, y9(x, z, o), z, k[0], k[1], k[2], o.ry || 0, o.rz || 0, o.rx || 0)]; });
   }
   function bauen(track) {
-    const W = K.W; S = { track, W, t: 0, a: { t: 0, x: 0, y: 0, v: 0, px: 0, py: 0 } }; const A = S.A = new Bau(track, W); danach?.(A, track); for (const [n, x, z, o] of track.w2fest || []) A.stell(n, x, z, o);
+    const W = K.W; S = { track, W, t: 0, a: { t: 0, x: 0, y: 0, v: 0, px: 0, py: 0 } }; const A = S.A = new Bau(track, W); danach?.(A, track); vorlandSchliessen(A); for (const [n, x, z, o] of track.w2fest || []) A.stell(n, x, z, o);
     for (const s of track.w2) try { ORTE[s.art].bau?.(A, s, track); } catch (e) { console.error(`Kapitel ${nr}, ${s.art}`, e); }
     A.fertig(K.scene); const vor = W.welt; W.welt = { ...vor, bild(dt, pose, s) { vor?.bild?.(dt, pose, s); bild(dt, pose); }, weg() { vor?.weg?.(); weg(); } }; bild(0, null);
   }
@@ -36374,9 +36831,9 @@ function* fahrtBauen(i, geist, art, geteilt) {
   wett = m$wettbewerbe.von(i); leicht = art === 'leicht' || !!m$tracks.getTrack(i).spass || !!wett; $('h-fault').hidden = !!wett; sicher = 0; readInput.sperre = true; // wer im Menü noch A gedrückt hält, fährt nicht gleich los
   probe = art === 'probe' && m$fund.fundeAuf(i).find(f => f.probe && !m$fund.hat(m$save.save, f.id))?.probe || ''; hornBis = 0;
   abbrechen();
-  echtFahren = !rutschprobe && !geist && (!leicht || !!wett) && !window.__f;
+  echtFahren = !m$tracks.getTrack(i).flug9 && !rutschprobe && !geist && (!leicht || !!wett) && !window.__f;
   film = null; m$ui.clear(); toastWeg(); ti = i; track = m$tracks.getTrack(i); renn = 0; lupe = wahlLupe = 0; tempo = 1; boni = []; engel = 0; magnet = false; platz = 0; // Beim Neustart gilt der gespeicherte Stand. Am Kontrollpunkt übernimmt endAttempt auch die Funde dieser Fahrt.
-  const sammlung = !track.rutschwand && !leicht && !kampf && !m$tage.istTag(i) && !m$meister.ist(i);
+  const sammlung = !track.flug9 && !track.rutschwand && !leicht && !kampf && !m$tage.istTag(i) && !m$meister.ist(i);
   tot = { sammlung, crystals: new Set(sammlung ? m$save.konto(i)[i]?.crystals : []), flips: 0, wheelie: 0, air: 0 }; base = 0; faults = 0; cpFails = 0; skipped = false; rec = []; recN = 0; demo = null;
   regung.neu();
   GL.fahrt(); if (schaerfe.fahrt() || GL.mager && R.schatten) guete(); m$gewinnbild.vorwaermen(); m$ui.schriftprobe(); R.setLook(look(), true); skipped = kessel?.ab >= 0; sim = m$physics.createSim(track, opts(kessel?.ab ?? -1)); if (geteilt) { m$leute.leuteLaden(); yield; yield* R.aufbau(track, sim); yield; } else R.load(track, sim);
@@ -36479,7 +36936,7 @@ function duellEnde() {
 function finishDuell() { $('sieg').hidden = true; hudOn(false); mode = 'menu'; if (kampf.d.szene && !kampf.aus && !m$save.konto(ti)[ti]?.medal) { const l = limits(ti); m$save.konto(ti)[ti] = { crystals: [], ...m$save.konto(ti)[ti], time: Math.round(base * 100) / 100, medal: skipped ? 1 : base <= l.gold && !faults ? 3 : base <= l.silver && faults <= 3 ? 2 : 1 }; } /* Duell vor der ersten Fahrt (Kati): Die Strecke zählt als geschafft */ m$boni.gefahren(m$save.save, track.length); const r = m$rivalen.abrechnen(kampf, kampf.uhrEnde); m$rivalen.anzeigen(null); if (r.erst) m$audio.play('coin'); m$ui.clear(); m$rivalen.ergebnis(r); }
 // Im Ziel wird gefeiert: Feuerwerk, Konfetti, Jubel und ein großes Wort im Bild
 function onFinish() {
-  if (track.rutschwand) {
+  if (track.rutschwand || track.flug9) {
     endAttempt(); mode = 'done'; finT = 0; hint(''); toastWeg();
     R.aktion.feier(track.finish, true); m$audio.play('finish'); m$audio.jubel?.(1); return;
   }
@@ -36516,6 +36973,7 @@ function finishBerg() {
   const coins = lohn.reduce((a, q) => a + q[1], 0); m$save.save.coins += coins; m$boni.gefahren(m$save.save, skipped ? 0 : track.length); m$save.store(); m$ui.resultBerg({ track: ti, time: Math.round(base * 100) / 100, faults, skipped, boni: boni.length, coins, lohn, kristFahrt: tot.crystals.size, linie: { v, teil: sim.zuerst || '', genau: base }, jubel: $('sieg').querySelector('b')?.textContent || 'Geschafft!' });
 }
 function finish() {
+  if (track.flug9) { mode = 'menu'; hudOn(false); m$ui.zurKarte(ti); return; }
   if (track.rutschwand) { mode = 'menu'; hudOn(false); m$ui.rutschmenue(null, m$ui.fmt(base)); return; }
   m$online.summenSenden();
   if (F8?.ziel(ti)) return;
