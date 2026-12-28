@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '38-fc053b93';
+const VERSION = '39-a834de34';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
