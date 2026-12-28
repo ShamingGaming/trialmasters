@@ -493,7 +493,7 @@ function grundBei(track, x, ton = false) { if (track.teile) for (const d of trac
   }
   return null; }
 // In welchem Innenraum ist man? '' ist draußen
-function raumBei(track, x) { let a = ''; for (const r of track.innen) if (x > r.x) a = r.art; return a; }
+function raumBei(track, x) { let a = ''; for (const r of track.innen || []) if (x > r.x) a = r.art; return a; }
 // Dauergeräusche: [Grollen eines Verfolgers, Rauschen, seine Tonhöhe]. Schreibt in ein festes Feld
 const L3 = [0, 0, 500]; function teilLaut(S) {
   L3[0] = L3[1] = 0; const x = S.chassis.getPosition().x, r = (k, f) => { if (k > L3[1]) { L3[1] = k; L3[2] = f; } }; for (const o of S.objects) if (o.t === 'jagd' && o.an && !o.vorbei) { const k = S.flut ? .25 + .75 * S.flut.druck : m$zonen.klemm(1.15 - (x - o.pos) / 15, 0, 1); if (o.art === 'loren' || o.art === 'baeume' || o.art === 'boje') L3[0] = Math.max(L3[0], k * .8); else { L3[0] = Math.max(L3[0], k * .5); r(k * .7, o.art === 'schnee' ? 420 : 750); } }
