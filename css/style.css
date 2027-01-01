@@ -582,6 +582,11 @@ body[data-ein=pad] #pad,body[data-ein=taste] #pad{opacity:0;pointer-events:none}
 .pftest em{font-style:normal;color:var(--gelb2);font-size:17px}
 .pfjetzt,.pftliste h3{font:800 21px/1.2 BC,sans-serif}
 .pfjetzt+.pfw{margin-top:4px}
+.pftester{margin-top:20px}
+.pftester h3{font:800 24px/1.2 BC,sans-serif}
+.pftester thead svg{width:30px;height:30px;position:static}
+.pftester thead th:not(:first-child),.pftester td{text-align:center;width:13%}.pftester thead th:first-child{text-align:left}
+.pftester small{margin-left:9px;padding:1px 7px;border-radius:6px;background:var(--tann);color:var(--gelb2);font-size:15px;white-space:nowrap}
 .card.pftkarte{display:flex;flex-direction:column;width:min(760px,100%);overflow:hidden}
 .pftkarte .hd{flex:none}
 .pftkarte h2 small{display:block;font:600 19px/1.2 BC,sans-serif;color:var(--mt);overflow-wrap:anywhere}
