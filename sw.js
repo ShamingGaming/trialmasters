@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '41-ec91bce5';
+const VERSION = '117-d15c5c5e';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -30,6 +30,8 @@ const DATEIEN = [
   'img/fahrer.glb',
   'img/finale.glb',
   'img/fund.glb',
+  'img/fund6.glb',
+  'img/gondel.glb',
   'img/holz.jpg',
   'img/karte-0.jpg',
   'img/karte-1.jpg',
@@ -154,6 +156,88 @@ const DATEIEN = [
   'ton/musik/werk-2-treiben.mp3',
   'ton/musik/werk-3-finale.mp3',
   'ton/stimmen.mp3',
+  'trial/i1.json',
+  'trial/i11.json',
+  'trial/i13.json',
+  'trial/i15.json',
+  'trial/i17.json',
+  'trial/i19.json',
+  'trial/i21.json',
+  'trial/i23.json',
+  'trial/i25.json',
+  'trial/i27.json',
+  'trial/i29.json',
+  'trial/i3.json',
+  'trial/i303.json',
+  'trial/i31.json',
+  'trial/i319.json',
+  'trial/i321.json',
+  'trial/i323.json',
+  'trial/i325.json',
+  'trial/i327.json',
+  'trial/i329.json',
+  'trial/i33.json',
+  'trial/i35.json',
+  'trial/i39.json',
+  'trial/i47.json',
+  'trial/i5.json',
+  'trial/i7.json',
+  'trial/i9.json',
+  'trial/normal1.jpg',
+  'trial/normal11.jpg',
+  'trial/normal13.jpg',
+  'trial/normal15.jpg',
+  'trial/normal17.jpg',
+  'trial/normal19.jpg',
+  'trial/normal21.jpg',
+  'trial/normal23.jpg',
+  'trial/normal25.jpg',
+  'trial/normal27.jpg',
+  'trial/normal29.jpg',
+  'trial/normal3.jpg',
+  'trial/normal303.jpg',
+  'trial/normal31.jpg',
+  'trial/normal319.jpg',
+  'trial/normal321.jpg',
+  'trial/normal323.jpg',
+  'trial/normal325.jpg',
+  'trial/normal327.jpg',
+  'trial/normal329.jpg',
+  'trial/normal33.jpg',
+  'trial/normal35.jpg',
+  'trial/normal39.jpg',
+  'trial/normal47.jpg',
+  'trial/normal5.jpg',
+  'trial/normal7.jpg',
+  'trial/normal9.jpg',
+  'trial/trial.json',
+  'trial/trial1.jpg',
+  'trial/trial11.jpg',
+  'trial/trial13.jpg',
+  'trial/trial15.jpg',
+  'trial/trial17.jpg',
+  'trial/trial19.jpg',
+  'trial/trial21.jpg',
+  'trial/trial23.jpg',
+  'trial/trial25.jpg',
+  'trial/trial27.jpg',
+  'trial/trial29.jpg',
+  'trial/trial3.jpg',
+  'trial/trial303.jpg',
+  'trial/trial31.jpg',
+  'trial/trial319.jpg',
+  'trial/trial321.jpg',
+  'trial/trial323.jpg',
+  'trial/trial325.jpg',
+  'trial/trial327.jpg',
+  'trial/trial329.jpg',
+  'trial/trial33.jpg',
+  'trial/trial35.jpg',
+  'trial/trial39.jpg',
+  'trial/trial47.jpg',
+  'trial/trial5.jpg',
+  'trial/trial7.jpg',
+  'trial/trial9.jpg',
   'vendor/barlow-condensed-latin-600-normal.woff2',
   'vendor/barlow-condensed-latin-800-normal.woff2',
   'vendor/barlow-latin-500-normal.woff2',
@@ -167,8 +251,10 @@ const DATEIEN = [
 const PAKETE = {
   9: { marke: '325012ce', mb: 6.5, dateien: ['kap/9/fahrer-kati.glb', 'kap/9/karte-1.webp', 'kap/9/karte-2.webp', 'kap/9/leute.glb', 'kap/9/schief-1-lauern.mp3', 'kap/9/schief-2-treiben.mp3', 'kap/9/schief-3-finale.mp3', 'kap/9/schnurgerade.webp', 'kap/9/tiere.glb', 'kap/9/welt.glb'] },
   10: { marke: '1d2009dc', mb: 3.9, dateien: ['kap/10/boden-kai.webp', 'kap/10/boden-sand.webp', 'kap/10/boden-wal.webp', 'kap/10/boden-watt.webp', 'kap/10/karte-1.webp', 'kap/10/karte-2.webp', 'kap/10/leute.glb', 'kap/10/meer-1-lauern.mp3', 'kap/10/meer-2-treiben.mp3', 'kap/10/meer-3-finale.mp3', 'kap/10/spur-kai.webp', 'kap/10/spur-sand.webp', 'kap/10/spur-watt.webp', 'kap/10/tiere.glb', 'kap/10/wand-kai.webp', 'kap/10/wand-sand.webp', 'kap/10/wand-wal.webp', 'kap/10/welt.glb'] },
-  11: { marke: 'bc561cbc', mb: 3.8, dateien: ['kap/11/boden-brunnen.webp', 'kap/11/boden-duene.webp', 'kap/11/boden-ebene.webp', 'kap/11/boden-markt.webp', 'kap/11/boden-salz.webp', 'kap/11/karte-1.webp', 'kap/11/karte-2.webp', 'kap/11/leute.glb', 'kap/11/sand-1-lauern.mp3', 'kap/11/sand-2-treiben.mp3', 'kap/11/sand-3-finale.mp3', 'kap/11/spur-brunnen.webp', 'kap/11/spur-duene.webp', 'kap/11/spur-ebene.webp', 'kap/11/spur-markt.webp', 'kap/11/spur-salz.webp', 'kap/11/wand-brunnen.webp', 'kap/11/wand-duene.webp', 'kap/11/wand-ebene.webp', 'kap/11/wand-markt.webp', 'kap/11/wand-salz.webp', 'kap/11/welt.glbz'] },
+  11: { marke: 'b8b4d537', mb: 5.0, dateien: ['kap/11/boden-brunnen.webp', 'kap/11/boden-duene.webp', 'kap/11/boden-ebene.webp', 'kap/11/boden-markt.webp', 'kap/11/boden-salz.webp', 'kap/11/karte-1.webp', 'kap/11/karte-2.webp', 'kap/11/leute.glb', 'kap/11/sand-1-lauern.mp3', 'kap/11/sand-2-treiben.mp3', 'kap/11/sand-3-finale.mp3', 'kap/11/spur-brunnen.webp', 'kap/11/spur-duene.webp', 'kap/11/spur-ebene.webp', 'kap/11/spur-markt.webp', 'kap/11/spur-salz.webp', 'kap/11/tiere.glb', 'kap/11/wand-brunnen.webp', 'kap/11/wand-duene.webp', 'kap/11/wand-ebene.webp', 'kap/11/wand-markt.webp', 'kap/11/wand-salz.webp', 'kap/11/welt.glbz'] },
 };
+const GROSS = '014da1b1';
+const EXKLUSIV = 'ff5422eb';
 // </LISTE>
 
 // Der Ordnername gehört zum Speichernamen: Bei manchen Anbietern teilen sich
@@ -176,7 +262,10 @@ const PAKETE = {
 const PRAEFIX = 'trialmasters:' + new URL('./', self.location).pathname + ':';
 const SPEICHER = PRAEFIX + VERSION;
 
+// Schärfere Menübilder: nur die Größe, die dieses Gerät braucht, und erst wenn sie gebraucht wird. Ohne Netz und ohne Treffer bleibt das kleine Bild
+const GROSSSPEICHER = PRAEFIX + 'gross-' + GROSS;
 const STARTSEITE = new URL('./', self.location).href;
+const GROSSORDNER = new URL('img/gross/', self.location).href;
 const BEKANNT = new Set(DATEIEN.map(d => new URL(d, self.location).href));
 
 // Kapitelpakete (kap/<Nummer>/): Sie werden nicht beim Start mitgeladen, sondern erst, wenn das Spiel danach fragt.
@@ -221,7 +310,7 @@ self.addEventListener('install', ereignis => {
 // Dazu fragt das Spiel nach Kapitelpaketen: 'paket' (liegt es bereit?) und 'paketHolen' (bitte laden, mit Fortschritt von 0 bis 1).
 self.addEventListener('message', ereignis => {
   const frage = ereignis.data, tor = ereignis.ports?.[0];
-  if (frage === 'umschalten') { self.skipWaiting(); return; }
+  if (frage === 'umschalten') { getippt = true; self.skipWaiting(); return; }
   const p = PAKET.get(String(frage?.nr));
   if (!tor || !frage?.was) return;
   if (!p) { tor.postMessage({ fertig: 1, da: true }); return; }
@@ -242,13 +331,24 @@ async function paketHolen(p, melde) {
   await Promise.all([0, 1, 2, 3].map(async () => { for (let a; a = offen.shift();) { await speicher.put(a, await holen(a, p.marke)); melde?.(++fertig / alle); } }));
 }
 
+// Fassung 41 lädt nach dem Tipp spätestens nach 5 s neu, manchmal kurz bevor dieser Service Worker übernommen hat.
+// Dann läuft noch das alte Spiel. So ein Fenster wird einmal neu geladen, aber nur nach dem Tipp und nur, wenn es sichtbar ist.
+let getippt = false;
+const ausNeuem = new Set();
+function altesFensterNeuLaden() {
+  setTimeout(async () => {
+    for (const f of await self.clients.matchAll({ type: 'window' })) if (!ausNeuem.has(f.id) && f.visibilityState === 'visible') f.navigate(f.url).catch(() => {});
+  }, 1500);
+}
+
 // Läuft erst, wenn das Spiel mit der alten Version geschlossen ist oder umgeschaltet wurde.
 // So mischen sich nie alte und neue Dateien.
 self.addEventListener('activate', ereignis => {
   ereignis.waitUntil((async () => {
     const namen = await caches.keys();
-    await Promise.all(namen.filter(n => n.startsWith(PRAEFIX) && n !== SPEICHER && ![...PAKET.values()].some(p => p.name === n)).map(n => caches.delete(n)));
+    await Promise.all(namen.filter(n => n.startsWith(PRAEFIX) && n !== SPEICHER && n !== GROSSSPEICHER && ![...PAKET.values()].some(p => p.name === n)).map(n => caches.delete(n)));
     await self.clients.claim();
+    if (getippt) altesFensterNeuLaden();
   })());
 });
 
@@ -262,9 +362,11 @@ self.addEventListener('fetch', ereignis => {
     return;
   }
   if (anfrage.method !== 'GET') return;
+  if (anfrage.mode === 'navigate' && ereignis.resultingClientId) ausNeuem.add(ereignis.resultingClientId);
   const adresse = schluessel(anfrage.url);
   const paket = PAKETDATEI.get(adresse);
   if (paket) { ereignis.respondWith(antworten(adresse, paket.name, paket.marke)); return; }
+  if (adresse.startsWith(GROSSORDNER)) { ereignis.respondWith(antworten(adresse, GROSSSPEICHER, GROSS)); return; }
   if (!BEKANNT.has(adresse)) return;
   ereignis.respondWith(antworten(adresse));
   if (anfrage.mode === 'navigate') ereignis.waitUntil(auffuellen());
