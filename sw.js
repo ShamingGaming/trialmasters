@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '121-e0da2209';
+const VERSION = '125-2536ab70';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -250,11 +250,11 @@ const DATEIEN = [
 ];
 const PAKETE = {
   9: { marke: '325012ce', mb: 6.5, dateien: ['kap/9/fahrer-kati.glb', 'kap/9/karte-1.webp', 'kap/9/karte-2.webp', 'kap/9/leute.glb', 'kap/9/schief-1-lauern.mp3', 'kap/9/schief-2-treiben.mp3', 'kap/9/schief-3-finale.mp3', 'kap/9/schnurgerade.webp', 'kap/9/tiere.glb', 'kap/9/welt.glb'] },
-  10: { marke: '1d2009dc', mb: 3.9, dateien: ['kap/10/boden-kai.webp', 'kap/10/boden-sand.webp', 'kap/10/boden-wal.webp', 'kap/10/boden-watt.webp', 'kap/10/karte-1.webp', 'kap/10/karte-2.webp', 'kap/10/leute.glb', 'kap/10/meer-1-lauern.mp3', 'kap/10/meer-2-treiben.mp3', 'kap/10/meer-3-finale.mp3', 'kap/10/spur-kai.webp', 'kap/10/spur-sand.webp', 'kap/10/spur-watt.webp', 'kap/10/tiere.glb', 'kap/10/wand-kai.webp', 'kap/10/wand-sand.webp', 'kap/10/wand-wal.webp', 'kap/10/welt.glb'] },
+  10: { marke: 'ab5a8be8', mb: 3.9, dateien: ['kap/10/boden-kai.webp', 'kap/10/boden-sand.webp', 'kap/10/boden-wal.webp', 'kap/10/boden-watt.webp', 'kap/10/karte-1.webp', 'kap/10/karte-2.webp', 'kap/10/leute.glb', 'kap/10/meer-1-lauern.mp3', 'kap/10/meer-2-treiben.mp3', 'kap/10/meer-3-finale.mp3', 'kap/10/spur-kai.webp', 'kap/10/spur-sand.webp', 'kap/10/spur-watt.webp', 'kap/10/tiere.glb', 'kap/10/wand-kai.webp', 'kap/10/wand-sand.webp', 'kap/10/wand-wal.webp', 'kap/10/welt.glb'] },
   11: { marke: 'b8b4d537', mb: 5.0, dateien: ['kap/11/boden-brunnen.webp', 'kap/11/boden-duene.webp', 'kap/11/boden-ebene.webp', 'kap/11/boden-markt.webp', 'kap/11/boden-salz.webp', 'kap/11/karte-1.webp', 'kap/11/karte-2.webp', 'kap/11/leute.glb', 'kap/11/sand-1-lauern.mp3', 'kap/11/sand-2-treiben.mp3', 'kap/11/sand-3-finale.mp3', 'kap/11/spur-brunnen.webp', 'kap/11/spur-duene.webp', 'kap/11/spur-ebene.webp', 'kap/11/spur-markt.webp', 'kap/11/spur-salz.webp', 'kap/11/tiere.glb', 'kap/11/wand-brunnen.webp', 'kap/11/wand-duene.webp', 'kap/11/wand-ebene.webp', 'kap/11/wand-markt.webp', 'kap/11/wand-salz.webp', 'kap/11/welt.glbz'] },
 };
 const GROSS = '014da1b1';
-const EXKLUSIV = '3c3a6f6c';
+const EXKLUSIV = 'ff5422eb';
 // </LISTE>
 
 // Der Ordnername gehört zum Speichernamen: Bei manchen Anbietern teilen sich
