@@ -5,7 +5,7 @@
 //   node tests/sw-liste.mjs
 
 // <LISTE> erzeugt von tests/sw-liste.mjs
-const VERSION = '117-d15c5c5e';
+const VERSION = '119-3ac0ae37';
 const DATEIEN = [
   'css/gewinn.css',
   'css/style.css',
@@ -254,7 +254,7 @@ const PAKETE = {
   11: { marke: 'b8b4d537', mb: 5.0, dateien: ['kap/11/boden-brunnen.webp', 'kap/11/boden-duene.webp', 'kap/11/boden-ebene.webp', 'kap/11/boden-markt.webp', 'kap/11/boden-salz.webp', 'kap/11/karte-1.webp', 'kap/11/karte-2.webp', 'kap/11/leute.glb', 'kap/11/sand-1-lauern.mp3', 'kap/11/sand-2-treiben.mp3', 'kap/11/sand-3-finale.mp3', 'kap/11/spur-brunnen.webp', 'kap/11/spur-duene.webp', 'kap/11/spur-ebene.webp', 'kap/11/spur-markt.webp', 'kap/11/spur-salz.webp', 'kap/11/tiere.glb', 'kap/11/wand-brunnen.webp', 'kap/11/wand-duene.webp', 'kap/11/wand-ebene.webp', 'kap/11/wand-markt.webp', 'kap/11/wand-salz.webp', 'kap/11/welt.glbz'] },
 };
 const GROSS = '014da1b1';
-const EXKLUSIV = 'ff5422eb';
+const EXKLUSIV = '3c3a6f6c';
 // </LISTE>
 
 // Der Ordnername gehört zum Speichernamen: Bei manchen Anbietern teilen sich
